@@ -1,0 +1,233 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8AABD,8D92A,[DEF][NAM:0]?[N]Stop joking.[END],[DEF][NAM:0]樣ですね?[N]ごじょうだんは おやめください˳[END],"HERONAM?
+Stop joking.","HERONAM樣ですね?
+ごじょうだんは おやめください˳",,
+8AACF,8D945,[DEF]Welcome to Choco.[END],[DEF]ようこそ ショコラ星へ˳[END],Welcome to Choco.,ようこそ ショコラ星へ˳,,
+8AADC,8D956,"[DEF]Tira? She went walking[N][PAU:1E]with Gateau, then they[N]left in the spaceship...[N][PAU:1E]And?[END]",[DEF]ティラミス樣ですか?[N][PAU:1E]先ほどガトーさんと さんぽに行くと[N]宇宙船で 出て行かれましたが···[N][PAU:1E]それが なにか?[END],"Tira? She went walking
+with Gateau, then they
+left in the spaceship...
+And?","ティラミス樣ですか?
+先ほどガトーさんと さんぽに行くと
+宇宙船で 出て行かれましたが···
+それが なにか?",,
+8AB22,8D99F,[DEF]Are you ready?[N]I'll guide you...[N] Yeah.[N] Not yet.,[DEF]用意は ととのいましたか?[N]よろしければ ご案内しますが··· ばっちりさ[N] まだまだ,"Are you ready?
+I'll guide you...
+ Yeah.
+ Not yet.","用意は ととのいましたか?
+よろしければ ご案内しますが··· ばっちりさ
+ まだまだ",,
+8AB4E,8D9D0,[DEF]I heard the story.[N]You're going to the[N]Fortress again. Tell me[N]when you're ready.[END],[DEF]お話は うかがいましたよ[N]宇宙要塞に もう一度行かれるそうで[N]したくがととのいましたら[N]おもうしつけ下さい˳[END],"I heard the story.
+You're going to the
+Fortress again. Tell me
+when you're ready.","お話は うかがいましたよ
+宇宙要塞に もう一度行かれるそうで
+したくがととのいましたら
+おもうしつけ下さい˳",,
+8AB8A,8DA11,[DEF]I'm glad you're safe...[N]Take it easy[N]for a while.[END],[DEF]よく ご無事で···[N]しばしの間でも ゆっくりと[N]おやすみくださいませ˳[END],"I'm glad you're safe...
+Take it easy
+for a while.","よく ご無事で···
+しばしの間でも ゆっくりと
+おやすみくださいませ˳",,
+8ABB1,8DA3A,[CLR][N]I'll show you the way.[END],[CLR][N]では 宇宙船にご案内いたします˳[END],"
+I'll show you the way.","
+では 宇宙船にご案内いたします˳",,
+8ABC0,8DA52,[DEF],[DEF],,,,
+8ABC1,8DA53,[CLR]It's time to go.[N]I hope you're victorious.[END],[CLR]では いってらっしゃいませ[N]ご武運を おいのりいたします˳[END],"It's time to go.
+I hope you're victorious.","では いってらっしゃいませ
+ご武運を おいのりいたします˳",,
+8ABE2,8DA74,[CLR]I see. Let me know when[N]you're ready. I'll take[N]you to the spaceship.[END],[CLR]わかりました[N]用意ができましたら おいでください[N]宇宙船に ご案内いたします˳[END],"I see. Let me know when
+you're ready. I'll take
+you to the spaceship.","わかりました
+用意ができましたら おいでください
+宇宙船に ご案内いたします˳",,
+8AC1A,8DAA4,[CLR]I see. Let me know when[N]you're ready.[END],[CLR]わかりました[N]用意ができましたらおいでください˳[END],"I see. Let me know when
+you're ready.","わかりました
+用意ができましたらおいでください˳",,
+8AC39,8DAC0,[DEF]Princess Tira is waiting.[N]Go to the [PAL:2]HQ[PAL:0][N]behind this room.[END],[DEF]ティラミス樣が お待ちです[N]この與の[PAL:2]司令室[PAL:0]に[N]おいでください˳[END],"Princess Tira is waiting.
+Go to the HQ
+behind this room.","ティラミス樣が お待ちです
+この與の司令室に
+おいでください˳",,
+8AC72,8DAED,[DEF]This is Headquarters.[N]Anti-Hacker strategy is[N]refined around the clock.[END],[DEF]こちらの司令室では[N]対ハッカーのための作戦を[N]日夜考えているのです˳[END],"This is Headquarters.
+Anti-Hacker strategy is
+refined around the clock.","こちらの司令室では
+対ハッカーのための作戦を
+日夜考えているのです˳",,
+8ACAC,8DB1C,[DEF]This is the Lab.[N]Our scientists develop[N]weapons to use[N]against the Hackers.[END],[DEF]こちらは 研究室です[N]ショコラ星の 科学者たちが[N]対ハッカー宇宙要塞用の武器の[N]研究開発を おこなってるのです˳[END],"This is the Lab.
+Our scientists develop
+weapons to use
+against the Hackers.","こちらは 研究室です
+ショコラ星の 科学者たちが
+対ハッカー宇宙要塞用の武器の
+研究開発を おこなってるのです˳",,
+8ACEC,8DB6D,[DEF]This is the Meeting Room.[N]Princess Tira is in the[N][PAL:2]HQ[PAL:0] behind here.[END],[DEF]ここは 会誄室です[N]ティラミス樣でしたら この與の[N][PAL:2]司令室[PAL:0]に おいでです˳[END],"This is the Meeting Room.
+Princess Tira is in the
+HQ behind here.","ここは 会誄室です
+ティラミス樣でしたら この與の
+司令室に おいでです˳",,
+8AD2E,8DBA2,"[DEF]This is the living space.[N]When escaping an attack[N]by the Fortress, people[N]live here.[END]",[DEF]こちらは 居住スペースです[N]要塞の攻擊を のがれてきた[N]民間人たちが ここで[N]生活しています˳[END],"This is the living space.
+When escaping an attack
+by the Fortress, people
+live here.","こちらは 居住スペースです
+要塞の攻擊を のがれてきた
+民間人たちが ここで
+生活しています˳",,
+9CDD0,9CAC3,[DF2][TPL:D]Can you see? This is the[N]Fortress that will attack[N]Choco in the future.[END],[DF2][TPL:D]見えるだろう?[N]これが 数百年後にショコラ星を[N]攻擊する 宇宙要塞だ[END],"Gateau:
+Can you see? This is the
+Fortress that will attack
+Choco in the future.","ガトー:
+見えるだろう?
+これが 数百年後にショコラ星を
+攻擊する 宇宙要塞だ",,
+9CE0E,9CAF7,[DF2][TPL:D]This Fortress has a[N]powerful reactor. It can[N]also be a barrier.[END],[DF2][TPL:D]この宇宙要塞はな[N]この 強力なエネルギーろを持ち[N]それが バリアにもなっているのだ[END],"Gateau:
+This Fortress has a
+powerful reactor. It can
+also be a barrier.","ガトー:
+この宇宙要塞はな
+この 強力なエネルギーろを持ち
+それが バリアにもなっているのだ",,
+9CE4C,9CB2F,"[DF2]This Fortress won't stop[N]with Choco, but will go on[N]until it conquers[N]every planet.[END]",[DF2]さらに この宇宙要塞は[N]ショコラ星に とどまることなく[N]全宇宙を きょうふに落としいれる[N]力を持っているのだよ[END],"This Fortress won't stop
+with Choco, but will go on
+until it conquers
+every planet.","さらに この宇宙要塞は
+ショコラ星に とどまることなく
+全宇宙を きょうふに落としいれる
+力を持っているのだよ",,
+CB51D,AC344,[DEF]A [PAL:2]Password[PAL:0] is needed.[N]Input Password?[N] Input.[N] Don't input.,[DEF]このドアは[PAL:2]パスワード[PAL:0]が必要です[N]パスワードを 入力してください[N] 入力する[N] 入力しない,"A Password is needed.
+Input Password?
+ Input.
+ Don't input.","このドアはパスワードが必要です
+パスワードを 入力してください
+ 入力する
+ 入力しない",,
+CB55A,AC384,[DES],[DES],,,,
+CB55C,AC386,"[CLR][N]Enter correctly, or[N]it won't open![END]",[CLR][N]てきとうに 入力しても[N]開かないよーだっ![END],"
+Enter correctly, or
+it won't open!","
+てきとうに 入力しても
+開かないよーだっ!",,
+CC8B6,AD759,"[DEF][TPL:E][NAM:0]?[N][PAU:14][NAM:0] - [PAU:14]Gateau[N]brought you here too?[FIN]It's big [PAU:14]full of people,[N][PAU:14]and interesting.[N][PAU:14]With a fortress like this[N][PAU:14]you don't fear Hackers.[END]",[DEF][TPL:E][NAM:0]樣ではありませんか[N][PAU:14][NAM:0]樣も [PAU:14]ガトーに[N]連れてこられたのですか?[FIN]ここは広くて [PAU:14]人がたくさんいて[N][PAU:14]面白い所ですわね[N][PAU:14]こんな 大きな要塞があれば[N][PAU:14]ハッカーなど こわくないですね˳[END],"Tira:
+HERONAM?
+HERONAM - Gateau
+brought you here too?
+
+It's big full of people,
+and interesting.
+With a fortress like this
+you don't fear Hackers.","ティラミス:
+HERONAM樣ではありませんか
+HERONAM樣も ガトーに
+連れてこられたのですか?
+
+ここは広くて 人がたくさんいて
+面白い所ですわね
+こんな 大きな要塞があれば
+ハッカーなど こわくないですね˳",,
+CC934,AD7D2,"[DEF][TPL:E]?? [PAU:1E]This is the [PAU:14]Hacker[N][PAU:14]Fortress?[FIN]...That means I was[N][PAU:14]kidnapped.[N][PAU:14]I hadn't noticed.[FIN]I can't just sit still.[N][PAU:14][NAM:0], [N][PAU:14]let's get out of here.[N][PAU:14]I will follow you.[END]",[DEF][TPL:E]え?[PAU:1E]ここが [PAU:14]ハッカーの[N][PAU:14]宇宙要塞ですの?[FIN]···ということは 私[N][PAU:14]さらわれてしまいましたのね[N][PAU:14]全然 気がつきませんでしたわ[FIN]こうしては いられませんわ[N][PAU:14][NAM:0]樣[N][PAU:14]早く ここからにげましょう[N][PAU:14]私 [PAU:14]後を ついてまいりますわ˳[END],"Tira:
+?? This is the Hacker
+Fortress?
+
+...That means I was
+kidnapped.
+I hadn't noticed.
+
+I can't just sit still.
+HERONAM, 
+let's get out of here.
+I will follow you.","ティラミス:
+え?ここが ハッカーの
+宇宙要塞ですの?
+
+···ということは 私
+さらわれてしまいましたのね
+全然 気がつきませんでしたわ
+
+こうしては いられませんわ
+HERONAM樣
+早く ここからにげましょう
+私 後を ついてまいりますわ˳",,
+CC9C5,AD863,"[DFT][TPL:E]This way[N]it's easy to get out.[N][PAU:14][NAM:0], [PAU:14]let's go.[END]",[DFT][TPL:E]でも これで[N]にげやすくなりましたわね[N][PAU:14][NAM:0]樣 [PAU:14]まいりましょう˳[END],"Tira:
+This way
+it's easy to get out.
+HERONAM, let's go.","ティラミス:
+でも これで
+にげやすくなりましたわね
+HERONAM樣 まいりましょう˳",,
+CC9ED,AD88C,"[DFT][TPL:E]Gateau said[PAU:1E] this is the[N]Hacker's [PAU:14]Fortress.[N][PAU:14]You come, too.[FIN][TPL:D]Right, Tira.[N]I really am[N]the Fortress's [PAU:14]Ruler.[FIN][TPL:E]Ruler?[PAU:28] Ahhh...[N][PAU:28]So [PAU:14]you're the Hacker[N][PAU:14]Ruler[PAU:14]?[FIN][TPL:D]That's right.[N]But don't worry, [PAU:14]I won't[N]hurt you.[FIN][TPL:E]So [PAU:14]I am a hostage?[N][PAU:14]That's awful.[N][PAU:14]Step aside.[END]",[DFT][TPL:E]ガトーさん[PAU:1E] ここは[N]ハッカーの [PAU:14]宇宙要塞なんですって[N][PAU:14]あなたもいっしょに にげましょう˳[FIN][TPL:D]そうですよ ティラミス樣[N]そして 本当は私は[N]この宇宙要塞の [PAU:14]総統なのです˳[FIN][TPL:E]そうとう?[PAU:28]えっと···[N][PAU:28]では [PAU:14]あなたは ハッカ-の[N][PAU:14]そうとう [PAU:14]えらい方ですの?[FIN][TPL:D]まあ そういうことに なりますな[N]でも安心なさい [PAU:14]あなたには[N]危害を あたえたりはしませんよ˳[FIN][TPL:E]では [PAU:14]私は人質なのですね?[N][PAU:14]それは 困りますわ[N][PAU:14]そこを どいてくださいませ˳[END],"Tira:
+Gateau said this is the
+Hacker's Fortress.
+You come, too.
+
+Gateau:
+Right, Tira.
+I really am
+the Fortress's Ruler.
+
+Tira:
+Ruler? Ahhh...
+So you're the Hacker
+Ruler?
+
+Gateau:
+That's right.
+But don't worry, I won't
+hurt you.
+
+Tira:
+So I am a hostage?
+That's awful.
+Step aside.","ティラミス:
+ガトーさん ここは
+ハッカーの 宇宙要塞なんですって
+あなたもいっしょに にげましょう˳
+
+ガトー:
+そうですよ ティラミス樣
+そして 本当は私は
+この宇宙要塞の 総統なのです˳
+
+ティラミス:
+そうとう?えっと···
+では あなたは ハッカ-の
+そうとう えらい方ですの?
+
+ガトー:
+まあ そういうことに なりますな
+でも安心なさい あなたには
+危害を あたえたりはしませんよ˳
+
+ティラミス:
+では 私は人質なのですね?
+それは 困りますわ
+そこを どいてくださいませ˳",,
+CCAE1,AD9A3,[DFT][TPL:E]Ahhh...[N][PAU:28]You did it again...[N][PAU:14]The Consul's mad again.[FIN]Outside was outer space...[N][PAU:14]Gateau is[PAU:14] OK?[END],[DFT][TPL:E]あら···[N][PAU:28]また やってしまったわ···[N][PAU:14]じいやに また おこられてしまう[FIN]たしか···外は宇宙でしたわね[N][PAU:14]ガトーさんは[PAU:14] ご無事でしょうか?[END],"Tira:
+Ahhh...
+You did it again...
+The Consul's mad again.
+
+Outside was outer space...
+Gateau is OK?","ティラミス:
+あら···
+また やってしまったわ···
+じいやに また おこられてしまう
+
+たしか···外は宇宙でしたわね
+ガトーさんは ご無事でしょうか?",,
+CDF5A,AED71,"[POS:2,4][BOX:3,6,0]To?[N][N] B1F[N] 2F[N] 3F[N] 4F","[POS:2,4][BOX:3,6,0]どこへ?[N][N] B1F[N] 2F[N] 3F[N] 4F","To?
+
+ B1F
+ 2F
+ 3F
+ 4F","どこへ?
+
+ B1F
+ 2F
+ 3F
+ 4F",,
+CDFDF,AEDF7,"[POS:2,4][BOX:3,4,0]To?[N][N] 4F[N] 5F","[POS:2,4][BOX:3,4,0]どこへ?[N][N] 4F[N] 5F","To?
+
+ 4F
+ 5F","どこへ?
+
+ 4F
+ 5F",,

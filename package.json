@@ -34,6 +34,7 @@
         "analyze-actors": "node --experimental-strip-types scripts/analyze_actors.ts",
         "organize-actors": "node --experimental-strip-types scripts/organize_actors.ts",
         "organize-files": "node --experimental-strip-types scripts/organize_files.ts",
+        "organize-string-tables": "node --experimental-strip-types scripts/organize_string_tables.ts",
         "analyze-cop": "node --experimental-strip-types scripts/analyze_cop_system.ts"
     },
     "dependencies": {

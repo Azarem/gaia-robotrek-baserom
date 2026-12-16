@@ -45,7 +45,7 @@ usually legit re-pagination, sometimes a wrong pair), which is why the manual pa
 
 ## 2. Decisions needed before editing
 
-- [x] **D1 (decided)**: strings owned by exactly one map stay in `map_XXX.csv`. Strings reachable from 2+ maps (shared actors, shared dialog block `chunk_08D15C`) go to `shared.csv`. Strings not reachable from any map (`string_table_0FB654`, `chunk_018000`, boot) go to `system.csv`. Credits go to `credits.csv`. gaia-translate `catalog.ts` regex is NOT changed by me; flag it to the user at the end.
+- [x] **D1 (decided)**: strings owned by exactly one map stay in `map_XXX.csv`. Strings reachable from 2+ maps in the **same** `us/groups.json` group go to `<group>.csv` (e.g. `prinkys_mansion.csv`). Strings reachable across multiple groups (shared actors, shared dialog block `chunk_08D15C`) stay in `shared.csv`. Strings not reachable from any map (`string_table_0FB654`, `chunk_018000`, boot) go to `system.csv`. Credits go to `credits.csv`. Re-split with `npm run organize-string-tables -- --apply`. gaia-translate `catalog.ts` may need its file-name regex updated for `<group>.csv`.
 - [x] **D2 (decided)**: INCLUDE the 315 `consolestring_XXXXXX` strings (290 in `chunk_018000`, 24 in `credit_strings_02FCFC`, 1 boot warning).
       Target = 2,644 rows. Decoder/validator must handle the `ConsoleString` type (`~...~`, terminator 0) for both ROMs.
 - Default for strings with no JP equivalent: allowed only with `Notes` = `No JP counterpart` (validator enforces).
@@ -120,6 +120,7 @@ changing `extracted/` or `us/*.json`, filling `Retranslation` / `Notes`.
 - [x] Phase 0: backup of the old tables in `%TEMP%\string_tables.bak-20261216` (the folder was untracked); ROMs load via `.env.local`.
 - [x] Phase 1: `scripts/string_tables_lib.ts` (decoder, CSV, plain-text rule). Self-test: all 2,644 US and 2,381 JP asm strings match the ROM decode; `plainText` reproduces 1,594/1,594 English and 1,591/1,591 Japanese cells of the old tables.
 - [x] Phase 2: consolidation. 418 old files (4,349 rows incl. 630 blank rows and duplicates) -> 192 files / 2,644 rows: 189 `map_XXX.csv`, `shared.csv` (457), `system.csv` (795), `credits.csv` (86). 229 old CSVs removed (empty or merged). Every asm string exactly once; 0 old US rows lost.
+- [x] Follow-up: multi-scene same-group strings moved from `shared.csv` into `<group>.csv` via `scripts/organize_string_tables.ts`.
 - [x] Phase 3: JP pairing for the 1,050 new rows (template tables by index, alignment, reference / fall-through / neighbour rules, credit transliteration).
 - [x] Phase 4: manual review of all 2,374 US/JP pairs (US + JP plain text read side by side, plus monotonic-order and skeleton checks against the neighbouring JP strings). Corrections (only `Addr (JP)` changed):
   - `map_05A` 6EAF2..6EC3C: chain shifted by one JP string (6 rows corrected, 6EC3C newly paired).
