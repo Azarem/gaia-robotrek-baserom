@@ -1,4 +1,7 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8E53F,6FDC5,[DEF] [NAM:0] found a[N][PAL:2] Small hole[PAL:0]![WAI][DES],[DEF] [NAM:0]は[N][PAL:2] 小さな穴[PAL:0]を みつけた![WAI][DES]," HERONAM found a
+ Small hole!"," HERONAMは
+ 小さな穴を みつけた!",,
 AA97D,AA8CF,"[DEF]You came here looking[N]for my treasure, too?[N]Ha ha ha.[FIN]What do you think? These[N]are my family heirlooms.[N]I don't like to bring them[N]out, but everyone asks.[END]",[DEF]いやあ 君も我が家じまんの[N]宝石を見にきたのかね?[N]はっはっはっはっ[FIN]どうだ?りっぱなものだろう?[N]これは 我が家の家宝でね[N]あまり 人には見せたくないのだが[N]町の人が どうしてもと言うのでね˳[END],"You came here looking
 for my treasure, too?
 Ha ha ha.

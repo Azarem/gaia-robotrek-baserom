@@ -8,8 +8,8 @@
  * ROM paths default to ROM_PATH (US) and ROM_PATH_JP (JP) from the environment (.env.local).
  *
  * What is checked (errors, exit code 1):
- *   - file names (`map_XXX.csv`, `shared.csv`, `system.csv`, `credits.csv`), header, 8 cells per row, no blank rows,
- *     canonical upper-case hex addresses, rows sorted by US address
+ *   - file names (`map_XXX.csv`, `shared.csv`, `system.csv`, `credits.csv`, or `<group>.csv` from us/groups.json),
+ *     header, 8 cells per row, no blank rows, canonical upper-case hex addresses, rows sorted by US address
  *   - every `string_XXXXXX` / `consolestring_XXXXXX` of extracted/**.asm appears in exactly one row of exactly one file,
  *     and no row refers to an address that is not a string of the asm
  *   - `Raw (US)` equals the asm text, and decodes from the US ROM at `Addr (US)`
@@ -21,7 +21,7 @@
  * the same line of the game as the US one?) cannot be proven by a script; it was reviewed by hand.
  */
 
-import { existsSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
 import {
   COLUMNS,
@@ -91,9 +91,23 @@ class Report {
   }
 }
 
-const FILE_NAME = /^(map_[0-9A-F]{3}|shared|system|credits)\.csv$/;
+const SPECIAL_FILES = new Set(['shared', 'system', 'credits']);
+const MAP_FILE = /^map_[0-9A-F]{3}$/;
 const canonicalHex = (n: number) => n.toString(16).toUpperCase();
 const HEX = /^[0-9A-F]+$/;
+
+function loadGroupFileNames(): Set<string> {
+  const groupsPath = join(ROOT, 'us', 'groups.json');
+  if (!existsSync(groupsPath)) return new Set();
+  const groups = JSON.parse(readFileSync(groupsPath, 'utf8')) as Record<string, unknown>;
+  return new Set(Object.keys(groups).filter((g) => !SPECIAL_FILES.has(g) && !MAP_FILE.test(g)));
+}
+
+function isAllowedTableFile(file: string, groupNames: Set<string>): boolean {
+  if (!file.endsWith('.csv')) return false;
+  const stem = file.slice(0, -4);
+  return SPECIAL_FILES.has(stem) || MAP_FILE.test(stem) || groupNames.has(stem);
+}
 
 /** Control-code skeleton used to flag structurally different pairs (header variants and timing/colour codes are ignored). */
 function skeleton(raw: string): string {
@@ -127,6 +141,7 @@ function main() {
   }
   const knownUs = new Set(asm.map((s) => parseInt(s.key, 16)));
 
+  const groupNames = loadGroupFileNames();
   const files = readdirSync(opt.tables).filter((f) => f.endsWith('.csv')).sort();
   const usSeen = new Map<string, string[]>(); // canonical US addr -> "file:row"
   const jpSeen = new Map<string, string[]>();
@@ -134,7 +149,12 @@ function main() {
   let pairWarnings = 0;
 
   for (const file of files) {
-    if (!FILE_NAME.test(file)) report.error('file-name', `${file}: expected map_XXX.csv (3 upper-case hex digits), shared.csv, system.csv or credits.csv`);
+    if (!isAllowedTableFile(file, groupNames)) {
+      report.error(
+        'file-name',
+        `${file}: expected map_XXX.csv, shared.csv, system.csv, credits.csv, or <group>.csv from us/groups.json`,
+      );
+    }
     const csv = readCsvFile(join(opt.tables, file));
     if (csv.header.length !== COLUMNS.length || COLUMNS.some((c, i) => csv.header[i] !== c)) report.error('header', `${file}: header is ${JSON.stringify(csv.header)}`);
     if (csv.cells.length === 0) report.error('empty-file', `${file}: no rows`);

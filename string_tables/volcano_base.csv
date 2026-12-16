@@ -1,0 +1,126 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+7E0AF,7D9FD,"[DEF][TPL:4][NAM:0]![N]You're still here!?[FIN]The others from Rococo[N]have fled. It's dangerous[N]to be here. Quick, run![END]",[DEF][TPL:4][NAM:0]じゃないっ![N]まだ こんな所にいたのっ!?[FIN]他の ロココ町の人たちは[N]もう にげだしたわよっ![N]ここにいたら あぶないわよ![N]ほらっ!早くにげるのよっ![END],"Mint:
+HERONAM!
+You're still here!?
+
+The others from Rococo
+have fled. It's dangerous
+to be here. Quick, run!","ミント:
+HERONAMじゃないっ!
+まだ こんな所にいたのっ!?
+
+他の ロココ町の人たちは
+もう にげだしたわよっ!
+ここにいたら あぶないわよ!
+ほらっ!早くにげるのよっ!",,
+9805A,9805A,[DF2]Here it is.[N]The tribute.[N]Take it to the[N]Director's room.[END],[DF2]あった あった[N]これだな みつぎものは[N][N]よし研究所長の部屋まで運ぶぞ˳[END],"Here it is.
+The tribute.
+Take it to the
+Director's room.","あった あった
+これだな みつぎものは
+
+よし研究所長の部屋まで運ぶぞ˳",,
+982A3,9829B,"[DEF]Hey, hey.[N]You can't leave your post.[N]Anyway, I can't let you[N]go in there![END]",[DEF]こらこら[N]勝手に 持ち場を動いちゃだめだよ[N]どっちにしても この先には[N]通してあげられないからね![END],"Hey, hey.
+You can't leave your post.
+Anyway, I can't let you
+go in there!","こらこら
+勝手に 持ち場を動いちゃだめだよ
+どっちにしても この先には
+通してあげられないからね!",,
+982DE,982D5,"[DEF]Oh, [PAU:1E]you're the new[N]sacrifice guy? Good. I'm [N]short-handed around here.[N]I'll show you the shop.[END]",[DEF]あ·[PAU:1E]君が新しいいけにえの人?[N]よかった 人手がたりなくて[N]困ってたんだよ[N]ささ 作業場に案内するよ˳[END],"Oh, you're the new
+sacrifice guy? Good. I'm 
+short-handed around here.
+I'll show you the shop.","あ·君が新しいいけにえの人?
+よかった 人手がたりなくて
+困ってたんだよ
+ささ 作業場に案内するよ˳",,
+98326,98316,"[DEF]This is your shop. If you[N]try to run, you'll be [N]thrown into the Volcano.[N]Just so you know.[END]",[DEF]ここが 君の作業場だよ[N]言っておくけど[N]にげようなんてしたら[N]火山にほうりこんじゃうからね˳[END],"This is your shop. If you
+try to run, you'll be 
+thrown into the Volcano.
+Just so you know.","ここが 君の作業場だよ
+言っておくけど
+にげようなんてしたら
+火山にほうりこんじゃうからね˳",,
+988D4,9886A,[DEF][N]Squeak! Squeak![END],[DEF][N]チュウ チュウ[END],"
+Squeak! Squeak!","
+チュウ チュウ",,
+9B5AF,9B324,"[DEF]He turned you into a[N]mouse too? Someday[N]this factory will be[N]full of mice! Squeak![FIN]The manager of the[N][PAL:2]Earthquake Device[PAL:0] must be [N]a mouse, too.[N]Where'd he go? Squeak![END]",[DEF]お前も 工場長にネズミに[N]されたチュウ?[N]そのうち この工場は[N]ネズミだらけになるチュウ[FIN]そういえば この上の方にある[N][PAL:2]地震発生裝置[PAL:0]の管理人も[N]ネズミにされたらしいチュウ[N]あいつは どこに行ったかチュウ˳[END],"He turned you into a
+mouse too? Someday
+this factory will be
+full of mice! Squeak!
+
+The manager of the
+Earthquake Device must be 
+a mouse, too.
+Where'd he go? Squeak!","お前も 工場長にネズミに
+されたチュウ?
+そのうち この工場は
+ネズミだらけになるチュウ
+
+そういえば この上の方にある
+地震発生裝置の管理人も
+ネズミにされたらしいチュウ
+あいつは どこに行ったかチュウ˳",,
+9B649,9B3B0,"[DEF]A woman was rummaging[N]around in that room. When[N]I peeked in, she screamed[N]and scared me! Squeak![END]",[DEF]さっき この先の部屋に[N]女の子が ウロウロしてたチュウ[N]ちょっとのぞいたら すごい声で[N]さけばれて びっくりしたチュウ˳[END],"A woman was rummaging
+around in that room. When
+I peeked in, she screamed
+and scared me! Squeak!","さっき この先の部屋に
+女の子が ウロウロしてたチュウ
+ちょっとのぞいたら すごい声で
+さけばれて びっくりしたチュウ˳",,
+9BCE5,9B9E1,"[DEF][PAL:3] Chief Exec.Toilet[N][N][PAL:2] Penalty for use, [N] 10 years toilet cleaning![PAL:0][END]",[DEF][PAL:3] 所長專用トイレ[N][N][PAL:2] かってに使ったら[N] むこう10年間トイレそうじだ![PAL:0][END]," Chief Exec.Toilet
+
+ Penalty for use, 
+ 10 years toilet cleaning!"," 所長專用トイレ
+
+ かってに使ったら
+ むこう10年間トイレそうじだ!",,
+9BD2C,9BA18,[DEF][PAL:2]   Hacker Public Toilet[N][PAL:3] Chief Exec.Toilet[N][PAL:2] Do not use![N][PAU:1E] Don't forget to flush![PAL:0][END],[DEF][PAL:2] ハッカー公設トイレ[N][N][PAL:3] 所長專用トイレ[PAL:2]は使わないこと![N][PAU:1E] 流し忘れには 注意しましょう[PAL:0][END],"   Hacker Public Toilet
+ Chief Exec.Toilet
+ Do not use!
+ Don't forget to flush!"," ハッカー公設トイレ
+
+ 所長專用トイレは使わないこと!
+ 流し忘れには 注意しましょう",,
+9BD7A,9BA5F,"[DEF] Left [PAL:2]R & D[N][PAL:0] No Unauthorized Personnel.[N][N] Quiet, please![END]",[DEF] 左 [PAL:2]研究開発室[N][PAL:0] 部外者の立入り おことわり[N][N] ろうかは 静かに步きましょう[END]," Left R & D
+ No Unauthorized Personnel.
+
+ Quiet, please!"," 左 研究開発室
+ 部外者の立入り おことわり
+
+ ろうかは 静かに步きましょう",,
+9BDB8,9BA9A,[DEF][PAL:2] Hacker Lunchroom[N][N] This Week - [N][PAL:3] Giblet Stew.[PAL:0][END],[DEF][PAL:2] ハッカー公営食堂[N][N] 今週の定食は[N][PAL:3] モツにこみ定食[PAL:2]です[PAL:0][END]," Hacker Lunchroom
+
+ This Week - 
+ Giblet Stew."," ハッカー公営食堂
+
+ 今週の定食は
+ モツにこみ定食です",,
+9BDE6,9BACF,[DEF][PAL:3]   Earthquake Device Room[N][PAL:2] Authorized Personnel[N] Only!![N]               Dr.Einst[PAL:0][END],[DEF][PAL:3] 地震発生裝置室[N][PAL:2] かってに入ったら おしおきだ![N][N][SKP:12]天才発明家ペッパー[PAL:0][END],"   Earthquake Device Room
+ Authorized Personnel
+ Only!!
+               Dr.Einst"," 地震発生裝置室
+ かってに入ったら おしおきだ!
+
+天才発明家ペッパー",,
+9BE3D,9BB0C,[DEF] ↑ R & D[N] ← Lunchroom[N] Be careful not to lose[N] your way.[END],[DEF] 上 研究開発室[N] 左 食堂[N][N] まいごにならないよう 要注意[END]," ↑ R & D
+ ← Lunchroom
+ Be careful not to lose
+ your way."," 上 研究開発室
+ 左 食堂
+
+ まいごにならないよう 要注意",,
+9BE94,9BB5B,[DEF][PAL:2] Super Refreshing Ordered[N] by Comm. Blackmore[N][PAL:3] Hacker's Soda[N][PAL:2] will make you strong![PAL:0][END],[DEF][PAL:2] スカッと さわやか[N] ブラックモア司令官 ご用達[N][PAL:3] ハッカードーピングドリンク[PAL:2]で[N] あなたも今日から 強化人間![PAL:0][END]," Super Refreshing Ordered
+ by Comm. Blackmore
+ Hacker's Soda
+ will make you strong!"," スカッと さわやか
+ ブラックモア司令官 ご用達
+ ハッカードーピングドリンクで
+ あなたも今日から 強化人間!",,
+9BEE9,9BBAF,[DEF][PAL:2] Full Strength![N][PAL:3] Drink Einst's[N] Dynamite Drink[PAL:2] - [N] Improve your inventions![PAL:0][END],[DEF][PAL:2] 知的なあなたに みなぎるパワー![N] 天才発明家ペッパー特製[N][PAL:3] ぎんぎんダイナマイトドリンク[PAL:2]で[N] あなたも今日から 大発明家![PAL:0][END]," Full Strength!
+ Drink Einst's
+ Dynamite Drink - 
+ Improve your inventions!"," 知的なあなたに みなぎるパワー!
+ 天才発明家ペッパー特製
+ ぎんぎんダイナマイトドリンクで
+ あなたも今日から 大発明家!",,

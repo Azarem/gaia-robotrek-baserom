@@ -1,0 +1,158 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9CF1F,9CC05,"[DEF][TPL:14]Ah! The magician![N]Welcome[N]Please, [PAU:1E]come in.[FIN]... I should say,[N]but this house isn't[N]finished yet.[FIN]Igor's working on it[N]by himself.[FIN]Hey! Hey! [N][PAU:1E]Do you know of any[N]good help around? ...[END]",[DEF][TPL:14]おお!マジックを 使う少年![N]よく 来てくれた[N]ささ [PAU:1E]我が館に入られよ[FIN]···と 言いたい所なのだが[N]あいにくと 館はまだ[N]完成しておらぬのだ[FIN]なにせ イゴールひとりで[N]作業をしておるものでな[N][PAU:1E]やれやれ [PAU:1E]どこかに たよりになる[N]人手は おらぬものか···˳[END],"Count Prinky:
+Ah! The magician!
+Welcome
+Please, come in.
+
+... I should say,
+but this house isn't
+finished yet.
+
+Igor's working on it
+by himself.
+
+Hey! Hey! 
+Do you know of any
+good help around? ...","ポリンキーはくしゃく:
+おお!マジックを 使う少年!
+よく 来てくれた
+ささ 我が館に入られよ
+
+···と 言いたい所なのだが
+あいにくと 館はまだ
+完成しておらぬのだ
+
+なにせ イゴールひとりで
+作業をしておるものでな
+やれやれ どこかに たよりになる
+人手は おらぬものか···˳",,
+9CFBD,9CCA3,"[DEF][TPL:14]Hey, magician. If you[N]know anyone dependable[N]bring them around.[END]",[DEF][TPL:14]マジックを使う 少年よ[N]もし よき人手があれば[N]つれてきてほしく 思うぞ˳[END],"Count Prinky:
+Hey, magician. If you
+know anyone dependable
+bring them around.","ポリンキーはくしゃく:
+マジックを使う 少年よ
+もし よき人手があれば
+つれてきてほしく 思うぞ˳",,
+9CFF1,9CCD4,[DEF][TPL:14]Thank you.[N]Now Igor can[N]have a little break.[END],[DEF][TPL:14]まこと ありがたく思うぞ[N]これで イゴールにも[N]楽をさせてやることができる˳[END],"Count Prinky:
+Thank you.
+Now Igor can
+have a little break.","ポリンキーはくしゃく:
+まこと ありがたく思うぞ
+これで イゴールにも
+楽をさせてやることができる˳",,
+9D013,9CD02,"[DEF][TPL:14]Hey, kid![N]That Magic Doll[N]can really work![FIN]This part of the house[N]will be finished soon.[N]Thank you.[END]",[DEF][TPL:14]おお 少年か![N]この間の からくり人形は[N]実に よくはたらく![FIN]この分ならば まもなく[N]館も 完成することであろう[N]心より 礼をもうすぞ˳[END],"Count Prinky:
+Hey, kid!
+That Magic Doll
+can really work!
+
+This part of the house
+will be finished soon.
+Thank you.","ポリンキーはくしゃく:
+おお 少年か!
+この間の からくり人形は
+実に よくはたらく!
+
+この分ならば まもなく
+館も 完成することであろう
+心より 礼をもうすぞ˳",,
+9D061,9CD57,"[DEF][TPL:14]...Hey,[N]you have a strange thing[N]with you.[FIN]Huh? This doll can[N]help humans?[N][PAU:1E]Can it even[N]build a house?[FIN]Kid! Would you loan me[N]this thing?[N] Sure.[N] I don't think so.",[DEF][TPL:14]···はて[N]これは 不可思誄な物体を[N]持っておる[FIN]なに?これは人の手助けをする[N]からくり人形とな?[N][PAU:1E]では 館の建設を[N]することもできるのか?[FIN]少年よ!このからくり人形を[N]貸しあたえては くれぬか?[N] おやすいご用です[N] おことわりします,"Count Prinky:
+...Hey,
+you have a strange thing
+with you.
+
+Huh? This doll can
+help humans?
+Can it even
+build a house?
+
+Kid! Would you loan me
+this thing?
+ Sure.
+ I don't think so.","ポリンキーはくしゃく:
+···はて
+これは 不可思誄な物体を
+持っておる
+
+なに?これは人の手助けをする
+からくり人形とな?
+では 館の建設を
+することもできるのか?
+
+少年よ!このからくり人形を
+貸しあたえては くれぬか?
+ おやすいご用です
+ おことわりします",,
+9D0F2,9CDE8,[CLR]You're cold-hearted![N][PAU:1E]If you change your mind[N]bring me your doll again.[N]I'll reward you.[END],[CLR]つれないことだ[N][PAU:1E]考えなおすことがあれば[N]また からくり人形を見せてくれ[N]礼なら 十分にいたすぞ˳[END],"You're cold-hearted!
+If you change your mind
+bring me your doll again.
+I'll reward you.","つれないことだ
+考えなおすことがあれば
+また からくり人形を見せてくれ
+礼なら 十分にいたすぞ˳",,
+9D134,9CE23,"[CLR]Is that true?[N][PAU:1E]Thanks, I'll take it.[N]It will be a big help[N]to Igor, too.[FIN]I must reward you.[N][PAU:1E]It's not much, but please[N]take it. Thank you.[FIN][N] [NAM:0] received [PAL:2]5000 GP[PAL:0]![END]",[CLR]それは まことか?[N][PAU:1E]では ありがたくちょうだいしよう[N]イゴールも おおいに[N]助かることであろう[FIN]そなたには 礼をせねばなるまいな[N][PAU:1E]少ないが これをうけとってほしい[N]まことに 心より感謝いたすぞ˳[FIN][N] [NAM:0]は[N][PAL:2] 5000トロン[PAL:0]を もらった![END],"Is that true?
+Thanks, I'll take it.
+It will be a big help
+to Igor, too.
+
+I must reward you.
+It's not much, but please
+take it. Thank you.
+
+
+ HERONAM received 5000 GP!","それは まことか?
+では ありがたくちょうだいしよう
+イゴールも おおいに
+助かることであろう
+
+そなたには 礼をせねばなるまいな
+少ないが これをうけとってほしい
+まことに 心より感謝いたすぞ˳
+
+
+ HERONAMは
+ 5000トロンを もらった!",,
+9D1C0,9CEAE,"[DEF]Oh, what a [N]friendly Mouse.[END]",[DEF]ふむ ずいぶんと[N]あいきょうのある ネズミだな˳[END],"Oh, what a 
+friendly Mouse.","ふむ ずいぶんと
+あいきょうのある ネズミだな˳",,
+9D223,9CF15,[DEF][TPL:13]I'm a Jack-of-all-trades.[N]I do lots of things[N]for the Count.[END],[DEF][TPL:13]私は けっこう器用でして···[N]はくしゃくのご用は たいてい[N]こなすことが できるのですよ˳[END],"Igor:
+I'm a Jack-of-all-trades.
+I do lots of things
+for the Count.","イゴール:
+私は けっこう器用でして···
+はくしゃくのご用は たいてい
+こなすことが できるのですよ˳",,
+9D25A,9CF4B,"[DEF][TPL:13]Well,[PAU:1E] you made me[N]this trick doll to help me[N]in my work?[FIN]Thank you, thank you...[N][PAU:1E]If that's what[N]you think, I'm grateful[N]for it.[END]",[DEF][TPL:13]はて[PAU:1E] 私の仕事を手伝う[N]からくり人形を[N]だんなさまが?[FIN]それは それは···[N][PAU:1E]だんなさまの お考えでしたら[N]ありがたく 手伝ってもらうことに[N]いたしましょう˳[END],"Igor:
+Well, you made me
+this trick doll to help me
+in my work?
+
+Thank you, thank you...
+If that's what
+you think, I'm grateful
+for it.","イゴール:
+はて 私の仕事を手伝う
+からくり人形を
+だんなさまが?
+
+それは それは···
+だんなさまの お考えでしたら
+ありがたく 手伝ってもらうことに
+いたしましょう˳",,
+9D2CA,9CFAC,[DEF][TPL:13]Really...[N][PAU:1E]Thanks to it I've made[N]progress in my work...[FIN]Amazing it works so hard[N]without getting tired.[N][PAU:1E]My master also enjoys[N]watching it work.[END],[DEF][TPL:13]これは これは···[N][PAU:1E]おかげさまで たいへん[N]仕事の方も 進みまして···[FIN]しかし あのからくり人形は[N]つかれも知らず よく働くものです[N][PAU:1E]だんなさまも あれの働きぶりを[N]面白くごらんになってるようですよ˳[END],"Igor:
+Really...
+Thanks to it I've made
+progress in my work...
+
+Amazing it works so hard
+without getting tired.
+My master also enjoys
+watching it work.","イゴール:
+これは これは···
+おかげさまで たいへん
+仕事の方も 進みまして···
+
+しかし あのからくり人形は
+つかれも知らず よく働くものです
+だんなさまも あれの働きぶりを
+面白くごらんになってるようですよ˳",,
+9D34E,9D025,[DEF]Huh?...Mouse?[END],[DEF]はて···ネズミ?[END],Huh?...Mouse?,はて···ネズミ?,,

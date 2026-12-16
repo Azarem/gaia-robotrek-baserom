@@ -1,0 +1,16 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+5CB50,5C888,"[DEF] [NAM:0] has found the[N][PAL:2] ""Nice Ladyˮ book![PAL:0][FIN][PAL:2]Today's Menu:[N] Mushroom yogurt. From[N] now on, a healthy diet.[PAL:0][END]",[DEF] [NAM:0]は[N][PAL:2] ┌すてきな おばさん┘[PAL:0]の[N] 本を みつけた˳[FIN][PAL:2]╔今月の特集[N] ヨーグルトきのこで[N] 今日から ヘルシーダイエット╝[PAL:0][END]," HERONAM has found the
+ ""Nice Ladyˮ book!
+
+Today's Menu:
+ Mushroom yogurt. From
+ now on, a healthy diet."," HERONAMは
+ ┌すてきな おばさん┘の
+ 本を みつけた˳
+
+╔今月の特集
+ ヨーグルトきのこで
+ 今日から ヘルシーダイエット╝",,
+5CBB4,5C8DE,"[DEF] Strange mushrooms, but[N] there's a lot of them...[END]",[DEF] 変なきのこが[N] たくさん 入っている···˳[END]," Strange mushrooms, but
+ there's a lot of them..."," 変なきのこが
+ たくさん 入っている···˳",,
