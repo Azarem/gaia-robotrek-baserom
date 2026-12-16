@@ -1,6 +1,8 @@
 import { fileURLToPath } from 'url';
+import { existsSync, readdirSync, readFileSync } from 'fs';
+import { createHash } from 'crypto';
 import { dirname, join, resolve } from 'path';
-import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType } from '@gaialabs/core';
+import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, RomProcessingConstants, crc32_buffer, saveFileAsText } from '@gaialabs/core';
 import { DbRootUtils } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
@@ -20,6 +22,7 @@ import strings from '../us/stringTypes.json' with { type: 'json' };
 import structs from '../us/structs.json' with { type: 'json' };
 import transforms from '../us/transforms.json' with { type: 'json' };
 import fileTypes from '../us/fileTypes.json' with { type: 'json' };
+import names from '../us/names.json' with { type: 'json' };
 
 import configJP from '../jp/config.json' with { type: 'json' };
 import blocksJP from '../jp/blocks.json' with { type: 'json' };
@@ -34,6 +37,7 @@ import stringsJP from '../jp/stringTypes.json' with { type: 'json' };
 import structsJP from '../jp/structs.json' with { type: 'json' };
 import transformsJP from '../jp/transforms.json' with { type: 'json' };
 import fileTypesJP from '../us/fileTypes.json' with { type: 'json' };
+import namesJP from '../jp/names.json' with { type: 'json' };
 
 export const db : DbGameRomModule = {
     mnemonics: { ...snes.vectors, ...mnemonics },
@@ -50,7 +54,8 @@ export const db : DbGameRomModule = {
     config: config as unknown as DbConfig,
     fileTypes: fileTypes as unknown as Record<string, Partial<DbFileType>>,
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
-    headers: snes.headers
+    headers: snes.headers,
+    names
 };
 
 export const jp : DbGameRomModule = {
@@ -68,7 +73,8 @@ export const jp : DbGameRomModule = {
     config: configJP as unknown as DbConfig,
     fileTypes: fileTypesJP as unknown as Record<string, Partial<DbFileType>>,
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
-    headers: snes.headers
+    headers: snes.headers,
+    names: namesJP
 };
 
 export async function extract(romPath: string, outPath: string) {
@@ -89,14 +95,65 @@ export async function extractJP(romPath: string, outPath: string) {
     await DbRootUtils.extractAllContent(dbRoot, romPath, outPath);
 }
 
-export async function rebuild(inPath: string, outPath: string, baseRomPath: string, modulePaths?: string[]) {
+export interface RebuildSettings {
+    artifactsDir?: string;
+    mode?: string;
+}
+
+/** `tagged` when the extracted asm carries `; {n}` line-tracking numbers (`npm run extract:lt`), `plain` when it does not, `unknown` if nothing could be read. */
+export function detectBuildMode(extractedPath: string): string {
+    const probeDir = join(extractedPath, 'system', 'engine');
+    if (!existsSync(probeDir)) return 'unknown';
+    for (const file of readdirSync(probeDir).filter(f => f.endsWith('.asm')).slice(0, 20)) {
+        const text = readFileSync(join(probeDir, file), 'utf-8');
+        if (/;\s*\{\d+\}/.test(text)) return 'tagged';
+    }
+    return 'plain';
+}
+
+export async function rebuild(inPath: string, outPath: string, baseRomPath: string, modulePaths?: string[], options?: string[], settings?: RebuildSettings) {
     if(!inPath) inPath = './extracted';
     if(!outPath) outPath = `./rebuilt/${process.env.ROM_NAME ?? 'Robotrek - Rebuilt'}.smc`;
     if(!baseRomPath) baseRomPath = join(__pkgRoot, 'baserom');
     
+    const moduleNames = modulePaths?.map(path => path.split('/').pop()!);
     var dbRoot = DbRootUtils.fromGameModule(db);
 
-    await DbRootUtils.rebuildAllContent(dbRoot, [inPath, baseRomPath, ...(modulePaths || [])], outPath);
+    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [inPath, baseRomPath, ...(modulePaths || [])], outPath, moduleNames);
+    
+    const romSha1 = createHash('sha1').update(outData.romData).digest('hex');
+    const mode = settings?.mode ?? detectBuildMode(inPath);
+    console.log(`ROM: ${resolve(outPath)}`);
+    console.log(`SHA-1: ${romSha1}`);
+    console.log(`Size: ${outData.romData.length} bytes, mode: ${mode}, checksum: ${outData.header.checksum}`);
+    
+    if(options?.includes('artifacts')) {
+        console.log('Generating artifacts...');
+        const artifactPath = settings?.artifactsDir ?? './artifacts';
+        let totalSize = 0;
+
+        const fileLayoutArtifact = outData.files.filter((file) => file.size > 0).sort((a, b) => a.location - b.location).map((file) => {
+            totalSize += file.size;
+            return `  "${file.location.toString(16).toUpperCase().padStart(6, '0')}" : "${file.name}"`;
+        });
+
+        const fileLayoutArtifactText = `{${RomProcessingConstants.NEWLINE}${fileLayoutArtifact.join(',' + RomProcessingConstants.NEWLINE)}${RomProcessingConstants.NEWLINE}}`;
+        await saveFileAsText(join(artifactPath, 'file-layout.json'), fileLayoutArtifactText);
+
+        const masterArtifact = Object.entries(outData.masterLookup)
+        .filter((entry) => !entry[0].match(/[!+-]$/))
+        .sort((a, b) => a[1].location - b[1].location)
+        .map((entry) => {
+            return `  "${entry[0]}": "${entry[1].location.toString(16).toUpperCase().padStart(6, '0')}"`;
+        });
+
+        const masterArtifactText = `{${RomProcessingConstants.NEWLINE}${masterArtifact.join(',' + RomProcessingConstants.NEWLINE)}${RomProcessingConstants.NEWLINE}}`;
+        await saveFileAsText(join(artifactPath, 'master-lookup.json'), masterArtifactText);
+
+        const crc = crc32_buffer(outData.romData);
+        const crcText = JSON.stringify({ checksum: outData.header.checksum, crc, totalSize, mode, sha1: romSha1 }, null, 2);
+        await saveFileAsText(join(artifactPath, 'crc.json'), crcText);
+    }
 }
 
 export async function rebuildJp(inPath: string, outPath: string, baseRomPath: string, modulePaths?: string[]) {
@@ -117,6 +174,25 @@ if (isMainModule) {
     const command = process.argv[2];
     const args = process.argv.slice(3);
 
+    const flags = [];
+    //--key=value options keep the case of the value (paths); they are not flags.
+    const values: Record<string, string> = {};
+    for(let index = 0; index < args.length; index++) {
+        const arg = args[index];
+        const valueMatch = /^--([A-Za-z][A-Za-z0-9-]*)=(.*)$/.exec(arg);
+        if(valueMatch) {
+            values[valueMatch[1].toLowerCase()] = valueMatch[2];
+            args.splice(index, 1);
+            index--;
+            continue;
+        }
+        if(arg.startsWith('--')) {
+            flags.push(arg.slice(2).toLowerCase());
+            args.splice(index, 1);
+            index--;
+        }
+    }
+
     (async () => {
         try {
             switch (command) {
@@ -136,7 +212,10 @@ if (isMainModule) {
                     break;
                 case 'rebuild':
                     console.log('Starting ROM rebuild...');
-                    await rebuild(args[0], args[1], args[2]);
+                    await rebuild(args[0], values['out'] ?? args[1], args[2], undefined, flags, {
+                        artifactsDir: values['artifacts-dir'],
+                        mode: values['mode'],
+                    });
                     console.log('ROM rebuild completed successfully!');
                     break;
                 case 'rebuild-jp':

@@ -1,12 +1,11 @@
 ;This patch contains miscellaneous changes to map/meta loading
-;It also contains a fix for string font stamping so the raw bitmap can be moved
 
 ?INCLUDE 'chunk_048000'
 
 ----------------------------
 ;Fix OddLocation calculation so that it works with any bank hi/lo
 
-code_048EBE {
+code_048EBE! {
     PHP 
     REP #$20
     LDA [$3C], Y
@@ -19,9 +18,9 @@ code_048EBE {
     PLP 
     RTS 
 
-  loc_048EF9:
-  loc_048F09:
-  loc_048F1E:
+  loc_048EF9!:
+  loc_048F09!:
+  loc_048F1E!:
 
 }
 

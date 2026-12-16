@@ -4,7 +4,7 @@
 ?INCLUDE 'map_meta'
 -------------------------------------
 
-mapMeta_01C1 [
+mapMeta_01C1! [
   state < #00, #12 >   ;00
   bitmap < #00, #10, #20, !bitmap_087631 >   ;01
   bitmap < #80, #10, #30, !gfx_boot_exprite >   ;01
@@ -15,7 +15,7 @@ mapMeta_01C1 [
 ?INCLUDE 'actor_04B187'
 -------------------------------------
 
-code_04B18C {
+code_04B18C! {
     LDA $09C0
     BNE boot_logo_enix
     COP [C8] ( @spm_boot_logos, #01 )
@@ -42,7 +42,7 @@ code_04B18C {
     ;BNE loc_04B1B0
     ;RTL 
   
-  loc_04B1B0:
+  loc_04B1B0!:
     COP [84] ( #00, #02 )
     COP [98]
     LDA $0674
@@ -51,7 +51,7 @@ code_04B18C {
     COP [CB]
     RTL 
   
-  loc_04B1C8:
+  loc_04B1C8!:
 }
 
-consolestring_04B1E7:
+consolestring_04B1E7!:

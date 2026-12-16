@@ -1,6 +1,8 @@
 node_modules
 dist
-extracted
+extracted/**/*.bin
+extracted/**/*.bgm
+extracted/**/*.sfx
 extracted-jp
 rebuilt
 package-lock.json

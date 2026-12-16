@@ -1,7 +1,9 @@
 
+;This patch contains a fix for string font stamping so the raw bitmap can be moved
+
 ?INCLUDE 'chunk_0B8000'
 
-  loc_0BFCED:
+loc_0BFCED! {
     LDA $7FF800, X
     BEQ loc_0BFD12
     INX 
@@ -20,3 +22,4 @@
     STA $MDMAEN
     REP #$20
     BRA loc_0BFCED
+}

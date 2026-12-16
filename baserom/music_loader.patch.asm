@@ -42,7 +42,7 @@ bgm_loop_map [
 ---------------------------------------
 ;SPC init, check for MSU support
 
-code_049104 {
+code_049104! {
     REP #$20
 
     LDA $2002
@@ -76,7 +76,7 @@ code_049104 {
 ---------------------------------------
 ;Various music fixes for loading via map meta
 
-  loc_048CA6:
+  loc_048CA6!:
     LDA $086E
     BNE bgm_check
     LDA #$FF
@@ -103,11 +103,11 @@ code_049104 {
     LDA #$01
     JSL $@code_0480F2
     
-  loc_048CB6:
+  loc_048CB6!:
     LDA #$F0
     STA $APUIO0
 
-  loc_048CBB:
+  loc_048CBB!:
     ;LDA $APUIO0
     ;BNE loc_048CBB
     LDA #$02
@@ -199,3 +199,4 @@ code_049104 {
 
   msu_return:
     RTS
+    

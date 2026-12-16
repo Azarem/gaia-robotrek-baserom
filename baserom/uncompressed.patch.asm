@@ -15,7 +15,7 @@
 ------------------------------------
 ;Fix decompression for bitmaps
 
-loc_048660 {
+loc_048660! {
     LDA $0804
     CMP #$00FF
     BEQ loc_0486B6
@@ -41,7 +41,7 @@ loc_048660 {
     STA $44
 }
 
-loc_0486B6 {
+loc_0486B6! {
     ASL $0800
     BCS loc_0486CE
     LDA [$42]
@@ -67,7 +67,7 @@ loc_0486B6 {
 ---------------------------------------
 ;Fix decompression for tilesets
 
-loc_048797 {
+loc_048797! {
     LDA $0806
     BEQ loc_048809
     LDA $01, S
@@ -92,7 +92,7 @@ loc_048797 {
     STA $44
 }
 
-loc_0487A9 {
+loc_0487A9! {
     LSR $0806
     BCC loc_0487CB
     ;LDX #$5000
@@ -108,7 +108,7 @@ loc_0487A9 {
     JSR $&code_048F88
 }
 
-loc_0487CB {
+loc_0487CB! {
     LSR $0806
     BCC loc_0487ED
     ;LDX #$5000
@@ -124,7 +124,7 @@ loc_0487CB {
     JSR $&code_048F88
 }
 
-loc_0487ED {
+loc_0487ED! {
     LSR $0806
     BCC loc_048809
     ;LDX #$5000
@@ -142,7 +142,7 @@ loc_0487ED {
 ;Fix decompression for tilemaps
 
 
-loc_048895 {
+loc_048895! {
     REP #$20
     LDA [$42]
     BPL tilemap_size_normal
@@ -175,7 +175,7 @@ loc_048895 {
     BRA loc_0488D5
 }
 
-code_0488D6 {
+code_0488D6! {
     JSR $&code_0490F1
     REP #$20
     LDA [$42]
@@ -204,7 +204,7 @@ code_0488D6 {
     RTS 
 }
 
-code_04894B {
+code_04894B! {
     LDA $0806
     BPL loc_04895C
 
@@ -215,7 +215,7 @@ code_04894B {
     STA $A1B0
     BRA loc_048970
 
-  loc_04895C:
+  loc_04895C!:
     LDA [$42]
     BPL tilemap_decompress_normal2
 
@@ -236,7 +236,7 @@ code_04894B {
     STA $A1B0
 }
 
-loc_04899B {
+loc_04899B! {
     REP #$20
     LDA [$42]
     BPL tilemap_size_normal2
@@ -272,7 +272,7 @@ loc_04899B {
 
 }
 
-code_0489DA {
+code_0489DA! {
     REP #$20
     LDA [$42]
     BPL tilemap_decompress_normal3
@@ -301,7 +301,7 @@ code_0489DA {
 ;Fix decompression for strangemaps
 
 
-loc_048D09 {
+loc_048D09! {
     LDX #$7000
     LDA [$42]
     BPL strangemap_decompress_normal
@@ -325,7 +325,7 @@ loc_048D09 {
     RTS 
 }
 
-loc_048D13 {
+loc_048D13! {
     LDX #$0042
     JSR $&code_048EBE
     LDX #$4800
@@ -337,7 +337,7 @@ loc_048D13 {
 -------------------------------------------------
 ;Fix decompression for battle sprites
 
-code_08E8F1 {
+code_08E8F1! {
     PHP 
     PHX 
     LDX #$&bitmap_1071A9
@@ -401,7 +401,7 @@ code_08E8F1 {
     RTL 
 }
 
-code_08E950 {
+code_08E950! {
     PHP 
     PHX 
     PHY 
@@ -454,7 +454,7 @@ code_08E950 {
 -----------------------------------------------
 ;Fix remaining decompression
 
-code_04843D {
+code_04843D! {
     PHP 
     PHB 
     PHX 

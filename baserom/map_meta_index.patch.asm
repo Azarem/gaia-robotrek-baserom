@@ -11,9 +11,9 @@
 ------------------------------------
 ;Adjustment for map meta searching
 
-addr_list_048D8B:
+addr_list_048D8B!:
 
-code_048D2E {
+code_048D2E! {
     REP #$20
     LDA $05A8
     ASL
@@ -23,20 +23,20 @@ code_048D2E {
     SEP #$20
     RTS
 
-  loc_048D41:
-  loc_048D51:
-  loc_048D72:
-  loc_048D73:
-  loc_048D74:
-  loc_048D75:
-  loc_048D76:
-  loc_048D7B:
+  loc_048D41!:
+  loc_048D51!:
+  loc_048D72!:
+  loc_048D73!:
+  loc_048D74!:
+  loc_048D75!:
+  loc_048D76!:
+  loc_048D7B!:
 }
 
 ------------------------------------
 ;Adjustment for bgm meta entries (FC) to load from the music_list
 
-code_048E00 {
+code_048E00! {
     LDA #$01
     STA $086E
     JSR $&code_048D23
@@ -57,18 +57,18 @@ code_048E00 {
     PLY
     RTS
 
-  loc_048E13:
-  loc_048E26:
-  loc_048E35:
-  loc_048E54:
-  loc_048E55:
-  loc_048E56:
-  loc_048E57:
-  loc_048E58:
-  loc_048E5D:
-  loc_048E6C:
-  loc_048E70:
-  loc_048E80:
+  loc_048E13!:
+  loc_048E26!:
+  loc_048E35!:
+  loc_048E54!:
+  loc_048E55!:
+  loc_048E56!:
+  loc_048E57!:
+  loc_048E58!:
+  loc_048E5D!:
+  loc_048E6C!:
+  loc_048E70!:
+  loc_048E80!:
 }
 
 ---------------------------------------
@@ -77,7 +77,7 @@ code_048E00 {
 ---------------------------------------
 ;Adjustment for jump meta entries (FF)
 
-code_048D95 {
+code_048D95! {
     REP #$20
     ASL
     TAX
@@ -86,15 +86,15 @@ code_048D95 {
     SEP #$20
     RTS
 
-  loc_048D9B:
-  loc_048DAE:
-  loc_048DB8:
-  loc_048DD7:
-  loc_048DD8:
-  loc_048DD9:
-  loc_048DDA:
-  loc_048DDB:
-  loc_048DDC:
-  loc_048DE0:
-  loc_048DF1:
+  loc_048D9B!:
+  loc_048DAE!:
+  loc_048DB8!:
+  loc_048DD7!:
+  loc_048DD8!:
+  loc_048DD9!:
+  loc_048DDA!:
+  loc_048DDB!:
+  loc_048DDC!:
+  loc_048DE0!:
+  loc_048DF1!:
 }
