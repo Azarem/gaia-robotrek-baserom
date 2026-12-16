@@ -1,0 +1,159 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+99689,99554,[DEF]Hey. Be quiet...[DLY:6]...[N][DLY:0][PAU:3C]Aren't you [NAM:0]?[N][PAU:1E]I'm Kotetsu.[NXT],[DEF]なんだよ おとなしくなら[DLY:6]···[N][DLY:0][PAU:3C]なんだ[NAM:0]じゃねえか[N][PAU:1E]俺だよ コテツだよ[NXT],"Hey. Be quiet......
+Aren't you HERONAM?
+I'm Kotetsu.","なんだよ おとなしくなら···
+なんだHERONAMじゃねえか
+俺だよ コテツだよ",,
+996BE,99585,[DEF]What? What am I doing?[N][PAU:1E]Having lunch. Can't fight[N]on an empty stomach.[END],[DEF]え?なにしてるかって?[N][PAU:1E]飯を食うんだよ[N]腹がへっては 戦はできねえからな˳[END],"What? What am I doing?
+Having lunch. Can't fight
+on an empty stomach.","え?なにしてるかって?
+飯を食うんだよ
+腹がへっては 戦はできねえからな˳",,
+99700,995B2,"[DEF]What? Looking for the[N]Chief?[N][PAU:3C]You're crazy. There's some[N]kind of trick here.[FIN]There are hidden doors[N]and traps.[N][PAL:2]Chameleon Glasses[PAL:0] will[N]help you see them.[FIN]Of course, I have some.[N][PAU:28]What?[PAU:14] You want some?[N][PAU:14]A good life isn't[N]given to you,[N]you have to earn it...[FIN]But the [PAL:2]R & D[PAL:0] is[N]making them.[FIN][JMP:&string_0997F2+M]",[DEF]え?所長を探してるんだが[N]見失ったって?[N][PAU:3C]ばっかだねえお前 この研究所には[N]ちょっとした しかけがあるのさ[FIN]ふつうじゃ 見えないドアや[N]トラップがあってな[N][PAL:2]カメレオングラス[PAL:0]ってのがないと[N]それを 見ることはできねえんだぜ[FIN]俺?俺はもちろん持ってるさ[N][PAU:28]え?[PAU:14]欲しい?[N][PAU:14]へへへ 世の中そんなにあまくないぜ[N]男なら 自分で手に入れな[FIN]たしか[N][PAL:2]研究開発室[PAL:0]って所で[N]作ってるはずだぜ[FIN][JMP:&string_0996A3+M],"What? Looking for the
+Chief?
+You're crazy. There's some
+kind of trick here.
+
+There are hidden doors
+and traps.
+Chameleon Glasses will
+help you see them.
+
+Of course, I have some.
+What? You want some?
+A good life isn't
+given to you,
+you have to earn it...
+
+But the R & D is
+making them.
+
+","え?所長を探してるんだが
+見失ったって?
+ばっかだねえお前 この研究所には
+ちょっとした しかけがあるのさ
+
+ふつうじゃ 見えないドアや
+トラップがあってな
+カメレオングラスってのがないと
+それを 見ることはできねえんだぜ
+
+俺?俺はもちろん持ってるさ
+え?欲しい?
+へへへ 世の中そんなにあまくないぜ
+男なら 自分で手に入れな
+
+たしか
+研究開発室って所で
+作ってるはずだぜ
+
+",,
+997F2,996A3,[DEF][TPL:3][::][PAL:2]R & D[PAL:0] is → from [N]here. But it's hard[N]to get in.[END],[DEF][TPL:3][::][PAL:2]研究開発室[PAL:0]は 食堂を出て[N]→の方だけど そうかんたんに[N]入れてくれないんじゃねえかあ?[END],"Kotetsu:
+R & D is → from 
+here. But it's hard
+to get in.","コテツ:
+研究開発室は 食堂を出て
+→の方だけど そうかんたんに
+入れてくれないんじゃねえかあ?",,
+9981F,996E2,[DEF][PAL:2]Mama's Homemade Meatloaf[PAL:0]![N]With all the trimmings.[N][PAU:1E]What?[PAU:14] You don't have any?[END],[DEF]おれは[N][PAL:2]ママのてづくりハンバーグ[PAL:0]をくれよ[N]ごはんは 大もりでな[N][PAU:1E]え?[PAU:14]そんなものないって?[END],"Mama's Homemade Meatloaf!
+With all the trimmings.
+What? You don't have any?","おれは
+ママのてづくりハンバーグをくれよ
+ごはんは 大もりでな
+え?そんなものないって?",,
+9992D,997E3,[DEF]Every day the same thing.[N]I'm tired of it. Makes me[N]feel like not working.[END],[DEF]每日同じメニューばかりで[N]いやになっちゃうよ···[N]仕事する気もなくなっちゃうよな˳[END],"Every day the same thing.
+I'm tired of it. Makes me
+feel like not working.","每日同じメニューばかりで
+いやになっちゃうよ···
+仕事する気もなくなっちゃうよな˳",,
+9996D,99817,[DEF][N]Another mouse![N]These things!![END],[DEF][N]あっ!またネズミだ![N]このやろうめっ!![END],"
+Another mouse!
+These things!!","
+あっ!またネズミだ!
+このやろうめっ!!",,
+9998B,99830,[DEF]What?! This mouse isn't[N]afraid of humans![N]What nerve! I'll get you![END],[DEF]なんだ このネズミ!?[N]ちっとも人間をこわがってない![N][N]生意気な奴め!こらしめてやる![END],"What?! This mouse isn't
+afraid of humans!
+What nerve! I'll get you!","なんだ このネズミ!?
+ちっとも人間をこわがってない!
+
+生意気な奴め!こらしめてやる!",,
+999C1,99866,"[DEF]This..[PAU:14]This mouse![N]It's possessed!![N]Save me, Mother!![END]",[DEF]こ·[PAU:14]このねずみ![N]ばけもんだあぁぁっ!![N]た·たすけて おかあちゃーんっ![END],"This..This mouse!
+It's possessed!!
+Save me, Mother!!","こ·このねずみ!
+ばけもんだあぁぁっ!!
+た·たすけて おかあちゃーんっ!",,
+99A2D,998CB,[DEF]Hey. Just[N]wait your turn.[END],[DEF]なんだよぉ[N]おとなしく 順番をまてよぉ˳[END],"Hey. Just
+wait your turn.","なんだよぉ
+おとなしく 順番をまてよぉ˳",,
+99A45,998E3,"[DEF]There's no [PAL:2]Delivery Man,[PAL:0][N]so the cook is[N]crabby with everyone...[N][PAU:14]Help is short everywhere.[END]",[DEF]食堂のおやじが[N][PAL:2]出前[PAL:0]する奴がいない!って[N]俺に あたるんだよ···[N][PAU:14]どこも 人手不足なんだよね˳[END],"There's no Delivery Man,
+so the cook is
+crabby with everyone...
+Help is short everywhere.","食堂のおやじが
+出前する奴がいない!って
+俺に あたるんだよ···
+どこも 人手不足なんだよね˳",,
+99A98,99925,"[DEF]An ""A lunchˮ, and hurry![N]I have to go on Mouse[N]hunting duty. There are[N]lots of mice lately.[END]",[DEF]俺 Aランチ!はやくしてね[N]これから ネズミたいじの当番なんだ[N]まったく 最近[N]ネズミが多くて 困っちゃうよ˳[END],"An ""A lunchˮ, and hurry!
+I have to go on Mouse
+hunting duty. There are
+lots of mice lately.","俺 Aランチ!はやくしてね
+これから ネズミたいじの当番なんだ
+まったく 最近
+ネズミが多くて 困っちゃうよ˳",,
+99B0A,9998C,"[DEF]I'm going to do research[N]on rebuilding humans,[N]but the new Chief has been[N]building strange machines.[FIN][N]... Oh, I've already[N]said too much.[END]",[DEF]ここはね 改造人間の[N]研究を 行っているんだけど[N]最近は 新しい所長のしゅみで[N]変な機械ばかり 作らされてるんだ[FIN][N]···おっと[N]しゃべりすぎちゃったかな˳[END],"I'm going to do research
+on rebuilding humans,
+but the new Chief has been
+building strange machines.
+
+
+... Oh, I've already
+said too much.","ここはね 改造人間の
+研究を 行っているんだけど
+最近は 新しい所長のしゅみで
+変な機械ばかり 作らされてるんだ
+
+
+···おっと
+しゃべりすぎちゃったかな˳",,
+9B6FA,9B455,"[DEF]I just came in to get a[N]bite to eat, then that[N]human came in! Squeak![N]Give me something! Squeak![END]",[DEF]ちょっと 食事に来ただけなのに[N]あの人間が じゃまするチュウ[N]なんとかしてほしいチュウ˳[END],"I just came in to get a
+bite to eat, then that
+human came in! Squeak!
+Give me something! Squeak!","ちょっと 食事に来ただけなのに
+あの人間が じゃまするチュウ
+なんとかしてほしいチュウ˳",,
+9B751,9B48C,[DEF]Now we can take our[N]time and eat. Squeak![N]The food here is[N]especially good. Squeak![END],[DEF]これで ゆっくり[N]食事ができるようになったチュウ[N]ここのごはんは[N]なかなかいけるチュウ˳[END],"Now we can take our
+time and eat. Squeak!
+The food here is
+especially good. Squeak!","これで ゆっくり
+食事ができるようになったチュウ
+ここのごはんは
+なかなかいけるチュウ˳",,
+9B7F8,9B523,"[DEF]I was a soldier, too![N]Squeak! I curse the[N]Chief for doing this[N]to me. Squeak![END]",[DEF]オレも 前は[N]戦闘員だったチュウ···[N]こんな目にあうなんて[N]所長を うらむチュウ˳[END],"I was a soldier, too!
+Squeak! I curse the
+Chief for doing this
+to me. Squeak!","オレも 前は
+戦闘員だったチュウ···
+こんな目にあうなんて
+所長を うらむチュウ˳",,
+9B843,9B55C,"[DEF]I accidentally pushed the[N]self-destruct button on[N]the Earthquake Device,[N]and now I'm a mouse![FIN]Turn the switch[N][PAL:2]right 3 times,[N]left twice[PAL:0] and[N]it self-destructs. Squeak![FIN]But I don't worry about[N]that now. I'm comfortable[N]being a mouse! Squeak![END]",[DEF]オレも 前は戦闘員だったチュウ[N]まちがって 地震発生裝置の[N]自爆スイッチを おしそうになって[N]所長に ネズミにされたチュウ[FIN]地震発生裝置は[N][PAL:2]右に3回 左に2回[PAL:0]スイッチをおすと[N]自爆してしまうらしいチュウ[FIN]でも 今のオレには關係ないチュウ[N]ネズミは おきらくでいいチュウ˳[END],"I accidentally pushed the
+self-destruct button on
+the Earthquake Device,
+and now I'm a mouse!
+
+Turn the switch
+right 3 times,
+left twice and
+it self-destructs. Squeak!
+
+But I don't worry about
+that now. I'm comfortable
+being a mouse! Squeak!","オレも 前は戦闘員だったチュウ
+まちがって 地震発生裝置の
+自爆スイッチを おしそうになって
+所長に ネズミにされたチュウ
+
+地震発生裝置は
+右に3回 左に2回スイッチをおすと
+自爆してしまうらしいチュウ
+
+でも 今のオレには關係ないチュウ
+ネズミは おきらくでいいチュウ˳",,

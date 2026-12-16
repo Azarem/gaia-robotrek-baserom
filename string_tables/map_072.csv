@@ -1,0 +1,47 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+7A409,7A318,"[DEF]I'm so unhappy![N]My pretty Katrina... ..Oh,[N][PAU:3C]it's my chicken's name.[N][PAU:1E]But [PAU:1E]she's not here![END]",[DEF]オレはなあ 今悲しいんだ![N]オレのかわいい カトリーヌ···[N]···あ [PAU:3C]にわとりの名前だけどね[N][PAU:1E]が [PAU:1E]いなくなっちまったんだよ![END],"I'm so unhappy!
+My pretty Katrina... ..Oh,
+it's my chicken's name.
+But she's not here!","オレはなあ 今悲しいんだ!
+オレのかわいい カトリーヌ···
+···あ にわとりの名前だけどね
+が いなくなっちまったんだよ!",,
+7A455,7A369,[DEF]Ka..[PAU:1E]Katrina!![N]Where are you![N]I'm worried about you!![FIN]You found her?[N]Thank you![N]I'll give you something![NXT],[DEF]カ·[PAU:1E]カトリーヌぅっ!!![N]どこに行ってたんだあっ![N]とても 心配したんだぞぉっ!![FIN]君が 見つけてくれたのか?[N]ありがとう![N]そうだ!何か礼をさせてくれ![NXT],"Ka..Katrina!!
+Where are you!
+I'm worried about you!!
+
+You found her?
+Thank you!
+I'll give you something!","カ·カトリーヌぅっ!!!
+どこに行ってたんだあっ!
+とても 心配したんだぞぉっ!!
+
+君が 見つけてくれたのか?
+ありがとう!
+そうだ!何か礼をさせてくれ!",,
+7A49C,7A3C5,[DEF]Your inventory's full.[N]Come back when you're[N]not carrying so much![END],[DEF]持ち物が いっぱいのようだね[N]にもつの少ない時に[N]また ぜひ 来てくれ![END],"Your inventory's full.
+Come back when you're
+not carrying so much!","持ち物が いっぱいのようだね
+にもつの少ない時に
+また ぜひ 来てくれ!",,
+7A4C8,7A3F0,[DEF]Katrina picked this up[N]from somewhere.[N]I'll give it to you to[N]show my gratitude![FIN] [NAM:0] got the[N][PAL:2] Blade 2[PAL:0]!,[DEF]これは このあいだ[N]カトリーヌが どこからか[N]ひろってきたんだ[N]これを君に お礼としてあげよう![FIN] [NAM:0]は[N][PAL:2] プラズマブレイド[PAL:0]を いただいた!,"Katrina picked this up
+from somewhere.
+I'll give it to you to
+show my gratitude!
+
+ HERONAM got the
+ Blade 2!","これは このあいだ
+カトリーヌが どこからか
+ひろってきたんだ
+これを君に お礼としてあげよう!
+
+ HERONAMは
+ プラズマブレイドを いただいた!",,
+7A521,7A443,[DEF]Chickens are so cute.[N]I'm relieved just[N]seeing her.[END],[DEF]にわとりはねぇ かわいいよ[N]もう 見ているだけで[N]ほっとするねえ˳[END],"Chickens are so cute.
+I'm relieved just
+seeing her.","にわとりはねぇ かわいいよ
+もう 見ているだけで
+ほっとするねえ˳",,
+7A552,7A467,[DEF]Chickens are 10 times[N]cuter than mice.[END],[DEF]ネズミより にわとりの方が[N]数十倍かわいいねえ˳[END],"Chickens are 10 times
+cuter than mice.","ネズミより にわとりの方が
+数十倍かわいいねえ˳",,

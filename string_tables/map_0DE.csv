@@ -1,0 +1,36 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+88872,88804,[DEF] [NAM:0] finds the[N][PAL:2] Fireplace[PAL:0].[N] Somehow he removes[N] the grating.[END],[DEF] [NAM:0]は [PAL:2]だんろ[PAL:0]を しらべた[N] なんと さくがとれるように[N] なっている˳[END]," HERONAM finds the
+ Fireplace.
+ Somehow he removes
+ the grating."," HERONAMは だんろを しらべた
+ なんと さくがとれるように
+ なっている˳",,
+88A14,88997,[DEF][TPL:4][PAL:2]The Roof[PAL:0] is [N][PAL:2]←[PAL:0] from here...[N][PAU:1E]What's happened?[END],[DEF][TPL:4]屋上[PAL:0]なら この部屋を出て[N][PAL:2]←[PAL:0]の方だけど···[N][PAU:1E]いったい 何があったのよ?[END],"Mint:
+The Roof is 
+← from here...
+What's happened?","ミント:
+屋上なら この部屋を出て
+←の方だけど···
+いったい 何があったのよ?",,
+88A44,889D0,[DEF][TPL:4]Another mouse!?[N]What a bother![END],[DEF][TPL:4]また ネズミなのっ!?[N]ああ もう いやあっ![END],"Mint:
+Another mouse!?
+What a bother!","ミント:
+また ネズミなのっ!?
+ああ もう いやあっ!",,
+88A61,889ED,"[DFT][TPL:4][NAM:0], [PAU:3C]I want to[N]take your picture for the[N]article on the fake Mayor.[FIN]This is not the time.[N][PAU:1E]What? Looking for Rose?[N]She's on [PAL:2]The Roof[PAL:0], I[N]think...[PAU:3C] What's happened?[END]",[DFT][TPL:4][NAM:0][PAU:1E] こんな所にいたの[N][PAU:3C]にせ町長の事件の記事に使うから[N]君の写真を とらせてちょうだい[FIN]それどころじゃないって?[N][PAU:1E]え?ローズさんをさがしてるの?[N]ローズさんなら [PAL:2]屋上[PAL:0]の方へ行くのを[N]見たけど···[PAU:3C]なにかあったの?[END],"Mint:
+HERONAM, I want to
+take your picture for the
+article on the fake Mayor.
+
+This is not the time.
+What? Looking for Rose?
+She's on The Roof, I
+think... What's happened?","ミント:
+HERONAM こんな所にいたの
+にせ町長の事件の記事に使うから
+君の写真を とらせてちょうだい
+
+それどころじゃないって?
+え?ローズさんをさがしてるの?
+ローズさんなら 屋上の方へ行くのを
+見たけど···なにかあったの?",,

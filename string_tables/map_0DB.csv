@@ -1,0 +1,76 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+88143,88149,[DEF]Some guys called Hackers[N]came and took over the[N]Mayor's house. What's[N]happened to the Mayor?[END],[DEF]ハッカーとかいう[N]変な奴らが やってきて[N]町長會が のっとられたんだ[N]町長は どうなったんだろう˳[END],"Some guys called Hackers
+came and took over the
+Mayor's house. What's
+happened to the Mayor?","ハッカーとかいう
+変な奴らが やってきて
+町長會が のっとられたんだ
+町長は どうなったんだろう˳",,
+88185,88185,"[DEF]Now the Mayor seems[N]to be doing his job a[N]little better than he[N]was before...[FIN]...[PAU:1E] Well, a little bit.[END]",[DEF]町長も あんなことがあって[N]前より少しは[N]まじめに仕事をしてくれるように[N]なったんだよ[FIN]···[PAU:1E]少しだけどね˳[END],"Now the Mayor seems
+to be doing his job a
+little better than he
+was before...
+
+... Well, a little bit.","町長も あんなことがあって
+前より少しは
+まじめに仕事をしてくれるように
+なったんだよ
+
+···少しだけどね˳",,
+881D1,881C6,"[DEF]Hey, kid, there are[N]guards out there. It's[N]dangerous to go out.[END]",[DEF]こらこら ぼうや[N][::]その先には 見張りがいるよ[N]出て行ったら あぶないよ˳[END],"Hey, kid, there are
+guards out there. It's
+dangerous to go out.","こらこら ぼうや
+その先には 見張りがいるよ
+出て行ったら あぶないよ˳",,
+88201,881F1,"[DEF]Hey hey, Mr.Mouse.[N]Guards out there. It's[N]dangerous to go out.[END]",[DEF]こらこら ネズミさん[N][JMP:&string_0881C6+M],"Hey hey, Mr.Mouse.
+Guards out there. It's
+dangerous to go out.","こらこら ネズミさん
+",,
+8828B,88256,[DEF]We can't get out because[N]of the Hacker guards.[N]What should we do?[END],[DEF]ハッカーの 見張りがいて[N]外に出ることもできんのだ[N]ああ これからどうなるんだ˳[END],"We can't get out because
+of the Hacker guards.
+What should we do?","ハッカーの 見張りがいて
+外に出ることもできんのだ
+ああ これからどうなるんだ˳",,
+882B7,88286,[DEF][STR:@string_08834D][END],[DEF][STR:@string_088313][END],,,,
+882BD,8828C,[DEF][STR:@string_08834D][FIN]So listen - you know the[N]room back there with the[N]fireplace? There's[N]a [PAL:2]Dresser[PAL:0] there.[FIN]The Mayor's [PAL:2]Savings[PAL:0][N]are hidden there.[N]This is bribe money.[N]Use it well.[END],[DEF][STR:@string_088313][FIN]お礼にいいことを教えてあげよう[N]この與の方に[N]だんろのある部屋を知ってるかね?[N]そこに [PAL:2]タンス[PAL:0]があるんだがね[FIN]そこに町長が [PAL:2]へそくり[PAL:0]を[N]かくしているんだ[N]なに どうせワイロの金さ[N]君が 有効に使ってくれ˳[END],"
+
+So listen - you know the
+room back there with the
+fireplace? There's
+a Dresser there.
+
+The Mayor's Savings
+are hidden there.
+This is bribe money.
+Use it well.","
+
+お礼にいいことを教えてあげよう
+この與の方に
+だんろのある部屋を知ってるかね?
+そこに タンスがあるんだがね
+
+そこに町長が へそくりを
+かくしているんだ
+なに どうせワイロの金さ
+君が 有効に使ってくれ˳",,
+8834D,88313,You've saved Rococo.[N]Thank you.[N]You've got a bright[N]future ahead of you.,君が ロココ町の危機を[N]すくってくれたんだね[N]どうもありがとう[N]君は 先が楽しみな若者だなあ˳,"You've saved Rococo.
+Thank you.
+You've got a bright
+future ahead of you.","君が ロココ町の危機を
+すくってくれたんだね
+どうもありがとう
+君は 先が楽しみな若者だなあ˳",,
+88400,883CC,"[DEF]I told you to[N]behave yourself![N]We may not look tough,[N]but when we get mad...[END]",[DEF]おとなしくしててよって[N]言ったでしょ!?[N]ボクたち やさしそうに見えるけど[N]おこると こわいんだぞ˳[END],"I told you to
+behave yourself!
+We may not look tough,
+but when we get mad...","おとなしくしててよって
+言ったでしょ!?
+ボクたち やさしそうに見えるけど
+おこると こわいんだぞ˳",,
+8843A,88404,"[DEF]Grrr... [PAU:1E]Now I'm mad![N]You're an awful kid![N]I will punish you, I don't![N]Care if you cry!![END]",[DEF]むっ···[PAU:1E]もう おこったぞ![N]言ってもわからない子は[N]おしおきしちゃうからな![N]泣いても知らないぞ!![END],"Grrr... Now I'm mad!
+You're an awful kid!
+I will punish you, I don't!
+Care if you cry!!","むっ···もう おこったぞ!
+言ってもわからない子は
+おしおきしちゃうからな!
+泣いても知らないぞ!!",,

@@ -1,0 +1,162 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+88FEB,88F87,"[DEF]What? Dr.Akihabara?[N]You're his son?[N]He's been taken to the[N][PAL:2]Tower[PAL:0]. Try looking there.[FIN]Your father told me about[N]you. But the [PAL:2]Tower [PAL:0]is[N]only accessible from[N]the air.[FIN]I have a child, too.[N][PAL:2]Carl [PAL:0]is his name.[N]So I know how you feel.[N]I will do what I can.[END]",[DEF]なに?アキハバラ博士?[N]え?君は博士の息子さんなのか[N]博士は しばらくここにいたけど[N][PAL:2]司令塔[PAL:0]へ連れていかれてしまったよ[FIN]君が博士の 息子さんか[N]博士から 君のことは聞いてるよ[N]しかし[PAL:2]司令塔[PAL:0]には 空からしか[N]行くことができないというしなあ[FIN]おじさんにも 子供がいてね[N][PAL:2]カール[PAL:0]って名前なんだけどね[N]だから きみの気持ちはわかるよ[N]なんとかしてあげたいなあ˳[END],"What? Dr.Akihabara?
+You're his son?
+He's been taken to the
+Tower. Try looking there.
+
+Your father told me about
+you. But the Tower is
+only accessible from
+the air.
+
+I have a child, too.
+Carl is his name.
+So I know how you feel.
+I will do what I can.","なに?アキハバラ博士?
+え?君は博士の息子さんなのか
+博士は しばらくここにいたけど
+司令塔へ連れていかれてしまったよ
+
+君が博士の 息子さんか
+博士から 君のことは聞いてるよ
+しかし司令塔には 空からしか
+行くことができないというしなあ
+
+おじさんにも 子供がいてね
+カールって名前なんだけどね
+だから きみの気持ちはわかるよ
+なんとかしてあげたいなあ˳",,
+890B2,8906A,"[DEF]What? [PAL:2]Carl[PAL:0]? You know him?[N]Oh, you're from Rococo.[N]Is he all right?[N]Has he been a good boy?[FIN]I will write a [PAL:2]letter[PAL:0].[N]Would you deliver it?[N] Sure I will.[N] I don't think so.",[DEF]え?[PAL:2]カール[PAL:0]を知ってるって?[N]そうか きみもロココ町の人なのか[N]カールは 元気にしてたかい?[N]かあさんを こまらせてないかい?[FIN]そうだ カールに[PAL:2]てがみ[PAL:0]を書くから[N]わたしてもらえないだろうか?[N] おやすいご用です[N] おことわりします,"What? Carl? You know him?
+Oh, you're from Rococo.
+Is he all right?
+Has he been a good boy?
+
+I will write a letter.
+Would you deliver it?
+ Sure I will.
+ I don't think so.","え?カールを知ってるって?
+そうか きみもロココ町の人なのか
+カールは 元気にしてたかい?
+かあさんを こまらせてないかい?
+
+そうだ カールにてがみを書くから
+わたしてもらえないだろうか?
+ おやすいご用です
+ おことわりします",,
+89140,890F5,"[CLR]Great![N]I will write it right away,[N]please wait here.[END]",[CLR]そうか!よかった![N]すぐに書くから ちょっとだけ[N]そこで 待っててくれ[END],"Great!
+I will write it right away,
+please wait here.","そうか!よかった!
+すぐに書くから ちょっとだけ
+そこで 待っててくれ",,
+89173,8911C,[DEF]...But your[N]inventory is full.[N]Would you make room[N]for this letter?[END],[DEF]···しかし 君は[N]もちものが いっぱいのようだね[N]すまないが 手紙をわたせるよう[N]にもつを へらしてくれないか?[END],"...But your
+inventory is full.
+Would you make room
+for this letter?","···しかし 君は
+もちものが いっぱいのようだね
+すまないが 手紙をわたせるよう
+にもつを へらしてくれないか?",,
+891A4,8915A,[CLR]... Oh.[N]And I thought I could[N]contact Carl...[END],[CLR]···そうか[N]やっと カールとれんらくが[N]とれると思ったのに···˳[END],"... Oh.
+And I thought I could
+contact Carl...","···そうか
+やっと カールとれんらくが
+とれると思ったのに···˳",,
+891CD,89181,"[DEF]I gave up before, but[N]now I want to get in [N]touch with Carl...[FIN]I will write a [PAL:2]letter[PAL:0].[N]Would you deliver it?[N] Sure I will.[N] I don't think so.",[DEF]さっきはあきらめたが[N]カールと どうにかれんらくを[N]とりたいんだ···[FIN]カールに[PAL:2]てがみ[PAL:0]を書くから[N]わたしてもらえないだろうか?[N] おやすいご用です[N] おことわりします,"I gave up before, but
+now I want to get in 
+touch with Carl...
+
+I will write a letter.
+Would you deliver it?
+ Sure I will.
+ I don't think so.","さっきはあきらめたが
+カールと どうにかれんらくを
+とりたいんだ···
+
+カールにてがみを書くから
+わたしてもらえないだろうか?
+ おやすいご用です
+ おことわりします",,
+8924C,891E0,[DEF]What? This blimp?[N]It's still in development.[N]There's no [N][PAL:2]Engine[PAL:0] for it.[END],[DEF]え?この飛行船かい?[N]これは まだ設計中でね[N]この ボディにみあうような[N][PAL:2]エンジン[PAL:0]が作れなくてね˳[END],"What? This blimp?
+It's still in development.
+There's no 
+Engine for it.","え?この飛行船かい?
+これは まだ設計中でね
+この ボディにみあうような
+エンジンが作れなくてね˳",,
+89283,89222,"[DEF]Oh, it's you![N]How's your Blimp?[N]You must hurry up[N]and find your father[END]",[DEF]おや 君か[N]飛行船の調子はどうだい?[N]とにかく今は おとうさんを[N]早く さがしなさい˳[END],"Oh, it's you!
+How's your Blimp?
+You must hurry up
+and find your father","おや 君か
+飛行船の調子はどうだい?
+とにかく今は おとうさんを
+早く さがしなさい˳",,
+892B6,89257,[DEF]I hope peace comes soon[N]so we can go home.[END],[DEF]早く 平和な世の中になって[N]家に 帰れるといいんだけどね˳[END],"I hope peace comes soon
+so we can go home.","早く 平和な世の中になって
+家に 帰れるといいんだけどね˳",,
+892E0,8927D,"[DEF]Uhmmm...[N][PAU:3C][PAL:2]Dear Carl,[N]How are you? I'm[N]sorry that I disappeared.[FIN]I was kidnapped by evil[N]people and forced to work.[N]I can't help worrying[N]about you and your mother.[FIN]I don't know when I can[N]come home. You're the man[N]of the house now.[N]               Your father[PAL:0][END]",[DEF]えっと···[N][PAU:3C][PAL:2]カール へ[N]元気にしていますか?[N]急にいなくなって ごめんなさい[FIN]とうさんは 悪い人たちに[N]さらわれて 仕事をさせられてます[N]お前や かあさんのことが[N]気がかりで しかたありません[FIN]いつ帰れるか わかりませんが[N]お前は 男の子なのだから[N]家やかあさんのことをたのみます˳[N]             父より[PAL:0][END],"Uhmmm...
+Dear Carl,
+How are you? I'm
+sorry that I disappeared.
+
+I was kidnapped by evil
+people and forced to work.
+I can't help worrying
+about you and your mother.
+
+I don't know when I can
+come home. You're the man
+of the house now.
+               Your father","えっと···
+カール へ
+元気にしていますか?
+急にいなくなって ごめんなさい
+
+とうさんは 悪い人たちに
+さらわれて 仕事をさせられてます
+お前や かあさんのことが
+気がかりで しかたありません
+
+いつ帰れるか わかりませんが
+お前は 男の子なのだから
+家やかあさんのことをたのみます˳
+             父より",,
+893AC,89335,"[DEF]Please take this letter[N]to him. I know it's[N]a hard time for you, too.[N]Sorry to put you out.[FIN] [NAM:0] received the[N][PAL:2] letter[PAL:0]!",[DEF]じゃあ この手紙を[N]たのみます[N]君も 大変な時だろうに[N]わがまま言って すまないね˳[FIN][N] [NAM:0]は[N][PAL:2] てがみ[PAL:0]を うけとった!,"Please take this letter
+to him. I know it's
+a hard time for you, too.
+Sorry to put you out.
+
+ HERONAM received the
+ letter!","じゃあ この手紙を
+たのみます
+君も 大変な時だろうに
+わがまま言って すまないね˳
+
+
+ HERONAMは
+ てがみを うけとった!",,
+8940F,8937F,"[DEF]What? To me from Carl?[N][DLY:9]...............[N][DLY:0]Just like him to write on[N]something like this.[FIN][DLY:9]............ Huh?[N][PAU:1E][DLY:0]Where'd this come from?[N][PAU:1E]It's a blueprint. Hey, it's[N]the plans for an engine![FIN]I might be able to[N]use these![N][PAU:1E]Maybe I can return the[N]favor some day. Work hard![END]",[DEF]え?カールが 私にこれを?[N][DLY:9]···············[N][DLY:0]こんなものに 書いてくるなんて[N]あの子らしいな ははは[FIN][DLY:9]············ん?[N][PAU:1E][DLY:0]この 石版はどこで?[N][PAU:1E]これは 何かの設計図···いや[N]エンジンの設計図にちがいない![FIN]これは ひょっとしたら[N]使えるかもしれないぞ![N][PAU:1E]ぜひ きみに恩がえしをさせてくれ[N]よし!さっそく作業にかかるぞ![END],"What? To me from Carl?
+...............
+Just like him to write on
+something like this.
+
+............ Huh?
+Where'd this come from?
+It's a blueprint. Hey, it's
+the plans for an engine!
+
+I might be able to
+use these!
+Maybe I can return the
+favor some day. Work hard!","え?カールが 私にこれを?
+···············
+こんなものに 書いてくるなんて
+あの子らしいな ははは
+
+············ん?
+この 石版はどこで?
+これは 何かの設計図···いや
+エンジンの設計図にちがいない!
+
+これは ひょっとしたら
+使えるかもしれないぞ!
+ぜひ きみに恩がえしをさせてくれ
+よし!さっそく作業にかかるぞ!",,

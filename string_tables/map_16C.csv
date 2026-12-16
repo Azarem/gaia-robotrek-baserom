@@ -1,0 +1,219 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8AFDA,8DE59,"[DEF]This is [N][PAL:2]Gateau[PAL:0].[N]All he can remember is[N]his name.[FIN]But he's a great engineer,[N]so he's helping us. We[N]all admit he's a better[N]engineer than we are.[END]",[DEF]こちらの方はね[N][PAL:2]ガトー[PAL:0]さんって言って[N]かわいそうに 名前以外[N]すべて 記おくをうしなっているんだ[FIN]でも 大変すぐれた[N]技術者なので 我々の仕事を[N]手伝ってもらっているんだ[N]彼には みんな一目おいてるんだよ˳[END],"This is 
+Gateau.
+All he can remember is
+his name.
+
+But he's a great engineer,
+so he's helping us. We
+all admit he's a better
+engineer than we are.","こちらの方はね
+ガトーさんって言って
+かわいそうに 名前以外
+すべて 記おくをうしなっているんだ
+
+でも 大変すぐれた
+技術者なので 我々の仕事を
+手伝ってもらっているんだ
+彼には みんな一目おいてるんだよ˳",,
+8B04F,8DEDD,[DEF]Gateau?[N]He went somewhere[N]with Tira.[END],[DEF]ガトーさん?[N]さっき ティラミス樣と[N]どこかに行ったけど?[END],"Gateau?
+He went somewhere
+with Tira.","ガトーさん?
+さっき ティラミス樣と
+どこかに行ったけど?",,
+8B06F,8DF02,[DEF]We didn't think we'd[N]get so much information[N]from a Scrap.[END],[DEF]あの スクラップから[N]こんな情報がひきだされるとは[N]思っていませんでしたよ˳[END],"We didn't think we'd
+get so much information
+from a Scrap.","あの スクラップから
+こんな情報がひきだされるとは
+思っていませんでしたよ˳",,
+8B0A1,8DF2F,[DEF]That Gateau![N]He's a hard worker![END],[DEF]あの ガトーさんがねえ[N]まじめで いい人だったのに˳[END],"That Gateau!
+He's a hard worker!","あの ガトーさんがねえ
+まじめで いい人だったのに˳",,
+8B195,8E029,[DEF]Thank you for this.[N]This [TPL:1A] Scrap[N]might give us some[N]interesting data.[FIN]But the [TPL:0][N]research comes first...[N]We'll need a little[N]time on this.[END],[DEF]やあ さっきはどうも[N]あの [TPL:1A]のスクラップね[N]かなり 面白いデーターが[N]ひきだせそうですよ[FIN]でも 今は[TPL:0]の[N]研究が 先でして···[N]もう少しの間[N]貸しておいてください˳[END],"Thank you for this.
+This Robot Scrap
+might give us some
+interesting data.
+
+But the Tetron
+research comes first...
+We'll need a little
+time on this.","やあ さっきはどうも
+あの ロボットのスクラップね
+かなり 面白いデーターが
+ひきだせそうですよ
+
+でも 今はティアトロンの
+研究が 先でして···
+もう少しの間
+貸しておいてください˳",,
+8B1FC,8E08E,"[DEF]He wanted the [TPL:0],[N]so I lent it to him.[N]Why did I do that?[END]",[DEF]ガトーさんが[TPL:0]を[N]調べるというので[N]貸してしまったんです···[N]ああ···なんということを![END],"He wanted the Tetron,
+so I lent it to him.
+Why did I do that?","ガトーさんがティアトロンを
+調べるというので
+貸してしまったんです···
+ああ···なんということを!",,
+8B231,8E0C3,"[DEF]Good timing.[N]Our secret weapon[N]is finished.[FIN]It will stop the reactor.[N]Let's call these things[N][PAL:2]Jar[PAL:0]s. OK?[FIN]In the film of the Engine[N]Room there were[N][PAL:2]3 reactors with a jar[N]in front of each one[PAL:0].[FIN]If the [PAL:2]red, yellow, blue[N][PAL:0]jars are arranged in order[N]the engine will stop.[FIN]...So, [NAM:0],[N]I need this.[N][PAU:1E]There are no materials[N]for a ship on Choco.[FIN][NAM:0], you have[N]a spaceship, I've heard.[N]And you've been in[N]the Fortress.[FIN]Could you go there and[N]set up the jars?[N] Easy![N] No way!!",[DEF]いい所に いらっしゃいました[N]たった今 秘密兵器が[N]完成した ところですよ[FIN]これは 宇宙要塞のエネルギーろを[N]停止させてしまうものです[N]仮に[PAL:2]ポット[PAL:0]と よんでおきましょう[FIN]あの 映像にありました[N]エンジンルームの中にある[N][PAL:2]3つのエネルギーろに それぞれ[N]1つずつポットをしかける[PAL:0]のです[FIN]これを [PAL:2]赤·黄·青の順で[N][PAL:0]セットすれば 要塞のエンジンの[N]動きを止められるはずです[FIN]···そこで [NAM:0]樣に[N]おねがいがあるのです[N][PAU:1E]実は ショコラ星には もう[N]宇宙船を作る 資材がないのです[FIN][NAM:0]樣は 宇宙船を[N]お持ちだと 聞いております[N]それに 一度要塞の内部にも[N]入っていらっしゃる[FIN]このポットをしかけるため もう一度[N]要塞へ 行っていただけないですか?[N] おやすいご用です[N] もう やだ!,"Good timing.
+Our secret weapon
+is finished.
+
+It will stop the reactor.
+Let's call these things
+Jars. OK?
+
+In the film of the Engine
+Room there were
+3 reactors with a jar
+in front of each one.
+
+If the red, yellow, blue
+jars are arranged in order
+the engine will stop.
+
+...So, HERONAM,
+I need this.
+There are no materials
+for a ship on Choco.
+
+HERONAM, you have
+a spaceship, I've heard.
+And you've been in
+the Fortress.
+
+Could you go there and
+set up the jars?
+ Easy!
+ No way!!","いい所に いらっしゃいました
+たった今 秘密兵器が
+完成した ところですよ
+
+これは 宇宙要塞のエネルギーろを
+停止させてしまうものです
+仮にポットと よんでおきましょう
+
+あの 映像にありました
+エンジンルームの中にある
+3つのエネルギーろに それぞれ
+1つずつポットをしかけるのです
+
+これを 赤·黄·青の順で
+セットすれば 要塞のエンジンの
+動きを止められるはずです
+
+···そこで HERONAM樣に
+おねがいがあるのです
+実は ショコラ星には もう
+宇宙船を作る 資材がないのです
+
+HERONAM樣は 宇宙船を
+お持ちだと 聞いております
+それに 一度要塞の内部にも
+入っていらっしゃる
+
+このポットをしかけるため もう一度
+要塞へ 行っていただけないですか?
+ おやすいご用です
+ もう やだ!",,
+8B3C3,8E26D,[CLR]Really! I'll give you[N]the 3 jars.[NXT],[CLR]ほ·ほんとうですか!では3つの[N]ポットを おわたしします[NXT],"Really! I'll give you
+the 3 jars.","ほ·ほんとうですか!では3つの
+ポットを おわたしします",,
+8B3DE,8E28D,[DEF] [NAM:0] took the[N][PAL:2] Red Jar[PAL:0]![FIN] [NAM:0] took the[N][PAL:2] Blue Jar[PAL:0]![FIN] [NAM:0] took the [N][PAL:2] Yellow Jar[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] レッドポット[PAL:0]を 受け取った![FIN] [NAM:0]は[N][PAL:2] ブルーポット[PAL:0]を 受け取った![FIN] [NAM:0]は[N][PAL:2] イエローポット[PAL:0]を 受け取った!," HERONAM took the
+ Red Jar!
+
+ HERONAM took the
+ Blue Jar!
+
+ HERONAM took the 
+ Yellow Jar!"," HERONAMは
+ レッドポットを 受け取った!
+
+ HERONAMは
+ ブルーポットを 受け取った!
+
+ HERONAMは
+ イエローポットを 受け取った!",,
+8B433,8E2E6,[DEF]Hey! [PAU:1E]Did you hear?[N]He's gonna go![END],[DEF]おい みんな![PAU:1E]聞いてたか?[N]行ってくださるそうだぞ![END],"Hey! Did you hear?
+He's gonna go!","おい みんな!聞いてたか?
+行ってくださるそうだぞ!",,
+8B451,8E306,[CLR]Really?! But your[N]inventory's full![N]You can't have them![N]Ha ha ha.[END],[CLR]ほ·ほんとうですか?![N]···でも おにもつが[N]いっぱいで おわたしできませんね[N]···とほほほほ˳[END],"Really?! But your
+inventory's full!
+You can't have them!
+Ha ha ha.","ほ·ほんとうですか?!
+···でも おにもつが
+いっぱいで おわたしできませんね
+···とほほほほ˳",,
+8B480,8E33A,"[CLR]...Really, [PAU:1E]That's right.[N]It might be too much[N]to ask from you.[N][PAU:1E]...I'm sorry.[END]",[CLR]···そうですか [PAU:1E]そうですよね[N]他の星の方に たのむなんて[N]虫がよすぎますね[N][PAU:1E]···失礼しました˳[END],"...Really, That's right.
+It might be too much
+to ask from you.
+...I'm sorry.","···そうですか そうですよね
+他の星の方に たのむなんて
+虫がよすぎますね
+···失礼しました˳",,
+8B4C2,8E377,"[DEF]This is [NAM:0].[N][PAU:14]Can I help you?[N] I'll cooperate.[N] No, thanks!",[DEF]これは[NAM:0]樣[N][PAU:14]何か ご用ですか?[N] やっぱり 協力してあげる[N] なんでもないよ よんだだけ,"This is HERONAM.
+Can I help you?
+ I'll cooperate.
+ No, thanks!","これはHERONAM樣
+何か ご用ですか?
+ やっぱり 協力してあげる
+ なんでもないよ よんだだけ",,
+8B4F4,8E3AD,[CLR]Really...[N][PAU:1E]Uhmmm...[PAU:1E] If you [N]change your mind[N]Let me know.[END],[CLR]そうですか···[N][PAU:1E]あの···[PAU:1E]さっきの話[N]もし 考えなおしていただけたら[N]声を かけてくださいね˳[END],"Really...
+Uhmmm... If you 
+change your mind
+Let me know.","そうですか···
+あの···さっきの話
+もし 考えなおしていただけたら
+声を かけてくださいね˳",,
+8B528,8E3E6,"[DEF][PAL:2]Red jar to Red Reactor,[N]Yellow to Yellow Reactor,[N]Blue to Blue Reactor.[N][PAL:0]Line them up like that.[FIN][PAL:2]Red - Yellow - Blue.[N][PAL:0]Set them that way, and[N]the engine will shut down.[FIN]If you make a mistake[N]you can take them back[N]and start over.[END]",[DEF][PAL:2]赤ポットは 赤のエネルギーろに[N]黄ポットは 黄のエネルギーろに[N]青ポットは 青のエネルギーろに[N][PAL:0]それぞれ しかけるようになってます[FIN][PAL:2]赤·黄·青の順番で[N][PAL:0]セットすれば 要塞のエンジンの[N]動きを止められるはずです[FIN]まちがえてセットしてしまった時は[N]セットした場所を調べれば[N]とりはずすことができますからね˳[END],"Red jar to Red Reactor,
+Yellow to Yellow Reactor,
+Blue to Blue Reactor.
+Line them up like that.
+
+Red - Yellow - Blue.
+Set them that way, and
+the engine will shut down.
+
+If you make a mistake
+you can take them back
+and start over.","赤ポットは 赤のエネルギーろに
+黄ポットは 黄のエネルギーろに
+青ポットは 青のエネルギーろに
+それぞれ しかけるようになってます
+
+赤·黄·青の順番で
+セットすれば 要塞のエンジンの
+動きを止められるはずです
+
+まちがえてセットしてしまった時は
+セットした場所を調べれば
+とりはずすことができますからね˳",,
+8B647,8E502,"[DEF]Really!?[N]Then we don't[N]have to go![N][NAM:0], go get 'em![END]",[DEF]ほ·本当ですかっ!?[N]じゃあおれたちは 行かなくて[N]すむんですねっ![N][NAM:0]樣 ばんざーいっ![END],"Really!?
+Then we don't
+have to go!
+HERONAM, go get 'em!","ほ·本当ですかっ!?
+じゃあおれたちは 行かなくて
+すむんですねっ!
+HERONAM樣 ばんざーいっ!",,
+8B676,8E538,[DEF]I have a wife and child[N]at home. Thank you!![END],[DEF]うちには 妻と子供がいるんです[N]ほんとにほんとに 助かりました![END],"I have a wife and child
+at home. Thank you!!","うちには 妻と子供がいるんです
+ほんとにほんとに 助かりました!",,
+8B69B,8E55E,"[DEF][NAM:0], if you had[N]refused, we'd have had[N]to go. Thank you![END]",[DEF][NAM:0]樣が ことわったら[N]おれたちが 行くはずだったんです[N]ほんとにほんとに 助かりました![END],"HERONAM, if you had
+refused, we'd have had
+to go. Thank you!","HERONAM樣が ことわったら
+おれたちが 行くはずだったんです
+ほんとにほんとに 助かりました!",,
+8B6CB,8E590,[DEF]Thank you![N]Thank you![END],[DEF]ありがとうございます![N]ありがとうございます![END],"Thank you!
+Thank you!","ありがとうございます!
+ありがとうございます!",,
+8B6F9,8E5C8,"[DEF]You've met me before?[N][PAU:3C]Sorry, I've lost my[N]memory. I can't[N]remember anything...[END]",[DEF]私に 会ったことがあるですと?[N][PAU:3C]もうしわけない[N]私は 記おくを失っていて[N]何も 思い出せないんです···˳[END],"You've met me before?
+Sorry, I've lost my
+memory. I can't
+remember anything...","私に 会ったことがあるですと?
+もうしわけない
+私は 記おくを失っていて
+何も 思い出せないんです···˳",,
+8B75E,8E62E,[DEF][TPL:E]They're combining the[N]3 stones into one.[N]Interesting.[END],[DEF][TPL:E]3つの石を 1つにつなげる[N]作業を なさってるんですって[N]おもしろそうですわね˳[END],"Tira:
+They're combining the
+3 stones into one.
+Interesting.","ティラミス:
+3つの石を 1つにつなげる
+作業を なさってるんですって
+おもしろそうですわね˳",,

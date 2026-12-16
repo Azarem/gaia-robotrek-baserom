@@ -1,0 +1,160 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CC082,ACF12,[DFT][TPL:A]Don't come in here![N]I'm still cleaning![N][DLY:6]......[DLY:0]Y...[PAU:1E]You![END],[DFT][TPL:A]勝手に 入っちゃこまるなあ[N]まだそうじ中[DLY:6]·······[N][DLY:0]お·[PAU:1E]おまえはっ![END],"Blackmore:
+Don't come in here!
+I'm still cleaning!
+......Y...You!","ブラックモア:
+勝手に 入っちゃこまるなあ
+まだそうじ中·······
+お·おまえはっ!",,
+CC0B5,ACF44,[DFT][TPL:A]Uh...[PAU:14]Uh...[PAU:14]uh... [PAU:14]I..![N][PAU:14]Because of you I have[N]to do this![END],[DFT][TPL:A]うっ·[PAU:14]うっ·[PAU:14]うっ [PAU:14]おれはなっ![N][PAU:14]おまえのせいでなっ![N]こんなこと させられてるんだぞっ![END],"Blackmore:
+Uh...Uh...uh... I..!
+Because of you I have
+to do this!","ブラックモア:
+うっ·うっ·うっ おれはなっ!
+おまえのせいでなっ!
+こんなこと させられてるんだぞっ!",,
+CC0EF,ACF7C,"[DFT][TPL:A]Want to hear my[N]hard-luck story!?[N] OK.[N] No, thanks.",[DFT][TPL:A]なんだっ!?[N]おれの 苦労話でも聞きてえのか!?[N] 聞いてあげる[N] 聞いてあげない,"Blackmore:
+Want to hear my
+hard-luck story!?
+ OK.
+ No, thanks.","ブラックモア:
+なんだっ!?
+おれの 苦労話でも聞きてえのか!?
+ 聞いてあげる
+ 聞いてあげない",,
+CC124,ACFAF,[CLR]Then get out I don't[N]want to see your[N]face anymore![END],[CLR]ならば とっとと行っちまえっ![N]おまえの顔なんか[N]見たくもねえぞっ!ちくしょーっ![END],"Then get out I don't
+want to see your
+face anymore!","ならば とっとと行っちまえっ!
+おまえの顔なんか
+見たくもねえぞっ!ちくしょーっ!",,
+CC150,ACFDF,"[CLR]Then listen![N][PAU:1E]When the Fortress exploded[N]I barely got out. I came[N]to the Fortress.[FIN]Because of Quintenix, the[N][PAL:2]Eternal Janitor[PAL:0] was[N]my sentence![N]I was the Hackers' leader![FIN]They invented a [N][PAL:2]No-Run Program[N][PAL:0]to keep me here.[N]If I run my body hurts![END]",[CLR]ああっ 聞かせてやるともさ![N][PAU:1E]あの 要塞での爆発の時[N]おれは かろうじてにげ出し[N]この 宇宙要塞に帰ってきた[FIN]だが 極楽星での不始末のせいで[N][PAL:2]永久そうじ当番[PAL:0]の ばつに[N]なっちまったんだっ![N]ハッカーの司令官だった男がだぞ![FIN]おまけに にげださないように[N][PAL:2]にげちゃだめよーんプログラム[N][PAL:0]ってなもんを つけられちまって[N]にげようと思うと 体がいたむんだ![END],"Then listen!
+When the Fortress exploded
+I barely got out. I came
+to the Fortress.
+
+Because of Quintenix, the
+Eternal Janitor was
+my sentence!
+I was the Hackers' leader!
+
+They invented a 
+No-Run Program
+to keep me here.
+If I run my body hurts!","ああっ 聞かせてやるともさ!
+あの 要塞での爆発の時
+おれは かろうじてにげ出し
+この 宇宙要塞に帰ってきた
+
+だが 極楽星での不始末のせいで
+永久そうじ当番の ばつに
+なっちまったんだっ!
+ハッカーの司令官だった男がだぞ!
+
+おまけに にげださないように
+にげちゃだめよーんプログラム
+ってなもんを つけられちまって
+にげようと思うと 体がいたむんだ!",,
+CC22C,AD0BC,[DFT]You still want something!?[N][PAU:1E]What?[N][PAU:14]Looking for the Princess?[N]I don't care![FIN]...Wait.[N][PAU:14]It's all up to me.[N]I clean the whole[N]Fortress.[FIN]...So my [PAL:2]Key[PAL:0][N]opens everything.[N]Wah ha ha.[FIN]You want it?[N]If the [PAL:2]No-Run program[PAL:0][N]stops I'll give[N]it to you.[FIN]The [PAL:2]Yellow Password[PAL:0][N]will be yours.[N]It'll be easier for you to[N]get around.[FIN] [NAM:0] learned the[N][PAL:2] Yellow Password![PAL:0]![FIN][::]The program's [PAL:2]in the[N]Fortress Computer[PAL:0].[FIN]Go if you understand![N]Do you care about[N]the Princess?[END],[DFT]なんだっ!?まだ何か用かっ!?[N][PAU:1E]なに?[N][PAU:14]ショコラ星の王女をさがしてるだと?[N]そんなこと 知ったことか![FIN]···まてよ[N][PAU:14]協力できんこともないな[N]おれは この宇宙要塞のそうじ[N]すべてを まかされてる[FIN]···てことは[N]おれの持っている [PAL:2]カギ[PAL:0]で[N]あかない場所は ないのだ[N]ふわっはっはっはっ[FIN]どうだ?ほしいだろう?[N]この[PAL:2]にげちゃだめよーんプログラム[PAL:0]を[N]なんとかできるってえんだったら[N]これを やってもいいんだぞぉー[FIN]おまえに [PAL:2]イエローパスワード[PAL:0]を[N]教えておいてやる[N]少しは この要塞の中が[N]步きやすくなるだろう˳[FIN] [NAM:0]は [N][PAL:2] イエローパスワード[PAL:0]を 教わった![FIN][::]プログラムは [PAL:2]要塞内の[N]コンピューターの中[PAL:0]に あるはずだ[N]わかったら とっとと行け![N]王女が どうなってもいいのか!?[END],"You still want something!?
+What?
+Looking for the Princess?
+I don't care!
+
+...Wait.
+It's all up to me.
+I clean the whole
+Fortress.
+
+...So my Key
+opens everything.
+Wah ha ha.
+
+You want it?
+If the No-Run program
+stops I'll give
+it to you.
+
+The Yellow Password
+will be yours.
+It'll be easier for you to
+get around.
+
+ HERONAM learned the
+ Yellow Password!!
+
+The program's in the
+Fortress Computer.
+
+Go if you understand!
+Do you care about
+the Princess?","なんだっ!?まだ何か用かっ!?
+なに?
+ショコラ星の王女をさがしてるだと?
+そんなこと 知ったことか!
+
+···まてよ
+協力できんこともないな
+おれは この宇宙要塞のそうじ
+すべてを まかされてる
+
+···てことは
+おれの持っている カギで
+あかない場所は ないのだ
+ふわっはっはっはっ
+
+どうだ?ほしいだろう?
+このにげちゃだめよーんプログラムを
+なんとかできるってえんだったら
+これを やってもいいんだぞぉー
+
+おまえに イエローパスワードを
+教えておいてやる
+少しは この要塞の中が
+步きやすくなるだろう˳
+
+ HERONAMは 
+ イエローパスワードを 教わった!
+
+プログラムは 要塞内の
+コンピューターの中に あるはずだ
+わかったら とっとと行け!
+王女が どうなってもいいのか!?",,
+CC3C3,AD257,[DFT][TPL:A][JMP:&string_0CC22C+M],[DFT][TPL:A][JMP:&string_0AD0BC+M],"Blackmore:
+","ブラックモア:
+",,
+CC3C9,AD25D,[DFT][TPL:A]...What!?[N]You destroyed the[N]program?[END],[DFT][TPL:A]···なにぃっ!?[N]ほ·本当に プログラムを[N]はかいしてきたのか!?[END],"Blackmore:
+...What!?
+You destroyed the
+program?","ブラックモア:
+···なにぃっ!?
+ほ·本当に プログラムを
+はかいしてきたのか!?",,
+CC3EF,AD287,[DFT][TPL:A]Good job![N]I can move around![N]Free at last![END],[DFT][TPL:A]で·でかしたぞ![N]自由に動くじゃねえか!![N]ひゃっほう!自由ってすばらしいっ![END],"Blackmore:
+Good job!
+I can move around!
+Free at last!","ブラックモア:
+で·でかしたぞ!
+自由に動くじゃねえか!!
+ひゃっほう!自由ってすばらしいっ!",,
+CC41B,AD2B7,"[DFT]I didn't think you[N]could do it![N]I'm a man, too![N]I'll give you the Key.[NXT]",[DFT]まさか 本当にやってくれるとは[N]たいしたもんだ![N]よし!おれも男だ![N]この カギはくれてやる˳[NXT],"I didn't think you
+could do it!
+I'm a man, too!
+I'll give you the Key.","まさか 本当にやってくれるとは
+たいしたもんだ!
+よし!おれも男だ!
+この カギはくれてやる˳",,
+CC44E,AD2ED,[DEF] [NAM:0] received the [PAL:2]Key[PAL:0]!,[DEF] [NAM:0]は [N][PAL:2] カギ[PAL:0]を 手に入れた!, HERONAM received the Key!," HERONAMは 
+ カギを 手に入れた!",,
+CC467,AD308,[DEF]I'm tired of cleaning![N]No more![N]I'm getting out![N][PAU:14]Thanks!![END],[DEF]もう そうじなんざあ[N]うんざりだ![N]こんな場所から おん出てやる![N][PAU:14]神さま ありがとーっ!![END],"I'm tired of cleaning!
+No more!
+I'm getting out!
+Thanks!!","もう そうじなんざあ
+うんざりだ!
+こんな場所から おん出てやる!
+神さま ありがとーっ!!",,
+CC4A0,AD340,"[DEF]But your inventory's full.[N]Geeez,[PAU:14] what a slob!![END]",[DEF]なんでえ 持ち物が[N]いっぱいじゃねえか![N]けっ [PAU:14]だらしねえやろうだぜ![END],"But your inventory's full.
+Geeez, what a slob!!","なんでえ 持ち物が
+いっぱいじゃねえか!
+けっ だらしねえやろうだぜ!",,
+CC4C1,AD369,"[DEF]You're lucky, Mr.Mouse.[N]You're free.[END]",[DEF]ネズ公よ お前はいいねえ[N]自由きままでよお˳[END],"You're lucky, Mr.Mouse.
+You're free.","ネズ公よ お前はいいねえ
+自由きままでよお˳",,

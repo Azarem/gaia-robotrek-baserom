@@ -1,0 +1,56 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+68BCC,68B80,[DEF]Wah-a-a-a-ah.[N]It's[PAL:2] Carl[PAL:0]'s fault [N]this happened.[FIN]He went looking[N]for the [N][PAL:2]Hacker's Headquarters.[PAL:0][FIN]We shouldn't have[N]listened to his stories.[N][N]Gyaaaaaaaaah![END],[DEF]ぎゃああああああん[N][PAL:2]カールが[PAL:0] いけないんだあ[N][PAL:2]ハッカーの アジト[PAL:0]を[N]さがしに行こうなんて言うから[FIN]あいつの話なんか[N]聞かなきゃよかったよぉ[N][N]うぎゃあああああああんっ![END],"Wah-a-a-a-ah.
+It's Carl's fault 
+this happened.
+
+He went looking
+for the 
+Hacker's Headquarters.
+
+We shouldn't have
+listened to his stories.
+
+Gyaaaaaaaaah!","ぎゃああああああん
+カールが いけないんだあ
+ハッカーの アジトを
+さがしに行こうなんて言うから
+
+あいつの話なんか
+聞かなきゃよかったよぉ
+
+うぎゃあああああああんっ!",,
+68CB0,68C3D,"[DEF]You were swept here[N]by the current?[N]Sorry, but this is[N]a dead end.[FIN].........[DLY:1]...Kuuuu![DLY:0][END]",[DEF]にいちゃんも[N]川に 流されてきたの?[N]あいにくだけど ここは[N]行き止まりなんだよ˳[FIN]·········[N][DLY:1]···くうぅっ![DLY:0][END],"You were swept here
+by the current?
+Sorry, but this is
+a dead end.
+
+............Kuuuu!","にいちゃんも
+川に 流されてきたの?
+あいにくだけど ここは
+行き止まりなんだよ˳
+
+·········
+···くうぅっ!",,
+68D6B,68CEF,[DEF][DLY:7].........[DLY:0][END],[DEF][DLY:7]·········[DLY:0][END],.........,·········,,
+68D7A,68CFE,"[DEF]Waaah! I thought that[N]help had come, but it[N]hasn't![END]",[DEF]うわーん せっかく[N]助けがきたと思ったのに[N]やっぱり ダメだあっ![END],"Waaah! I thought that
+help had come, but it
+hasn't!","うわーん せっかく
+助けがきたと思ったのに
+やっぱり ダメだあっ!",,
+68DE9,68D6C,[DEF][N]Hey! It's open![N]We can get out!![PAU:1E][DES],[DEF][N]わあい!あかりだっ![N]外に 出られる!![PAU:1E][DES],"
+Hey! It's open!
+We can get out!!","
+わあい!あかりだっ!
+外に 出られる!!",,
+68E08,68D88,[DEF][TPL:7]I should never have[N]brought these people.[N]A failure in planning![END],[DEF][TPL:7]こんな奴ら[N]連れてくるんじゃなかったよ[N]あーあ 計画失敗だよ![END],"Carl:
+I should never have
+brought these people.
+A failure in planning!","カール:
+こんな奴ら
+連れてくるんじゃなかったよ
+あーあ 計画失敗だよ!",,
+68E43,68DB3,[DEF][TPL:7]Don't worry about me.[N]I can get home by myself.[END],[DEF][TPL:7]おれのことは 気にするなよ[N]ひとりで 帰れるからさ˳[END],"Carl:
+Don't worry about me.
+I can get home by myself.","カール:
+おれのことは 気にするなよ
+ひとりで 帰れるからさ˳",,

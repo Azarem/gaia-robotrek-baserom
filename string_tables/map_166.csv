@@ -1,0 +1,130 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+5B36B,5B110,"[DEF][TPL:15]This will be a shock,[N]but we're from the planet[N][PAL:2]Choco[PAL:0].[NXT]",[DEF][TPL:15]とつぜんのことで とまどわれると[N]思いますが 私どもは[N][PAL:2]ショコラ星[PAL:0]という星からまいりました[NXT],"Valet:
+This will be a shock,
+but we're from the planet
+Choco.","じいや:
+とつぜんのことで とまどわれると
+思いますが 私どもは
+ショコラ星という星からまいりました",,
+5B39C,5B14B,"[DEF]This is Princess [PAL:3]Tira[PAL:0].[N][NAM:0], we came to[N]ask you to help us.[NXT]",[DEF]こちらは ショコラ星の王女[N][PAL:3]ティラミス[PAL:0]さまで いらっしゃいます[N][NAM:0]さまに おりいって[N]おねがいがありまして まいりました[NXT],"This is Princess Tira.
+HERONAM, we came to
+ask you to help us.","こちらは ショコラ星の王女
+ティラミスさまで いらっしゃいます
+HERONAMさまに おりいって
+おねがいがありまして まいりました",,
+5B3D0,5B195,"[DEF]On Choco,[N]the,[PAL:2] Hackers[PAL:0] have[N]launched an attack.[FIN][PAU:1E]The surface was burned,[N]and we ran[N]to the shelter.[FIN][TPL:E]One of my [PAU:1E]ancestors,[N][PAL:3]Cookie[PAL:0][PAU:1E], told me to[N][PAU:1E]come here to[PAU:1E] see you.[NXT]",[DEF]実は今 ショコラ星は[N][PAL:2]ハッカー[PAL:0]と名のる軍団に[N]こうげきをうけ [PAU:1E]地表はやきつくされ[N]やむなくシェルターにのがれてます[FIN][TPL:E]それでですわね [PAU:1E]私のご先祖さまに[N][PAL:3]ミルフィ[PAL:0][PAU:1E]という方がいまして···[N][PAU:1E]あなたに[PAU:1E]お会いするようにと···[NXT],"On Choco,
+the, Hackers have
+launched an attack.
+
+The surface was burned,
+and we ran
+to the shelter.
+
+Tira:
+One of my ancestors,
+Cookie, told me to
+come here to see you.","実は今 ショコラ星は
+ハッカーと名のる軍団に
+こうげきをうけ 地表はやきつくされ
+やむなくシェルターにのがれてます
+
+ティラミス:
+それでですわね 私のご先祖さまに
+ミルフィという方がいまして···
+あなたにお会いするようにと···",,
+5B473,5B22C,[DEF][TPL:15][DLY:1]Princess![PAU:28] I'll tell him!![N][PAU:28][DLY:0]Your explanation[N]would take so long.[NXT],[DEF][TPL:15][DLY:1]姫樣![PAU:28]じいが 説明いたします![N][PAU:28][DLY:0]姫樣の ご説明では[N]お話が 長くなりますからな[NXT],"Valet:
+Princess! I'll tell him!!
+Your explanation
+would take so long.","じいや:
+姫樣!じいが 説明いたします!
+姫樣の ご説明では
+お話が 長くなりますからな",,
+5B4AD,5B269,"[DEF]A [TPL:0] is[N]now in your possession.[N]""Use its powerˮ, [PAL:3]Cookie[PAL:0]'s[N]will said.[FIN]The Hackers have a[N][PAL:2]Fortress[PAL:0] with a[N]strong power. We need the[N][TPL:0] to destroy it.[FIN][TPL:2]Uhn...[N][PAU:1E]It's hard to believe...[FIN][TPL:15]But it's true.[N]In exchange, I[N]will give you this.[FIN]If you help me, you[N]can use this.[N]This will take you to[N]Choco.[NXT]",[DEF]あなた樣が [TPL:0]なるものを[N]持っているはずだから[N]その力を借りるよう [PAL:3]ミルフィ[PAL:0]樣は[N]ごゆいごんを 残されているのです[FIN]ハッカーは 強大な力を持つ[N][PAL:2]宇宙要塞[PAL:0]を 持っています[N]それを はかいする方法を知るために[N][TPL:0]が 必要となるのです[FIN][TPL:2]うむ···[N][PAU:1E]いきなり 信じられる話ではないな[FIN][TPL:15]ごもっともでございます[N]ですから とりあえずは[N]これを おわたししておきます[FIN]もし ご協力いただけるのでしたら[N]これを お使いください[N]これは ショコラ星にあなた樣を[N]ご案内いたします 乘物でございます[NXT],"A Tetron is
+now in your possession.
+""Use its powerˮ, Cookie's
+will said.
+
+The Hackers have a
+Fortress with a
+strong power. We need the
+Tetron to destroy it.
+
+Akihabara:
+Uhn...
+It's hard to believe...
+
+Valet:
+But it's true.
+In exchange, I
+will give you this.
+
+If you help me, you
+can use this.
+This will take you to
+Choco.","あなた樣が ティアトロンなるものを
+持っているはずだから
+その力を借りるよう ミルフィ樣は
+ごゆいごんを 残されているのです
+
+ハッカーは 強大な力を持つ
+宇宙要塞を 持っています
+それを はかいする方法を知るために
+ティアトロンが 必要となるのです
+
+アキハバラ:
+うむ···
+いきなり 信じられる話ではないな
+
+じいや:
+ごもっともでございます
+ですから とりあえずは
+これを おわたししておきます
+
+もし ご協力いただけるのでしたら
+これを お使いください
+これは ショコラ星にあなた樣を
+ご案内いたします 乘物でございます",,
+5B59B,5B38F,[DEF] [NAM:0] has gotten[N] the [PAL:2]Spaceship[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 宇宙船[PAL:0]を 手に入れた!," HERONAM has gotten
+ the Spaceship!"," HERONAMは
+ 宇宙船を 手に入れた!",,
+5B5BB,5B3AB,"[DEF]Now we must go.[N]We'll be awaiting good[N]news from you.[N][PAU:3C]Princess, [PAU:1E]shall we go?[END]",[DEF]では わたくしどもは[N]これにて 失礼いたします[N]よいお返事をお待ちしております[N][PAU:3C]さあ 姫樣 [PAU:1E]まいりましょう˳[END],"Now we must go.
+We'll be awaiting good
+news from you.
+Princess, shall we go?","では わたくしどもは
+これにて 失礼いたします
+よいお返事をお待ちしております
+さあ 姫樣 まいりましょう˳",,
+5B603,5B3EE,[DEF]Wait... Your inventory[N]seems to be full...[N]Please rearrange[N]your possessions.[END],[DEF]おや···[N]持ち物がいっぱいのようで···[N]お手数ですが 持ち物を[N]片づけていただけませんかな˳[END],"Wait... Your inventory
+seems to be full...
+Please rearrange
+your possessions.","おや···
+持ち物がいっぱいのようで···
+お手数ですが 持ち物を
+片づけていただけませんかな˳",,
+5B6C6,5B4AA,"[DEF][TPL:E]... Uhm...[N][PAU:3C]Please help us.[N][PAU:1E]We've tried everything.[FIN][NAM:0], meeting[N]you has been my[N][PAU:1E]first[PAU:1E] ray of hope.[N][PAU:1E]Please help us.[FIN]On [PAU:1E]Choco[N]we may meet again.[N][PAU:3C]Well, [PAU:1E]I'm looking[N][PAU:1E]forward to seeing you.[END]",[DEF][TPL:E]···あの···[N][PAU:3C]なにとぞ よろしくおねがいします[N][PAU:1E]あらゆる手は つくしてきました[FIN]でも [NAM:0]さまと 本当に[N]お目に かかることができ[N][PAU:1E]わたくしは はじめて[PAU:1E] 希望の光を[N][PAU:1E]見た気が いたしますわ[FIN]どうか [PAU:1E]ショコラ星に[N]おいでくださいませね[N][PAU:3C]また [PAU:1E]お目にかかれるのを[N][PAU:1E]たのしみにしております˳[END],"Tira:
+... Uhm...
+Please help us.
+We've tried everything.
+
+HERONAM, meeting
+you has been my
+first ray of hope.
+Please help us.
+
+On Choco
+we may meet again.
+Well, I'm looking
+forward to seeing you.","ティラミス:
+···あの···
+なにとぞ よろしくおねがいします
+あらゆる手は つくしてきました
+
+でも HERONAMさまと 本当に
+お目に かかることができ
+わたくしは はじめて 希望の光を
+見た気が いたしますわ
+
+どうか ショコラ星に
+おいでくださいませね
+また お目にかかれるのを
+たのしみにしております˳",,

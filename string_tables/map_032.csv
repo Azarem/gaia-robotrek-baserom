@@ -1,0 +1,112 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6A415,6A28F,[DF2][TPL:7]Take that![N]You'll never beat me![FIN][PAU:1E]....Ah! ...[DLY:0][END],[DF2][TPL:7]こいつめ!こいつめ![N]お前らなんかに[N]負けないからなっ![FIN][PAU:1E]·····あっ·····˳[DLY:0][END],"Carl:
+Take that!
+You'll never beat me!
+
+....Ah! ...","カール:
+こいつめ!こいつめ!
+お前らなんかに
+負けないからなっ!
+
+·····あっ·····˳",,
+6A441,6A2C3,[DEF][TPL:7]You were great![N]I'm no match for you!![FIN]Good. Come here.[N][PAU:1E]I've found the treasure[N]of the Hackers![N]I'll split it with you.[END],[DEF][TPL:7]お前 なかなかやるなあ[N]まあ おれには[N]かなわないかも しれないけどな![FIN]よし こっちにこいよ[N][PAU:1E]おれ ハッカーのやつらの宝を[N]見つけたんだ![N]特別に お前にもわけてやるよ˳[END],"Carl:
+You were great!
+I'm no match for you!!
+
+Good. Come here.
+I've found the treasure
+of the Hackers!
+I'll split it with you.","カール:
+お前 なかなかやるなあ
+まあ おれには
+かなわないかも しれないけどな!
+
+よし こっちにこいよ
+おれ ハッカーのやつらの宝を
+見つけたんだ!
+特別に お前にもわけてやるよ˳",,
+6A4A1,6A327,"[DEF][PAL:2]Meta Crab:[N][PAL:0]I'm sorry, I'm sorry.[N]I had no idea.[FIN]Oh, Master![N]You're so strong![N]I was just a crayfish[N]passing by.[FIN]I was changed into[N]that shape by the Hacker.[FIN]Somewhere in this cave is[N]a Jewel called the [TPL:0].[N]They made me look for it.[FIN]I was worried because[N]I couldn't find it.[FIN]Thanks to you I'm saved.[N]As a token of my[N]gratitude...[END]",[DEF][PAL:2]メタクラブ:[N][PAL:0]すみません すみません[N]おみそれいたしやした[FIN]いやあ だんなぁ[N]おつよいですねえ このぉ![N]いえね あっしは ほんの[N]通りすがりのさわガニでして[FIN]ハッカー··とかいう奴らに[N]改造されて[N]あんな姿になってたんですよ[FIN]そいつらね あっしに[N]このどうくつの中にある[N][TPL:0]って名の宝石を[N]さがせって言うんですよ[FIN]でも これが見つからなくて[N]困っていた所なんですよ[FIN]だんなのおかげで[N]助かっちゃいましたよ[N]···これ お礼と言っちゃあ[N]なんですけど···[END],"Meta Crab:
+I'm sorry, I'm sorry.
+I had no idea.
+
+Oh, Master!
+You're so strong!
+I was just a crayfish
+passing by.
+
+I was changed into
+that shape by the Hacker.
+
+Somewhere in this cave is
+a Jewel called the Tetron.
+They made me look for it.
+
+I was worried because
+I couldn't find it.
+
+Thanks to you I'm saved.
+As a token of my
+gratitude...","メタクラブ:
+すみません すみません
+おみそれいたしやした
+
+いやあ だんなぁ
+おつよいですねえ このぉ!
+いえね あっしは ほんの
+通りすがりのさわガニでして
+
+ハッカー··とかいう奴らに
+改造されて
+あんな姿になってたんですよ
+
+そいつらね あっしに
+このどうくつの中にある
+ティアトロンって名の宝石を
+さがせって言うんですよ
+
+でも これが見つからなくて
+困っていた所なんですよ
+
+だんなのおかげで
+助かっちゃいましたよ
+···これ お礼と言っちゃあ
+なんですけど···",,
+6A6B3,6A528,[DEF][PAL:2]Meta Crab:[N][PAL:0]How about it?[N]Are you with me?[FIN]I had an awful time[N]because of you guys[N]coming in here and[N]rummaging around![FIN]You're interrupting[N]an important job![N]I'll punish you![END],[DEF][PAL:2]メタクラブ:[N][PAL:0]なんだ お前は?[N]この こぞうの仲間かっ![FIN]お前たちが ここに入りこんで[N]ひっかきまわしてくれたせいで[N]こっちは いろいろと[N]さんざんな目にあったんだぞ![FIN]大切な仕事の[N]じゃまをしてくれたバツだ![N]この メタクラブさまが[N]おしおきしてくれる![END],"Meta Crab:
+How about it?
+Are you with me?
+
+I had an awful time
+because of you guys
+coming in here and
+rummaging around!
+
+You're interrupting
+an important job!
+I'll punish you!","メタクラブ:
+なんだ お前は?
+この こぞうの仲間かっ!
+
+お前たちが ここに入りこんで
+ひっかきまわしてくれたせいで
+こっちは いろいろと
+さんざんな目にあったんだぞ!
+
+大切な仕事の
+じゃまをしてくれたバツだ!
+この メタクラブさまが
+おしおきしてくれる!",,
+6A744,6A5BE,[DEF][PAL:2]Meta Crab:[N][PAL:0]You should've gone. You[N]haven't given up? I'll[N]teach you another lesson![END],[DEF][PAL:2]メタクラブ:[N][PAL:0]おとなしく帰れば いいものを[N]まだこりないらしいな[N]ならば 今いちど おしおきだ![END],"Meta Crab:
+You should've gone. You
+haven't given up? I'll
+teach you another lesson!","メタクラブ:
+おとなしく帰れば いいものを
+まだこりないらしいな
+ならば 今いちど おしおきだ!",,
+6A797,6A5F8,[DEF] [NAM:0] received [PAL:2]1000 GP[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 1000トロン[PAL:0]を 手にいれた!, HERONAM received 1000 GP!," HERONAMは
+ 1000トロンを 手にいれた!",,
+6A7B2,6A616,[DEF]I'm getting out of here![N]Watch your step![END],[DEF]じゃ あっしはこれで···[N]だんなも おきをつけて![END],"I'm getting out of here!
+Watch your step!","じゃ あっしはこれで···
+だんなも おきをつけて!",,
+6A7D6,6A632,[DEF]Oh![N]Excuse me a minute.[END],[DEF]おっと[N]ちょっくら ごめんなさいよ˳[END],"Oh!
+Excuse me a minute.","おっと
+ちょっくら ごめんなさいよ˳",,

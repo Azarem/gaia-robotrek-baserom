@@ -1,0 +1,57 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6D117,6CDE5,[DEF] [NAM:0] read the book.[END],[DEF] [NAM:0]は 本を読んでみた˳[END], HERONAM read the book., HERONAMは 本を読んでみた˳,,
+6E07B,6DC80,[DEF][TPL:4]What?[PAU:1E] Did I hear a voice[N]coming from this room?[FIN]What do you mean?[N]There's no one here.[N]Don't talk nonsense.[N]Go back to your room.[END],[DEF][TPL:4]え?[PAU:1E]この部屋から[N]人の声が 聞こえたですって?[FIN]なに 言ってるの[N]だれも いないじゃない[N]ほら 変なこと言ってないで[N]早く おうちに帰るのよ˳[END],"Mint:
+What? Did I hear a voice
+coming from this room?
+
+What do you mean?
+There's no one here.
+Don't talk nonsense.
+Go back to your room.","ミント:
+え?この部屋から
+人の声が 聞こえたですって?
+
+なに 言ってるの
+だれも いないじゃない
+ほら 変なこと言ってないで
+早く おうちに帰るのよ˳",,
+6E0E0,6DCD7,"[DEF][TPL:4]I'm gathering information.[N]This mansion is suspicious.[FIN][PAU:1E]Well,[N][PAU:1E]call it a journalist's[N]hunch.[FIN]OK,[N][PAU:1E]Go back to your room now.[N]And watch out for Hackers.[END]",[DEF][TPL:4]あたしは ここで取材をするの[N]どうもこのやしきは あやしいわ[N][PAU:1E]まあ [PAU:1E]事件記者のカンってやつね[FIN]さあさあ[N][PAU:1E]いいから君は 早く帰りなさい[N]ハッカーに 気をつけて帰るのよ˳[END],"Mint:
+I'm gathering information.
+This mansion is suspicious.
+
+Well,
+call it a journalist's
+hunch.
+
+OK,
+Go back to your room now.
+And watch out for Hackers.","ミント:
+あたしは ここで取材をするの
+どうもこのやしきは あやしいわ
+まあ 事件記者のカンってやつね
+
+さあさあ
+いいから君は 早く帰りなさい
+ハッカーに 気をつけて帰るのよ˳",,
+6E16C,6DD43,[DFT][TPL:4]Hey... you...![END],[DFT][TPL:4]あら···きみっ![END],"Mint:
+Hey... you...!","ミント:
+あら···きみっ!",,
+6E17E,6DD50,"[DFT][TPL:4]I told you, didn't I?[N]It's dangerous here.[N][PAU:1E]Don't wander around![END]",[DFT][TPL:4]さっきも 言ったでしょ?[N]このあたりは あぶないって[N][PAU:1E]チョロチョロしてちゃダメよ![END],"Mint:
+I told you, didn't I?
+It's dangerous here.
+Don't wander around!","ミント:
+さっきも 言ったでしょ?
+このあたりは あぶないって
+チョロチョロしてちゃダメよ!",,
+6E1AC,6DD84,"[DEF][TPL:4]Hey, hey. You're[N]interfering with my job.[N]Go back to your room![END]",[DEF][TPL:4]ほらほら[N]あたしの 仕事のじゃまよっ[N]はやく 帰りなさい˳[END],"Mint:
+Hey, hey. You're
+interfering with my job.
+Go back to your room!","ミント:
+ほらほら
+あたしの 仕事のじゃまよっ
+はやく 帰りなさい˳",,
+6E1E3,6DDA8,[DEF][TPL:4]Go straight back to your[N]room![END],[DEF][TPL:4]より道しないで[N]ちゃんと 帰るのよ![END],"Mint:
+Go straight back to your
+room!","ミント:
+より道しないで
+ちゃんと 帰るのよ!",,

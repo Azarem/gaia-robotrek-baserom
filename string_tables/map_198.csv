@@ -1,0 +1,34 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CCB9C,ADA57,"[POS:3,16][BOX:D,1,0]Prince, [PAU:14]you're through...[END]","[POS:4,16][BOX:C,1,0]王子樣 [PAU:14]お役目はそこまでだ˳[END]","Prince, you're through...",王子樣 お役目はそこまでだ˳,,
+CCBBA,ADA74,"[DFT][TPL:D]Hey, [NAM:0], you say?[FIN]It's been a long time.[N]We meet again after[N]hundreds of years.[FIN]The Time Slip sent the[N]ship into the future.[N][PAU:14]But it gave me the power[N]to build this Fortress.[FIN]I'm impressed that[N]you got this far.[N]But this is the end.[END]",[DFT][TPL:D]たしか [NAM:0]とか言ったか[N][PAU:1E]ずいぶんと 久しぶりだな[N]何百年もの時をへて[N]ふたたび めぐり会えるとはな[FIN]まさか 宇宙船の暴走で[N]未来にタイムスリップするとはな[N][PAU:14]だが時は私に 力をあたえたようだ[N]この要塞を 建造する力をな[FIN]ここまで たどりつけたことは[N]ほめてやろう[N]だが それもここでおしまいだ˳[END],"Gateau:
+Hey, HERONAM, you say?
+
+It's been a long time.
+We meet again after
+hundreds of years.
+
+The Time Slip sent the
+ship into the future.
+But it gave me the power
+to build this Fortress.
+
+I'm impressed that
+you got this far.
+But this is the end.","ガトー:
+たしか HERONAMとか言ったか
+ずいぶんと 久しぶりだな
+何百年もの時をへて
+ふたたび めぐり会えるとはな
+
+まさか 宇宙船の暴走で
+未来にタイムスリップするとはな
+だが時は私に 力をあたえたようだ
+この要塞を 建造する力をな
+
+ここまで たどりつけたことは
+ほめてやろう
+だが それもここでおしまいだ˳",,
+CDE5F,AEC78,[DEF] [NAM:0][N] entered the Password.[END],[DEF] [NAM:0]は[N] パスワードを 入力した˳[END]," HERONAM
+ entered the Password."," HERONAMは
+ パスワードを 入力した˳",,
+CDE79,AEC90,[DEF] ...????...[END],[DEF] ···????···[END], ...????..., ···????···,,

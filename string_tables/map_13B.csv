@@ -1,0 +1,85 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+A9D90,A9C96,[DEF][TPL:10]...[PAU:1E]What's this?[N]He looks just like[N]you...[PAU:1E] Two of you?![FIN][PAU:1E][PAL:2]Man in bed:[N][PAL:0][DLY:6]...Uhhn...Uhhn...[N][PAU:1E]Stop... I have to[N]cover it up.......[DLY:0][END],[DEF][TPL:10]···[PAU:1E]これは いったい[N]どういうことなの?[N]そっくりな人が···[PAU:1E]ふたり!?[FIN][PAU:1E][PAL:2]ベッドの男:[N][PAL:0][DLY:6]···うーん うーん[N][PAU:1E]やめろ···それは[N]どこかに ほうむらないと···˳[DLY:0][END],"Polon:
+...What's this?
+He looks just like
+you... Two of you?!
+
+Man in bed:
+...Uhhn...Uhhn...
+Stop... I have to
+cover it up.......","ポロン:
+···これは いったい
+どういうことなの?
+そっくりな人が···ふたり!?
+
+ベッドの男:
+···うーん うーん
+やめろ···それは
+どこかに ほうむらないと···˳",,
+A9E0B,A9D04,[DEF][TPL:10]...[PAU:1E][DLY:1]Terrible! What a fever![N][DLY:0]I'll get medicine from[N]my neighbor's house![END],[DEF][TPL:10]···[PAU:1E][DLY:1]たいへん!すごい熱![N][DLY:0]わたし となりのおばさんの家で[N]藥草を せんじてきます![END],"Polon:
+...Terrible! What a fever!
+I'll get medicine from
+my neighbor's house!","ポロン:
+···たいへん!すごい熱!
+わたし となりのおばさんの家で
+藥草を せんじてきます!",,
+A9E53,A9D3C,[DEF][TPL:10]Sorry I'm so late. I[N]made some medi...[N]..............[FIN][N][DLY:1]A-a-a-a-a-a-a-a-a-ahhh![DLY:0][END],[DEF][TPL:10]ごめんなさい おそくなって[N]やっと お藥ができあが···[N]··············[FIN][N][DLY:1]きゃーーーーーーーーーーーーっ![DLY:0][END],"Polon:
+Sorry I'm so late. I
+made some medi...
+..............
+
+
+A-a-a-a-a-a-a-a-a-ahhh!","ポロン:
+ごめんなさい おそくなって
+やっと お藥ができあが···
+··············
+
+
+きゃーーーーーーーーーーーーっ!",,
+A9EA4,A9D84,[DEF][TPL:10]Ah...[N][PAU:1E]Wait!! Wait!![END],[DEF][TPL:10]あ····[N][PAU:1E]ま·まってくださいっ!![END],"Polon:
+Ah...
+Wait!! Wait!!","ポロン:
+あ····
+ま·まってくださいっ!!",,
+A9EBD,A9D9C,"[DEF]Hello,[N]Mr.Mouse.[END]",[DEF]あら こんにちは[N]ネズミさん˳[END],"Hello,
+Mr.Mouse.","あら こんにちは
+ネズミさん˳",,
+A9FB5,A9E95,[DEF][TPL:C]He's injured and feverish![N][PAU:1E]Your medicine won't help.[N]I'll take care of it.[END],[DEF][TPL:C]ひどい おケガと熱だ![N][PAU:1E]この世界の藥では らちがあかない[N]私が 手当てしてさしあげよう˳[END],"Napoleon:
+He's injured and feverish!
+Your medicine won't help.
+I'll take care of it.","ナポレオン:
+ひどい おケガと熱だ!
+この世界の藥では らちがあかない
+私が 手当てしてさしあげよう˳",,
+A9FF0,A9ED0,"[DEF][TPL:C]Well, [N]on Choco Robots are[N]common...[FIN]...[PAU:1E]But you weren't afraid[N]of me at all.[N][PAU:1E]Why...?[END]",[DEF][TPL:C]やれやれ[N]ショコラ星では [TPL:1A]など[N]めずらしくはないのに···[FIN]···[PAU:1E]そういえば オマエは[N]最初から おどろきもしなかったな[N][PAU:1E]なぜなのだ···?[END],"Napoleon:
+Well, 
+on Choco Robots are
+common...
+
+...But you weren't afraid
+of me at all.
+Why...?","ナポレオン:
+やれやれ
+ショコラ星では ロボットなど
+めずらしくはないのに···
+
+···そういえば オマエは
+最初から おどろきもしなかったな
+なぜなのだ···?",,
+AA044,A9F27,[DEF][TPL:C]...Ra..[PAU:1E]Rask!![END],[DEF][TPL:C]···ラ·[PAU:1E]ラスク樣っ!![END],"Napoleon:
+...Ra..Rask!!","ナポレオン:
+···ラ·ラスク樣っ!!",,
+AA057,A9F3E,[DEF]Even in that form[N]I still know you.[END],[DEF]そんな姿になっていても[N]ワタシには お見通しだぞ˳[END],"Even in that form
+I still know you.","そんな姿になっていても
+ワタシには お見通しだぞ˳",,
+AA648,AA595,[DEF][DLY:1]What's wrong? Did that[N][PAU:1E]good-for-nothing[N]hurt you!?[NXT],[DEF][DLY:1]どうしたんです ポロンさん![N][PAU:1E]あの 馬の骨がなにか[N]ポロンさんに わるさでも!?[NXT],"What's wrong? Did that
+good-for-nothing
+hurt you!?","どうしたんです ポロンさん!
+あの 馬の骨がなにか
+ポロンさんに わるさでも!?",,
+AA679,AA5C9,[DLY:0],[DLY:0],,,,
+AA67B,AA5CB,[DEF][N][DLY:7]...........[N][DLY:1][PAU:28]A mo-o-o-nste-e-e-r!![DLY:0][END],[DEF][N][DLY:7]·············ばっ[N][DLY:1][PAU:28]ばけものーーーーーーーーっ!![DLY:0][END],"
+...........
+A mo-o-o-nste-e-e-r!!","
+·············ばっ
+ばけものーーーーーーーーっ!!",,

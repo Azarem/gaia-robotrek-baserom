@@ -1,0 +1,195 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9ABA7,9A976,[DEF][TPL:4][DLY:1]Wait!! Shea![N]Don't come over here![DLY:0][END],[DEF][TPL:4][DLY:1]ちょっと!!しっしっ![N]こっちに 来ないでよぉっ![DLY:0][END],"Mint:
+Wait!! Shea!
+Don't come over here!","ミント:
+ちょっと!!しっしっ!
+こっちに 来ないでよぉっ!",,
+9ABC7,9A998,[DEF][TPL:4][DLY:9]...........[N][DLY:1]Wah-a-a-a-h![N]A  m - o - u - s - e!![DLY:0][END],[DEF][TPL:4][DLY:9]···········[N][DLY:1]きゃーーーーーーーーーーーーっ![N]ネズミぃぃぃぃぃぃぃぃぃぃっ!![DLY:0][END],"Mint:
+...........
+Wah-a-a-a-h!
+A  m - o - u - s - e!!","ミント:
+···········
+きゃーーーーーーーーーーーーっ!
+ネズミぃぃぃぃぃぃぃぃぃぃっ!!",,
+9AC00,9A9D3,"[DEF][TPL:4]No...[PAU:28]oh, no...[N]I can't stand it!![END]",[DEF][TPL:4]だっ·[PAU:28]だめーーーーーーっ[N]もう たえらんないぃぃっ!![END],"Mint:
+No...oh, no...
+I can't stand it!!","ミント:
+だっ·だめーーーーーーっ
+もう たえらんないぃぃっ!!",,
+9AD47,9AB1C,[DEF][TPL:3]Take care of her for me.[N]Then I'll teach you how[N]to turn back into a human.[END],[DEF][TPL:3]たのむわ 俺この手の女苦手なんだ[N]うまく言ったら お前が人間に[N]もどる方法を教えてやってもいいぜ˳[END],"Kotetsu:
+Take care of her for me.
+Then I'll teach you how
+to turn back into a human.","コテツ:
+たのむわ 俺この手の女苦手なんだ
+うまく言ったら お前が人間に
+もどる方法を教えてやってもいいぜ˳",,
+9AD84,9AB5D,"[DEF][TPL:3]Heh heh. Good job.[N]She's a real[N]tomboy, isn't she.[FIN]Let's do some business.[N][PAU:14]I hear that HQ sends[N][PAL:2]Research Funds[PAL:0] to this lab.[FIN]But outside[N][PAL:2]3 guards[PAL:0] are stationed.[N]You're a mouse, you can[N]go places that I can't.[FIN]There![N][PAL:2]I want you to get that [N]money and give it to me.[PAL:0][FIN]Then I'll help you return[N]to human form.[FIN]I'll wait here. From that[N]mouse hole I bet you[N]can go all over.[N]I beg you, little mouse!![END]",[DEF][TPL:3]へっへっへっ でかしたな[N]まったく なんだよあの女は[N]とんだ はねっかえりだぜ[FIN]さて 商談に入ろうか[N][PAU:14]実はな この研究所の中に[N]本部とか言う所から送られてくる[N][PAL:2]研究資金[PAL:0]てのが あるらしいんだ[FIN]だがな [PAL:2]部屋の前に[N]3人も見張りがいて[PAL:0]入りこめねえんだ[N]お前は ネズミだ[N]俺よりは 色んな所に動けるだろ?[FIN]そこでだ![PAL:2]その資金を手に入れて[N]俺に わたしてほしいんだ[N][PAL:0]そうしたら お前を[N]人間にもどす手伝いをしてやるよ[FIN]俺は ここで待ってるからな[N]そこの ねずみ穴から[N]色んな所に 行けるはずだぜ[N]たのんだぜ ネズ公よ![END],"Kotetsu:
+Heh heh. Good job.
+She's a real
+tomboy, isn't she.
+
+Let's do some business.
+I hear that HQ sends
+Research Funds to this lab.
+
+But outside
+3 guards are stationed.
+You're a mouse, you can
+go places that I can't.
+
+There!
+I want you to get that 
+money and give it to me.
+
+Then I'll help you return
+to human form.
+
+I'll wait here. From that
+mouse hole I bet you
+can go all over.
+I beg you, little mouse!!","コテツ:
+へっへっへっ でかしたな
+まったく なんだよあの女は
+とんだ はねっかえりだぜ
+
+さて 商談に入ろうか
+実はな この研究所の中に
+本部とか言う所から送られてくる
+研究資金てのが あるらしいんだ
+
+だがな 部屋の前に
+3人も見張りがいて入りこめねえんだ
+お前は ネズミだ
+俺よりは 色んな所に動けるだろ?
+
+そこでだ!その資金を手に入れて
+俺に わたしてほしいんだ
+そうしたら お前を
+人間にもどす手伝いをしてやるよ
+
+俺は ここで待ってるからな
+そこの ねずみ穴から
+色んな所に 行けるはずだぜ
+たのんだぜ ネズ公よ!",,
+9AEDB,9ACA1,"[DEF][TPL:3]Did you find the treasure?[N][PAU:A]What?! Nothing? You want[N]to be human again, right?[FIN]The room has [PAL:2]3 Guards[PAL:0][N]in front of it.[N]That's what to look for.[N]I'm counting on you!![END]",[DEF][TPL:3]どうした?お宝はみつかったか?[N][PAU:A]···なんだ てぶらじゃねえか[N]お前だって人間にもどりたいだろ?[FIN]研究資金のある 部屋の前には[N][PAL:2]3人の見張り[PAL:0]がいるはずだ[N]それを目印にして さがすんだぞ[N]たのんだぜ ネズ公![END],"Kotetsu:
+Did you find the treasure?
+What?! Nothing? You want
+to be human again, right?
+
+The room has 3 Guards
+in front of it.
+That's what to look for.
+I'm counting on you!!","コテツ:
+どうした?お宝はみつかったか?
+···なんだ てぶらじゃねえか
+お前だって人間にもどりたいだろ?
+
+研究資金のある 部屋の前には
+3人の見張りがいるはずだ
+それを目印にして さがすんだぞ
+たのんだぜ ネズ公!",,
+9AF6B,9AD25,"[DEF][TPL:3]You did it, little[N]mouse!! Hand over[N]that loot![NXT]",[DEF][TPL:3]でかしたじゃねえか ネズ公![N]早速だが そのお宝は[N]こっちに ちょうだいするぜ[NXT],"Kotetsu:
+You did it, little
+mouse!! Hand over
+that loot!","コテツ:
+でかしたじゃねえか ネズ公!
+早速だが そのお宝は
+こっちに ちょうだいするぜ",,
+9AF95,9AD56,[DEF] Kotetsu has taken [N][PAL:2] 5000 GP[PAL:0]![FIN][::]Remember your promise.[N]Remember the [PAL:2]Secret Lab[PAL:0]?[N]It's where you became a[N]mouse. Wait for me there.[END],[DEF] コテツに [PAL:2]5000トロン[PAL:0]を[N] とられてしまった![FIN][::]さて やくそくは守ろうか[N]お前 [PAL:2]秘密研究室[PAL:0]は知ってるな?[N]お前が ネズミに変えられた所だよ[N]そこで待ってるから 後から来な˳[END]," Kotetsu has taken 
+ 5000 GP!
+
+Remember your promise.
+Remember the Secret Lab?
+It's where you became a
+mouse. Wait for me there."," コテツに 5000トロンを
+ とられてしまった!
+
+さて やくそくは守ろうか
+お前 秘密研究室は知ってるな?
+お前が ネズミに変えられた所だよ
+そこで待ってるから 後から来な˳",,
+9B009,9ADCC,[DEF]Huh?[N][PAU:28]...This is[N]all there was?[N]...Too bad[FIN]Kotetsu has taken [N][PAL:2]all the money![FIN][PAL:0][JMP:&string_09AF95+M],[DEF]ん?[N][PAU:28]···おい···本当に[N]これしか 入ってなかったのか?[N]···まあしかたねえや[FIN] コテツに [PAL:2]所持金全部[PAL:0]を[N] とられてしまった![FIN][JMP:&string_09AD56+M],"Huh?
+...This is
+all there was?
+...Too bad
+
+Kotetsu has taken 
+all the money!
+
+","ん?
+···おい···本当に
+これしか 入ってなかったのか?
+···まあしかたねえや
+
+ コテツに 所持金全部を
+ とられてしまった!
+
+",,
+9B050,9AE23,[DEF]Wait! What happened[N]to the money? Without[N]that money I can't make[N]you human again. Too bad.[END],[DEF]ん?···ちょっとまて[N]金はどうしたんだ 金だよ![N]金がなきゃ 人間にもどせねえなあ[N]あーあー かわいそうに˳[END],"Wait! What happened
+to the money? Without
+that money I can't make
+you human again. Too bad.","ん?···ちょっとまて
+金はどうしたんだ 金だよ!
+金がなきゃ 人間にもどせねえなあ
+あーあー かわいそうに˳",,
+9B09F,9AE65,[DEF]A strange machine...[N]Even if I push the switch[N]it doesn't make a sound.[N]Probably broken...[END],[DEF]あやしいわねえ この機械···[N]スイッチおしても[N]うんともすんとも言わないじゃない[N]こわれているのかしら···˳[END],"A strange machine...
+Even if I push the switch
+it doesn't make a sound.
+Probably broken...","あやしいわねえ この機械···
+スイッチおしても
+うんともすんとも言わないじゃない
+こわれているのかしら···˳",,
+9B0F6,9AEA4,[DEF][TPL:3]...........[N]What are you doing[N]in a place like this?[END],[DEF][TPL:3]···········[N]···なんだ?お前?[N]何やってんだ?こんな所で˳[END],"Kotetsu:
+...........
+What are you doing
+in a place like this?","コテツ:
+···········
+···なんだ?お前?
+何やってんだ?こんな所で˳",,
+9B120,9AECF,"[DEF][TPL:4]Hmmm...[PAU:1E]What did you say?[N]What about you?[N]You don't belong here?[FIN][TPL:3]What a spiteful woman![N]And that mouse. Are you a[N]victim of the Chief?[FIN][TPL:4]You're getting stranger-[N]talking to mice![N]What are you?[FIN][TPL:3]...What a bother![FIN]Hey, Mouse! If you[N]understand human talk,[N]chase this girl away![END]",[DEF][TPL:4]むっ [PAU:1E]お前とは何よ!お前とはっ![N]あんたこそ何よっ 見た所[N]ここの關係者でもなさそうだけど?[FIN][TPL:3]かーっ かわいくねえ女だなっ![N]ところでそこのネズ公はなんだよ[N]お前も バカ所長のぎせい者か?[FIN][TPL:4]ネズミなんかに話をして[N]ますますもって 変な奴だわ![N]あんた一体 何なのよ?[FIN][TPL:3]···ったく うるせえ女だな[N]おいネズ公![N]お前 人間の言葉がわかるなら[N]この女を 追いはらってくれ˳[END],"Mint:
+Hmmm...What did you say?
+What about you?
+You don't belong here?
+
+Kotetsu:
+What a spiteful woman!
+And that mouse. Are you a
+victim of the Chief?
+
+Mint:
+You're getting stranger-
+talking to mice!
+What are you?
+
+Kotetsu:
+...What a bother!
+
+Hey, Mouse! If you
+understand human talk,
+chase this girl away!","ミント:
+むっ お前とは何よ!お前とはっ!
+あんたこそ何よっ 見た所
+ここの關係者でもなさそうだけど?
+
+コテツ:
+かーっ かわいくねえ女だなっ!
+ところでそこのネズ公はなんだよ
+お前も バカ所長のぎせい者か?
+
+ミント:
+ネズミなんかに話をして
+ますますもって 変な奴だわ!
+あんた一体 何なのよ?
+
+コテツ:
+···ったく うるせえ女だな
+おいネズ公!
+お前 人間の言葉がわかるなら
+この女を 追いはらってくれ˳",,
+9B1F6,9AFBC,"[DEF][TPL:3]Little mouse, should I[N]tell you how to become[N]human again?[END]",[DEF][TPL:3]おいおい ネズ公よ[N]お前を 人間にもどす方法を[N]教えてやってもいいんだぜ?[END],"Kotetsu:
+Little mouse, should I
+tell you how to become
+human again?","コテツ:
+おいおい ネズ公よ
+お前を 人間にもどす方法を
+教えてやってもいいんだぜ?",,

@@ -1,0 +1,45 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8AE5A,8DCC4,[DEF]I heard about you. How[N]do you like our planet?[N]This is the Shelter.[FIN][::]If we had a real Lab[N]we could make weapons[N]and get our revenge.[END],[DEF]やあ 話は聞いてるよ[N]どうだいこの星は···とは言っても[N]ここは ひなん所だけどね[FIN][::]もっと ちゃんとした研究所があれば[N]ハッカーのやつらを あっと言わせる[N]兵器で 仕返しできるのにな˳[END],"I heard about you. How
+do you like our planet?
+This is the Shelter.
+
+If we had a real Lab
+we could make weapons
+and get our revenge.","やあ 話は聞いてるよ
+どうだいこの星は···とは言っても
+ここは ひなん所だけどね
+
+もっと ちゃんとした研究所があれば
+ハッカーのやつらを あっと言わせる
+兵器で 仕返しできるのにな˳",,
+8AEBC,8DD31,[DEF]Did you see Tira?[N]She's in the [PAL:2]HQ[PAL:0][N]behind the Meeting Room.[END],[DEF]ティラミス樣には 会ったのかい?[N]ティラミス樣なら 会誄室の與の[N][PAL:2]司令室[PAL:0]にいるはずだよ˳[END],"Did you see Tira?
+She's in the HQ
+behind the Meeting Room.","ティラミス樣には 会ったのかい?
+ティラミス樣なら 会誄室の與の
+司令室にいるはずだよ˳",,
+8AEEF,8DD71,[DEF][JMP:&string_08AE5A+M],[DEF][JMP:&string_08DCC4+M],,,,
+8AEF3,8DD75,"[DEF]Are you?[N]Did you bring[N]the [TPL:0] stone?[FIN]I was against it.[N]After all, it's an old[N]invention.[FIN]We have to see Tira.[N]Then we can talk.[N]I'll check the[N]stone later.[END]",[DEF]あんたが [TPL:0]とかいう[N]石を 持ってきたの?[N]オレはね 反対だったんだよ[N]しょせん 過去の発明品だろ?[FIN]まずは ティラミス樣に会ったら?[N]話は それからだ[N]後でゆっくり その石は[N]調べさせてもらうよ˳[END],"Are you?
+Did you bring
+the Tetron stone?
+
+I was against it.
+After all, it's an old
+invention.
+
+We have to see Tira.
+Then we can talk.
+I'll check the
+stone later.","あんたが ティアトロンとかいう
+石を 持ってきたの?
+オレはね 反対だったんだよ
+しょせん 過去の発明品だろ?
+
+まずは ティラミス樣に会ったら?
+話は それからだ
+後でゆっくり その石は
+調べさせてもらうよ˳",,
+8AF6D,8DDEE,[DEF]Tetron! It's stupid[N]to rely on such an[N]old invention![END],[DEF]ティアトロンがなんだよ![N]過去の発明品に たよるなんて[N]ナンセンスだよ![END],"Tetron! It's stupid
+to rely on such an
+old invention!","ティアトロンがなんだよ!
+過去の発明品に たよるなんて
+ナンセンスだよ!",,

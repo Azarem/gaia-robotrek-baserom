@@ -1,0 +1,1520 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+1CE1F,1CF63,[CA][DES],[CA][DES],,,,
+1CE22,1CF66,[CB][DES],[CB][DES],,,,
+1CE25,1CF69,"[CLR][DLY:1]Sorry, but you[N]don't have enough[N]money.[WAI]",[CLR]もうしわけございません[N]トロンが たりないので[N]またおこしください˳[WAI],"Sorry, but you
+don't have enough
+money.","もうしわけございません
+トロンが たりないので
+またおこしください˳",,
+1CE5B,1CF9A,     ,     ,     ,     ,,
+1CE69,1CFA8,"[CA][POS:2,1C][BOX:E,1,2][DLY:1]     Enter name.","[CA][POS:2,1C][BOX:E,1,2][DLY:1]     名前をつけてください",     Enter name.,     名前をつけてください,,
+1CE84,1CFC4,"[CA][POS:2,1C][BOX:E,1,2][DLY:1]   Name the skill.","[CA][POS:2,1C][BOX:E,1,2][DLY:1]   技の名前をつけてください",   Name the skill.,   技の名前をつけてください,,
+1CEA1,1CFE1,"[POS:2,13][BOX:E,3,0][NAM:0] received[N]Bonus Data [DEC:1,4,5D2] Megs.[N]Total [::][DEC:1,4,5D0] Megs of data.[FIN]","[POS:2,13][BOX:E,3,0][NAM:0]たちは[N]ボーナスデータ[DEC:1,4,5D2]メガ[N]合計[::][DEC:1,4,5D0]メガのデータを集めた[FIN]","HERONAM received
+Bonus Data  Megs.
+Total  Megs of data.
+
+","HERONAMたちは
+ボーナスデータメガ
+合計メガのデータを集めた
+
+",,
+1CEE6,1D01B,"[POS:2,13][BOX:E,3,0][NAM:0] increased [N][JMP:&string_01CEA1+M]","[POS:2,13][BOX:E,3,0][NAM:0]たちは[N][JMP:&string_01CFE1+M]","HERONAM increased 
+","HERONAMたちは
+",,
+1CEFE,1D02B,"[CLR][NAM:0] LV to [NUM:2,B14][PAU:3C][NXT]","[CLR][NAM:0]は LV[NUM:2,B12]になった[PAU:3C][NXT]",HERONAM LV to ,HERONAMは LVになった,,
+1CF0F,1D03D,"[POS:3,2][BOX:A,1,2][CLR][DLY:1]██ Use Which Robot?","[POS:2,2][BOX:C,1,2][CLR][DLY:1]▌▐どのロボットに使いますか?",██ Use Which Robot?,▌▐どのロボットに使いますか?,,
+1CF2D,1D05C,[CLR][DLY:1]No need to make.[WAI],[CLR][DLY:1]使う必要がありません[WAI],No need to make.,使う必要がありません,,
+1CF42,1D06E,"[POS:2,2][BOX:C,1,2][CLR][DLY:1][TBL:&string_list_01CF52,0B82][END]","[POS:2,2][BOX:C,1,2][CLR][DLY:1][TBL:&string_list_01D07E,0B80][END]",,,,
+1CF5E,1D08A,Found Big Bomb.,スーパーボムをひろった,Found Big Bomb.,スーパーボムをひろった,,
+1CF6E,1D098, 0.5 Megs Bonus.,ボーナスデータを0.5メガ集めた, 0.5 Megs Bonus.,ボーナスデータを0.5メガ集めた,,
+1CF7F,1D0B0, 1.0 Megs Bonus.,ボーナスデータを1.0メガ集めた, 1.0 Megs Bonus.,ボーナスデータを1.0メガ集めた,,
+1CF90,1D0C8,Energy restored.,エネルギーが回復した,Energy restored.,エネルギーが回復した,,
+1CFA1,1D0D7,Equip Level up.,裝備のレベルがあがった,Equip Level up.,裝備のレベルがあがった,,
+1CFB1,1D0E7,Inventory full.,持ち物がいっぱいでひろえない,Inventory full.,持ち物がいっぱいでひろえない,,
+1CFC1,1D0F8,[CLR]Need anything?,[CLR]何がほしいんだ?選んでくれよ˳,Need anything?,何がほしいんだ?選んでくれよ˳,,
+1CFD1,1D10B,[CLR]Come back[N]any time.[END],[CLR]ほしいものがあったら[N]いつでも 来なよ˳[END],"Come back
+any time.","ほしいものがあったら
+いつでも 来なよ˳",,
+1CFE6,1D122,"[CLR]This is [TBL:&string_list_01E306,0B82].[N][TBL:&string_list_01DA7E,0B82] [FIN][NUM:4,B84]GP.[N] Buy[N] Quit","[CLR]これは[N][TBL:&string_list_01DB1F,0B80]だよ[FIN][NUM:4,B82]トロンだけど買うかい?[N] 買う[N] やめておく","This is .
+ 
+
+GP.
+ Buy
+ Quit","これは
+だよ
+
+トロンだけど買うかい?
+ 買う
+ やめておく",,
+1D010,1D14E,[CLR]Your inventory[N]is full.[WAI],[CLR]なんだ 持ち物がいっぱいで[N]わたせないじゃないか˳[WAI],"Your inventory
+is full.","なんだ 持ち物がいっぱいで
+わたせないじゃないか˳",,
+1D02A,1D16C,[CLR]Not enough GP.[N]Can't buy this.[N][WAI],[CLR]トロンが たりないよ[N]かわいそうだが 売れないな˳[N][WAI],"Not enough GP.
+Can't buy this.
+","トロンが たりないよ
+かわいそうだが 売れないな˳
+",,
+1D04C,1D18C,"[POS:3,13][BOX:D,3,0][CLR][DLY:1]Choose an Item[N]for the Robot.[N][E2:4000] About Items.","[POS:3,13][BOX:D,3,0][CLR][DLY:1]ロボットに使うアイテムを[N]選んでください[N][E2:4000]ボタンでアイテム説明です","Choose an Item
+for the Robot.
+ About Items.","ロボットに使うアイテムを
+選んでください
+ボタンでアイテム説明です",,
+1D085,1D1C7,[CLR][DLY:1]Use which Robot?,[CLR]どのロボットに使いますか?,Use which Robot?,どのロボットに使いますか?,,
+1D099,1D1D9,[CLR][DLY:1]Don't need that[N]for this Robot.[WAI],[CLR]このロボットには[N]使う必要がありません˳[WAI],"Don't need that
+for this Robot.","このロボットには
+使う必要がありません˳",,
+1D0BD,1D1F5,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] Use?[N] Use[N] Quit","[CLR][TBL:&string_list_01E23C,0B80]を 使いますか?[N] 使う[N] やめておく"," Use?
+ Use
+ Quit","を 使いますか?
+ 使う
+ やめておく",,
+1D0D6,1D211,[CLR][DLY:1]Select order [E2:80] Button.[N],[CLR]戦闘に登場させる順に[E2:80]ボタンを[N]おしてください˳,"Select order  Button.
+","戦闘に登場させる順にボタンを
+おしてください˳",,
+1D0F3,1D234,"[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80] Button[PAL:0]: Equip[N][PAL:4][E2:40] Button[PAL:0]: Exchange[N][PAL:4][E2:4000] Button[PAL:0]: About Item","[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80]ボタン[PAL:0]:裝備(ならびかえ)[N][PAL:4][E2:40]ボタン[PAL:0]:ならびかえ[N][PAL:4][E2:4000]ボタン[PAL:0]:アイテム説明"," Button: Equip
+ Button: Exchange
+ Button: About Item","ボタン:裝備(ならびかえ)
+ボタン:ならびかえ
+ボタン:アイテム説明",,
+1D147,1D282,"[CLR][DLY:1][TBL:&string_list_01DA7E,0B9E][WAI]","[CLR][TBL:&string_list_01DB1F,0B9C][WAI]",,,,
+1D151,1D28A,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] discard?[N] Quit[N] Discard","[CLR][TBL:&string_list_01E23C,0B80]を すてますか?[N] やめておく[N] すてる"," discard?
+ Quit
+ Discard","を すてますか?
+ やめておく
+ すてる",,
+1D172,1D2A5,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] Can't discard.[WAI]","[CLR][TBL:&string_list_01E23C,0B80]は すてられません˳[WAI]", Can't discard.,は すてられません˳,,
+1D18B,1D2B7,"[DEF][DLY:1][TBL:&string_list_01E306,0676] can't be[N]used here.[END]","[DEF][TBL:&string_list_01E23C,0676]は[N]ここでは使えません˳[END]"," can't be
+used here.","は
+ここでは使えません˳",,
+1D1A8,1D2CB,[DEF][DLY:1] [NAM:0] used Key.[WAI][DES],[DEF] [NAM:0]は カギを使った˳[WAI][DES], HERONAM used Key., HERONAMは カギを使った˳,,
+1D1BB,1D2DE,[CLR][DLY:1]Fill in Item?[N] Fill in[N] Quit,[CLR]アイテムの空きをつめますか?[N] 空きをつめる[N] やめておく,"Fill in Item?
+ Fill in
+ Quit","アイテムの空きをつめますか?
+ 空きをつめる
+ やめておく",,
+1D1DB,1D301,[CLR][DLY:1]Line up Items?[N] Line up[N] Quit,[CLR]アイテムを順番にならびかえますか?[N] ならびかえる[N] やめておく,"Line up Items?
+ Line up
+ Quit","アイテムを順番にならびかえますか?
+ ならびかえる
+ やめておく",,
+1D1FC,1D327,"[POS:3,1B][BOX:D,1,0][DLY:1]Enter - RUN Key","[POS:3,1B][BOX:D,1,0][DLY:1]技は戦闘中のRUNで実行します˳",Enter - RUN Key,技は戦闘中のRUNで実行します˳,,
+1D215,1D347,[DEF][N] ...I can't reach it ...[END],[DEF][N] ···背が とどかない···[END],"
+ ...I can't reach it ...","
+ ···背が とどかない···",,
+1D230,1D35A,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Choose a task from[N]the Commands at the[N]top of the screen.","[POS:3,11][BOX:D,4,0][DLY:1][CLR]画面の上の コマンドから[N]やりたい作業を えらぶんじゃよ˳","Choose a task from
+the Commands at the
+top of the screen.","画面の上の コマンドから
+やりたい作業を えらぶんじゃよ˳",,
+1D274,1D389,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Oh, a stranger.[N]Never used this[N]machine before eh?[NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]ほお はじめてみる顔だのぉ[N]この マシンを使うのは[N]はじめてか?[NXT]","Oh, a stranger.
+Never used this
+machine before eh?","ほお はじめてみる顔だのぉ
+この マシンを使うのは
+はじめてか?",,
+1D2B1,1D3B8,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Gained a level![N]You can now use[N]Portable.[NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]おめでとう!レベルアップです![N]今なら もれなく[N]ポータブルマシンが 使えます˳[NXT]","Gained a level!
+You can now use
+Portable.","おめでとう!レベルアップです!
+今なら もれなく
+ポータブルマシンが 使えます˳",,
+1D2E5,1D3F1,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Can't build[N]Robots with[N]Portable![NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]ポータブルマシンでは[N]ロボットは 作れません[N]ごめんなさい![NXT]","Can't build
+Robots with
+Portable!","ポータブルマシンでは
+ロボットは 作れません
+ごめんなさい!",,
+1D311,1D41F,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Select Item[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]作りたいアイテムを選んでね˳[N][TBL:&string_list_01D4C1,0BA0]","Select Item
+","作りたいアイテムを選んでね˳
+",,
+1D32D,1D440,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] costs[N][NUM:4,B84]GP.[N] Make        Quit","[CLR][TBL:&string_list_01E23C,0B80]を作るには[N][NUM:4,B82]トロン必要です˳[N] 作る      やめておく"," costs
+GP.
+ Make        Quit","を作るには
+トロン必要です˳
+ 作る      やめておく",,
+1D356,1D46E,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] successful![WAI]","[CLR][TBL:&string_list_01E23C,0B80]ができました![WAI]", successful!,ができました!,,
+1D36C,1D47D,[CLR][DLY:1]Full. Can't[N]make Items.[WAI],[CLR]持ち物が いっぱいで[N]新しいものは 作れませんよ˳[WAI],"Full. Can't
+make Items.","持ち物が いっぱいで
+新しいものは 作れませんよ˳",,
+1D388,1D49D,[CLR][DLY:1]You already[N]have this.[WAI],[CLR]これは もう持っておるじゃろ[N]たくさん作っても仕方ないぞ˳[WAI],"You already
+have this.","これは もう持っておるじゃろ
+たくさん作っても仕方ないぞ˳",,
+1D3A7,1D4C5,[PAL:4][DLY:1]L·R Button[PAL:0]: Robot Item[N][PAL:4][E2:4000] Button[PAL:0] : About Item,[PAL:4]L·Rボタン[PAL:0]:ロボットアイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: Robot Item
+ Button : About Item","L·Rボタン:ロボットアイテム
+ボタン  :アイテム説明",,
+1D3E0,1D4F7,[PAL:4][DLY:1]L·R Button[PAL:0]: [NAM:0] Item[N][PAL:4][E2:4000] Button[PAL:0]  : About Item,[PAL:4]L·Rボタン[PAL:0]:[NAM:0]アイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: HERONAM Item
+ Button  : About Item","L·Rボタン:HERONAMアイテム
+ボタン  :アイテム説明",,
+1D417,1D527,"[POS:3,13][DLY:1][BOX:D,3,0][CLR][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0][N] Attack + [NUM:3,B9A][N] Lv9    + [NUM:3,B9C][WAI]","[POS:3,13][BOX:D,3,0][CLR][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]は[N] こうげき +[NUM:3,B98][N] ŁⅨのとき +[NUM:3,B9A]だよ[WAI]"," 
+ Attack + 
+ Lv9    + ","は
+ こうげき +
+ ŁⅨのとき +だよ",,
+1D44C,1D55D,"[POS:3,13][DLY:1][BOX:D,3,0][CLR][TBL:&string_list_01E306,0B9E][N] Attack  + [NUM:3,B9A][N] Defense + [NUM:3,B9C][WAI]","[POS:3,13][BOX:D,3,0][CLR][TBL:&string_list_01E23C,0B9C]は[N] こうげき +[NUM:3,B98][N] ぼうぎょ +[NUM:3,B9A][WAI]","
+ Attack  + 
+ Defense + ","は
+ こうげき +
+ ぼうぎょ +",,
+1D47D,1D589,"[POS:3,13][BOX:D,3,0][JMP:&string_01D147]","[POS:3,13][BOX:D,3,0][JMP:&string_01D282]",,,,
+1D487,1D593,"[POS:3,13][BOX:D,3,0][JMP:&string_01D151]","[POS:3,13][BOX:D,3,0][JMP:&string_01D28A]",,,,
+1D491,1D59D,"[POS:3,13][BOX:D,3,0][JMP:&string_01D172]","[POS:3,13][BOX:D,3,0][JMP:&string_01D2A5]",,,,
+1D49B,1D5A7,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Combine 2 Items[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]合成するアイテムを 2つ選んでね˳[N][TBL:&string_list_01D4C1,0BA0]","Combine 2 Items
+","合成するアイテムを 2つ選んでね˳
+",,
+1D4BB,1D5CC,"[CLR][DLY:1]Combination[N][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0] possible[N] Quit        Combine","[CLR]合成すると[N][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]が できるよ˳[N] やめておく   合成する","Combination
+  possible
+ Quit        Combine","合成すると
+が できるよ˳
+ やめておく   合成する",,
+1D4F4,1D5F7,"[CLR][DLY:1][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0]![WAI]","[CLR][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]ができました![WAI]", !,ができました!,,
+1D505,1D60B,[CLR][::][DLY:1]Can't combine.[WAI],[CLR][::]これは 合成できないよ˳[WAI],Can't combine.,これは 合成できないよ˳,,
+1D518,1D61C,"[CLR][DLY:1]Inventory full,[N][JMP:&string_01D505+M]",[CLR]持ち物がいっぱいで[N][JMP:&string_01D60B+M],"Inventory full,
+","持ち物がいっぱいで
+",,
+1D52E,1D62C,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Recycle Items[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]いらないアイテムをリサイクルします[N][TBL:&string_list_01D4C1,0BA0]","Recycle Items
+","いらないアイテムをリサイクルします
+",,
+1D54C,1D650,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] recycle, [N][NUM:4,B84] GP.[N] Quit        Recycle","[CLR][TBL:&string_list_01E23C,0B80]をリサイクルすると[N][NUM:4,B82]トロンもどりますよ˳[N] やめておく   リサイクルする"," recycle, 
+ GP.
+ Quit        Recycle","をリサイクルすると
+トロンもどりますよ˳
+ やめておく   リサイクルする",,
+1D57D,1D686,[CLR][DLY:1]Can't recycle[N]this Item.[WAI],[CLR]このアイテムは リサイクル[N]できませんね˳[WAI],"Can't recycle
+this Item.","このアイテムは リサイクル
+できませんね˳",,
+1D59A,1D6A2,"[POS:3,11][DLY:1][BOX:D,4,0]To make Robot,[N][NUM:4,B84] GP.[N] Make        Quit","[POS:3,11][BOX:D,4,0]ロボットを作るには[N][NUM:4,B82]トロン必要じゃぞ˳[N] 作る      やめておく","To make Robot,
+ GP.
+ Make        Quit","ロボットを作るには
+トロン必要じゃぞ˳
+ 作る      やめておく",,
+1D5CD,1D6D8,"[POS:3,11][DLY:1][BOX:D,4,0]You've made 3 Robots.[N]That's enough.[END]","[POS:3,11][BOX:D,4,0]おまえさんは もう3台も[N]ロボットを 持っておるじゃろう[N]それだけおれば 十分じゃ˳[END]","You've made 3 Robots.
+That's enough.","おまえさんは もう3台も
+ロボットを 持っておるじゃろう
+それだけおれば 十分じゃ˳",,
+1D5FB,1D710,[CLR][DLY:1]Let's get to work!!,[CLR]ほい きたっ!さっそく[N]作業にとりかかるぞ!!,Let's get to work!!,"ほい きたっ!さっそく
+作業にとりかかるぞ!!",,
+1D612,1D72B,"[POS:3,13][DLY:1][BOX:D,3,0][CLR][NUM:4,B82] GP - [N]Maintenance?[N] Yes         Quit","[POS:3,13][BOX:D,3,0][CLR][NUM:4,B80]トロンかかりますが[N]メンテナンスしますか?[N] する      やめておく"," GP - 
+Maintenance?
+ Yes         Quit","トロンかかりますが
+メンテナンスしますか?
+ する      やめておく",,
+1D646,1D760,[CLR][DLY:1]Maintenance done.[WAI],[CLR]メンテナンスが終わりました˳[WAI],Maintenance done.,メンテナンスが終わりました˳,,
+1D65C,1D774,"[POS:3,13][DLY:1][BOX:D,3,0]Maintenance[N]not needed.[WAI]","[POS:3,13][BOX:D,3,0]このロボットは メンテナンスの[N]必要がありませんよ˳[WAI]","Maintenance
+not needed.","このロボットは メンテナンスの
+必要がありませんよ˳",,
+1D67E,1D79D,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to maintain.","[POS:3,15][BOX:D,2,0]メンテナンスする[N]ロボットを選んでください˳","Pick Robot
+to maintain.","メンテナンスする
+ロボットを選んでください˳",,
+1D69F,1D7C0,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to program.","[POS:3,15][BOX:D,2,0]プログラムする[N]ロボットを選んでください˳","Pick Robot
+to program.","プログラムする
+ロボットを選んでください˳",,
+1D6BF,1D7E2,"[POS:2,17][DLY:1][BOX:E,1,0]    ← Program which? →","[POS:2,17][BOX:E,1,0]←→どちらをプログラムしますか?",    ← Program which? →,←→どちらをプログラムしますか?,,
+1D6DF,1D7FE,"[POS:2,15][DLY:1][BOX:E,2,0]Allot points.[N]← Lower · Raise →","[POS:2,15][BOX:E,2,0]ポイントをふりわけてください[N]→キーでふえて ←キーでへります˳","Allot points.
+← Lower · Raise →","ポイントをふりわけてください
+→キーでふえて ←キーでへります˳",,
+1D708,1D82C,"[POS:3,1B][DLY:1][BOX:D,1,0][CLR]Change Skill?","[POS:3,1B][BOX:D,1,0][CLR]どの技をかえますか?",Change Skill?,どの技をかえますか?,,
+1D720,1D840,[CLR][DLY:1]R L [E2:40] Button - set,[CLR]R·L·[E2:40]ボタンで設定してください,R L  Button - set,R·L·ボタンで設定してください,,
+1D738,1D859,[CLR][DLY:1]This Skill?,[CLR]この技をとうろくしますか?,This Skill?,この技をとうろくしますか?,,
+1D747,1D869,[CLR][DLY:1] Enter       Delete,[CLR] とうろく    さくじょ, Enter       Delete, とうろく    さくじょ,,
+1D75E,1D878,"[DD][POS:9,B][BOX:7,3,2] Start Game[N] Copy Log[N] Erase Log","[DD][POS:9,C][BOX:7,3,2] 冒険をはじめる[N] きろくのコピー[N] きろくを消す"," Start Game
+ Copy Log
+ Erase Log"," 冒険をはじめる
+ きろくのコピー
+ きろくを消す",,
+1D787,1D89F,"[DD][POS:8,3][BOX:A,B,FF] Adventure Log  [POS:8,15] Select Log     [N]                ","[DD][POS:8,3][BOX:A,B,FF]  冒険のきろく[POS:8,15]きろくを選んでください [N]            "," Adventure Log   Select Log     
+                ","  冒険のきろくきろくを選んでください 
+            ",,
+1D7C4,1D8CF,"[DD][POS:8,3][BOX:A,B,FF]  Copy Log      [N][N]                [N]                [N]                [N]                [N]                [N]                [N][N] Copy from?     [N]                ","[DD][POS:8,3][BOX:A,B,FF]  きろくのコピー[N][N]            [N]            [N]            [N]            [N]            [N]            [N][N]どれをコピーしますか? [N]            ","  Copy Log      
+
+                
+                
+                
+                
+                
+                
+
+ Copy from?     
+                ","  きろくのコピー
+
+            
+            
+            
+            
+            
+            
+
+どれをコピーしますか? 
+            ",,
+1D867,1D94F,"[DD][POS:8,15] Copy to?       [N]                ","[DD][POS:8,15]どこへコピーしますか? [N]            "," Copy to?       
+                ","どこへコピーしますか? 
+            ",,
+1D88D,1D96F,"[DD][POS:8,15] Quit           [N] Copy           ","[DD][POS:8,15] やめておく      [N] コピーする      "," Quit           
+ Copy           "," やめておく      
+ コピーする      ",,
+1D8B3,1D98F,"[DD][POS:8,15] No Data!       [N] Can't Copy     [END]","[DD][POS:8,15]データが ありません[N]コピーできません    [END]"," No Data!       
+ Can't Copy     ","データが ありません
+コピーできません    ",,
+1D8D9,1D9AF,"[DD][POS:8,3][BOX:A,B,FF]     Erase      [POS:8,15] Which one?     [N]                ","[DD][POS:8,3][BOX:A,B,FF]  きろくを消す[POS:8,15]どれを消しますか?   [N]            ","     Erase       Which one?     
+                ","  きろくを消すどれを消しますか?   
+            ",,
+1D916,1D9DE,"[DD][POS:8,15] Quit           [N] Erase          ","[DD][POS:8,15] やめておく      [N] 消します       "," Quit           
+ Erase          "," やめておく      
+ 消します       ",,
+1D93C,1D9FD,"[DES][::][POS:A,2][BOX:7,1,2][DLY:1] View Mode","[DES][POS:A,2][BOX:7,1,2][DLY:1] ビュー·モード ", View Mode, ビュー·モード ,,
+1D951,1DA15,[DES],[DES],,,,
+1D953,1DA17,"[DEF] [NAM:0] got[N] [PAL:2][TBL:&string_list_01E306,05EA][PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [TBL:&string_list_01E23C,05EA][PAL:0]を 手に入れた!"," HERONAM got
+ !!"," HERONAMは
+ を 手に入れた!",,
+1D969,1DA32,"[DEF] [NAM:0] found[N] [PAL:2][TBL:&string_list_01E306,05EA][PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [TBL:&string_list_01E23C,05EA][PAL:0]を 見つけた!"," HERONAM found
+ !!"," HERONAMは
+ を 見つけた!",,
+1D981,1DA4B,[DEF][N] empty.[END],[DEF][N] 中は からっぽだった˳[END],"
+ empty.","
+ 中は からっぽだった˳",,
+1D98B,1DA5B,"[DEF] [NAM:0] has found[N] [PAL:2][NUM:4,5EA] GP[PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [NUM:4,5EA]トロン[PAL:0]を 見つけた!"," HERONAM has found
+  GP!!"," HERONAMは
+ トロンを 見つけた!",,
+1D9A9,1DA78,[DEF][N] Inventory full.[END],[DEF][N] 持ち物が いっぱいだ˳[END],"
+ Inventory full.","
+ 持ち物が いっぱいだ˳",,
+1D9BC,1DA89,[DEF][N][DLY:7] ········[PAU:1E][DLY:3]Doesn't open?[END],[DEF][N][DLY:7] ········[PAU:1E][DLY:3]開かない?[END],"
+ ········Doesn't open?","
+ ········開かない?",,
+1D9DB,1DAA1,[WAI][DES],[WAI][DES],,,,
+1D9DE,1DAA4,"[DEF] [NAM:0] learned[N] how to make [PAL:2][TBL:&string_list_01E306,05EE][PAL:0].[END]","[DEF] [NAM:0]は [PAL:2][TBL:&string_list_01E23C,05EE][PAL:0][N] をひらめいた![END]"," HERONAM learned
+ how to make ."," HERONAMは 
+ をひらめいた!",,
+1DA03,1DABD,"[DEF] [NAM:0] learned[N] how to make [PAL:2][TBL:&string_list_01E306,05EE][PAL:0].[END]","[DEF] [NAM:0]は [PAL:2][TBL:&string_list_01E23C,05EE][PAL:0][N] を半分ひらめいた![END]"," HERONAM learned
+ how to make ."," HERONAMは 
+ を半分ひらめいた!",,
+1DA28,1DADA,"[PAL:2] [TBL:&string_list_01E306,05EE][PAL:0] information[N] is written.","[PAL:2] [TBL:&string_list_01E23C,05EE][PAL:0]のことが[N] 書いてある˳","  information
+ is written."," のことが
+ 書いてある˳",,
+1DA4C,1DAF2,"[DEF] [NAM:0] received[N] [PAL:2][DEC:1,4,5EA][PAL:0] Megs of data![END]","[DEF] [NAM:0]は [PAL:2][DEC:1,4,5EA]メガ[N][PAL:0] のデータを集めた![END]"," HERONAM received
+  Megs of data!"," HERONAMは メガ
+ のデータを集めた!",,
+1DA73,1DB14,[DEF] ·····???[END],[DEF] ·····???[END], ·····???, ·····???,,
+1DBAA,1DC4B,Hey...[N]There's nothing there. ,おっと···[N]そこには なにもない,"Hey...
+There's nothing there. ","おっと···
+そこには なにもない",,
+1DBC9,1DC5D,Lets you network with[N]Nagisa if electrical[N]currents are right.,研究所のナギサさんと 通信できる[N]しかし 電波状態が悪いと[N]通信できない,"Lets you network with
+Nagisa if electrical
+currents are right.","研究所のナギサさんと 通信できる
+しかし 電波状態が悪いと
+通信できない",,
+1DC08,1DC90,"Loud horn.[N]Used to scare people,[N]and also to warn them.",使うと 大きな音が出るホーン[N]人をおどかしたり 注意をひいたり[N]することができる,"Loud horn.
+Used to scare people,
+and also to warn them.","使うと 大きな音が出るホーン
+人をおどかしたり 注意をひいたり
+することができる",,
+1DC40,1DCC2,Drill shaped like a mole.[N]Used to dig through[N]walls or fallen rock.,もぐら型のドリル[N]やわらかい岩やかべが[N]これで ほることができる,"Drill shaped like a mole.
+Used to dig through
+walls or fallen rock.","もぐら型のドリル
+やわらかい岩やかべが
+これで ほることができる",,
+1DC84,1DCE7,If you wear this[N]you can become invisible[N]for a while.,これを身にまとうと しばらく[N]自分の姿を 消すことができる[N]効果が消えると なくなってしまう,"If you wear this
+you can become invisible
+for a while.","これを身にまとうと しばらく
+自分の姿を 消すことができる
+効果が消えると なくなってしまう",,
+1DCBB,1DD1E,Use to change into a[N]mouse. Get through mouse[N]holes and speak Mouse.,これを 使うと ネズミに変身して[N]ネズミ穴を 通ることができたり[N]ネズミと 話すことができる,"Use to change into a
+mouse. Get through mouse
+holes and speak Mouse.","これを 使うと ネズミに変身して
+ネズミ穴を 通ることができたり
+ネズミと 話すことができる",,
+1DD00,1DD59,Lets you see[N]Enemy's traps and[N]hidden doors.,これを裝備しておくと[N]敵のワナや かくしトビラなど[N]ふだん 見えないものが見える,"Lets you see
+Enemy's traps and
+hidden doors.","これを裝備しておくと
+敵のワナや かくしトビラなど
+ふだん 見えないものが見える",,
+1DD2D,1DD8B,Key to open locked doors.[N]Can only be used once.,カギのかかったドアを開けるカギ[N]使うと なくなってしまう,"Key to open locked doors.
+Can only be used once.","カギのかかったドアを開けるカギ
+使うと なくなってしまう",,
+1DD5E,1DDB0,Robot for housekeeping[N]and home improvement.[N]I'll lend him to you.,家事全般·日曜大工などをこなす[N]ロボット[N]困っている人に 貸してあげよう,"Robot for housekeeping
+and home improvement.
+I'll lend him to you.","家事全般·日曜大工などをこなす
+ロボット
+困っている人に 貸してあげよう",,
+1DDA1,1DDE2,Lights up the darkness.,くらやみをてらすことのできる[N]ライト,Lights up the darkness.,"くらやみをてらすことのできる
+ライト",,
+1DDB9,1DDF7,Flower seeds found in[N]Forest. Use is unclear.,森で手に入れた 花のたね[N]その使い道は 不明,"Flower seeds found in
+Forest. Use is unclear.","森で手に入れた 花のたね
+その使い道は 不明",,
+1DDE7,1DE16,Airplane from Carl's[N]father. Lets you go to[N]places you can't walk to.,カールのおとうさんがくれた[N]飛行機で 步いていけないような[N]土地へ 移動することができる,"Airplane from Carl's
+father. Lets you go to
+places you can't walk to.","カールのおとうさんがくれた
+飛行機で 步いていけないような
+土地へ 移動することができる",,
+1DE2D,1DE4D,With this you can[N]go into outer space.,これに乘ると はるか宇宙のかなた[N]ショコラ星へと 移動できる,"With this you can
+go into outer space.","これに乘ると はるか宇宙のかなた
+ショコラ星へと 移動できる",,
+1DE54,1DE74,[E2:4000] Button lets you[N]warp to world map.[N]Can't always be used.,[E2:4000]ボタンで使用すると[N]ワールドマップへワープできる[N]ただし 使えないこともある," Button lets you
+warp to world map.
+Can't always be used.","ボタンで使用すると
+ワールドマップへワープできる
+ただし 使えないこともある",,
+1DE91,1DEA7,When you wear this[N]you can talk to animals.,これを身につけると[N]動物と 話ができるようになる,"When you wear this
+you can talk to animals.","これを身につけると
+動物と 話ができるようになる",,
+1DEBD,1DEC4,Lets you go into[N]the Computer.[N]A Cyberspace Item.,裝備すると コンピューターの[N]中に入れるようになるという[N]サイバーなしろもの,"Lets you go into
+the Computer.
+A Cyberspace Item.","裝備すると コンピューターの
+中に入れるようになるという
+サイバーなしろもの",,
+1DEEF,1DEF3,Red Jar. Stops[N]Engine in Fortress.,ハッカー宇宙要塞の[N]エンジンを止める 赤いポット,"Red Jar. Stops
+Engine in Fortress.","ハッカー宇宙要塞の
+エンジンを止める 赤いポット",,
+1DF12,1DF18,Blue Jar. Stops[N]Engine in Fortress.,ハッカー宇宙要塞の[N]エンジンを止める 青いポット,"Blue Jar. Stops
+Engine in Fortress.","ハッカー宇宙要塞の
+エンジンを止める 青いポット",,
+1DF36,1DF3D,Yellow Jar. Stops[N]Engine in Fortress.,ハッカー宇宙要塞の[N]エンジンを止める 黄色いポット,"Yellow Jar. Stops
+Engine in Fortress.","ハッカー宇宙要塞の
+エンジンを止める 黄色いポット",,
+1DF5C,1DF64,Jewelry Pops is proud of.,ペプシおじさんごじまんの 宝石,Jewelry Pops is proud of.,ペプシおじさんごじまんの 宝石,,
+1DF76,1DF78,Letter to Carl from[N]his father.,カールのおとうさんから[N]カールへの手紙,"Letter to Carl from
+his father.","カールのおとうさんから
+カールへの手紙",,
+1DF96,1DF92,Litho that Carl[N]found in cave.,カールがどうくつで見つけた[N]石版,"Litho that Carl
+found in cave.","カールがどうくつで見つけた
+石版",,
+1DFB5,1DFA8,Badge to get into Hacker[N]restricted areas.,ハッカーの幹部しか入れない場所へ[N]入ることのできるバッチ,"Badge to get into Hacker
+restricted areas.","ハッカーの幹部しか入れない場所へ
+入ることのできるバッチ",,
+1DFE0,1DFCF,Badge. Sign of a[N]Hacker member.,ハッカーのメンバーのしるしの[N]バッチ,"Badge. Sign of a
+Hacker member.","ハッカーのメンバーのしるしの
+バッチ",,
+1E000,1DFE8,Flashes with a strange[N]light. Mysterious Stone 1,不思誄な光を キラキラと放つ[N]不思誄な石 その1,"Flashes with a strange
+light. Mysterious Stone 1","不思誄な光を キラキラと放つ
+不思誄な石 その1",,
+1E031,1E00C,Flashes with a strange[N]light. Mysterious Stone 2,不思誄な光を キラキラと放つ[N]不思誄な石 その2,"Flashes with a strange
+light. Mysterious Stone 2","不思誄な光を キラキラと放つ
+不思誄な石 その2",,
+1E062,1E030,Flashes with a strange[N]light. Mysterious Stone 3,不思誄な光を キラキラと放つ[N]不思誄な石 その3,"Flashes with a strange
+light. Mysterious Stone 3","不思誄な光を キラキラと放つ
+不思誄な石 その3",,
+1E093,1E054,"Flower that cures fever,[N]found on remote island.",はなれ島で手に入れた 赤い花[N]熱病に 効果があるらしい,"Flower that cures fever,
+found on remote island.","はなれ島で手に入れた 赤い花
+熱病に 効果があるらしい",,
+1E0C4,1E079,Ball?,玉???,Ball?,玉???,,
+1E0CA,1E07F,"Found in cave.[N]Rusty, can't be used[N]this way.",どうくつでひろったもの[N]さびていて このままでは使えない,"Found in cave.
+Rusty, can't be used
+this way.","どうくつでひろったもの
+さびていて このままでは使えない",,
+1E0F8,1E09D,Robot scrap from[N]Napoleon.,ナポレオンという名のロボットの[N]スクラップ,"Robot scrap from
+Napoleon.","ナポレオンという名のロボットの
+スクラップ",,
+1E113,1E0BA,From ruins of Polinski's[N]house Scrap.,ポリンキー家のはいきょでもらった[N]スクラップ,"From ruins of Polinski's
+house Scrap.","ポリンキー家のはいきょでもらった
+スクラップ",,
+1E139,1E0D6,The Invention Machine[N]combines different kinds[N]of things.,発明マシンで いろんなものと[N]合成できるスクラップ,"The Invention Machine
+combines different kinds
+of things.","発明マシンで いろんなものと
+合成できるスクラップ",,
+1E173,1E0F8,"Used in battle, it will[N]help you escape, and[N]stop enemy's movements.",戦闘中使えば 戦闘からにげられ[N]フィールドでは 敵の動きを[N]しばらく止められるアイテム,"Used in battle, it will
+help you escape, and
+stop enemy's movements.","戦闘中使えば 戦闘からにげられ
+フィールドでは 敵の動きを
+しばらく止められるアイテム",,
+1E1B8,1E131,Restores Robot's[N]ENERGY.,ロボットのENERGYを[N]回復するもの,"Restores Robot's
+ENERGY.","ロボットのENERGYを
+回復するもの",,
+1E1D1,1E149,ENERGY is decreasing[N]because of rust.[N]Returns Robot to normal.,サビてしまって ENERGYが[N]どんどん減っている[N]ロボットを元にもどすもの,"ENERGY is decreasing
+because of rust.
+Returns Robot to normal.","サビてしまって ENERGYが
+どんどん減っている
+ロボットを元にもどすもの",,
+1E210,1E176,Restores Robot to[N]original condition[N]from scraps.,スクラップになってしまった[N]ロボットを 元にもどすもの,"Restores Robot to
+original condition
+from scraps.","スクラップになってしまった
+ロボットを 元にもどすもの",,
+1E242,1E197,"Bombs, you can use[N]in battle using Command.",戦闘時に [NAM:0]コマンドで[N]使用する ばくだん,"Bombs, you can use
+in battle using Command.","戦闘時に HERONAMコマンドで
+使用する ばくだん",,
+1E26E,1E1B5,A surprising invention[N]that lets you control[N]the weather.,なんと 自分で天気を[N]自在に操ることができるという[N]おどろくべき発明品,"A surprising invention
+that lets you control
+the weather.","なんと 自分で天気を
+自在に操ることができるという
+おどろくべき発明品",,
+1E2A8,1E1E3,I'm Mr.Trashcan.[N]Select Items to discard[N]with the second cursor.,ボクは ゴミ箱くんです[N]捨てたいアイテムをえらんで[N]2コ目のカーソルをあわせてください,"I'm Mr.Trashcan.
+Select Items to discard
+with the second cursor.","ボクは ゴミ箱くんです
+捨てたいアイテムをえらんで
+2コ目のカーソルをあわせてください",,
+1E2E9,1E21C,Arrange the order[N]of Robots.,戦闘中の ロボットいれかえ順番を[N]設定します,"Arrange the order
+of Robots.","戦闘中の ロボットいれかえ順番を
+設定します",,
+1E40A,1E340,        ,        ,        ,        ,,
+1E413,1E349,Nothing,そうびなし,Nothing,そうびなし,,
+1E41B,1E34F,Sword 1,メタルソード,Sword 1,メタルソード,,
+1E423,1E358,Sword 2,バトルソード,Sword 2,バトルソード,,
+1E42B,1E361,Sword 3,フルメタルソード,Sword 3,フルメタルソード,,
+1E433,1E36C,Sword 4,サンダーソード,Sword 4,サンダーソード,,
+1E43B,1E376,Axe 1,メタルアクス,Axe 1,メタルアクス,,
+1E441,1E37F,Axe 2,バトルアクス,Axe 2,バトルアクス,,
+1E447,1E388,Axe 3,フルメタルアクス,Axe 3,フルメタルアクス,,
+1E44D,1E393,Blade 1,ソニックブレイド,Blade 1,ソニックブレイド,,
+1E455,1E39E,Blade 2,プラズマブレイド,Blade 2,プラズマブレイド,,
+1E45D,1E3A9,Blade 3,レーザーブレイド,Blade 3,レーザーブレイド,,
+1E465,1E3B4,Blade 4,ソウルブレイド,Blade 4,ソウルブレイド,,
+1E46D,1E3BE,Hammer 1,ドクドクハンマー,Hammer 1,ドクドクハンマー,,
+1E476,1E3C9,Hammer 2,スッポンハンマー,Hammer 2,スッポンハンマー,,
+1E47F,1E3D4,Hammer 3,メガトンハンマー,Hammer 3,メガトンハンマー,,
+1E488,1E3DF,Celtis 1,ヘビーストーン,Celtis 1,ヘビーストーン,,
+1E491,1E3E9,Celtis 2,パニックストーン,Celtis 2,パニックストーン,,
+1E49A,1E3F4,Celtis 3,ブレイクストーン,Celtis 3,ブレイクストーン,,
+1E4A3,1E3FF,Punch 1,パンパンパンチ,Punch 1,パンパンパンチ,,
+1E4AB,1E409,Punch 2,スーパーパンチ,Punch 2,スーパーパンチ,,
+1E4B3,1E413,Punch 3,ひっさつパンチ,Punch 3,ひっさつパンチ,,
+1E4BB,1E41D,Blow 1,ロケットブロー,Blow 1,ロケットブロー,,
+1E4C2,1E427,Blow 2,ローリングブロー,Blow 2,ローリングブロー,,
+1E4C9,1E432,Blow 3,マッハブロー,Blow 3,マッハブロー,,
+1E4D0,1E43B,Shot 1,ハンドショット,Shot 1,ハンドショット,,
+1E4D7,1E445,Shot 2,ナイスショット,Shot 2,ナイスショット,,
+1E4DE,1E44F,Shot 3,バズーカ,Shot 3,バズーカ,,
+1E4E5,1E456,Laser 1,ツイストレーザー,Laser 1,ツイストレーザー,,
+1E4ED,1E461,Laser 2,チャージレーザー,Laser 2,チャージレーザー,,
+1E4F5,1E46C,Laser 3,はどうレーザー,Laser 3,はどうレーザー,,
+1E4FD,1E476,Bomb 1,ストレートボム,Bomb 1,ストレートボム,,
+1E504,1E480,Bomb 2,ナパームボム,Bomb 2,ナパームボム,,
+1E50B,1E489,Bomb 3,アイスボム,Bomb 3,アイスボム,,
+1E512,1E491,Bomb 4,かくさんボム,Bomb 4,かくさんボム,,
+1E519,1E49A,Shield 1,ヘビーシールド,Shield 1,ヘビーシールド,,
+1E522,1E4A4,Shield 2,サビーズシールド,Shield 2,サビーズシールド,,
+1E52B,1E4AF,Shield 3,サイコシールド,Shield 3,サイコシールド,,
+1E534,1E4B9,Shield 4,ケミカルシールド,Shield 4,ケミカルシールド,,
+1E53D,1E4C4,Shield 5,ハイパーシールド,Shield 5,ハイパーシールド,,
+1E546,1E4CF,Empty Pack,パックざんがい,Empty Pack,パックざんがい,,
+1E551,1E4D9,Power Pack,パワーパック,Power Pack,パワーパック,,
+1E55C,1E4E2,Shield Pack,シールドパック,Shield Pack,シールドパック,,
+1E568,1E4EC,Turbo Pack,ターボパック,Turbo Pack,ターボパック,,
+1E573,1E4F5,Solar Pack,ソーラーパック,Solar Pack,ソーラーパック,,
+1E57E,1E4FF,Quick Pack,クイックパック,Quick Pack,クイックパック,,
+1E589,1E509,Boots 1,ブーツ,Boots 1,ブーツ,,
+1E591,1E50F,Boots 2,パワーブーツ,Boots 2,パワーブーツ,,
+1E599,1E518,Boots 3,スワンプブーツ,Boots 3,スワンプブーツ,,
+1E5A1,1E522,Boots 4,4WDブーツ,Boots 4,4WDブーツ,,
+1E5A9,1E52B,Boots 5,タンクブーツ,Boots 5,タンクブーツ,,
+1E5B1,1E534,Boots 6,ホバーブーツ,Boots 6,ホバーブーツ,,
+1E5B9,1E53D,Transiver,トランシーバー,Transiver,トランシーバー,,
+1E5C3,1E547,Horn,びっくりホーン,Horn,びっくりホーン,,
+1E5C8,1E551,Drill,もぐらドリル,Drill,もぐらドリル,,
+1E5CE,1E55A,Vanish,きえるんです,Vanish,きえるんです,,
+1E5D5,1E561,Change,かわるんです,Change,かわるんです,,
+1E5DC,1E568,Glasses,カメレオングラス,Glasses,カメレオングラス,,
+1E5E4,1E573,Key,カギ,Key,カギ,,
+1E5E8,1E578,Little Robot,おてつだいロボ,Little Robot,おてつだいロボ,,
+1E5F5,1E582,Light,ライト,Light,ライト,,
+1E5FB,1E588,Seed,花のたね,Seed,花のたね,,
+1E600,1E58E,Blimb,ひこうせん,Blimb,ひこうせん,,
+1E606,1E594,S/ship,うちゅうせん,S/ship,うちゅうせん,,
+1E60D,1E59B,Warp System,ワープシステム,Warp System,ワープシステム,,
+1E619,1E5A5,Relay,だべっこどうぶつ,Relay,だべっこどうぶつ,,
+1E61F,1E5AE,Cyber Jack,サイバージャック,Cyber Jack,サイバージャック,,
+1E62A,1E5B9,Red Jar,赤ポット,Red Jar,赤ポット,,
+1E632,1E5C1,Blue Jar,青ポット,Blue Jar,青ポット,,
+1E63B,1E5C9,Yel Jar,黄ポット,Yel Jar,黄ポット,,
+1E643,1E5D1,Jewel,ほうせき,Jewel,ほうせき,,
+1E649,1E5D6,Letter,てがみ,Letter,てがみ,,
+1E650,1E5DA,Litho,せきばん,Litho,せきばん,,
+1E656,1E5DF,Leader's Badge,かんぶバッチ,Leader's Badge,かんぶバッチ,,
+1E665,1E5E8,Badge 2,ハッカーバッチ,Badge 2,ハッカーバッチ,,
+1E66D,1E5F2,Stone 1,石1,Stone 1,石1,,
+1E675,1E5F6,Stone 2,石2,Stone 2,石2,,
+1E67D,1E5FA,Stone 3,石3,Stone 3,石3,,
+1E685,1E5FE,Red Flower,赤い花,Red Flower,赤い花,,
+1E690,1E604,Sphere,玉,Sphere,玉,,
+1E697,1E607,Rusty Drill,さびたドリル,Rusty Drill,さびたドリル,,
+1E6A3,1E610,Scrap A,スクラップA,Scrap A,スクラップA,,
+1E6AB,1E619,Scrap B,スクラップB,Scrap B,スクラップB,,
+1E6B3,1E622,Scrap 1,スクラップ1,Scrap 1,スクラップ1,,
+1E6BB,1E62B,Scrap 2,スクラップ2,Scrap 2,スクラップ2,,
+1E6C3,1E634,Scrap 3,スクラップ3,Scrap 3,スクラップ3,,
+1E6CB,1E63D,Scrap 4,スクラップ4,Scrap 4,スクラップ4,,
+1E6D3,1E646,Scrap 5,スクラップ5,Scrap 5,スクラップ5,,
+1E6DB,1E64F,Scrap 6,スクラップ6,Scrap 6,スクラップ6,,
+1E6E3,1E658,Scrap 7,スクラップ7,Scrap 7,スクラップ7,,
+1E6EB,1E661,Scrap 8,スクラップ8,Scrap 8,スクラップ8,,
+1E6F3,1E66A,Scrap 9,スクラップ9,Scrap 9,スクラップ9,,
+1E6FB,1E673,Scrap 10,スクラップ10,Scrap 10,スクラップ10,,
+1E704,1E67D,Smoke,けむりだま,Smoke,けむりだま,,
+1E70A,1E683,Cure,すぐナオール,Cure,すぐナオール,,
+1E70F,1E68C,Clean,さびトレール,Clean,さびトレール,,
+1E715,1E695,Repair,しゅうりキット,Repair,しゅうりキット,,
+1E71C,1E69F,Big Bomb,スーパーボム,Big Bomb,スーパーボム,,
+1E725,1E6A8,Weather,おてんきママさん,Weather,おてんきママさん,,
+1E741,1E6C7,,,,,,
+1E742,1E6C8,Lv1,ŁⅠ,Lv1,ŁⅠ,,
+1E746,1E6CD,Lv2,ŁⅡ,Lv2,ŁⅡ,,
+1E74A,1E6D2,Lv3,ŁⅢ,Lv3,ŁⅢ,,
+1E74E,1E6D7,Lv4,ŁⅣ,Lv4,ŁⅣ,,
+1E752,1E6DC,Lv5,ŁⅤ,Lv5,ŁⅤ,,
+1E756,1E6E1,Lv6,ŁⅥ,Lv6,ŁⅥ,,
+1E75A,1E6E6,Lv7,ŁⅦ,Lv7,ŁⅦ,,
+1E75E,1E6EB,Lv8,ŁⅧ,Lv8,ŁⅧ,,
+1E762,1E6F0,Lv9,ŁⅨ,Lv9,ŁⅨ,,
+1E766,1E6F5,"[PAL:4][BOX:9,2,96] [TBL:@string_list_01E878,0672][FIL:2A,0B7A]","[PAL:4][BOX:7,2,98] [TBL:@string_list_01E9C6,0672][FIL:F9,0B78]", , ,,
+1E779,1E708,"[PAL:4][BOX:7,2,98][TBL:7E4040,0BA4][FIL:2A,0B7A]","[PAL:4][BOX:7,2,98][TBL:7E4040,0BA2][FIL:F9,0B78]",,,,
+1E78B,1E8CE,"[PAL:4][STR:@consolestring_01E834][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] & ! : + - / .[N]","[PAL:4][STR:@consolestring_01E97B][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] ー & ! · : + - / .[N]"," A B C D E F G H I J
+ K L M N O P Q R S T
+ U V W X Y Z
+ a b c d e f g h i j
+ k l m n o p q r s t
+ u v w x y z
+
+ 0 1 2 3 4 5 6 7 8 9
+ & ! : + - / .
+"," A B C D E F G H I J
+ K L M N O P Q R S T
+ U V W X Y Z
+ a b c d e f g h i j
+ k l m n o p q r s t
+ u v w x y z
+
+ 0 1 2 3 4 5 6 7 8 9
+ ー & ! · : + - / .
+",,
+1E82A,1E971,[CLR:190][CLR:96][CLR:182],[08:190][08:98][08:182],,,,
+1E834,1E97B,"[BOX:5,13,182][POS:504] WIPE[N] BACK[N] END","[BOX:5,13,182][POS:484] はじめ[N] ページ[N] もどる[N] おわり"," WIPE
+ BACK
+ END"," はじめ
+ ページ
+ もどる
+ おわり",,
+1E84D,1E99B,"[BOR:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:50,&word_01E88A+2][FIL:41,&word_01E88A+2][FIL:55,&word_01E88A+2][FIL:53,&word_01E88A+2][FIL:45,&word_01E88A+2][BOR:8]","[0B:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:30,&word_01E9D6+2][FIL:21,&word_01E9D6+2][FIL:35,&word_01E9D6+2][FIL:33,&word_01E9D6+2][FIL:25,&word_01E9D6+2][0B:8]",,,,
+1E870,1E9BE,[BOR:0][CLR:21A][BOR:8],[0B:0][08:21A][0B:8],,,,
+1E882,1E9D0,       ,     ,       ,     ,,
+1E89E,1E9EA,"[PAL:4][BOX:1A,3,84] Message  FAST  STD  SLOW","[PAL:4][BOX:1A,3,84] メッセージ   はやい   ふつう   おそい", Message  FAST  STD  SLOW, メッセージ   はやい   ふつう   おそい,,
+1E8BF,1EA0B,"[PAL:4][BOX:1A,3,1C4] Sound   STEREO  MONAURAL","[PAL:4][BOX:1A,3,1C4] サウンド    ステレオ  モノラル", Sound   STEREO  MONAURAL, サウンド    ステレオ  モノラル,,
+1E8E0,1EA27,"[PAL:4][BOX:1A,D,304] Button Setting[N][POS:40A]Enter,Talk,Look[N]Cancel,Dash[N]Window[N]Use Item[N]End[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y","[PAL:4][BOX:1A,D,304] ボタンせってい[N][POS:40C]けってい·はなす·しらべる[N]とりけし·ダッシュ[N]ウィンドウ[N]アイテムをつかう[N]おわり[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y"," Button Setting
+Enter,Talk,Look
+Cancel,Dash
+Window
+Use Item
+EndA B X Y
+A B X Y
+A B X Y
+A B X Y"," ボタンせってい
+けってい·はなす·しらべる
+とりけし·ダッシュ
+ウィンドウ
+アイテムをつかう
+おわりA B X Y
+A B X Y
+A B X Y
+A B X Y",,
+1E94C,1EA8B,"[PAL:4][BOX:1A,1,604][POS:646]Set up one for each button","[PAL:4][BOX:18,2,608]1つのボタンにかならず1つせっていをしてください",Set up one for each button,1つのボタンにかならず1つせっていをしてください,,
+1E971,1EAAE,[CLR:4][CLR:184][CLR:304],[08:4][08:184][08:304],,,,
+1E97B,1EAB8,"[PAL:4][BOX:E,2,4][POS:46][FIL:0,&word_01E88A+12][POS:86][FIL:0,&word_01E88A+12][BOX:8,2,328] [NUM:5,06E6]GP","[PAL:4][BOX:E,2,4][POS:46][FIL:0,&word_01E9D6+12][POS:86][FIL:0,&word_01E9D6+12][BOX:8,2,328][NUM:5,06E6]トロン", GP,トロン,,
+1E99D,1EADA,"[PAL:4][BOX:E,2,4]","[PAL:4][BOX:E,2,4]",,,,
+1E9A5,1EAE2,"[PAL:4][BOX:1A,4,104]     [TBL:@string_list_01E878,&word_01E88A]   LV[PAL:8][NUM:2,0B14][PAL:4][POS:20E] [DEC:1,5,06DE]MԘՖ[N]","[PAL:4][BOX:1A,4,104]     [TBL:@string_list_01E9C6,&word_01E9D6]  LV[PAL:8][NUM:2,0B12][PAL:4] [DEC:1,5,06DE]メガ[N]     [NUM:5,06E6]トロン","        LV MԘՖ
+","       LV メガ
+     トロン",,
+1E9D2,1EB17,"[PAL:4][BOX:1A,4,284][STR:@consolestring_01E9DE]","[PAL:4][BOX:1A,4,284][STR:@consolestring_01EB23]",,,,
+1E9DE,1EB23,"     [STR:@consolestring_01F578][PAL:8] No[NUM:1,070C][PAL:4][N]     ℇ℞⅁ [STR:@consolestring_01F586]","     [STR:@consolestring_01F6C8][PAL:8] [NUM:1,070C]ばん[PAL:4][N]     ℇ℞⅁[STR:@consolestring_01F6D6]","      No
+     ℇ℞⅁ ","      ばん
+     ℇ℞⅁",,
+1EA01,1EB46,"[PAL:4][BOX:1A,4,404][STR:@consolestring_01EA0D]","[PAL:4][BOX:1A,4,404][STR:@consolestring_01EB52]",,,,
+1EA0D,1EB52,"     [STR:@consolestring_01F598][PAL:8] No[NUM:1,070E][PAL:4][N]     ℇ℞⅁ [STR:@consolestring_01F5A6]","     [STR:@consolestring_01F6E8][PAL:8] [NUM:1,070E]ばん[PAL:4][N]     ℇ℞⅁[STR:@consolestring_01F6F6]","      No
+     ℇ℞⅁ ","      ばん
+     ℇ℞⅁",,
+1EA30,1EB75,"[PAL:4][BOX:1A,4,584][STR:@consolestring_01EA3C]","[PAL:4][BOX:1A,4,584][STR:@consolestring_01EB81]",,,,
+1EA3C,1EB81,"     [STR:@consolestring_01F5B8][PAL:8] No[NUM:1,0710][PAL:4][N]     ℇ℞⅁ [STR:@consolestring_01F5C6]","     [STR:@consolestring_01F708][PAL:8] [NUM:1,0710]ばん[PAL:4][N]     ℇ℞⅁[STR:@consolestring_01F716]","      No
+     ℇ℞⅁ ","      ばん
+     ℇ℞⅁",,
+1EA5F,1EBA4,"[PAL:4][BOX:1A,4,284][POS:318]EMPTY","[PAL:4][BOX:1A,4,284][POS:318]EMPTY",EMPTY,EMPTY,,
+1EA6F,1EBB4,"[PAL:4][BOX:1A,4,404][POS:498]EMPTY","[PAL:4][BOX:1A,4,404][POS:498]EMPTY",EMPTY,EMPTY,,
+1EA7F,1EBC4,"[PAL:4][BOX:1A,4,584][POS:618]EMPTY","[PAL:4][BOX:1A,4,584][POS:618]EMPTY",EMPTY,EMPTY,,
+1EA8F,1EBD4,"[PAL:4][BOX:A,13,42] [TBL:@string_list_01E878,&word_01E88A][N] LEVEL [PAL:8][NUM:2,0B14][PAL:4][N][N][N][N] EXP[N] [DEC:1,5,06DE]MԘՖ[N] NEXT LEV.[N] [DEC:1,5,06E2]MԘՖ[N][BOX:A,4,582] [NUM:5,06E6]GP[BOX:10,19,5A]PROGRAM [PAL:8][NUM:4,0B88]ҎՑ[PAL:4][N]EQP.[POS:19C]ITEM    [PAL:8][TBL:@string_list_01F750,0676][PAL:4][POS:21C]FLASH[POS:25C]ITEM  [PAL:8][NUM:4,0B86][PAL:4]","[PAL:4][BOX:A,13,42] [TBL:@string_list_01E9C6,&word_01E9D6][N] LEVEL[PAL:8][NUM:2,0B12][PAL:4][N][N][N][N] EXP[N] [DEC:1,5,06DE]メガ[N] つぎのレベルまで[N] [DEC:1,5,06E2]メガ[N][BOX:A,4,582] おかね[N] [NUM:5,06E6]トロン[BOX:10,19,5A]プログラム [PAL:8][NUM:4,0B86]ポイント[PAL:4][N]そうび[POS:19C][FIL:BB,&word_01E9D6+2][FIL:BC,&word_01E9D6+2][FIL:CD,&word_01E9D6+2][FIL:DB,&word_01E9D6+2][PAL:8]    [TBL:@string_list_01F774,0676][PAL:4][N]ひらめき[POS:25C][FIL:BB,&word_01E9D6+2][FIL:BC,&word_01E9D6+2][FIL:CD,&word_01E9D6+2][FIL:DB,&word_01E9D6+2]  [PAL:8][NUM:4,0B84]コ[PAL:4]"," 
+ LEVEL 
+
+
+
+ EXP
+ MԘՖ
+ NEXT LEV.
+ MԘՖ
+ GPPROGRAM ҎՑ
+EQP.ITEM    FLASHITEM  "," 
+ LEVEL
+
+
+
+ EXP
+ メガ
+ つぎのレベルまで
+ メガ
+ おかね
+ トロンプログラム ポイント
+そうび    
+ひらめき  コ",,
+1EB2C,1EC91,"[STR:@consolestring_01ECB2][POS:C4][STR:@consolestring_01F578][POS:410][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58][POS:EC][STR:@consolestring_01F586][POS:172][NUM:4,0B1C][N][NUM:4,0B22][N][NUM:4,0B28][N][NUM:4,0B3A][N][NUM:4,0B2E][N][NUM:4,0B34][PAL:8][POS:4E4][TBL:@string_list_01F750,06C6][TBL:@string_list_01F5FC,06C7][N][TBL:@string_list_01F750,06CC][TBL:@string_list_01F5FC,06CD][N][TBL:@string_list_01F750,06D2][TBL:@string_list_01F5FC,06D3][N][TBL:@string_list_01F750,06D8][PAL:4]","[STR:@consolestring_01EE11][POS:C6][STR:@consolestring_01F6C8][POS:410][NUM:3,0B3E][N][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56][POS:EE][STR:@consolestring_01F6D6][N][NUM:4,0B1A][N][NUM:4,0B20][N][NUM:4,0B26][N][NUM:4,0B38][N][NUM:4,0B2C][N][NUM:4,0B32][PAL:8][POS:4E4][TBL:@string_list_01F774,06C6][TBL:@string_list_01F74C,06C7][N][TBL:@string_list_01F774,06CC][TBL:@string_list_01F74C,06CD][N][TBL:@string_list_01F774,06D2][TBL:@string_list_01F74C,06D3][N][TBL:@string_list_01F774,06D8][PAL:4]","
+
+
+
+
+
+
+
+
+
+
+
+","
+
+
+
+
+
+
+
+
+
+
+
+
+",,
+1EBAE,1ED11,"[STR:@consolestring_01ECB2][POS:C4][STR:@consolestring_01F598][POS:410][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A][POS:EC][STR:@consolestring_01F5A6][POS:172][NUM:4,0B1E][N][NUM:4,0B24][N][NUM:4,0B2A][N][NUM:4,0B3C][N][NUM:4,0B30][N][NUM:4,0B36][PAL:8][POS:4E4][TBL:@string_list_01F750,06C8][TBL:@string_list_01F5FC,06C9][N][TBL:@string_list_01F750,06CE][TBL:@string_list_01F5FC,06CF][N][TBL:@string_list_01F750,06D4][TBL:@string_list_01F5FC,06D5][N][TBL:@string_list_01F750,06DA][PAL:4]","[STR:@consolestring_01EE11][POS:C6][STR:@consolestring_01F6E8][POS:410][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58][POS:EE][STR:@consolestring_01F6F6][N][NUM:4,0B1C][N][NUM:4,0B22][N][NUM:4,0B28][N][NUM:4,0B3A][N][NUM:4,0B2E][N][NUM:4,0B34][PAL:8][POS:4E4][TBL:@string_list_01F774,06C8][TBL:@string_list_01F74C,06C9][N][TBL:@string_list_01F774,06CE][TBL:@string_list_01F74C,06CF][N][TBL:@string_list_01F774,06D4][TBL:@string_list_01F74C,06D5][N][TBL:@string_list_01F774,06DA][PAL:4]","
+
+
+
+
+
+
+
+
+
+
+
+","
+
+
+
+
+
+
+
+
+
+
+
+
+",,
+1EC30,1ED91,"[STR:@consolestring_01ECB2][POS:C4][STR:@consolestring_01F5B8][POS:410][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56][N][NUM:3,0B5C][POS:EC][STR:@consolestring_01F5C6][POS:172][NUM:4,0B20][N][NUM:4,0B26][N][NUM:4,0B2C][N][NUM:4,0B3E][N][NUM:4,0B32][N][NUM:4,0B38][PAL:8][POS:4E4][TBL:@string_list_01F750,06CA][TBL:@string_list_01F5FC,06CB][N][TBL:@string_list_01F750,06D0][TBL:@string_list_01F5FC,06D1][N][TBL:@string_list_01F750,06D6][TBL:@string_list_01F5FC,06D7][N][TBL:@string_list_01F750,06DC][PAL:4]","[STR:@consolestring_01EE11][POS:C6][STR:@consolestring_01F708][POS:410][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A][POS:EE][STR:@consolestring_01F716][N][NUM:4,0B1E][N][NUM:4,0B24][N][NUM:4,0B2A][N][NUM:4,0B3C][N][NUM:4,0B30][N][NUM:4,0B36][PAL:8][POS:4E4][TBL:@string_list_01F774,06CA][TBL:@string_list_01F74C,06CB][N][TBL:@string_list_01F774,06D0][TBL:@string_list_01F74C,06D1][N][TBL:@string_list_01F774,06D6][TBL:@string_list_01F74C,06D7][N][TBL:@string_list_01F774,06DC][PAL:4]","
+
+
+
+
+
+
+
+
+
+
+
+","
+
+
+
+
+
+
+
+
+
+
+
+
+",,
+1ECB2,1EE11,"[PAL:4][BOX:A,9,42][BOX:A,E,302]STATUS[N]ENRGY[N]POWER[N]GUARD[N]SPEED[N]CHARGE[BOX:10,E,5A] ENERGY[N] RIGHT POW.[N] LEFT  POW.[N] BACK  POW.[N] MOVE[N] GUARD[N] EVASION[BOX:10,9,45A]","[PAL:4][BOX:A,9,42][BOX:A,E,302]きほんステータス[N] エネルギー[N] パワー[N] ガード[N] スピード[N] チャージ[BOX:10,E,5A] ENERGY[N] みぎてこうげき[N] ひだりてこうげき[N] せなかこうげき[N] いどう[N] ぼうぎょ[N] かいひ[BOX:10,9,45A]","STATUS
+ENRGY
+POWER
+GUARD
+SPEED
+CHARGE ENERGY
+ RIGHT POW.
+ LEFT  POW.
+ BACK  POW.
+ MOVE
+ GUARD
+ EVASION","きほんステータス
+ エネルギー
+ パワー
+ ガード
+ スピード
+ チャージ ENERGY
+ みぎてこうげき
+ ひだりてこうげき
+ せなかこうげき
+ いどう
+ ぼうぎょ
+ かいひ",,
+1ED2F,1EE8F,"[PAL:4][BOX:1A,C,104]","[PAL:4][BOX:1A,C,104]",,,,
+1ED37,,"[PAL:4][BOX:8,2,28][TBL:@string_list_01F750,0B82]",,,,,No JP counterpart: US-only duplicate of the 01ED45 window setup (the JP ROM has a single string here)
+1ED45,1EE97,"[PAL:4][BOX:8,2,28][TBL:@string_list_01F750,0B82]","[PAL:4][BOX:8,2,28][TBL:@string_list_01F774,0B80]",,,,
+1ED53,,"[PAL:4][BOX:8,2,28] [NUM:5,06E6]GP",, GP,,,"No JP counterpart: US-only gold counter window ([NUM:5,06E6] GP); the JP ROM has no matching string"
+1ED62,1EEA5,"[PAL:4][BOX:10,4,4][POS:110][NUM:2,0B86]  [NUM:2,0B88]  [NUM:2,0B8A]","[PAL:4][BOX:10,4,4][POS:110][NUM:2,0B84]  [NUM:2,0B86]  [NUM:2,0B88]",    ,    ,,
+1ED7D,1EEC0,"[PAL:4][BOX:7,A,184][TBL:@string_list_01E878,&word_01E88A+2][POS:286][TBL:@string_list_01F5D8,06F0][POS:306][PAL:8]No[NUM:1,070C][PAL:4][POS:386]ℇ℞⅁[N][STR:@consolestring_01F586]","[PAL:4][BOX:7,A,184][TBL:@string_list_01E9C6,&word_01E9D6+2][TBL:@string_list_01F728,06F0][POS:306][PAL:8][NUM:1,070C]ばん[PAL:4][POS:386]ℇ℞⅁[N][STR:@consolestring_01F6D6]","Noℇ℞⅁
+","ばんℇ℞⅁
+",,
+1EDAC,1EEED,"[PAL:4][BOX:7,A,196][TBL:@string_list_01E878,&word_01E88A+4][POS:298][TBL:@string_list_01F5D8,06F2][POS:318][PAL:8]No[NUM:1,070E][PAL:4][POS:398]ℇ℞⅁[N][STR:@consolestring_01F5A6]","[PAL:4][BOX:7,A,196][TBL:@string_list_01E9C6,&word_01E9D6+4][TBL:@string_list_01F728,06F2][POS:318][PAL:8][NUM:1,070E]ばん[PAL:4][POS:398]ℇ℞⅁[N][STR:@consolestring_01F6F6]","Noℇ℞⅁
+","ばんℇ℞⅁
+",,
+1EDDB,1EF1A,"[PAL:4][BOX:7,A,1A8][TBL:@string_list_01E878,&word_01E88A+6][POS:2AA][TBL:@string_list_01F5D8,06F4][POS:32A][PAL:8]No[NUM:1,0710][PAL:4][POS:3AA]ℇ℞⅁[N][STR:@consolestring_01F5C6]","[PAL:4][BOX:7,A,1A8][TBL:@string_list_01E9C6,&word_01E9D6+6][TBL:@string_list_01F728,06F4][POS:32A][PAL:8][NUM:1,0710]ばん[PAL:4][POS:3AA]ℇ℞⅁[N][STR:@consolestring_01F716]","Noℇ℞⅁
+","ばんℇ℞⅁
+",,
+1EE0A,1EF47,"[PAL:4][BOX:7,A,184][POS:2C8]EMPTY","[PAL:4][BOX:7,A,184][POS:2C8]EMPTY",EMPTY,EMPTY,,
+1EE1A,1EF57,"[PAL:4][BOX:7,A,196][POS:2DA]EMPTY","[PAL:4][BOX:7,A,196][POS:2DA]EMPTY",EMPTY,EMPTY,,
+1EE2A,1EF67,"[PAL:4][BOX:7,A,1A8][POS:2EC]EMPTY","[PAL:4][BOX:7,A,1A8][POS:2EC]EMPTY",EMPTY,EMPTY,,
+1EE3A,1EF77,"[PAL:4][BOX:10,2,4] EQP.   [PAL:8][TBL:@string_list_01F750,0B84][PAL:4]","[PAL:4][BOX:10,2,4] そうび    [PAL:8][TBL:@string_list_01F774,0B82][PAL:4]", EQP.   , そうび    ,,
+1EE54,1EF92,"[PAL:4][BOX:F,2,4] [TBL:@string_list_01E878,&word_01E88A+2]","[PAL:4][BOX:F,2,4] [TBL:@string_list_01E9C6,&word_01E9D6+2]", , ,,
+1EE63,1EFA1,"[STR:@consolestring_01EF0A][POS:524][NUM:3,0B1C][N][NUM:3,0B28][N][NUM:3,0B2E][POS:534][NUM:3,0B22][N][NUM:3,0B3A][N][NUM:3,0B34]","[STR:@consolestring_01F048][POS:524][NUM:3,0B1A][N][NUM:3,0B26][N][NUM:3,0B2C][POS:534][NUM:3,0B20][N][NUM:3,0B38][N][NUM:3,0B32]","
+
+
+
+","
+
+
+
+",,
+1EE8A,1EFC8,"[PAL:4][BOX:F,2,4] [TBL:@string_list_01E878,&word_01E88A+4]","[PAL:4][BOX:F,2,4] [TBL:@string_list_01E9C6,&word_01E9D6+4]", , ,,
+1EE99,1EFD7,"[STR:@consolestring_01EF0A][POS:524][NUM:3,0B1E][N][NUM:3,0B2A][N][NUM:3,0B30][POS:534][NUM:3,0B24][N][NUM:3,0B3C][N][NUM:3,0B36]","[STR:@consolestring_01F048][POS:524][NUM:3,0B1C][N][NUM:3,0B28][N][NUM:3,0B2E][POS:534][NUM:3,0B22][N][NUM:3,0B3A][N][NUM:3,0B34]","
+
+
+
+","
+
+
+
+",,
+1EEC0,1EFFE,"[PAL:4][BOX:F,2,4] [TBL:@string_list_01E878,&word_01E88A+6]","[PAL:4][BOX:F,2,4] [TBL:@string_list_01E9C6,&word_01E9D6+6]", , ,,
+1EECF,1F00D,"[STR:@consolestring_01EF0A][POS:524][NUM:3,0B20][N][NUM:3,0B2C][N][NUM:3,0B32][POS:534][NUM:3,0B26][N][NUM:3,0B3E][N][NUM:3,0B38]","[STR:@consolestring_01F048][POS:524][NUM:3,0B1E][N][NUM:3,0B2A][N][NUM:3,0B30][POS:534][NUM:3,0B24][N][NUM:3,0B3C][N][NUM:3,0B36]","
+
+
+
+","
+
+
+
+",,
+1EEF6,1F034,"[PAL:4][BOX:9,2,26][TBL:@string_list_01F750,0B82][TBL:@string_list_01F5FC,0BA4]","[PAL:4][BOX:9,2,26][TBL:@string_list_01F774,0B80][TBL:@string_list_01F74C,0BA2]",,,,
+1EF0A,1F048,"[PAL:4][BOX:1A,7,484][POS:51C]R.H.[N]BACK[N]GRD.[POS:52C]L.H.[N]MOVE[N]EVASION","[PAL:4][BOX:1A,7,484][POS:51C]みぎて[N]せなか[N]ぼうぎょ[POS:52C]ひだりて[N]いどう[N]かいひ","R.H.
+BACK
+GRD.L.H.
+MOVE
+EVASION","みぎて
+せなか
+ぼうぎょひだりて
+いどう
+かいひ",,
+1EF37,1F073,"[PAL:4][BOX:10,2,4]","[PAL:4][BOX:10,2,4]",,,,
+1EF3F,1F07B,"[PAL:4][BOX:8,2,28] [NUM:5,06E6]GP","[PAL:4][BOX:8,2,28][NUM:5,06E6]トロン", GP,トロン,,
+1EF4E,1F08A,"[PAL:4][BOX:10,2,4][TBL:@string_list_01F750,0B82][TBL:@string_list_01F5FC,0BA4]","[PAL:4][BOX:10,2,4][TBL:@string_list_01F774,0B80][TBL:@string_list_01F74C,0BA2]",,,,
+1EF62,1F09E,"[PAL:8][POS:98][TBL:@string_list_01E878,&word_01E88A]","[PAL:8][POS:9C][TBL:@string_list_01E9C6,&word_01E9D6]",,,,
+1EF6E,1F0AA,[PAL:8][POS:9C]ROBOT,[PAL:8][POS:9C]ロボット,ROBOT,ロボット,,
+1EF79,1F0B5,"[PAL:4][BOX:1A,4,84][STR:@consolestring_01E9DE]","[PAL:4][BOX:1A,4,84][STR:@consolestring_01EB23]",,,,
+1EF85,1F0C1,"[PAL:4][BOX:1A,4,204][STR:@consolestring_01EA0D]","[PAL:4][BOX:1A,4,204][STR:@consolestring_01EB52]",,,,
+1EF91,1F0CD,"[PAL:4][BOX:1A,4,384][STR:@consolestring_01EA3C]","[PAL:4][BOX:1A,4,384][STR:@consolestring_01EB81]",,,,
+1EF9D,1F0D9,"[PAL:4][BOX:1A,4,84][POS:116]EMPTY","[PAL:4][BOX:1A,4,84][POS:116]EMPTY",EMPTY,EMPTY,,
+1EFAD,1F0E9,"[PAL:4][BOX:1A,4,204][POS:296]EMPTY","[PAL:4][BOX:1A,4,204][POS:296]EMPTY",EMPTY,EMPTY,,
+1EFBD,1F0F9,"[PAL:4][BOX:1A,4,384][POS:416]EMPTY","[PAL:4][BOX:1A,4,384][POS:416]EMPTY",EMPTY,EMPTY,,
+1EFCD,1F109,"[PAL:4][BOX:10,2,4] [STR:@consolestring_01F578][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F586][PAL:8][POS:1A6][TBL:@string_list_01F750,06C6][N][TBL:@string_list_01F750,06CC][N][TBL:@string_list_01F750,06D2][N][TBL:@string_list_01F750,06D8][PAL:4]","[PAL:4][BOX:10,2,4] [STR:@consolestring_01F6C8][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F6D6][PAL:8][POS:1A6][TBL:@string_list_01F774,06C6][N][TBL:@string_list_01F774,06CC][N][TBL:@string_list_01F774,06D2][N][TBL:@string_list_01F774,06D8][PAL:4]"," 
+
+
+  ENERGY
+   
+
+
+"," 
+
+
+  ENERGY
+   
+
+
+",,
+1F014,1F150,"[PAL:4][BOX:10,2,4] [STR:@consolestring_01F598][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F5A6][PAL:8][POS:1A6][TBL:@string_list_01F750,06C8][N][TBL:@string_list_01F750,06CE][N][TBL:@string_list_01F750,06D4][N][TBL:@string_list_01F750,06DA][PAL:4]","[PAL:4][BOX:10,2,4] [STR:@consolestring_01F6E8][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F6F6][PAL:8][POS:1A6][TBL:@string_list_01F774,06C8][N][TBL:@string_list_01F774,06CE][N][TBL:@string_list_01F774,06D4][N][TBL:@string_list_01F774,06DA][PAL:4]"," 
+
+
+  ENERGY
+   
+
+
+"," 
+
+
+  ENERGY
+   
+
+
+",,
+1F05B,1F197,"[PAL:4][BOX:10,2,4] [STR:@consolestring_01F598][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F5C6][PAL:8][POS:1A6][TBL:@string_list_01F750,06CA][N][TBL:@string_list_01F750,06D0][N][TBL:@string_list_01F750,06D6][N][TBL:@string_list_01F750,06DC][PAL:4]","[PAL:4][BOX:10,2,4] [STR:@consolestring_01F708][BOX:1A,C,104][N][N][N]  ENERGY[N]   [STR:@consolestring_01F716][PAL:8][POS:1A6][TBL:@string_list_01F774,06CA][N][TBL:@string_list_01F774,06D0][N][TBL:@string_list_01F774,06D6][N][TBL:@string_list_01F774,06DC][PAL:4]"," 
+
+
+  ENERGY
+   
+
+
+"," 
+
+
+  ENERGY
+   
+
+
+",,
+1F0A2,1F1DE,"[PAL:4][BOX:7,A,158][TBL:@string_list_01E878,&word_01E88A+2]","[PAL:4][BOX:6,A,158][TBL:@string_list_01E9C6,&word_01E9D6+2]",,,,
+1F0B0,1F1EC,"[STR:@consolestring_01F13B][POS:1D0][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58]","[STR:@consolestring_01F277][POS:1D0][NUM:3,0B3E][N][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56]","
+
+
+
+","
+
+
+
+",,
+1F0D0,1F20C,[STR:@consolestring_01F16F],[STR:@consolestring_01F2AC],,,,
+1F0D5,1F211,"[PAL:4][BOX:7,A,158][TBL:@string_list_01E878,&word_01E88A+4]","[PAL:4][BOX:6,A,158][TBL:@string_list_01E9C6,&word_01E9D6+4]",,,,
+1F0E3,1F21F,"[STR:@consolestring_01F13B][POS:1D0][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A]","[STR:@consolestring_01F277][POS:1D0][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58]","
+
+
+
+","
+
+
+
+",,
+1F103,1F23F,[STR:@consolestring_01F16F],[STR:@consolestring_01F2AC],,,,
+1F108,1F244,"[PAL:4][BOX:7,A,158][TBL:@string_list_01E878,&word_01E88A+6]","[PAL:4][BOX:6,A,158][TBL:@string_list_01E9C6,&word_01E9D6+6]",,,,
+1F116,1F252,"[STR:@consolestring_01F13B][POS:1D0][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56][N][NUM:3,0B5C]","[STR:@consolestring_01F277][POS:1D0][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A]","
+
+
+
+","
+
+
+
+",,
+1F136,1F272,[STR:@consolestring_01F16F],[STR:@consolestring_01F2AC],,,,
+1F13B,1F277,"[PAL:4][BOX:9,13,42][PAL:8]STATUS[PAL:4][POS:1C4]ENERGY[N]POWER[N]GUARD[N]SPEED[N]CHARGE","[PAL:4][BOX:9,13,42][PAL:8]きほんステータス[PAL:4][POS:1C4]エネルギー[N]パワー[N]ガード[N]スピード[N]チャージ","STATUSENERGY
+POWER
+GUARD
+SPEED
+CHARGE","きほんステータスエネルギー
+パワー
+ガード
+スピード
+チャージ",,
+1F16F,1F2AC,"[PAL:4][BOX:8,13,6A][PAL:8]SKILL[PAL:4][POS:16C][STR:@consolestring_01F38B]","[PAL:4][BOX:9,13,68][PAL:8]れんぞくわざ[PAL:4][POS:16C][STR:@consolestring_01F4DD]",SKILL,れんぞくわざ,,
+1F187,1F2C7,"[STR:@consolestring_01F229][POS:D2][PAL:8][NUM:4,0B86]ҎՑ[PAL:4][POS:1D4][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58][POS:E6][TBL:@string_list_01E878,&word_01E88A+2]","[STR:@consolestring_01F372][POS:D0][PAL:8][NUM:4,0B84]ポイント[PAL:4][POS:1D2][NUM:3,0B3E][N][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56][POS:E6][TBL:@string_list_01E9C6,&word_01E9D6+2]","ҎՑ
+
+
+
+","ポイント
+
+
+
+",,
+1F1BD,1F300,"[STR:@consolestring_01F229][POS:D2][PAL:8][NUM:4,0B86]ҎՑ[PAL:4][POS:1D4][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A][POS:E6][TBL:@string_list_01E878,&word_01E88A+4]","[STR:@consolestring_01F372][POS:D0][PAL:8][NUM:4,0B84]ポイント[PAL:4][POS:1D2][NUM:3,0B40][N][NUM:3,0B46][N][NUM:3,0B4C][N][NUM:3,0B52][N][NUM:3,0B58][POS:E6][TBL:@string_list_01E9C6,&word_01E9D6+4]","ҎՑ
+
+
+
+","ポイント
+
+
+
+",,
+1F1F3,1F339,"[STR:@consolestring_01F229][POS:D2][PAL:8][NUM:4,0B86]ҎՑ[PAL:4][POS:1D4][NUM:3,0B44][N][NUM:3,0B4A][N][NUM:3,0B50][N][NUM:3,0B56][N][NUM:3,0B5C][POS:E6][TBL:@string_list_01E878,&word_01E88A+6]","[STR:@consolestring_01F372][POS:D0][PAL:8][NUM:4,0B84]ポイント[PAL:4][POS:1D2][NUM:3,0B42][N][NUM:3,0B48][N][NUM:3,0B4E][N][NUM:3,0B54][N][NUM:3,0B5A][POS:E6][TBL:@string_list_01E9C6,&word_01E9D6+6]","ҎՑ
+
+
+
+","ポイント
+
+
+
+",,
+1F229,1F372,"[PAL:4][BOX:E,11,42]PROGRAM[N]          ▼[N] ENERGY[N] POWER[N] GUARD[N] SPEED[N] CHARGE[N] BODY COLOR[N][BOX:C,11,62][POS:366] R├┬┬┬┬┬┬┬┤[N] G├┬┬┬┬┬┬┬┤[N] B├┬┬┬┬┬┬┬┤","[PAL:4][BOX:E,11,42] プログラム[N]         ▼[N] エネルギー[N] パワー[N] ガード[N] スピード[N] チャージ[N] ボディカラー[N][BOX:C,11,62][POS:366] R├┬┬┬┬┬┬┬┤[N] G├┬┬┬┬┬┬┬┤[N] B├┬┬┬┬┬┬┬┤","PROGRAM
+          ▼
+ ENERGY
+ POWER
+ GUARD
+ SPEED
+ CHARGE
+ BODY COLOR
+ R├┬┬┬┬┬┬┬┤
+ G├┬┬┬┬┬┬┬┤
+ B├┬┬┬┬┬┬┬┤"," プログラム
+         ▼
+ エネルギー
+ パワー
+ ガード
+ スピード
+ チャージ
+ ボディカラー
+ R├┬┬┬┬┬┬┬┤
+ G├┬┬┬┬┬┬┬┤
+ B├┬┬┬┬┬┬┬┤",,
+1F2A1,1F3E7,"[STR:@consolestring_01F352][POS:C6][TBL:@string_list_01E878,&word_01E88A+2][PAL:8][POS:E4][TBL:@string_list_01F750,06C6][TBL:@string_list_01F5FC,06C7][N][TBL:@string_list_01F750,06CC][TBL:@string_list_01F5FC,06CD][N][TBL:@string_list_01F750,06D2][TBL:@string_list_01F5FC,06D3][PAL:4]","[STR:@consolestring_01F498][POS:C8][TBL:@string_list_01E9C6,&word_01E9D6+2][PAL:8][POS:E4][TBL:@string_list_01F774,06C6][TBL:@string_list_01F74C,06C7][N][TBL:@string_list_01F774,06CC][TBL:@string_list_01F74C,06CD][N][TBL:@string_list_01F774,06D2][TBL:@string_list_01F74C,06D3][PAL:4]","
+
+","
+
+",,
+1F2DC,1F422,"[STR:@consolestring_01F352][POS:C6][TBL:@string_list_01E878,&word_01E88A+4][PAL:8][POS:E4][TBL:@string_list_01F750,06C8][TBL:@string_list_01F5FC,06C9][N][TBL:@string_list_01F750,06CE][TBL:@string_list_01F5FC,06CF][N][TBL:@string_list_01F750,06D4][TBL:@string_list_01F5FC,06D5][PAL:4]","[STR:@consolestring_01F498][POS:C8][TBL:@string_list_01E9C6,&word_01E9D6+4][PAL:8][POS:E4][TBL:@string_list_01F774,06C8][TBL:@string_list_01F74C,06C9][N][TBL:@string_list_01F774,06CE][TBL:@string_list_01F74C,06CF][N][TBL:@string_list_01F774,06D4][TBL:@string_list_01F74C,06D5][PAL:4]","
+
+","
+
+",,
+1F317,1F45D,"[STR:@consolestring_01F352][POS:C6][TBL:@string_list_01E878,&word_01E88A+6][PAL:8][POS:E4][TBL:@string_list_01F750,06CA][TBL:@string_list_01F5FC,06CB][N][TBL:@string_list_01F750,06D0][TBL:@string_list_01F5FC,06D1][N][TBL:@string_list_01F750,06D6][TBL:@string_list_01F5FC,06D7][PAL:4]","[STR:@consolestring_01F498][POS:C8][TBL:@string_list_01E9C6,&word_01E9D6+6][PAL:8][POS:E4][TBL:@string_list_01F774,06CA][TBL:@string_list_01F74C,06CB][N][TBL:@string_list_01F774,06D0][TBL:@string_list_01F74C,06D1][N][TBL:@string_list_01F774,06D6][TBL:@string_list_01F74C,06D7][PAL:4]","
+
+","
+
+",,
+1F352,1F498,"[PAL:4][BOX:1A,17,44][POS:DA]R[N]L[N]X[POS:28A]1. [N]2. [N]3. [N]4. [N]5. [N]6. [N]7. [N]8. [POS:290][STR:@consolestring_01F38B]","[PAL:4][BOX:1A,17,44][POS:D6]Rボタン[N]Lボタン[N]Xボタン[POS:28A]1. [N]2. [N]3. [N]4. [N]5. [N]6. [N]7. [N]8. [POS:290][STR:@consolestring_01F4DD]","R
+L
+X1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. ","Rボタン
+Lボタン
+Xボタン1. 
+2. 
+3. 
+4. 
+5. 
+6. 
+7. 
+8. ",,
+1F38B,1F4DD,"[TBL:7E4040,0B86][N][TBL:7E4040,0B87][N][TBL:7E4040,0B88][N][TBL:7E4040,0B89][N][TBL:7E4040,0B8A][N][TBL:7E4040,0B8B][N][TBL:7E4040,0B8C][N][TBL:7E4040,0B8D]","[TBL:7E4040,0B84][N][TBL:7E4040,0B85][N][TBL:7E4040,0B86][N][TBL:7E4040,0B87][N][TBL:7E4040,0B88][N][TBL:7E4040,0B89][N][TBL:7E4040,0B8A][N][TBL:7E4040,0B8B]","
+
+
+
+
+
+
+","
+
+
+
+
+
+
+",,
+1F3C3,1F515,"[PAL:4][POS:602]          [N]          [N]          [N][POS:642][TBL:@string_list_01FD00,0AB6][TBL:@word_list_01FF76,0AB7][N][TBL:@string_list_01FD00,0AB8][TBL:@word_list_01FF76,0AB9][N][TBL:@string_list_01FD00,0ABA][TBL:@word_list_01FF76,0ABB]","[PAL:4][POS:602]        [N]        [N]        [N][POS:642][TBL:@string_list_01FD1E,0AB4][TBL:@string_list_01FFB3,0AB5][N][TBL:@string_list_01FD1E,0AB6][TBL:@string_list_01FFB3,0AB7][N][TBL:@string_list_01FD1E,0AB8][TBL:@string_list_01FFB3,0AB9]","          
+          
+          
+
+
+","        
+        
+        
+
+
+",,
+1F413,1F55F,[PAL:4][POS:65C][STR:@consolestring_01F43D],[PAL:4][POS:65C][STR:@consolestring_01F589],,,,
+1F41D,1F569,[PAL:4][POS:65C][STR:@consolestring_01F43D][STR:@consolestring_01F450],[PAL:4][POS:65C][STR:@consolestring_01F589][STR:@consolestring_01F59D],,,,
+1F42B,1F577,[PAL:4][POS:65C][STR:@consolestring_01F43D][STR:@consolestring_01F450][STR:@consolestring_01F463],[PAL:4][POS:65C][STR:@consolestring_01F589][STR:@consolestring_01F59D][STR:@consolestring_01F5B1],,,,
+1F43D,1F589,"[TBL:@string_list_01E878,&word_01E88A+2] [STR:@consolestring_01F586][TBL:@string_list_01F5D8,06F0][N]","[TBL:@string_list_01E9C6,&word_01E9D6+2] [STR:@consolestring_01F6D6] [TBL:@string_list_01F728,06F0][N]"," 
+","  
+",,
+1F450,1F59D,"[TBL:@string_list_01E878,&word_01E88A+4] [STR:@consolestring_01F5A6][TBL:@string_list_01F5D8,06F2][N]","[TBL:@string_list_01E9C6,&word_01E9D6+4] [STR:@consolestring_01F6F6] [TBL:@string_list_01F728,06F2][N]"," 
+","  
+",,
+1F463,1F5B1,"[TBL:@string_list_01E878,&word_01E88A+6] [STR:@consolestring_01F5C6][TBL:@string_list_01F5D8,06F4][N]","[TBL:@string_list_01E9C6,&word_01E9D6+6] [STR:@consolestring_01F716] [TBL:@string_list_01F728,06F4][N]"," 
+","  
+",,
+1F476,1F5C5,"[PAL:4][BOX:8,9,542][POS:5C6]ATTACK[N]GUARD[N]ESCAPE[N][TBL:@string_list_01E878,&word_01E88A]","[PAL:4][BOX:8,9,542][POS:5C8]こうげき[N]ぼうぎょ[N]にげる[N][TBL:@string_list_01E9C6,&word_01E9D6]","ATTACK
+GUARD
+ESCAPE
+","こうげき
+ぼうぎょ
+にげる
+",,
+1F49B,1F5E8,"[PAL:4][BOX:A,9,54E][POS:5D2]RUN[N][TBL:@string_list_01F750,0B86][TBL:@string_list_01F5FC,0B87][N][TBL:@string_list_01F750,0B88][TBL:@string_list_01F5FC,0B89][N][TBL:@string_list_01F750,0B8A][TBL:@string_list_01F5FC,0B8B]","[PAL:4][BOX:A,9,54E][POS:5D2]RUN[N][TBL:@string_list_01F774,0B84][TBL:@string_list_01F74C,0B85][N][TBL:@string_list_01F774,0B86][TBL:@string_list_01F74C,0B87][N][TBL:@string_list_01F774,0B88][TBL:@string_list_01F74C,0B89]","RUN
+
+
+","RUN
+
+
+",,
+1F4D0,1F61D,"[PAL:4][BOX:17,9,54E][POS:5D2][PAL:8]CHANGE[N][PAL:4][TBL:@string_list_01F750,0B87][NUM:2,0B86][N][TBL:@string_list_01F750,0B89][NUM:2,0B88][N][TBL:@string_list_01F750,0B8B][NUM:2,0B8A][POS:5EA][TBL:@string_list_01F750,0B8D][NUM:2,0B8C][N][TBL:@string_list_01F750,0B8F][NUM:2,0B8E][N][TBL:@string_list_01F750,0B91][NUM:2,0B90][N][TBL:@string_list_01F750,0B93][NUM:2,0B92]","[PAL:4][BOX:17,9,54E][POS:5D2][PAL:8]ロボットいれかえ[N][PAL:4][TBL:@string_list_01F774,0B85][NUM:2,0B84][N][TBL:@string_list_01F774,0B87][NUM:2,0B86][N][TBL:@string_list_01F774,0B89][NUM:2,0B88][POS:5EA][TBL:@string_list_01F774,0B8B][NUM:2,0B8A][N][TBL:@string_list_01F774,0B8D][NUM:2,0B8C][N][TBL:@string_list_01F774,0B8F][NUM:2,0B8E][N][TBL:@string_list_01F774,0B91][NUM:2,0B90]","CHANGE
+
+
+
+
+
+","ロボットいれかえ
+
+
+
+
+
+",,
+1F534,1F684,"[PAL:4][BOX:17,9,54E][POS:5D2][TBL:7E4040,0B86][N][TBL:7E4040,0B87][N][TBL:7E4040,0B88][N][TBL:7E4040,0B89][POS:5EA][TBL:7E4040,0B8A][N][TBL:7E4040,0B8B][N][TBL:7E4040,0B8C][N][TBL:7E4040,0B8D]","[PAL:4][BOX:17,9,54E][POS:5D2][TBL:7E4040,0B84][N][TBL:7E4040,0B85][N][TBL:7E4040,0B86][N][TBL:7E4040,0B87][POS:5EA][TBL:7E4040,0B88][N][TBL:7E4040,0B89][N][TBL:7E4040,0B8A][N][TBL:7E4040,0B8B]","
+
+
+
+
+
+","
+
+
+
+
+
+",,
+1F578,1F6C8,"[TBL:@string_list_01E878,&word_01E88A+2] [TBL:@string_list_01F5D8,06F0]","[TBL:@string_list_01E9C6,&word_01E9D6+2] [TBL:@string_list_01F728,06F0]", , ,,
+1F586,1F6D6,"[TBL:@string_list_01F5F4,06EA][NUM:3,0B16][PAL:4]/[NUM:3,0B40]","[TBL:@string_list_01F744,06EA][NUM:3,0B14][PAL:4]/[NUM:3,0B3E]",/,/,,
+1F598,1F6E8,"[TBL:@string_list_01E878,&word_01E88A+4] [TBL:@string_list_01F5D8,06F2]","[TBL:@string_list_01E9C6,&word_01E9D6+4] [TBL:@string_list_01F728,06F2]", , ,,
+1F5A6,1F6F6,"[TBL:@string_list_01F5F4,06EC][NUM:3,0B18][PAL:4]/[NUM:3,0B42]","[TBL:@string_list_01F744,06EC][NUM:3,0B16][PAL:4]/[NUM:3,0B40]",/,/,,
+1F5B8,1F708,"[TBL:@string_list_01E878,&word_01E88A+6] [TBL:@string_list_01F5D8,06F4]","[TBL:@string_list_01E9C6,&word_01E9D6+6] [TBL:@string_list_01F728,06F4]", , ,,
+1F5C6,1F716,"[TBL:@string_list_01F5F4,06EE][NUM:3,0B1A][PAL:4]/[NUM:3,0B44]","[TBL:@string_list_01F744,06EE][NUM:3,0B18][PAL:4]/[NUM:3,0B42]",/,/,,
+1F5E0,1F730,  ,  ,  ,  ,,
+1F5E3,1F733, [PAL:8]☻[PAL:4], [PAL:8]☻[PAL:4], ☻, ☻,,
+1F5EA,1F73A,☻ ,☻ ,☻ ,☻ ,,
+1F5ED,1F73D,☻[PAL:8]☻[PAL:4],☻[PAL:8]☻[PAL:4],☻☻,☻☻,,
+1F5F8,1F748,,,,,,
+1F5F9,1F749,[PAL:C],[PAL:C],,,,
+1F610,1F760, , , , ,,
+1F612,1F762,Ⅰ,Ⅰ,Ⅰ,Ⅰ,,
+1F614,1F764,Ⅱ,Ⅱ,Ⅱ,Ⅱ,,
+1F616,1F766,Ⅲ,Ⅲ,Ⅲ,Ⅲ,,
+1F618,1F768,Ⅳ,Ⅳ,Ⅳ,Ⅳ,,
+1F61A,1F76A,Ⅴ,Ⅴ,Ⅴ,Ⅴ,,
+1F61C,1F76C,Ⅵ,Ⅵ,Ⅵ,Ⅵ,,
+1F61E,1F76E,Ⅶ,Ⅶ,Ⅶ,Ⅶ,,
+1F620,1F770,Ⅷ,Ⅷ,Ⅷ,Ⅷ,,
+1F622,1F772,Ⅸ,Ⅸ,Ⅸ,Ⅸ,,
+1F87C,,ABCDEFGH[N]IJKLMNOP,,"ABCDEFGH
+IJKLMNOP",,,No JP counterpart: US-only character grid (JP has no matching string)
+1F88E,1F8A0,        [0E]        ,        ,                ,        ,,
+1F8A0,1F8A9,Nothing , そうびなし  ,Nothing , そうびなし  ,,
+1F8A9,1F8B3,Sword 1 ,メタルソード  ,Sword 1 ,メタルソード  ,,
+1F8B2,1F8BD,Sword 2 ,バトルソード  ,Sword 2 ,バトルソード  ,,
+1F8BB,1F8C8,Sword 3 ,フルメタルソード,Sword 3 ,フルメタルソード,,
+1F8C4,1F8D2,Sword 4 ,サンダーソード ,Sword 4 ,サンダーソード ,,
+1F8CD,1F8DD,Axe   1 ,メタルアクス  ,Axe   1 ,メタルアクス  ,,
+1F8D6,1F8E6,Axe   2 ,バトルアクス  ,Axe   2 ,バトルアクス  ,,
+1F8DF,1F8F0,Axe   3 ,フルメタルアクス,Axe   3 ,フルメタルアクス,,
+1F8E8,1F8F9,Blade 1 ,ソニックブレイド,Blade 1 ,ソニックブレイド,,
+1F8F1,1F904,Blade 2 ,プラズマブレイド,Blade 2 ,プラズマブレイド,,
+1F8FA,1F911,Blade 3 ,レーザーブレイド,Blade 3 ,レーザーブレイド,,
+1F903,1F91D,Blade 4 ,ソウルブレイド ,Blade 4 ,ソウルブレイド ,,
+1F90C,1F928,Hammer1 ,ドクドクハンマー,Hammer1 ,ドクドクハンマー,,
+1F915,1F933,Hammer2 ,スッポンハンマー,Hammer2 ,スッポンハンマー,,
+1F91E,1F93D,Hammer3 ,メガトンハンマー,Hammer3 ,メガトンハンマー,,
+1F927,1F947,Celtis1 ,ヘビーストーン ,Celtis1 ,ヘビーストーン ,,
+1F930,1F951,Celtis2 ,パニックストーン,Celtis2 ,パニックストーン,,
+1F939,1F95B,Celtis3 ,ブレイクストーン,Celtis3 ,ブレイクストーン,,
+1F942,1F965,Punch 1 ,パンパンパンチ ,Punch 1 ,パンパンパンチ ,,
+1F94B,1F971,Punch 2 ,スーパーパンチ ,Punch 2 ,スーパーパンチ ,,
+1F954,1F97C,Punch 3 ,ひっさつパンチ ,Punch 3 ,ひっさつパンチ ,,
+1F95D,1F986,Blow  1 ,ロケットブロー ,Blow  1 ,ロケットブロー ,,
+1F966,1F990,Blow  2 ,ローリングブロー,Blow  2 ,ローリングブロー,,
+1F96F,1F99B,Blow  3 ,マッハブロー  ,Blow  3 ,マッハブロー  ,,
+1F978,1F9A5,Shot  1 ,ハンドショット ,Shot  1 ,ハンドショット ,,
+1F981,1F9AF,Shot  2 ,ナイスショット ,Shot  2 ,ナイスショット ,,
+1F98A,1F9B8,Shot  3 ,バズーカ    ,Shot  3 ,バズーカ    ,,
+1F993,1F9C3,Laser 1 ,ツイストレーザー,Laser 1 ,ツイストレーザー,,
+1F99C,1F9CD,Laser 2 ,チャージレーザー,Laser 2 ,チャージレーザー,,
+1F9A5,1F9D8,Laser 3 ,はどうレーザー ,Laser 3 ,はどうレーザー ,,
+1F9AE,1F9E3,Bomb  1 ,ストレートボム ,Bomb  1 ,ストレートボム ,,
+1F9B7,1F9ED,Bomb  2 ,ナパームボム  ,Bomb  2 ,ナパームボム  ,,
+1F9C0,1F9F8,Bomb  3 ,アイスボム   ,Bomb  3 ,アイスボム   ,,
+1F9C9,1FA02,Bomb  4 ,かくさんボム  ,Bomb  4 ,かくさんボム  ,,
+1F9D2,1FA0C,Shield 1,ヘビーシールド ,Shield 1,ヘビーシールド ,,
+1F9DB,1FA17,Shield 2,サビーズシールド,Shield 2,サビーズシールド,,
+1F9E4,1FA23,Shield 3,サイコシールド ,Shield 3,サイコシールド ,,
+1F9ED,1FA2D,Shield 4,ケミカルシールド,Shield 4,ケミカルシールド,,
+1F9F6,1FA37,Shield 5,ハイパーシールド,Shield 5,ハイパーシールド,,
+1F9FF,1FA42,Empty - [0E]    Pack,パックざんがい ,Empty -     Pack,パックざんがい ,,
+1FA11,1FA4E,Power - [0E]    Pack,パワーパック  ,Power -     Pack,パワーパック  ,,
+1FA23,1FA59,Shield -[0E]    Pack,シールドパック ,Shield -    Pack,シールドパック ,,
+1FA35,1FA64,Turbo - [0E]    Pack,ターボパック  ,Turbo -     Pack,ターボパック  ,,
+1FA47,1FA6F,Solar - [0E]    Pack,ソーラーパック ,Solar -     Pack,ソーラーパック ,,
+1FA59,1FA79,Quick - [0E]    Pack,クイックパック ,Quick -     Pack,クイックパック ,,
+1FA6B,1FA83,Boots 1 ,ブーツ     ,Boots 1 ,ブーツ     ,,
+1FA74,1FA8D,Boots 2 ,パワーブーツ  ,Boots 2 ,パワーブーツ  ,,
+1FA7D,1FA98,Boots 3 ,スワンプブーツ ,Boots 3 ,スワンプブーツ ,,
+1FA86,1FAA3,Boots 4 ,4WDブーツ  ,Boots 4 ,4WDブーツ  ,,
+1FA8F,1FAAD,Boots 5 ,タンクブーツ  ,Boots 5 ,タンクブーツ  ,,
+1FA98,1FAB7,Boots 6 ,ホバーブーツ  ,Boots 6 ,ホバーブーツ  ,,
+1FAA1,1FAC2,Trans.  ,トランシーバー ,Trans.  ,トランシーバー ,,
+1FAAA,1FACC,Horn    ,びっくりホーン ,Horn    ,びっくりホーン ,,
+1FAB3,1FAD6,Drill   ,もぐらドリル  ,Drill   ,もぐらドリル  ,,
+1FABC,1FAE1,Vanish  ,きえるんです  ,Vanish  ,きえるんです  ,,
+1FAC5,1FAEB,Change  ,かわるんです  ,Change  ,かわるんです  ,,
+1FACE,1FAF5,Glasses ,カメレオングラス,Glasses ,カメレオングラス,,
+1FAD7,1FAFF,Key     ,カギ      ,Key     ,カギ      ,,
+1FAE0,1FB09,Little -[0E]   Robot,おてつだいロボ ,Little -   Robot,おてつだいロボ ,,
+1FAF2,1FB14,Light   ,ライト     ,Light   ,ライト     ,,
+1FAFB,1FB1D,Seed    ,はなのたね   ,Seed    ,はなのたね   ,,
+1FB04,1FB26,Blimp   ,ひこうせん   ,Blimp   ,ひこうせん   ,,
+1FB0D,1FB2F,S/ship  ,うちゅうせん  ,S/ship  ,うちゅうせん  ,,
+1FB16,1FB38,Warp -  [0E]  System,ワープシステム ,Warp -    System,ワープシステム ,,
+1FB28,1FB42,Relay   ,だべっこどうぶつ,Relay   ,だべっこどうぶつ,,
+1FB31,1FB4F,Cyber - [0E]    Jack,サイバージャック,Cyber -     Jack,サイバージャック,,
+1FB43,1FB5A,Red Jar ,あかポット   ,Red Jar ,あかポット   ,,
+1FB4C,1FB64,Blue Jar,あおポット   ,Blue Jar,あおポット   ,,
+1FB55,1FB6E,Yel Jar ,きいろポット  ,Yel Jar ,きいろポット  ,,
+1FB5E,1FB78,Jewel   ,ほうせき    ,Jewel   ,ほうせき    ,,
+1FB67,1FB81,Letter  ,てがみ     ,Letter  ,てがみ     ,,
+1FB70,1FB8B,Litho   ,せきばん    ,Litho   ,せきばん    ,,
+1FB79,1FB95,Leader's[0E]   Badge,かんぶバッチ  ,Leader's   Badge,かんぶバッチ  ,,
+1FB8B,1FBA0,Badge 2 ,ハッカーバッチ ,Badge 2 ,ハッカーバッチ ,,
+1FB94,1FBAA,Stone 1 ,いし1     ,Stone 1 ,いし1     ,,
+1FB9D,1FBB3,Stone 2 ,いし2     ,Stone 2 ,いし2     ,,
+1FBA6,1FBBC,Stone 3 ,いし3     ,Stone 3 ,いし3     ,,
+1FBAF,1FBC5,Red -   [0E]  Flower,あかいはな   ,Red -     Flower,あかいはな   ,,
+1FBC1,1FBCE,Sphere  ,たま      ,Sphere  ,たま      ,,
+1FBCA,1FBD7,Rusty - [0E]   Drill,さびたドリル  ,Rusty -    Drill,さびたドリル  ,,
+1FBDC,1FBE2,Scrap A ,スクラップA  ,Scrap A ,スクラップA  ,,
+1FBE5,1FBEC,Scrap B ,スクラップB  ,Scrap B ,スクラップB  ,,
+1FBEE,1FBF6,Scrap 1 ,スクラップ1  ,Scrap 1 ,スクラップ1  ,,
+1FBF7,1FC00,Scrap 2 ,スクラップ2  ,Scrap 2 ,スクラップ2  ,,
+1FC00,1FC0A,Scrap 3 ,スクラップ3  ,Scrap 3 ,スクラップ3  ,,
+1FC09,1FC14,Scrap 4 ,スクラップ4  ,Scrap 4 ,スクラップ4  ,,
+1FC12,1FC1E,Scrap 5 ,スクラップ5  ,Scrap 5 ,スクラップ5  ,,
+1FC1B,1FC28,Scrap 6 ,スクラップ6  ,Scrap 6 ,スクラップ6  ,,
+1FC24,1FC32,Scrap 7 ,スクラップ7  ,Scrap 7 ,スクラップ7  ,,
+1FC2D,1FC3C,Scrap 8 ,スクラップ8  ,Scrap 8 ,スクラップ8  ,,
+1FC36,1FC46,Scrap 9 ,スクラップ9  ,Scrap 9 ,スクラップ9  ,,
+1FC3F,1FC50,Scrap 10,スクラップ10 ,Scrap 10,スクラップ10 ,,
+1FC48,1FC5A,Smoke   ,けむりだま   ,Smoke   ,けむりだま   ,,
+1FC51,1FC64,Cure    ,すぐナオール  ,Cure    ,すぐナオール  ,,
+1FC5A,1FC6E,Clean   ,さびトレール  ,Clean   ,さびトレール  ,,
+1FC63,1FC78,Repair  ,しゅうりキット ,Repair  ,しゅうりキット ,,
+1FC6C,1FC81,Big Bomb,スーパーボム  ,Big Bomb,スーパーボム  ,,
+1FC75,1FC8C,Weather ,おてんきママさん,Weather ,おてんきママさん,,
+1FC7E,1FC95,Make Item,アイテムをつくる,Make Item,アイテムをつくる,,
+1FC88,1FC9E,Combine ,アイテムごうせい,Combine ,アイテムごうせい,,
+1FC91,1FCA8, Recycle, リサイクル  , Recycle, リサイクル  ,,
+1FC9A,1FCB1,Make    ,ロボットをつくる,Make    ,ロボットをつくる,,
+1FCA3,1FCBB,Maintain, メンテナンス ,Maintain, メンテナンス ,,
+1FCAC,1FCC4, Program, プログラム  , Program, プログラム  ,,
+1FCB5,1FCCF, End    , おわり    , End    , おわり    ,,
+1FCBE,1FCD8,Garbage ,ゴミばこ    ,Garbage ,ゴミばこ    ,,
+1FCC7,1FCE3,Item Equip,アイテムそうび ,Item Equip,アイテムそうび ,,
+1FCD2,1FCED, Maintain, メンテナンス , Maintain, メンテナンス ,,
+1FCDC,1FCF6, Status , ステータス  , Status , ステータス  ,,
+1FCE5,1FCFF, Skill  , れんぞくわざ , Skill  , れんぞくわざ ,,
+1FCEE,1FD0A, Config , コンフィグ  , Config , コンフィグ  ,,
+1FCF7,1FD14,Arrange ,いれかえじゅん ,Arrange ,いれかえじゅん ,,
+1FDB4,1FDD2,         ,        ,         ,        ,,
+1FDBE,1FDDB,Mine,ゼンマイン,Mine,ゼンマイン,,
+1FDC3,1FDE2,Turbo,ゼンマインターボ,Turbo,ゼンマインターボ,,
+1FDC9,1FDED,Mushroom,きのこん,Mushroom,きのこん,,
+1FDD2,1FDF2,Poison,どくきのこん,Poison,どくきのこん,,
+1FDD9,1FDFA,Spider,くもかいじん,Spider,くもかいじん,,
+1FDE0,1FE02,Spider,どくぐもかいじん,Spider,どくぐもかいじん,,
+1FDE7,1FE0E,Gel,ゲル,Gel,ゲル,,
+1FDEB,1FE12,Gelgel,ゲルゲル,Gelgel,ゲルゲル,,
+1FDF2,1FE19,Bosstoad,ガマおやぶん,Bosstoad,ガマおやぶん,,
+1FDFB,1FE22,Rushbird,ピーチク,Rushbird,ピーチク,,
+1FE04,1FE28,Quickbird,パーチク,Quickbird,パーチク,,
+1FE0E,1FE2E,Mole,もぐらおとこ,Mole,もぐらおとこ,,
+1FE13,1FE36,Powermole,ヒネもぐらおとこ,Powermole,ヒネもぐらおとこ,,
+1FE1D,1FE40,Tackler,タックル·ゴリー,Tackler,タックル·ゴリー,,
+1FE25,1FE4A,Plasmoke,スモーカー,Plasmoke,スモーカー,,
+1FE2E,1FE50,Elesmoke,ヘビースモーカー,Elesmoke,ヘビースモーカー,,
+1FE37,1FE5A,Monk,ひのたまボーズ,Monk,ひのたまボーズ,,
+1FE3C,1FE64,Mummy,ミイラおとこ,Mummy,ミイラおとこ,,
+1FE42,1FE6B,Franken,フラン·けん,Franken,フラン·けん,,
+1FE4A,1FE72,Ho Ho,ホーホー,Ho Ho,ホーホー,,
+1FE50,1FE77,Gator,たまワニ,Gator,たまワニ,,
+1FE56,1FE7C,Gunrobot,ペッパーロボ,Gunrobot,ペッパーロボ,,
+1FE5F,1FE86,CannonX,ペッパーキャノン,CannonX,ペッパーキャノン,,
+1FE67,1FE91,Biolion,バイオライオン,Biolion,バイオライオン,,
+1FE6F,1FE9A,Shell,メゾンシェル,Shell,メゾンシェル,,
+1FE75,1FEA2,Urchin,ウニポン,Urchin,ウニポン,,
+1FE7C,1FEA8,Luckstar,リトルスター,Luckstar,リトルスター,,
+1FE85,1FEAF,Angler,こんぶあんこう,Angler,こんぶあんこう,,
+1FE8C,1FEB8,Octopus,タコかいじん,Octopus,タコかいじん,,
+1FE94,1FEC0,Pumpy,バンペー,Pumpy,バンペー,,
+1FE9A,1FEC7,Bumpy,スーパーバンペー,Bumpy,スーパーバンペー,,
+1FEA0,1FED3,Faceman,まじんロボ,Faceman,まじんロボ,,
+1FEA8,1FEDB,Bigface,だいまじんロボ,Bigface,だいまじんロボ,,
+1FEB0,1FEE6,Redpixy,どう·エンゼル,Redpixy,どう·エンゼル,,
+1FEB8,1FEF0,Whitepixy,ぎん·エンゼル,Whitepixy,ぎん·エンゼル,,
+1FEC2,1FEFA,Goldpixy,きん·エンゼル,Goldpixy,きん·エンゼル,,
+1FECB,1FF03,Knight,ガンバラナイト,Knight,ガンバラナイト,,
+1FED2,1FF0D,Master,フンバラナイト,Master,フンバラナイト,,
+1FED9,1FF16,Gagarian,ガーガリアン,Gagarian,ガーガリアン,,
+1FEE2,1FF1F,Ninja,メタルガーダー,Ninja,メタルガーダー,,
+1FEE8,1FF29,Beeper,かんしまる,Beeper,かんしまる,,
+1FEEF,1FF2F,Cmdr.,QQせんとういん,Cmdr.,QQせんとういん,,
+1FEF5,1FF38,Masker,おめんぐんだん,Masker,おめんぐんだん,,
+1FEFC,1FF42,Beret,グリーンベレー,Beret,グリーンベレー,,
+1FF02,1FF4C,Meta Crab,メタクラブ,Meta Crab,メタクラブ,,
+1FF0C,1FF53,Smallcrab,メタクラブJr.,Smallcrab,メタクラブJr.,,
+1FF16,1FF5D,Mamurana,マームラナ,Mamurana,マームラナ,,
+1FF1F,1FF63,Big Eye,ビックアイ,Big Eye,ビックアイ,,
+1FF27,1FF6A,Blacktank,ブラックタンク,Blacktank,ブラックタンク,,
+1FF31,1FF73,Gateau,ガトー,Gateau,ガトー,,
+1FF38,1FF78,Soldier,へいし,Soldier,へいし,,
+1FF40,1FF7C,Gateau,ガトー,Gateau,ガトー,,
+1FF47,1FF81,De Rose,メカ·デ·ローズ,De Rose,メカ·デ·ローズ,,
+1FF4F,1FF8C,Papamecha,パパメカ,Papamecha,パパメカ,,
+1FF59,1FF93,Bugbug,バグバグ,Bugbug,バグバグ,,
+1FF60,1FF9C,Cmdr.,せんとういん,Cmdr.,せんとういん,,
+1FF66,1FFA3,Minicom,ミニせんとういん,Minicom,ミニせんとういん,,
+1FF6E,1FFAC,Big Fan,しんえいたい,Big Fan,しんえいたい,,
+4B1E7,,[POS:204]           WARNING![N]This game pak is not designed[N]for your SUPER FAMICOM or[N]Super NES.[N]             ENIX CORPORATION,,"           WARNING!
+This game pak is not designed
+for your SUPER FAMICOM or
+Super NES.
+             ENIX CORPORATION",,,No JP counterpart: US-only compatibility warning screen
+FB854,,the ,,the ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB859,,you ,,you ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB85E,,have ,,have ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB864,,I'm ,,I'm ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB869,,The ,,The ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB86E,,your ,,your ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB874,,I'll ,,I'll ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB87A,,don't ,,don't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB881,,and ,,and ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB886,,You ,,You ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB88B,,about ,,about ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB892,,You're ,,You're ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB89A,,for ,,for ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB89F,,It's ,,It's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8A5,,this ,,this ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8AB,,can't ,,can't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8B2,,with ,,with ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8B8,,Mayor ,,Mayor ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8BF,,will ,,will ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8C5,,you're ,,you're ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8CD,,can ,,can ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8D2,,that ,,that ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8D8,,was ,,was ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8DD,,Don't ,,Don't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8E4,,has ,,has ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8E9,,What ,,What ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8EF,,He's ,,He's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8F5,,it's ,,it's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB8FB,,are ,,are ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB900,,father ,,father ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB908,,not ,,not ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB90D,,from ,,from ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB913,,come ,,come ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB919,,something ,,something ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB924,,but ,,but ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB929,,what ,,what ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB92F,,This ,,This ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB935,,going ,,going ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB93C,,get ,,get ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB941,,Mayor's ,,Mayor's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB94A,,When ,,When ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB950,,want ,,want ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB956,,"Oh, ",,"Oh, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB95B,,would ,,would ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB962,,That's ,,That's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB96A,,like ,,like ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB970,,What? ,,What? ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB977,,found ,,found ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB97E,,take ,,take ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB984,,"Hey, ",,"Hey, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB98A,,Akihabara's ,,Akihabara's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB997,,Please ,,Please ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB99F,,"Well, ",,"Well, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9A6,,just ,,just ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9AC,,But ,,But ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9B1,,give ,,give ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9B7,,Hacker ,,Hacker ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9BF,,little ,,little ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9C7,,some ,,some ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9CD,,know ,,know ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9D3,,been ,,been ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9D9,,talk ,,talk ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9DF,,back ,,back ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9E5,,really ,,really ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9ED,,Your ,,Your ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9F3,,he's ,,he's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9F9,,make ,,make ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FB9FF,,when ,,when ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA05,,his ,,his ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA0A,,There's ,,There's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA13,,Hackers ,,Hackers ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA1C,,inventor ,,inventor ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA26,,There ,,There ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA2D,,South ,,South ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA34,,out ,,out ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA39,,there ,,there ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA40,,inventory's ,,inventory's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA4D,,find ,,find ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA53,,must ,,must ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA59,,tell ,,tell ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA5F,,should ,,should ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA67,,What's ,,What's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA6F,,Come ,,Come ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA75,,I've ,,I've ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA7B,,time ,,time ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA81,,great ,,great ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA88,,need ,,need ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA8E,,children ,,children ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA98,,heard ,,heard ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBA9F,,Stone ,,Stone ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAA6,,him ,,him ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAAB,,Just ,,Just ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAB1,,People ,,People ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAB9,,good ,,good ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBABF,,see ,,see ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAC4,,shouldn't ,,shouldn't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBACF,,trying ,,trying ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAD7,,mother ,,mother ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBADF,,That ,,That ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAE5,,were ,,were ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAEB,,Welcome ,,Welcome ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAF4,,looking ,,looking ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBAFD,,nothing ,,nothing ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB06,,won't ,,won't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB0D,,they're ,,they're ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB16,,without ,,without ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB1F,,thought ,,thought ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB28,,Are ,,Are ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB2D,,got ,,got ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB32,,help ,,help ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB38,,went ,,went ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB3E,,lost ,,lost ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB44,,around ,,around ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB4C,,all ,,all ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB51,,understand ,,understand ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB5D,,Maybe ,,Maybe ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB64,,suspicious ,,suspicious ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB70,,taking ,,taking ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB78,,Scrap ,,Scrap ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB7F,,making ,,making ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB87,,one ,,one ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB8C,,house ,,house ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB93,,"secretary, ",,"secretary, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBB9F,,change ,,change ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBA7,,Thank ,,Thank ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBAE,,young ,,young ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBB5,,came ,,came ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBBB,,Because ,,Because ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBC4,,Count's ,,Count's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBCD,,meet ,,meet ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBD3,,kind ,,kind ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBD9,,combine ,,combine ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBE2,,worried ,,worried ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBEB,,show ,,show ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBF1,,dangerous ,,dangerous ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBBFC,,invention ,,invention ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC07,,Why ,,Why ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC0C,,secretary ,,secretary ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC17,,Invention ,,Invention ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC22,,inventory ,,inventory ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC2D,,Let's ,,Let's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC34,,still ,,still ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC3B,,might ,,might ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC42,,We're ,,We're ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC49,,mouse ,,mouse ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC50,,looks ,,looks ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC57,,she's ,,she's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC5E,,place ,,place ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC65,,could ,,could ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC6C,,saved ,,saved ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC73,,very ,,very ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC79,,master ,,master ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC81,,Surprise ,,Surprise ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC8B,,probably ,,probably ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC95,,gotten ,,gotten ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBC9D,,Rococo ,,Rococo ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCA5,,hard ,,hard ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCAB,,remember ,,remember ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCB5,,house. ,,house. ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCBD,,happened ,,happened ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCC7,,who ,,who ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCCC,,"Month, ",,"Month, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCD4,,Thanks ,,Thanks ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCDC,,Now ,,Now ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCE1,,long ,,long ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCE7,,Get ,,Get ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCEC,,here ,,here ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCF2,,now ,,now ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCF7,,said ,,said ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBCFD,,They ,,They ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD03,,caused ,,caused ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD0B,,sure ,,sure ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD11,,care ,,care ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD17,,them ,,them ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD1D,,straightened ,,straightened ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD2B,,father's ,,father's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD35,,things ,,things ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD3D,,only ,,only ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD43,,anything ,,anything ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD4D,,you've ,,you've ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD55,,You'll ,,You'll ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD5D,,interesting ,,interesting ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD6A,,talking ,,talking ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD73,,there's ,,there's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD7C,,forward ,,forward ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD85,,use ,,use ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD8A,,"No, ",,"No, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD8F,,against ,,against ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD98,,did ,,did ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBD9D,,dog ,,dog ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDA2,,any ,,any ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDA7,,First ,,First ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDAE,,moved ,,moved ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDB5,,more ,,more ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDBB,,Fever ,,Fever ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDC2,,over ,,over ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDC8,,Inventions ,,Inventions ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDD4,,lots ,,lots ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDDA,,look ,,look ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDE0,,Could ,,Could ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDE7,,such ,,such ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDED,,than ,,than ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDF3,,let's ,,let's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBDFA,,their ,,their ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE01,,these ,,these ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE08,,real ,,real ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE0E,,Where ,,Where ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE15,,Especially ,,Especially ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE21,,Take ,,Take ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE27,,read ,,read ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE2D,,where ,,where ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE34,,told ,,told ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE3A,,Robot ,,Robot ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE41,,knows ,,knows ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE48,,left ,,left ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE4E,,Everything ,,Everything ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE5A,,check ,,check ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE61,,seems ,,seems ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE68,,keep ,,keep ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE6E,,they ,,they ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE74,,bring ,,bring ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE7B,,you. ,,you. ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE81,,"happy, ",,"happy, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE89,,health ,,health ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE91,,matter ,,matter ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBE99,,invent ,,invent ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEA1,,police ,,police ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEA9,,Akihabara ,,Akihabara ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEB4,,"inventor, ",,"inventor, ",,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEBF,,Everybody ,,Everybody ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBECA,,too ,,too ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBECF,,people ,,people ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBED7,,strong ,,strong ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEDF,,pretty ,,pretty ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEE7,,increases ,,increases ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEF2,,island ,,island ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBEFA,,combining ,,combining ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF05,,Did ,,Did ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF0A,,rearrange ,,rearrange ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF15,,somewhere ,,somewhere ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF20,,didn't ,,didn't ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF28,,rumors ,,rumors ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF30,,before ,,before ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF38,,recovered ,,recovered ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF43,,that's ,,that's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF4B,,different ,,different ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF56,,her ,,her ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF5B,,Nagisa ,,Nagisa ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF63,,looked ,,looked ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF6B,,Office ,,Office ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF73,,You've ,,You've ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF7B,,way ,,way ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF80,,important ,,important ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF8B,,Father's ,,Father's ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF95,,invented ,,invented ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)
+FBF9F,,Everyone ,,Everyone ,,,No JP counterpart: US text-dictionary entry (the JP ROM compresses text with the kanji dictionaries K1-K3)

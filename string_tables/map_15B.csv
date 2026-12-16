@@ -1,0 +1,53 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9F197,9ED9B,[DEF] It's too heavy[N] for a mouse to open[END],[DEF] ネズミでは[N] とびらが 重くて開けられない˳[END]," It's too heavy
+ for a mouse to open"," ネズミでは
+ とびらが 重くて開けられない˳",,
+9F1B2,9EDB8,"[DEF][PAL:3] Napoleon, Gateau, sorry.[N] I came to see Rask,[N] I can't help worrying[N][SKP:24]Cookie[PAL:0][END]",[DEF][PAL:3] ナポレオン ガトーごめんなさい[N] ラスクのようすが どうしても[N] 心配なので 見てきます˳[N][SKP:24]ミルフィ[PAL:0][END]," Napoleon, Gateau, sorry.
+ I came to see Rask,
+ I can't help worrying
+Cookie"," ナポレオン ガトーごめんなさい
+ ラスクのようすが どうしても
+ 心配なので 見てきます˳
+ミルフィ",,
+9F2BA,9EEAF,[DEF][N] Engine Room[N] Emergency Use Only [END],[DEF][N] この先 エンジンルーム[N] 非常時以外 立入り禁止[END],"
+ Engine Room
+ Emergency Use Only ","
+ この先 エンジンルーム
+ 非常時以外 立入り禁止",,
+9F35D,9EF56,[DEF][TPL:C][NAM:0]![N][PAU:14]Did you see Cookie?[N][PAU:14]Gateau's out of control.[FIN]Cookie and Rask are about[N]to take off in the[N]spaceship...[NXT],[DEF][TPL:C][NAM:0]か![N][PAU:14]ミルフィ樣を みなかったか?[N][PAU:14]ガトー樣が たいへんなのだ[FIN]ミルフィ樣とラスク樣を[N]待たずに 宇宙船を出すと[N]言い出して···[NXT],"Napoleon:
+HERONAM!
+Did you see Cookie?
+Gateau's out of control.
+
+Cookie and Rask are about
+to take off in the
+spaceship...","ナポレオン:
+HERONAMか!
+ミルフィ樣を みなかったか?
+ガトー樣が たいへんなのだ
+
+ミルフィ樣とラスク樣を
+待たずに 宇宙船を出すと
+言い出して···",,
+9F3C0,9EFB4,"[DEF]It's moving![N]Sorry, [NAM:0].[N]I'll go to the cockpit and[N]get Gateau's attention![FIN]We have 10 minutes![N]That's enough time to[N]start the engine to[N]return to the ground.[END]",[DEF]いかん!動きはじめてしまった![N]すまない [NAM:0][N]コクピットに行って[N]ガトー樣の 注意をひいてくれ[FIN]10分でいい![N]ワタシは その間に[N]地上にもどれるよう エンジンを[N]そうさする˳[END],"It's moving!
+Sorry, HERONAM.
+I'll go to the cockpit and
+get Gateau's attention!
+
+We have 10 minutes!
+That's enough time to
+start the engine to
+return to the ground.","いかん!動きはじめてしまった!
+すまない HERONAM
+コクピットに行って
+ガトー樣の 注意をひいてくれ
+
+10分でいい!
+ワタシは その間に
+地上にもどれるよう エンジンを
+そうさする˳",,
+9F447,9F020,[DEF][NAM:0]!?[N]This is no time to play[N]with that form!?[END],[DEF][NAM:0]か!?[N]そんな姿で あそんでいる[N]場合ではないんだぞ!?[END],"HERONAM!?
+This is no time to play
+with that form!?","HERONAMか!?
+そんな姿で あそんでいる
+場合ではないんだぞ!?",,

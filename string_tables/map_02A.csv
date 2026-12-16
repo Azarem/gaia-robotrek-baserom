@@ -1,0 +1,235 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+693A6,69323,"[DEF]Hey, are you[N]escaping alone?[N]That's not right![END]",[DEF]あ···コラッ お前![N]ひとりでにげようってえの?[N]そりゃあ あんまりだぜ![END],"Hey, are you
+escaping alone?
+That's not right!","あ···コラッ お前!
+ひとりでにげようってえの?
+そりゃあ あんまりだぜ!",,
+693CA,6934E,[DEF]What ......[N]Why have you come back?[FIN]Oh well...[N]This time do it right![N][DLY:9]...[DLY:1]Ready?[N][PAU:3C]One...[PAU:3C]Two...[PAU:3C]Three![DLY:0][END],[DEF]だーーーっ![N]なんで もどってきたのっ!?[FIN]しかたねえなあ···[N]今度こそ ちゃんと行けよ![N][DLY:9]···[DLY:1]いいか?[N][PAU:3C]いち·[PAU:3C]にの·[PAU:3C]さん![DLY:0][END],"What ......
+Why have you come back?
+
+Oh well...
+This time do it right!
+...Ready?
+One...Two...Three!","だーーーっ!
+なんで もどってきたのっ!?
+
+しかたねえなあ···
+今度こそ ちゃんと行けよ!
+···いいか?
+いち·にの·さん!",,
+69427,693A1,[DEF]It's you![N]What?? You got a [PAL:2]Key[PAL:0]?[N]Where is it?[FIN][PAL:2]Equip it and show me[PAL:0].[N]It's a rule to equip and[N]show what you're[N]giving to someone.[END],[DEF]おー!お前か[N]なに?[PAL:2]カギ[PAL:0]を 手に入れた?[N]どこにあるんだよ?[FIN][PAL:2]裝備して 見せてみろよ[N][PAL:0]人に 物をわたす時は[N]裝備して 見せるのが[N]おやくそくってもんだぜ˳[END],"It's you!
+What?? You got a Key?
+Where is it?
+
+Equip it and show me.
+It's a rule to equip and
+show what you're
+giving to someone.","おー!お前か
+なに?カギを 手に入れた?
+どこにあるんだよ?
+
+裝備して 見せてみろよ
+人に 物をわたす時は
+裝備して 見せるのが
+おやくそくってもんだぜ˳",,
+69497,69408,[DEF]I was waiting![N]What? Is that a Key? I'll[N]borrow it for a while![FIN] [NAM:0] has lost the[N][PAL:2] Key[PAL:0]![FIN]Heh heh heh.[N]I'm finally free.[N]Thank you.[FIN]What? A guard?[N][PAL:2]The children[PAL:0]?[N]They went somewhere.[FIN]I didn't catch[N]your name.[N]... What? [PAU:3C][NAM:0]!?[N][PAU:3C]... Is that right? [PAU:1E]You...[FIN]Never mind...[PAU:3C]I'm going.[N][PAU:1E]I am [PAL:2][DLY:9]Kotetsu[PAL:0][DLY:0].[N][PAU:3C]I'm sure we'll[N]meet again. Remember me.[END],[DEF]おー!待ちかねたぜ[N]おっ?それがカギだな?[N]ちょっくら 借りるぜ![FIN] [NAM:0]は[N][PAL:2] カギ[PAL:0]を うばわれた![FIN][PAL:0]へっへっへっ[N]これで はれて自由の身だぜ[N]ありがとよ[FIN]え?みはりの奴ら?[N][PAL:2]子供がどうしたとか言って[N][PAL:0]どっかに行っちまったぜ[FIN]そういえば おまえの名前を[N]聞いてなかったな[N]···え?[PAU:3C][NAM:0]!?[N][PAU:3C]···そうか [PAU:1E]お前か···[FIN]あ·いや···[PAU:3C]じゃ 俺は行くぜ[N][PAU:1E]あ···俺 [PAL:2][DLY:9]コテツ[PAL:0][DLY:0]っつうんだ[N][PAU:3C]また 会うこともあるだろーから[N]ちっとは おぼえといてくれな˳[END],"I was waiting!
+What? Is that a Key? I'll
+borrow it for a while!
+
+ HERONAM has lost the
+ Key!
+
+Heh heh heh.
+I'm finally free.
+Thank you.
+
+What? A guard?
+The children?
+They went somewhere.
+
+I didn't catch
+your name.
+... What? HERONAM!?
+... Is that right? You...
+
+Never mind...I'm going.
+I am Kotetsu.
+I'm sure we'll
+meet again. Remember me.","おー!待ちかねたぜ
+おっ?それがカギだな?
+ちょっくら 借りるぜ!
+
+ HERONAMは
+ カギを うばわれた!
+
+へっへっへっ
+これで はれて自由の身だぜ
+ありがとよ
+
+え?みはりの奴ら?
+子供がどうしたとか言って
+どっかに行っちまったぜ
+
+そういえば おまえの名前を
+聞いてなかったな
+···え?HERONAM!?
+···そうか お前か···
+
+あ·いや···じゃ 俺は行くぜ
+あ···俺 コテツっつうんだ
+また 会うこともあるだろーから
+ちっとは おぼえといてくれな˳",,
+695BD,69522,"[DEF]Oh, no. They caught you,[N]too? You're very brave[N]to come to this[N]kind of place alone.[FIN]I never suspected[N]that suspicious guys[N]like these were[N]in the cave.[FIN]All I did was say hello,[N]and now I'm in all this[N]trouble. Unbelievable![NXT]",[DEF]ようぼうず[N]お前も つかまったの?[N]ひとりで こんな所まで[N]くるなんて いさましいねえ[FIN]まさか思ってもみないよな[N]どうくつの中に[N]こんな うさんくさい奴らが[N]いるなんてよお[FIN]おれなんかさ[N]ちょっと ごあいさつしたら[N]このザマだぜ?たまんねえよな[NXT],"Oh, no. They caught you,
+too? You're very brave
+to come to this
+kind of place alone.
+
+I never suspected
+that suspicious guys
+like these were
+in the cave.
+
+All I did was say hello,
+and now I'm in all this
+trouble. Unbelievable!","ようぼうず
+お前も つかまったの?
+ひとりで こんな所まで
+くるなんて いさましいねえ
+
+まさか思ってもみないよな
+どうくつの中に
+こんな うさんくさい奴らが
+いるなんてよお
+
+おれなんかさ
+ちょっと ごあいさつしたら
+このザマだぜ?たまんねえよな",,
+69667,695A5,[DEF]There's something I want[N]to ask of you.[N] What is it?[N] No way.,[DEF]ところでよお ぼうず[N]たのみが あるんだけどさ[N] なんでしょ?[N] やなこったい,"There's something I want
+to ask of you.
+ What is it?
+ No way.","ところでよお ぼうず
+たのみが あるんだけどさ
+ なんでしょ?
+ やなこったい",,
+69695,695CE,[CLR]I want you to[N]find the [PAL:2]Key[N][PAL:0]to this ball and chain.[FIN]A guy with the head[N]of a crab has it.[FIN]Well?[N]Will you look?[N] Yes.[N] No way.,[CLR]あのな···[N]このいまいましい 鉄球の[N][PAL:2]カギ[PAL:0]を さがしてほしいんだ[FIN]カニの頭をした奴が[N]持ってるはずなんだ[FIN]どうだ[N]さがしてきてくれるか?[N] はいはい[N] やなこったい,"I want you to
+find the Key
+to this ball and chain.
+
+A guy with the head
+of a crab has it.
+
+Well?
+Will you look?
+ Yes.
+ No way.","あのな···
+このいまいましい 鉄球の
+カギを さがしてほしいんだ
+
+カニの頭をした奴が
+持ってるはずなんだ
+
+どうだ
+さがしてきてくれるか?
+ はいはい
+ やなこったい",,
+696FD,69630,"[CLR]Well, well.[N]There's a chance for[N]you to get out, too.[N]What a pity![END]",[CLR]そーかい そーかい[N]お前も ここから出られる[N]チャンスなのになー[N]かわいそーになー˳[END],"Well, well.
+There's a chance for
+you to get out, too.
+What a pity!","そーかい そーかい
+お前も ここから出られる
+チャンスなのになー
+かわいそーになー˳",,
+69730,6966A,[DEF]What? Have you[N]changed your mind?[N] Leave it to me.[N] Just called you.,[DEF]なんだよ[N]気がかわったのか?[N] まかせてちょーだい[N] よんでみただけ,"What? Have you
+changed your mind?
+ Leave it to me.
+ Just called you.","なんだよ
+気がかわったのか?
+ まかせてちょーだい
+ よんでみただけ",,
+6976C,69691,[CLR][DLY:9]........[N][DLY:0]Are you trying[N]to bug me?[END],[CLR][DLY:9]········[N][DLY:0]お前 オレを[N]おちょくってんのか?[END],"........
+Are you trying
+to bug me?","········
+お前 オレを
+おちょくってんのか?",,
+69790,696B4,"[CLR]Heh, heh. Thanks.[N]A sensible guy.[N]You'll be successful.[FIN]OK? I'll distract the[N]guard. Go inside[N]and use the [PAL:2]Trolley [PAL:0][N]to escape.[FIN]On three[N]start moving.[N][DLY:9]...[DLY:1]Ready?[N][PAU:3C]One..[PAU:3C]Two...[PAU:3C]Three![DLY:0][END]",[CLR]へっへっ ありがとよ[N]ものわかりのいい奴だな[N]出世するよ お前は[FIN]いいか?見張りの注意を[N]オレが ひいとくからさ[N]與にある [PAL:2]トロッコ[PAL:0]で[N]ここから にげな[FIN]いち·にの·さんで[N]行動開始だぞ[N][DLY:9]···[DLY:1]いいか?[N][PAU:3C]いち·[PAU:3C]にの·[PAU:3C]さん![DLY:0][END],"Heh, heh. Thanks.
+A sensible guy.
+You'll be successful.
+
+OK? I'll distract the
+guard. Go inside
+and use the Trolley 
+to escape.
+
+On three
+start moving.
+...Ready?
+One..Two...Three!","へっへっ ありがとよ
+ものわかりのいい奴だな
+出世するよ お前は
+
+いいか?見張りの注意を
+オレが ひいとくからさ
+與にある トロッコで
+ここから にげな
+
+いち·にの·さんで
+行動開始だぞ
+···いいか?
+いち·にの·さん!",,
+69845,69746,"[DEF]What are you doing?![N]I said go![N][DLY:1]Hey, hey![DLY:0][END]",[DEF]何やってんの![N]早く 行けってば![N][DLY:1]ほれっ ほれっ![DLY:0][END],"What are you doing?!
+I said go!
+Hey, hey!","何やってんの!
+早く 行けってば!
+ほれっ ほれっ!",,
+699EB,698ED,[DEF]We put a ball and chain[N]on guys like you who[N]might escape![END],[DEF]にげだそうなんて考えてると[N]與の おにいさんみたいに[N]鉄球をつけちゃうよ![END],"We put a ball and chain
+on guys like you who
+might escape!","にげだそうなんて考えてると
+與の おにいさんみたいに
+鉄球をつけちゃうよ!",,
+69A1A,69918,[DEF]Who are you?[N]A new worker?[N] Yes[N] No,[DEF]なんだ お前?[N]新しいはたらき手か?[N] そうでーす[N] ちがいまーす,"Who are you?
+A new worker?
+ Yes
+ No","なんだ お前?
+新しいはたらき手か?
+ そうでーす
+ ちがいまーす",,
+69A3D,69942,"[DEF][CLR]Good, good.[N]A previous visitor dug[N]a hole in the back.[FIN][JMP:&string_069A77+M]",[DEF][CLR]そうか よかったよかった[N]與に 先客がいるから[N]そいつと 穴をほってよ[FIN][JMP:&string_06996F+M],"Good, good.
+A previous visitor dug
+a hole in the back.
+
+","そうか よかったよかった
+與に 先客がいるから
+そいつと 穴をほってよ
+
+",,
+69A77,6996F,[DEF][CLR]Is that right? Too bad.[N]I'm working.[N]Later I'll ask Meta Crab[N]what to do with you.[FIN][::]What? Why am I digging?[N]I'm looking for[N]something. Don't[N]worry about it![END],[DEF][CLR]そうなの?こまっちゃうなあ[N]とりあえず はたらいててよ[N]後で メタクラブさまに[N]どうするか聞いておくからさ[FIN][::]え?なんで穴をほるかって?[N]テ···さがしもんなのっ![N]子供は よけいな心配を[N]しなくていいのっ![END],"Is that right? Too bad.
+I'm working.
+Later I'll ask Meta Crab
+what to do with you.
+
+What? Why am I digging?
+I'm looking for
+something. Don't
+worry about it!","そうなの?こまっちゃうなあ
+とりあえず はたらいててよ
+後で メタクラブさまに
+どうするか聞いておくからさ
+
+え?なんで穴をほるかって?
+テ···さがしもんなのっ!
+子供は よけいな心配を
+しなくていいのっ!",,
+69B6A,69A59,"[DEF]Give up and go to work.[N]If you work hard,[N]you can become a Soldier[N]like me.[END]",[DEF]まあ あきらめて働いてよ[N]まじめに 働いたら[N]君も ボクたちのような[N]戦闘員にしてもらえるかもよ˳[END],"Give up and go to work.
+If you work hard,
+you can become a Soldier
+like me.","まあ あきらめて働いてよ
+まじめに 働いたら
+君も ボクたちのような
+戦闘員にしてもらえるかもよ˳",,
+69BA9,69A94,[DEF]Hey![N]You keep hanging around[N]and I'll put a ball and[N]chain on you![END],[DEF]コラーッ![N]チョロチョロしてると[N]お前にも 鉄球を[N]つけちゃうぞ![END],"Hey!
+You keep hanging around
+and I'll put a ball and
+chain on you!","コラーッ!
+チョロチョロしてると
+お前にも 鉄球を
+つけちゃうぞ!",,

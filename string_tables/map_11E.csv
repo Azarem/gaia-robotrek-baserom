@@ -1,0 +1,92 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+AE47B,8C381,"[POS:4,16][BOX:C,1,0]So that's it...![END]","[POS:4,16][BOX:C,1,0]そういうことだったのか···![END]",So that's it...!,そういうことだったのか···!,,
+AE48E,8C398,"[DEF][TPL:A]Rose! How could you[N]betray me this way?[FIN][TPL:B]I didn't mean to betray[N]you. You did it all[N]on your own.[FIN]Too late! They're coming[N]here to get the[N][TPL:0]![N]Too bad for you.[FIN][TPL:A]... Oh, no![N]If that happens...[FIN][TPL:A]Don't you know what this[N]is?[FIN]The Laser remote![N]It's targeted on this[N]planet of Quintenix![FIN]If I push this, Game Over![N]If they knew about me[N]they'd make me pay, so[N]I've got nothing to lose.[NXT]",[DEF][TPL:A]ローズッ!よくも 今の今まで[N]このオレ樣を だましてくれたな![FIN][TPL:B]あら だましたおぼえはなくてよ[N]あなたが 勝手に[N]私の思う通りに 動いたまでよ[FIN]今さらあがいても おそいわ[N]もうすぐ 本星から[N][TPL:0]を うけとりに[N]やってくるわ おあいにく樣˳[FIN][TPL:A]···ちくしょうっ![N]こうなったら···[FIN][TPL:A]おめえら これが何かわかるか?[N]レーザーの リモコンだ[N]今 ターゲットを[N]この 極楽星全体にセットした![FIN]これをおせば ゲームオーバーさ[N]本星に 知られたからにゃあ[N]どのみち タダじゃすまねえんだ[N]はでに やってやるぜ˳[NXT],"Blackmore:
+Rose! How could you
+betray me this way?
+
+Rose:
+I didn't mean to betray
+you. You did it all
+on your own.
+
+Too late! They're coming
+here to get the
+Tetron!
+Too bad for you.
+
+Blackmore:
+... Oh, no!
+If that happens...
+
+Blackmore:
+Don't you know what this
+is?
+
+The Laser remote!
+It's targeted on this
+planet of Quintenix!
+
+If I push this, Game Over!
+If they knew about me
+they'd make me pay, so
+I've got nothing to lose.","ブラックモア:
+ローズッ!よくも 今の今まで
+このオレ樣を だましてくれたな!
+
+ローズ:
+あら だましたおぼえはなくてよ
+あなたが 勝手に
+私の思う通りに 動いたまでよ
+
+今さらあがいても おそいわ
+もうすぐ 本星から
+ティアトロンを うけとりに
+やってくるわ おあいにく樣˳
+
+ブラックモア:
+···ちくしょうっ!
+こうなったら···
+
+ブラックモア:
+おめえら これが何かわかるか?
+レーザーの リモコンだ
+今 ターゲットを
+この 極楽星全体にセットした!
+
+これをおせば ゲームオーバーさ
+本星に 知られたからにゃあ
+どのみち タダじゃすまねえんだ
+はでに やってやるぜ˳",,
+AE5C9,8C4C5,"[DEF][TPL:B]This is crazy![N]Stop, Blackmore![FIN][TPL:A]Complain in the next[N]life! Ah ha ha! See ya![END]",[DEF][TPL:B]なっ·なにを バカなことを![N]やめなさいっ ブラックモア![FIN][TPL:A]文句は じごくで言いな![N]わはははは あばよ!![END],"Rose:
+This is crazy!
+Stop, Blackmore!
+
+Blackmore:
+Complain in the next
+life! Ah ha ha! See ya!","ローズ:
+なっ·なにを バカなことを!
+やめなさいっ ブラックモア!
+
+ブラックモア:
+文句は じごくで言いな!
+わはははは あばよ!!",,
+AE68C,8C57E,"[DEF][TPL:B]Hey, kid, looks like you[N]won! I knew you would![N]Blackmore is all mouth![FIN][PAU:14]I will take these to the[N][PAL:2]Sky Fort[PAL:0].[N][PAU:14]He's gone, so you can[N]become Commander.[END]",[DEF][TPL:B]ぼうやの 勝ちだったみたいね[N][PAU:14]さすが 私の見こんだ子だわ[N]ブラックモアも 口先だけの男ね[FIN]ぼうやが 集めてくれた石は[N][PAL:2]ハッカー宇宙要塞[PAL:0]へ 持っていくわ[N][PAU:14]あの男もいなくなったし これで[N]司令官に なることもできるわ˳[END],"Rose:
+Hey, kid, looks like you
+won! I knew you would!
+Blackmore is all mouth!
+
+I will take these to the
+Sky Fort.
+He's gone, so you can
+become Commander.","ローズ:
+ぼうやの 勝ちだったみたいね
+さすが 私の見こんだ子だわ
+ブラックモアも 口先だけの男ね
+
+ぼうやが 集めてくれた石は
+ハッカー宇宙要塞へ 持っていくわ
+あの男もいなくなったし これで
+司令官に なることもできるわ˳",,
+AE707,8C60B,[DEF]It's a mouse![N]Get away![END],[DEF]なんなの このネズミは![N]しっしっ!あっちへお行き![END],"It's a mouse!
+Get away!","なんなの このネズミは!
+しっしっ!あっちへお行き!",,

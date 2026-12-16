@@ -1,0 +1,107 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6AD1F,6AB30,"[DEF]What's happened? You're[N]in danger. There's been[N]some tough-looking guys[N]hanging around lately.[FIN]Me? I'm grown up,[N]I'll be OK.[N][PAU:1E]Don't talk nonsense. Just[N]go home right away.[FIN]What?[PAU:1E] Something else?[N][PAU:1E]... Ha ha.[N][PAU:1E]Well, are you afraid to[N]go home by yourself?[FIN]Do you want me to[N]go with you?[N] Yes, please.[N] No, I'll go alone.",[DEF]どうしたの?君[N]あぶないわよ[N]最近 こわいお兄さんたちが[N]うろうろしてるんだからね[FIN]え?あたし?あたしは[N]大人だから 平気なの[N][PAU:1E]ほら バカなこと言ってないで[N]早く帰りなさいよ[FIN]なあに?[PAU:1E]まだ何か用なの?[N][PAU:1E]···ははぁん[N][PAU:1E]さては ひとりで帰るのが[N]こわくなったんでしょ?[FIN]なんなら いっしょに[N]行ってあげてもいいわよ?[N] わあい おねがいしまーす[N] ひとりで帰るから いいよ,"What's happened? You're
+in danger. There's been
+some tough-looking guys
+hanging around lately.
+
+Me? I'm grown up,
+I'll be OK.
+Don't talk nonsense. Just
+go home right away.
+
+What? Something else?
+... Ha ha.
+Well, are you afraid to
+go home by yourself?
+
+Do you want me to
+go with you?
+ Yes, please.
+ No, I'll go alone.","どうしたの?君
+あぶないわよ
+最近 こわいお兄さんたちが
+うろうろしてるんだからね
+
+え?あたし?あたしは
+大人だから 平気なの
+ほら バカなこと言ってないで
+早く帰りなさいよ
+
+なあに?まだ何か用なの?
+···ははぁん
+さては ひとりで帰るのが
+こわくなったんでしょ?
+
+なんなら いっしょに
+行ってあげてもいいわよ?
+ わあい おねがいしまーす
+ ひとりで帰るから いいよ",,
+6AE28,6AC07,"[CLR]Nothing I can do.[N]I am [PAL:3]Mint[PAL:2],[N]Rococo reporter[PAL:0].[N][PAU:1E]I'm counting on you![FIN]I'll follow you.[N]You lead the way.[N][PAU:1E]... Is there[PAU:1E] a problem?[END]",[CLR]まったく しょうがないわね[N]あたしは [PAL:3]ミント[N][PAL:2]ロココ町の 事件記者[PAL:0]よ[N][PAU:1E]とりあえず よろしくね![FIN]じゃあ あたしは後ろから[N]ついていってあげるから[N]君が 先に步きなさい[N][PAU:1E]···なによ[PAU:1E] 文句あるの?[END],"Nothing I can do.
+I am Mint,
+Rococo reporter.
+I'm counting on you!
+
+I'll follow you.
+You lead the way.
+... Is there a problem?","まったく しょうがないわね
+あたしは ミント
+ロココ町の 事件記者よ
+とりあえず よろしくね!
+
+じゃあ あたしは後ろから
+ついていってあげるから
+君が 先に步きなさい
+···なによ 文句あるの?",,
+6AEA3,6AC85,[CLR]That's not nice! If you[N]don't appreciate kindness[N]you won't grow up[N]to be a good person![END],[CLR]むっ!かわいくないのっ![N]人の好意を無にすると[N]ろくな大人にならないわよっ[N][PAU:3C]ぷんだっ![END],"That's not nice! If you
+don't appreciate kindness
+you won't grow up
+to be a good person!","むっ!かわいくないのっ!
+人の好意を無にすると
+ろくな大人にならないわよっ
+ぷんだっ!",,
+6AEE9,6ACBA,"[DEF]What? You again?[N]If you want something,[N]speak up![N]Aren't you a man!?[FIN]If you want me to go[N]with you, say so!![N] Let's go.[N] I can go alone.",[DEF]何よ また きみぃ?[N]用があるなら[N]はっきり 言いなさいよ[N]男の子でしょ!?[FIN]いっしょに行ってほしいなら[N]すなおに 言えばいいのよ![N] いっしょに 行きましょう[N] ひとりで帰るから いいよ,"What? You again?
+If you want something,
+speak up!
+Aren't you a man!?
+
+If you want me to go
+with you, say so!!
+ Let's go.
+ I can go alone.","何よ また きみぃ?
+用があるなら
+はっきり 言いなさいよ
+男の子でしょ!?
+
+いっしょに行ってほしいなら
+すなおに 言えばいいのよ!
+ いっしょに 行きましょう
+ ひとりで帰るから いいよ",,
+6AFD3,6AD9E,[DEF][TPL:4]Haven't we seen[N]this place before?[FIN]Maybe your[N][PAU:1E]sense of direction...?[END],[DEF][TPL:4]さっきから[N]おなじ景色の所ばかり[N]步いてない?[FIN]君って···ひょっとして[N][PAU:1E]方向おんち?[END],"Mint:
+Haven't we seen
+this place before?
+
+Maybe your
+sense of direction...?","ミント:
+さっきから
+おなじ景色の所ばかり
+步いてない?
+
+君って···ひょっとして
+方向おんち?",,
+6B012,6ADD6,[DEF][TPL:4]Hey... Do you[N]see something there?[N]Is it a house?[FIN]..........[N][PAU:3C]You're terrible![N]You can go home[N]alone from here![END],[DEF][TPL:4]ねえ···[N]むこうに 何か見えない?[N]あれ···家かしら?[FIN]··········[N][PAU:3C]悪いわね 君っ![N]ここから先は[N]ひとりで 帰ってねっ![END],"Mint:
+Hey... Do you
+see something there?
+Is it a house?
+
+..........
+You're terrible!
+You can go home
+alone from here!","ミント:
+ねえ···
+むこうに 何か見えない?
+あれ···家かしら?
+
+··········
+悪いわね 君っ!
+ここから先は
+ひとりで 帰ってねっ!",,

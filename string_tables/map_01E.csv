@@ -1,0 +1,13 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+680C0,680C0,[DEF][PAL:2] It's dangerous. The cave[N] is full of hazards![N][N] Public Safety Dept.[PAL:0][END],[DEF][PAL:2] あぶないよ どうくつの中は[N] きけんが いっぱい![N] (字あまり)[N] ロココ町保安委員会[PAL:0][END]," It's dangerous. The cave
+ is full of hazards!
+
+ Public Safety Dept."," あぶないよ どうくつの中は
+ きけんが いっぱい!
+ (字あまり)
+ ロココ町保安委員会",,
+681A1,68187,[DEF]This is an emergency![N]You can't go in[N]the Cave![END],[DEF]いま けいかい中だ![N]どうくつの中に入っちゃ[N]いかんぞ![END],"This is an emergency!
+You can't go in
+the Cave!","いま けいかい中だ!
+どうくつの中に入っちゃ
+いかんぞ!",,

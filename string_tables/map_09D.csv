@@ -1,0 +1,51 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+98D4D,98CCD,"[DEF][TPL:3]If you want to escape, go[N]this way. This is the[N]garbage chute.[FIN]It comes out in[N]the volcano somewhere.[END]",[DEF][TPL:3]にげるんなら ここからにげな[N]こいつは ゴミ捨て口だけどよ[N]火山のどっかに出られるはずだぜ˳[END],"Kotetsu:
+If you want to escape, go
+this way. This is the
+garbage chute.
+
+It comes out in
+the volcano somewhere.","コテツ:
+にげるんなら ここからにげな
+こいつは ゴミ捨て口だけどよ
+火山のどっかに出られるはずだぜ˳",,
+98DA7,98D06,[DEF][TPL:3]What? It smells? All you[N]do is complain. I'll turn[N]you over to the soldiers.[END],[DEF][TPL:3]なにぃ?中がくさいだあっ?[N]つべこべ文句ばかり言ってると[N]戦闘員の奴らに つきだすぞ˳[END],"Kotetsu:
+What? It smells? All you
+do is complain. I'll turn
+you over to the soldiers.","コテツ:
+なにぃ?中がくさいだあっ?
+つべこべ文句ばかり言ってると
+戦闘員の奴らに つきだすぞ˳",,
+98DE9,98D3D,"[DEF][TPL:3]Ooh, no![N]That's the executive[N]toilet. The exit is here![END]",[DEF][TPL:3]あーーーったくもうっ![N]そこは おえらいさんのトイレだよ[N]出口は こっち![END],"Kotetsu:
+Ooh, no!
+That's the executive
+toilet. The exit is here!","コテツ:
+あーーーったくもうっ!
+そこは おえらいさんのトイレだよ
+出口は こっち!",,
+98E1B,98D6C,"[DEF][TPL:3]Well, [NAM:0]![N]Take care.[END]",[DEF][TPL:3]あばよ [NAM:0]![N]元気でな˳[END],"Kotetsu:
+Well, HERONAM!
+Take care.","コテツ:
+あばよ HERONAM!
+元気でな˳",,
+99140,9906A,"[DEF]What? The Director? Look[N]in the [PAL:2]Exec.Toilet[PAL:0], [N]maybe he's there.[FIN]What? Kotetsu?[N]The cleaning person is at[N]lunch, try the[N][PAL:2]Lunchroom[PAL:0].[END]",[DEF]え?研究所長を探してるの?[N]研究所長なら そこの[PAL:2]專用トイレ[PAL:0]に[N]はいったけど?[FIN]え?コテツは どうしたって?[N]ここの そうじをしていた奴なら[N]今 食事に行っているよ[N][PAL:2]食堂[PAL:0]に 行ってるはずだよ˳[END],"What? The Director? Look
+in the Exec.Toilet, 
+maybe he's there.
+
+What? Kotetsu?
+The cleaning person is at
+lunch, try the
+Lunchroom.","え?研究所長を探してるの?
+研究所長なら そこの專用トイレに
+はいったけど?
+
+え?コテツは どうしたって?
+ここの そうじをしていた奴なら
+今 食事に行っているよ
+食堂に 行ってるはずだよ˳",,
+991BB,990EA,[DEF]Lots of mice around[N]here lately...[END],[DEF]なんだか 最近[N]ネズミが增えたなあ···˳[END],"Lots of mice around
+here lately...","なんだか 最近
+ネズミが增えたなあ···˳",,
+991DC,99106,[DEF]That's the garbage chute.[N]Don't fall in there.[END],[DEF]おいおい そこはゴミ捨て場だよ[N]落ちたら あぶないよ˳[END],"That's the garbage chute.
+Don't fall in there.","おいおい そこはゴミ捨て場だよ
+落ちたら あぶないよ˳",,

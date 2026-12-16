@@ -1,0 +1,50 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+68EA3,68E0C,[DEF]Uhmmm...[END],[DEF]あの···[END],Uhmmm...,あの···,,
+68EAD,68E13,"[DF2]Uhmmm...[N][PAU:3C]Are you [PAU:1E]from this planet?[N][PAU:3C]Hello,[PAU:1E] I'm [PAU:1E][PAL:3]Tira[PAL:0].[FIN]Is this a[PAU:1E] Cave planet?[N][PAU:3C]It's not too warm.[N][PAU:1E]It's just fine.[N][PAU:1E]I really like it.[END]",[DF2]あの···[N][PAU:3C]あなた [PAU:1E]この星の方?[N][PAU:3C]はじめまして[N][PAU:1E]わたし [PAU:1E][PAL:3]ティラミス[PAL:0]ともうしますの[FIN]この星は[PAU:1E] どうくつの星なのですか?[N][PAU:3C]ずいぶんと すずしくて[N][PAU:1E]よろしいですわね[N][PAU:1E]たいへん [PAU:1E]きにいりましたわ˳[END],"Uhmmm...
+Are you from this planet?
+Hello, I'm Tira.
+
+Is this a Cave planet?
+It's not too warm.
+It's just fine.
+I really like it.","あの···
+あなた この星の方?
+はじめまして
+わたし ティラミスともうしますの
+
+この星は どうくつの星なのですか?
+ずいぶんと すずしくて
+よろしいですわね
+たいへん きにいりましたわ˳",,
+68F7B,68EEC,[DF2][DLY:2]Princess! [PAU:1E]I told[N]you not to go out![N][PAU:1E]Back to the ship...[N][DLY:9]...[DLY:2][PAU:3C]Oh! [PAU:3C]What's this!![NXT],[DF2][DLY:2]姫樣っ![PAU:1E]お出步きにならぬよう[N]もうしあげたではないですか![N]ささっ![PAU:1E]船の方へおもどり···[N][DLY:9]···[DLY:2][PAU:3C]ややっ![PAU:3C]こ·これはっ!![NXT],"Princess! I told
+you not to go out!
+Back to the ship...
+...Oh! What's this!!","姫樣っ!お出步きにならぬよう
+もうしあげたではないですか!
+ささっ!船の方へおもどり···
+···ややっ!こ·これはっ!!",,
+68FCC,68F3F,[DF2]Are you [NAM:0]?[N][PAU:3C]What a coincidence![N]I'm her Consul![FIN][JMP:&string_06902D],[DF2]あなた樣は[N][NAM:0]樣でいらっしゃいますね?[N][PAU:3C]なんという ぐうぜん![N]これも ミルフィ樣のおみちびき![FIN][JMP:&string_068FC3],"Are you HERONAM?
+What a coincidence!
+I'm her Consul!
+
+","あなた樣は
+HERONAM樣でいらっしゃいますね?
+なんという ぐうぜん!
+これも ミルフィ樣のおみちびき!
+
+",,
+68FF7,68F7C,[DF2]You're [NAM:0] aren't you?[N][PAU:1E]I recognize you.[N][PAU:3C]I'm her Consul![FIN][JMP:&string_06902D],[DF2]あなた樣は[N][NAM:0]樣でいらっしゃいますね[N][PAU:1E]いえ 姿を変えても私にはわかります[N][PAU:3C]これも ミルフィ樣のおみちびき![FIN][JMP:&string_068FC3],"You're HERONAM aren't you?
+I recognize you.
+I'm her Consul!
+
+","あなた樣は
+HERONAM樣でいらっしゃいますね
+いえ 姿を変えても私にはわかります
+これも ミルフィ樣のおみちびき!
+
+",,
+6902D,68FC3,...[PAU:3C]People can see us here.[N]Let's go somewhere[N]and I'll fill you in.[DLY:0][END],···[PAU:3C]ここでは 人目が気になります[N]場所をかえて くわしいお話を[N]いたしましょう˳[DLY:0][END],"...People can see us here.
+Let's go somewhere
+and I'll fill you in.","···ここでは 人目が気になります
+場所をかえて くわしいお話を
+いたしましょう˳",,

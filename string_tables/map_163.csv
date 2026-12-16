@@ -1,0 +1,50 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CEABD,AF8C4,"[POS:4,13][BOX:C,4,FF][SFX:0][DLY:5][TPL:2] Nagisa! Hurry![N] [NAM:0] crisis!![PAU:50][CLR][SFX:0][DLY:5][TPL:1]I'm all right, Doctor.[N][NAM:0]'s doing well.[N]Doctor, you're biased.[PAU:50][DES]","[POS:4,13][BOX:C,4,FF][SFX:0][DLY:6][TPL:2]ナギサくん!はやく![N][NAM:0]の 一大事だっ!![PAU:50][CLR][SFX:0][DLY:6][TPL:1]だいじょうぶですよ 博士[N][NAM:0]は うまくやってますよ[N]博士は 本当に親バカですね˳[PAU:50][DES]","Akihabara:
+ Nagisa! Hurry!
+ HERONAM crisis!!Nagisa:
+I'm all right, Doctor.
+HERONAM's doing well.
+Doctor, you're biased.","アキハバラ:
+ナギサくん!はやく!
+HERONAMの 一大事だっ!!ナギサ:
+だいじょうぶですよ 博士
+HERONAMは うまくやってますよ
+博士は 本当に親バカですね˳",,
+CEB28,AF92B,"[POS:4,13][BOX:C,4,FF][SFX:0][DLY:5][TPL:3]No kidding.[N]We escaped from there![N]Why are we going back![PAU:64][CLR][SFX:0][DLY:5][TPL:4]You don't have to go.[N]I smell a scoop![N]I've got to go![PAU:64][CLR][SFX:0][DLY:5][TPL:3]Whose spaceship do you[N]think you're using!?[PAU:64][DES]","[POS:4,13][BOX:C,4,FF][SFX:0][DLY:6][TPL:3]じょーだんじゃないよ[N]せっかく にげだせたのに[N]なんでまた もどるんだよ?[PAU:64][CLR][SFX:0][DLY:6][TPL:4]別に ついてこなくたっていいのよ[N]特ダネの においがするのよ![N]じっとしていられないわっ![PAU:64][CLR][SFX:0][DLY:6][TPL:3]おいっ!だれの宇宙船で[N]移動してると思ってるんだよ!?[PAU:64][DES]","Kotetsu:
+No kidding.
+We escaped from there!
+Why are we going back!Mint:
+You don't have to go.
+I smell a scoop!
+I've got to go!Kotetsu:
+Whose spaceship do you
+think you're using!?","コテツ:
+じょーだんじゃないよ
+せっかく にげだせたのに
+なんでまた もどるんだよ?ミント:
+別に ついてこなくたっていいのよ
+特ダネの においがするのよ!
+じっとしていられないわっ!コテツ:
+おいっ!だれの宇宙船で
+移動してると思ってるんだよ!?",,
+CEC09,AFA09,"[CLR][SFX:0][DLY:5][TPL:2]Not...[PAU:1E] Not like that![N]...[PAU:14]But...[PAU:1E]Anyway, [N][PAU:1E]let's go![PAU:64][DES]",[CLR][SFX:0][DLY:6][TPL:2]そ·[PAU:1E]そんなのではないぞ![N]···[PAU:14]だが···[PAU:1E]とにかくだな[N][PAU:1E]は·はやく 行こう![PAU:64][DES],"Akihabara:
+Not... Not like that!
+...But...Anyway, 
+let's go!","アキハバラ:
+そ·そんなのではないぞ!
+···だが···とにかくだな
+は·はやく 行こう!",,
+CECBA,AFAB7,"[CLR][SFX:0][DLY:5][TPL:4]What a whiner!![N]Hurry, or we'll[N]lose the scoop!![PAU:64][DES]",[CLR][SFX:0][DLY:6][TPL:4]つべこべ うるさい男ね![N]はやくしないと[N]特ダネが にげちゃうわ!![PAU:64][DES],"Mint:
+What a whiner!!
+Hurry, or we'll
+lose the scoop!!","ミント:
+つべこべ うるさい男ね!
+はやくしないと
+特ダネが にげちゃうわ!!",,
+CED30,AFB28,[CLR][SFX:0][DLY:5][TPL:3]...What a woman![N][PAU:1E]What is the smell[N]of a scoop!?[PAU:78][DES],[CLR][SFX:0][DLY:6][TPL:3]···ったく なんて女だよっ[N][PAU:1E]だいたい 特ダネのにおいって[N]どんな においだよっ!?[PAU:78][DES],"Kotetsu:
+...What a woman!
+What is the smell
+of a scoop!?","コテツ:
+···ったく なんて女だよっ
+だいたい 特ダネのにおいって
+どんな においだよっ!?",,

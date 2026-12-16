@@ -1,0 +1,367 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9C187,9BE44,[DEF][TPL:12]...I don't understand...[N][PAU:28]Well...[N]Who are you?[END],[DEF][TPL:12]···あたしには わからないわ[N][PAU:28]じゃあ あなたは···[N]いったい なにものなの?[END],"Cookie:
+...I don't understand...
+Well...
+Who are you?","ミルフィ:
+···あたしには わからないわ
+じゃあ あなたは···
+いったい なにものなの?",,
+9C1B4,9BE72,[DEF][TPL:12]The [TPL:1A] is [PAL:2]Napoleon[PAL:0].[FIN]He's valuable to us.[N]His bark is worse[N][PAU:1E]than his bite.[END],[DEF][TPL:12]あの[TPL:1A]は[PAL:2]ナポレオン[PAL:0]と言って[N]私たちの 大切な仲間なの[N]私たち以外の人には 口が悪いけど[N][PAU:1E]気をわるくしないでね˳[END],"Cookie:
+The Robot is Napoleon.
+
+He's valuable to us.
+His bark is worse
+than his bite.","ミルフィ:
+あのロボットはナポレオンと言って
+私たちの 大切な仲間なの
+私たち以外の人には 口が悪いけど
+気をわるくしないでね˳",,
+9C1FD,9BEC3,[DEF][TPL:12]Sorry we got you caught[N]up in this.[FIN]But you look reliable[N]from the first.[N][PAU:1E]I wonder why.[END],[DEF][TPL:12]見ず知らずの あなたを[N]まきこんで ごめんなさいね[FIN]でも あなたなら信用できそうなの[N]はじめて会ったのに···[N][PAU:1E]なぜかしらね˳[END],"Cookie:
+Sorry we got you caught
+up in this.
+
+But you look reliable
+from the first.
+I wonder why.","ミルフィ:
+見ず知らずの あなたを
+まきこんで ごめんなさいね
+
+でも あなたなら信用できそうなの
+はじめて会ったのに···
+なぜかしらね˳",,
+9C24A,9BF0D,[DEF][TPL:12]Rask ...[PAU:1E] isn't it?[N][PAU:1E]I heard from Napoleon.[N]Rask is injured?[FIN]I'm worried...[PAU:1E]But I[N]can't leave here...[FIN]What?[PAU:1E] Napoleon and Gateau?[N][PAU:1E]Someone stole something[N]important from Rask.[FIN]He went to the[N][PAL:2]Cave[PAL:0] to look.[N]If anybody gets their[N]hands on it...[END],[DEF][TPL:12]ラスク···[PAU:1E]じゃないわね[N][PAU:1E]ナポレオンから 聞いたわ[N][PAL:0]ラスクは ケガをしてるんですって?[FIN]心配だわ···[PAU:1E]でも 私は[N]ここを はなれるわけには[N]いかないし···[FIN]え?[PAU:1E]ナポレオンとガトー?[N][PAU:1E]ラスクが とても大切なものを[N]だれかに うばわれたらしいの[FIN]それを さがしに[N][PAL:2]どうくつ[PAL:0]へ 行ったわ[N]あれが だれかの手にわたったら[N]大変なことになるから···˳[END],"Cookie:
+Rask ... isn't it?
+I heard from Napoleon.
+Rask is injured?
+
+I'm worried...But I
+can't leave here...
+
+What? Napoleon and Gateau?
+Someone stole something
+important from Rask.
+
+He went to the
+Cave to look.
+If anybody gets their
+hands on it...","ミルフィ:
+ラスク···じゃないわね
+ナポレオンから 聞いたわ
+ラスクは ケガをしてるんですって?
+
+心配だわ···でも 私は
+ここを はなれるわけには
+いかないし···
+
+え?ナポレオンとガトー?
+ラスクが とても大切なものを
+だれかに うばわれたらしいの
+
+それを さがしに
+どうくつへ 行ったわ
+あれが だれかの手にわたったら
+大変なことになるから···˳",,
+9C327,9BFE5,"[DEF][TPL:12]We came from [N]another planet...[N][PAU:1E]Can you believe that?[FIN]Rask, Gateau and I all[N]did the same job.[N]In spite of that...[N][PAU:1E]Why did Rask...[END]",[DEF][TPL:12]私たちはね[N]ちがう星から やってきたの···[N][PAU:1E]信じて もらえるかしら?[FIN]ラスクとガトーとわたしは[N]同じ仕事をしていたの[N]それなのに···[N][PAU:1E]ラスクは どうして···˳[END],"Cookie:
+We came from 
+another planet...
+Can you believe that?
+
+Rask, Gateau and I all
+did the same job.
+In spite of that...
+Why did Rask...","ミルフィ:
+私たちはね
+ちがう星から やってきたの···
+信じて もらえるかしら?
+
+ラスクとガトーとわたしは
+同じ仕事をしていたの
+それなのに···
+ラスクは どうして···˳",,
+9C39D,9C04B,"[DF2][TPL:D]It was [PAL:2]Rask[PAL:0]?[N][PAU:1E]...[PAU:28] Didn't he tell[N]you anything?[FIN][TPL:12]He seemed distracted.[FIN]As usual...[N][PAU:1E]Still, I told him about[N]this place...[END]",[DF2][TPL:D]本当に [PAL:2]ラスク[PAL:0]だったのか?[N][PAU:1E]···[PAU:28]それで あいつは[N]何か 言っていなかったか?[FIN][TPL:12]なんだか ぼおっとしていたけど[N]それは いつものことだし···[N][PAU:1E]とりあえず この場所のことは[N]話してきたけど···˳[END],"Gateau:
+It was Rask?
+... Didn't he tell
+you anything?
+
+Cookie:
+He seemed distracted.
+
+As usual...
+Still, I told him about
+this place...","ガトー:
+本当に ラスクだったのか?
+···それで あいつは
+何か 言っていなかったか?
+
+ミルフィ:
+なんだか ぼおっとしていたけど
+それは いつものことだし···
+とりあえず この場所のことは
+話してきたけど···˳",,
+9C416,9C0C6,"[DFT]...[PAU:1E]Rask![PAU:1E] We were just![N]talking about you![FIN]Hey, [PAU:1E]why did you[N][PAU:1E]leave [PAL:2]Choco[PAL:0]?[N]What happened to you?[N][PAU:1E]And [TPL:0].....?[END]",[DFT]···[PAU:1E]ラスク![PAU:1E]よかった![N]今 あなたのことを話してた所よ[FIN]ねえ [PAU:1E]いったい何があったの?[N][PAU:1E]どうして [PAL:2]ショコラ星[PAL:0]から[N]ぬけ出したりしたのよ?[N][PAU:1E]それに [TPL:0]はどうしたの?[END],"...Rask! We were just!
+talking about you!
+
+Hey, why did you
+leave Choco?
+What happened to you?
+And Tetron.....?","···ラスク!よかった!
+今 あなたのことを話してた所よ
+
+ねえ いったい何があったの?
+どうして ショコラ星から
+ぬけ出したりしたのよ?
+それに ティアトロンはどうしたの?",,
+9C474,9C132,[DEF][TPL:12]Wait a second![END],[DEF][TPL:12]ちょっと 待って![END],"Cookie:
+Wait a second!","ミルフィ:
+ちょっと 待って!",,
+9C486,9C140,[DEF]Haven't you seen[N]your double?[N][PAU:28]...What?[PAU:1E] In the town?[N][PAU:1E]Really?[END],[DEF]あなた 自分にそっくりの男を[N]見たことはない?[N][PAU:28]···え?[PAU:1E]あの町の 民家に?[N][PAU:1E]本当なの?[END],"Haven't you seen
+your double?
+...What? In the town?
+Really?","あなた 自分にそっくりの男を
+見たことはない?
+···え?あの町の 民家に?
+本当なの?",,
+9C4C2,9C17D,"[DF2][TPL:D]Cookie, [PAU:1E]wait.[FIN]Let him show us[N]whether it's true or not.[N]Then check with Napoleon.[END]",[DF2][TPL:D]ミルフィ[PAU:1E] 待て[N][PAU:1E]こいつの言うことが 本当かどうか[N]こいつに 案内をさせて[N]ナポレオンに たしかめさせよう˳[END],"Gateau:
+Cookie, wait.
+
+Let him show us
+whether it's true or not.
+Then check with Napoleon.","ガトー:
+ミルフィ 待て
+こいつの言うことが 本当かどうか
+こいつに 案内をさせて
+ナポレオンに たしかめさせよう˳",,
+9C508,9C1C4,"[DFT][TPL:12]Hey, [PAU:1E]then I...[END]",[DFT][TPL:12]あら [PAU:1E]それなら私が···˳[END],"Cookie:
+Hey, then I...","ミルフィ:
+あら それなら私が···˳",,
+9C519,9C1D8,"[DF2][TPL:D]You and I can't tell.[N][PAU:1E]But he's very suspicious,[N]we'll have to watch him.[END]",[DF2][TPL:D]お前や俺では 見わけがつかん[N][PAU:1E]それにこいつは どうもあやしい[N]目をはなすわけには いかない˳[END],"Gateau:
+You and I can't tell.
+But he's very suspicious,
+we'll have to watch him.","ガトー:
+お前や俺では 見わけがつかん
+それにこいつは どうもあやしい
+目をはなすわけには いかない˳",,
+9C554,9C210,[DEF][TPL:12]...............[N][PAU:1E].......... I see.[NXT],[DEF][TPL:12]···············[N][PAU:1E]··········わかったわ[NXT],"Cookie:
+...............
+.......... I see.","ミルフィ:
+···············
+··········わかったわ",,
+9C57B,9C235,[END],[END],,,,
+9C57C,9C236,[DEF]I want you to return[N]where Rask and the[N]Robot are.[FIN][PAU:1E]I won't abuse your[N]trust... [PAU:1E]Please.[END],[DEF]ねえ [PAU:28]あなたに あの[TPL:1A]と[N]ラスクのいる場所に 行ってほしいの[N][PAU:1E]あなたのことは 悪いようには[N]しないから···[PAU:1E]おねがいよ˳[END],"I want you to return
+where Rask and the
+Robot are.
+
+I won't abuse your
+trust... Please.","ねえ あなたに あのロボットと
+ラスクのいる場所に 行ってほしいの
+あなたのことは 悪いようには
+しないから···おねがいよ˳",,
+9C5C3,9C281,[DEF]...I was surprised![N]You can change to[N]that shape? Let's see[N]what you really are.[END],[DEF]···おどろいたわ[N]あなた そんな姿になれるの?[N]でも 私たちにはあなたの[N]本当の姿は 見えてしまうのよ˳[END],"...I was surprised!
+You can change to
+that shape? Let's see
+what you really are.","···おどろいたわ
+あなた そんな姿になれるの?
+でも 私たちにはあなたの
+本当の姿は 見えてしまうのよ˳",,
+9C6EC,9C3B1,[DEF][TPL:D]............[N][PAU:28]Are you trying to[N]deceive me?[END],[DEF][TPL:D]············[N][PAU:28]きさま まさか俺を[N]だまそうとしてるんじゃないのか?[END],"Gateau:
+............
+Are you trying to
+deceive me?","ガトー:
+············
+きさま まさか俺を
+だまそうとしてるんじゃないのか?",,
+9C713,9C3DF,"[DEF][TPL:D]Rask?[PAU:1E] Whatever![N][PAU:14]What are you thinking[N]of, fool?[FIN]What?[PAU:14] This [TPL:0]'s[N]defective?[N][PAU:1E]Ha ha. [PAU:14]That old[N]trick won't fool me![FIN]You were always like that,[N][PAU:14]Rask.[N][PAU:1E]Always ahead of me[N]with that smiling face...[FIN]This [TPL:0][N]was your invention, too.[N][PAU:14]But you refuse to[N]use it this way...[FIN]So I'll use it.[N][PAU:14]With this Prism I'll see[N]the past, [PAU:A]future, [PAU:A]and[N]control the flow of time![END]",[DEF][TPL:D]ラスクか?[PAU:1E]いや どちらでもいい[N][PAU:14]のこのこ 現れたか[N]バカなやつめ[FIN]なに?[PAU:14]この[TPL:0]は[N]不完全体だと?[N][PAU:1E]はははっ [PAU:14]そんな手に[N]だまされると 思っているのか?[FIN]おまえは いつもそうだったよ[N][PAU:14]ラスク[N][PAU:1E]にこやかな顔をして いつのまにか[N]おれの前を 走っている···[FIN]たしかに この[TPL:0]も[N]おまえの 発明品だ[N][PAU:14]しかし おまえは これの使用を[N]こばんだ···[FIN]だから このおれが使ってやるのさ[N][PAU:14]時を見るプリズムで[N]過去を [PAU:A]未来を [PAU:A]自由にのぞき[N]時の流れを あやつってやる![END],"Gateau:
+Rask? Whatever!
+What are you thinking
+of, fool?
+
+What? This Tetron's
+defective?
+Ha ha. That old
+trick won't fool me!
+
+You were always like that,
+Rask.
+Always ahead of me
+with that smiling face...
+
+This Tetron
+was your invention, too.
+But you refuse to
+use it this way...
+
+So I'll use it.
+With this Prism I'll see
+the past, future, and
+control the flow of time!","ガトー:
+ラスクか?いや どちらでもいい
+のこのこ 現れたか
+バカなやつめ
+
+なに?このティアトロンは
+不完全体だと?
+はははっ そんな手に
+だまされると 思っているのか?
+
+おまえは いつもそうだったよ
+ラスク
+にこやかな顔をして いつのまにか
+おれの前を 走っている···
+
+たしかに このティアトロンも
+おまえの 発明品だ
+しかし おまえは これの使用を
+こばんだ···
+
+だから このおれが使ってやるのさ
+時を見るプリズムで
+過去を 未来を 自由にのぞき
+時の流れを あやつってやる!",,
+9C848,9C500,"[DF2][TPL:C]Gateau, [N]such a frightful thing!![N]Cookie will oppose it![FIN][TPL:D]This ship is leaving soon.[N]I'll continue research[N]where people can't see it.[FIN]Napoleon[N]After we leave here[N]I'll rebuild your memory.[N]You'll be my Assistant.[FIN][TPL:C]I'm a [PAU:1E][TPL:1A].[N]I can't refuse you.[FIN]I'll prepare for[N]departure.[END]",[DF2][TPL:C]ガトー樣っ[N]な·なんと おそろしいことを![N]ミルフィ樣も 反対なさいます![FIN][TPL:D]關係ない もうすぐこの船は発進する[N]私は どこか人の目にふれぬ場所で[N]この 研究を進めるつもりだ[FIN]ナポレオン[N]お前は この星を飛び立ったら[N]メモリーを 改造してやろう[N]今後は 私の助手として働くのだ˳[FIN][TPL:C]···[PAU:1E][TPL:1A]であるワタシは[N]あなたには さからえません[N][PAU:1E]···出発の準備をしてまいります˳[END],"Napoleon:
+Gateau, 
+such a frightful thing!!
+Cookie will oppose it!
+
+Gateau:
+This ship is leaving soon.
+I'll continue research
+where people can't see it.
+
+Napoleon
+After we leave here
+I'll rebuild your memory.
+You'll be my Assistant.
+
+Napoleon:
+I'm a Robot.
+I can't refuse you.
+
+I'll prepare for
+departure.","ナポレオン:
+ガトー樣っ
+な·なんと おそろしいことを!
+ミルフィ樣も 反対なさいます!
+
+ガトー:
+關係ない もうすぐこの船は発進する
+私は どこか人の目にふれぬ場所で
+この 研究を進めるつもりだ
+
+ナポレオン
+お前は この星を飛び立ったら
+メモリーを 改造してやろう
+今後は 私の助手として働くのだ˳
+
+ナポレオン:
+···ロボットであるワタシは
+あなたには さからえません
+···出発の準備をしてまいります˳",,
+9C92D,9C5EE,[DF2][TPL:D]You see? The boy who[N]looks like Rask is[N]thwarting this plan.[PAU:3C][END],[DF2][TPL:D]···だが 見えるのだ···[N]この計画の じゃまをする[N]あの ラスクに似た少年が···˳[PAU:3C][END],"Gateau:
+You see? The boy who
+looks like Rask is
+thwarting this plan.","ガトー:
+···だが 見えるのだ···
+この計画の じゃまをする
+あの ラスクに似た少年が···˳",,
+9C961,9C628,[DEF]...What?![N]What's happening?![END],[DEF]···なんだ?![N]なにが おこったのだ?![END],"...What?!
+What's happening?!","···なんだ?!
+なにが おこったのだ?!",,
+9C97A,9C63F,[DEF][N][DLY:6]... [PAU:1E]No way... [PAU:3C]You?![END],[DEF][N][DLY:6]···[PAU:1E]まさか···[PAU:3C]こいつが?![END],"
+... No way... You?!","
+···まさか···こいつが?!",,
+9C996,9C657,[DEF]Do you think I[N]can't tell?[END],[DEF]ふざけた姿をして···[N]わからないとでも 思っているのか?[END],"Do you think I
+can't tell?","ふざけた姿をして···
+わからないとでも 思っているのか?",,
+9CAC0,9C78C,"[DEF][TPL:C]Rask built me,[N][PAU:1E]so I know[N]him well.[FIN]You're not Rask[N]...But[N][PAU:28]your personality is[N]like his...[END]",[DEF][TPL:C]ワタシは ラスク樣に作られた[N][PAU:1E]だから ラスク樣のことは[N]よく わかる[FIN]オマエは ラスク樣ではない[N]···だが[N][PAU:28]どこか ラスク樣と[N]おなじような所も···˳[END],"Napoleon:
+Rask built me,
+so I know
+him well.
+
+You're not Rask
+...But
+your personality is
+like his...","ナポレオン:
+ワタシは ラスク樣に作られた
+だから ラスク樣のことは
+よく わかる
+
+オマエは ラスク樣ではない
+···だが
+どこか ラスク樣と
+おなじような所も···˳",,
+9CB12,9C7F3,"[DEF][TPL:C]You're wrong, Cookie.[FIN][PAU:1E]This isn't Rask. The genes[N]are similar, but it's a[N]different person.[NXT]",[DEF][TPL:C]ちがいます ミルフィ樣[N][PAU:1E]この男は ラスク樣ではありません[N]遺伝子構成は よく似ていますが[N]別人です˳[NXT],"Napoleon:
+You're wrong, Cookie.
+
+This isn't Rask. The genes
+are similar, but it's a
+different person.","ナポレオン:
+ちがいます ミルフィ樣
+この男は ラスク樣ではありません
+遺伝子構成は よく似ていますが
+別人です˳",,
+9CB59,9C83A,[DEF][TPL:12]......[PAU:3C]What!? But the people[N][PAU:1E]of this planet can't find[N]this ship.[FIN]The culture level is[N]different![END],[DEF][TPL:12]······[PAU:3C]なんですって!?[N][PAU:1E]でも 変よ!この星の人間が[N]宇宙船を 見つけられるわけないわ[N]文化レベルが ちがいすぎるもの![END],"Cookie:
+......What!? But the people
+of this planet can't find
+this ship.
+
+The culture level is
+different!","ミルフィ:
+······なんですって!?
+でも 変よ!この星の人間が
+宇宙船を 見つけられるわけないわ
+文化レベルが ちがいすぎるもの!",,
+9CBB1,9C88C,[TPL:12]......[PAU:3C]What did you say!?[N][PAU:1E]I thought you were[N]Rask. I can't believe[N]I made that mistake.[END],[TPL:12]······[PAU:3C]なんですって!?[N][PAU:1E]でも···ラスクだと思ったのよ[N]私が ラスクと他人を[N]まちがえるなんて···˳[END],"Cookie:
+......What did you say!?
+I thought you were
+Rask. I can't believe
+I made that mistake.","ミルフィ:
+······なんですって!?
+でも···ラスクだと思ったのよ
+私が ラスクと他人を
+まちがえるなんて···˳",,
+9CBF8,9C8D1,"[DEF][TPL:C]I can't stand following[N]humans like you,[N]but I must follow orders.[FIN]I don't want to be found[N]out, so I[N][PAL:2]hide my form[PAL:0].[N]I'll follow you.[FIN]I'm warning you...[N]Take me to Rask[N]right away...[N][PAU:1E]Remember that.[END]",[DEF][TPL:C]オマエのような ニンゲンの[N]後を步くのは 気が すすまぬが[N]ミルフィ樣の ご命令とあれば[N]仕方あるまい[FIN]ワタシは この世界の人間に[N]けいかいされぬよう[N][PAL:2]姿をかくして[N][PAL:0]オマエの後を ついて行く[FIN]だがオマエが すみやかに[N]ラスク樣の所に 案内せねば[N]すかさず けいこくをあたえる[N][PAU:1E]よく おぼえておくのだな˳[END],"Napoleon:
+I can't stand following
+humans like you,
+but I must follow orders.
+
+I don't want to be found
+out, so I
+hide my form.
+I'll follow you.
+
+I'm warning you...
+Take me to Rask
+right away...
+Remember that.","ナポレオン:
+オマエのような ニンゲンの
+後を步くのは 気が すすまぬが
+ミルフィ樣の ご命令とあれば
+仕方あるまい
+
+ワタシは この世界の人間に
+けいかいされぬよう
+姿をかくして
+オマエの後を ついて行く
+
+だがオマエが すみやかに
+ラスク樣の所に 案内せねば
+すかさず けいこくをあたえる
+よく おぼえておくのだな˳",,
+9CCA9,9C993,"[DF2][TPL:C]Gateau, what are[N]you thinking!?[FIN]This Tetron tells[N]you what to do?[NXT]",[DF2][TPL:C]ガトー樣 一体何を[N]お考えなんです!?[FIN]このティアトロンを使い[N]何を なさろうと言うのです?[NXT],"Napoleon:
+Gateau, what are
+you thinking!?
+
+This Tetron tells
+you what to do?","ナポレオン:
+ガトー樣 一体何を
+お考えなんです!?
+
+このティアトロンを使い
+何を なさろうと言うのです?",,
+9CCE1,9C9D1,[DF2][TPL:D]Do you want to know?[N]I'll tell you.[N]Look at this Tetron.[END],[DF2][TPL:D]知りたいか?ナポレオン[N]ならば 教えてやろう[N]この ティアトロンをのぞくがいい[END],"Gateau:
+Do you want to know?
+I'll tell you.
+Look at this Tetron.","ガトー:
+知りたいか?ナポレオン
+ならば 教えてやろう
+この ティアトロンをのぞくがいい",,

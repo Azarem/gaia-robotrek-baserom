@@ -1,0 +1,152 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8A51E,8D379,[DF2][TPL:15]Did I hear right?[N]What's Gateau going to do?[N]If the Princess...[END],[DF2][TPL:15]い·今の話は 本当か?[N]ガトーめ どういうつもりなのだ![N]姫に もしものことがあったら···[END],"Valet:
+Did I hear right?
+What's Gateau going to do?
+If the Princess...","じいや:
+い·今の話は 本当か?
+ガトーめ どういうつもりなのだ!
+姫に もしものことがあったら···",,
+8A554,8D3B2,"[DF2][TPL:15][NAM:0], [N]join the meeting.[N]Please help us.[END]",[DF2][TPL:15][NAM:0]樣も[N]会誄に ご参加くださらぬか[N]どうかお力を お貸しください˳[END],"Valet:
+HERONAM, 
+join the meeting.
+Please help us.","じいや:
+HERONAM樣も
+会誄に ご参加くださらぬか
+どうかお力を お貸しください˳",,
+8A574,8D3DF,"[DEF][TPL:15]Princess! [NAM:0]![N]You're safe![N]I'm so glad![FIN]Thank you so much,[N][NAM:0]![N]Choco is grateful[N]to you![FIN]It's not just[N]because of Tira.[N]Because of your [PAL:2]Scrap[PAL:0][N]we got some information.[FIN]I know you're tired, but[N]the Chief has news.[N]Please stop by.[END]",[DEF][TPL:15]姫樣![NAM:0]樣![N]ご無事でなによりです![N]じいは うれしゅうございます[FIN]本当にありがとうございます[N][NAM:0]さま![N]あなたは このショコラ星の[N]恩人でございます![FIN]ティラミス樣のことだけでは[N]ございません[N]あなた樣が持っていた[PAL:2]スクラップ[PAL:0]から[N]大変なことがわかったのです[FIN]おつかれとは 思いますが[N]研究所長から 話があるそうです[N]ぜひ お立ち会いくださいませ˳[END],"Valet:
+Princess! HERONAM!
+You're safe!
+I'm so glad!
+
+Thank you so much,
+HERONAM!
+Choco is grateful
+to you!
+
+It's not just
+because of Tira.
+Because of your Scrap
+we got some information.
+
+I know you're tired, but
+the Chief has news.
+Please stop by.","じいや:
+姫樣!HERONAM樣!
+ご無事でなによりです!
+じいは うれしゅうございます
+
+本当にありがとうございます
+HERONAMさま!
+あなたは このショコラ星の
+恩人でございます!
+
+ティラミス樣のことだけでは
+ございません
+あなた樣が持っていたスクラップから
+大変なことがわかったのです
+
+おつかれとは 思いますが
+研究所長から 話があるそうです
+ぜひ お立ち会いくださいませ˳",,
+8A677,8D4FF,[DF2][PAL:2]Soldier:[N][PAL:0]This is awful![N]A telegram from Gateau.[N]It... [PAU:1E]I......[NXT],[DF2][PAL:2]兵士:[N][PAL:0]大変です![N]ガトーから 通信が入りました[N]それが···[PAU:1E]あの······˳[NXT],"Soldier:
+This is awful!
+A telegram from Gateau.
+It... I......","兵士:
+大変です!
+ガトーから 通信が入りました
+それが···あの······˳",,
+8A6B6,8D538,[DF2][TPL:15]Tell me![N]And no excuses![FIN][PAL:2]Soldier:[N][PAL:0]I.. I'll read it.[FIN][PAL:2]Tira and the Tetron[N]are mine. You can't[N]win. Stop resisting! [N]Surrender now![FIN]Otherwise Tira[N]will lose her life.[N][N][PAU:3C][DLY:7]Hacker Ruler [PAU:14]Gateau[FIN][PAL:0][TPL:15]......[DLY:0]What! Is he the[N]Hacker's Ruler?[N][PAU:1E]I didn't think...[FIN]We have to do something![N][PAU:1E]Gather everyone in the[N]Meeting Room! We'll[N]decide what to do![END],[DF2][TPL:15]なんだ?もうしてみろ![N]言いわけなぞ 聞いてやらんぞ![FIN][PAL:2]兵士:[N][PAL:0]で·では 読みあげます[FIN][PAL:2]ティラミスと ティアトロンは[N]私の 手中にある[N]もはや ショコラ星に勝ち目はない[N]ていこうはやめ こうふくせよ[FIN]さもなくば ティラミスの[N]命は ないと思え[N][N][PAU:3C][DLY:7]ハッカー総統 [PAU:14]ガトー[FIN][PAL:0][TPL:15]······[DLY:0]なんと!あの男が[N]ハッカーの総統であったと?[N][PAU:1E]うかつであった···[FIN]こうしては おられん![N][PAU:1E]会誄室に 人を集めよ![N]早急に 今後のことを[N]相談せねばならん![END],"Valet:
+Tell me!
+And no excuses!
+
+Soldier:
+I.. I'll read it.
+
+Tira and the Tetron
+are mine. You can't
+win. Stop resisting! 
+Surrender now!
+
+Otherwise Tira
+will lose her life.
+
+Hacker Ruler Gateau
+
+Valet:
+......What! Is he the
+Hacker's Ruler?
+I didn't think...
+
+We have to do something!
+Gather everyone in the
+Meeting Room! We'll
+decide what to do!","じいや:
+なんだ?もうしてみろ!
+言いわけなぞ 聞いてやらんぞ!
+
+兵士:
+で·では 読みあげます
+
+ティラミスと ティアトロンは
+私の 手中にある
+もはや ショコラ星に勝ち目はない
+ていこうはやめ こうふくせよ
+
+さもなくば ティラミスの
+命は ないと思え
+
+ハッカー総統 ガトー
+
+じいや:
+······なんと!あの男が
+ハッカーの総統であったと?
+うかつであった···
+
+こうしては おられん!
+会誄室に 人を集めよ!
+早急に 今後のことを
+相談せねばならん!",,
+8A876,8D6DD,"[DEF][N][NAM:0], [N][PAU:14]wait.[END]",[DEF][N][NAM:0]樣[N][PAU:14]お待ちください˳[END],"
+HERONAM, 
+wait.","
+HERONAM樣
+お待ちください˳",,
+8A885,8D6F0,"[DEF][TPL:E]Uhmmm...[N][PAU:A]Have you seen the room[N][PAU:A]where I was arrested...[FIN][PAL:2]Where I was arrested[PAL:0][N][PAU:A]is a computer.[N][PAU:A][PAL:2]A Special Password[PAU:A][PAL:0][N]is needed to get in.[FIN]I remember what Gateau[N]used.[N][PAU:A][NAM:0], to help you[N]I'll tell you what it is.[FIN] [NAM:0] learns the [N][PAL:2] Special Password[PAL:0]![NXT]",[DEF][TPL:E]あの···私[N][PAU:A]とらえられていた部屋で[N][PAU:A]きいたことが ありまして···[FIN][PAL:2]私が とらえられていた部屋[PAL:0]の[N][PAU:A]コンピューターに入るには[N][PAU:A][PAL:2]特別なパスワード[PAU:A][PAL:0]が[N]必要なのだそうです[FIN]私 ガトーが使っておりましたのを[N]おぼえておりますわ[N][PAU:A][NAM:0]樣のお役にたつよう[N]お教えしておきます˳[FIN] [NAM:0]は[N][PAL:2] コンピューターパスワード[PAL:0]を[N] 教わった![NXT],"Tira:
+Uhmmm...
+Have you seen the room
+where I was arrested...
+
+Where I was arrested
+is a computer.
+A Special Password
+is needed to get in.
+
+I remember what Gateau
+used.
+HERONAM, to help you
+I'll tell you what it is.
+
+ HERONAM learns the 
+ Special Password!","ティラミス:
+あの···私
+とらえられていた部屋で
+きいたことが ありまして···
+
+私が とらえられていた部屋の
+コンピューターに入るには
+特別なパスワードが
+必要なのだそうです
+
+私 ガトーが使っておりましたのを
+おぼえておりますわ
+HERONAM樣のお役にたつよう
+お教えしておきます˳
+
+ HERONAMは
+ コンピューターパスワードを
+ 教わった!",,
+8A962,8D7C4,[DEF][TPL:E]Please [PAU:A]take care.[N][PAU:A]Come back [PAU:A]safely.[END],[DEF][TPL:E]くれぐれも[PAU:A] お気をつけて[N][PAU:A]ご無事で[PAU:A]おもどりくださいませね˳[END],"Tira:
+Please take care.
+Come back safely.","ティラミス:
+くれぐれも お気をつけて
+ご無事でおもどりくださいませね˳",,

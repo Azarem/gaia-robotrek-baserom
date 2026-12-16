@@ -1,0 +1,42 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8D03D,8FE70,"[POS:8,14][BOX:8,1,0][SFX:0]......Hey![END]","[POS:8,14][BOX:8,1,0][SFX:0]······おい[END]",......Hey!,······おい,,
+8D051,8FE82,"[DEF]......Hey!![N][PAU:1E]Wake up, I said.[N]Didn't you hear me![END]",[DEF]おい こらっ![N][PAU:1E]おきろって 言ってるのが[N]聞こえねえのかよっ![END],"......Hey!!
+Wake up, I said.
+Didn't you hear me!","おい こらっ!
+おきろって 言ってるのが
+聞こえねえのかよっ!",,
+8D083,8FEA7,"[DEF][TPL:3]I have to take care of you[N][PAU:3C]all the time![N]Don't you remember me?[FIN]Hey, it's me.[N]Kotetsu.[N][PAU:1E]It's been a long time.[FIN]You surprised me.[N][PAU:1E]I was looking for[N]valuables on the downed[N]ship, and saw you there.[FIN][PAU:1E]When you calm down, come[N][PAU:1E]here. I'll tell you all[N]my stories. Your head[N]will be full![END]",[DEF][TPL:3]ったく 世話のやけるやつだぜ[N][PAU:3C]なんだよ おめえ[N]オレの顔を わすれちまったのか?[FIN]そうだよ オレだよ[N]コテツさんだよ[N][PAU:1E]久しぶりじゃねえかよ[FIN]しかし びっくりしたぜ[N][PAU:1E]こわれた宇宙船から[N]めぼしいものを さがそうと思ったら[N]見た顔が たおれてるんだもんな[FIN]ま [PAU:1E]おちついたら こっちに来な[N][PAU:1E]いきなり いろいろ話したら[N]おまえの少ない おつむが[N]いっぱいになっちまうからな˳[END],"Kotetsu:
+I have to take care of you
+all the time!
+Don't you remember me?
+
+Hey, it's me.
+Kotetsu.
+It's been a long time.
+
+You surprised me.
+I was looking for
+valuables on the downed
+ship, and saw you there.
+
+When you calm down, come
+here. I'll tell you all
+my stories. Your head
+will be full!","コテツ:
+ったく 世話のやけるやつだぜ
+なんだよ おめえ
+オレの顔を わすれちまったのか?
+
+そうだよ オレだよ
+コテツさんだよ
+久しぶりじゃねえかよ
+
+しかし びっくりしたぜ
+こわれた宇宙船から
+めぼしいものを さがそうと思ったら
+見た顔が たおれてるんだもんな
+
+ま おちついたら こっちに来な
+いきなり いろいろ話したら
+おまえの少ない おつむが
+いっぱいになっちまうからな˳",,

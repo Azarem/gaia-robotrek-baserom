@@ -1,0 +1,56 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+A969F,A95B3,"[DEF]...You..[N][PAU:1E]You're the freeloader[N]at Polon's house.[N]Who are you, anyway?![FIN]If you bother Polon[N]you'll be sorry![N]You will! Something[N]will happen to you![END]",[DEF]···お·[PAU:1E]お前かっ![N]ポロンさんの家に ころがりこんだ[N]どこぞの 馬の骨というのはっ![FIN]ポ·ポロンさんに[N]みょうなマネをしてみろ![N]ほんとに ほんとに[N]ひどい目にあわすからなっ![END],"...You..
+You're the freeloader
+at Polon's house.
+Who are you, anyway?!
+
+If you bother Polon
+you'll be sorry!
+You will! Something
+will happen to you!","···お·お前かっ!
+ポロンさんの家に ころがりこんだ
+どこぞの 馬の骨というのはっ!
+
+ポ·ポロンさんに
+みょうなマネをしてみろ!
+ほんとに ほんとに
+ひどい目にあわすからなっ!",,
+A9724,A961D,[DEF]I... I just thought I'd[N]bring some flowers [N]for Polon![N][PAU:14]You get out![END],[DEF]わ·わたしは ポロンさんに[N]お·お花を とどけようと思って[N]来ただけだっ![N][PAU:14]お前の方こそ 出ていけっ![END],"I... I just thought I'd
+bring some flowers 
+for Polon!
+You get out!","わ·わたしは ポロンさんに
+お·お花を とどけようと思って
+来ただけだっ!
+お前の方こそ 出ていけっ!",,
+A9755,A965C,[DEF]Even a mouse is[N]beautiful if it's in[N]Polon's house![END],[DEF]ネズミだって ポロンさんの[N]家のものなら[N]なんだって びゅーてぃほーだぞ![END],"Even a mouse is
+beautiful if it's in
+Polon's house!","ネズミだって ポロンさんの
+家のものなら
+なんだって びゅーてぃほーだぞ!",,
+A9BDD,A9AED,[DEF][TPL:10]Rask's friend is visiting.[N]He asked me to[N]leave them alone...[NXT],[DEF][TPL:10]今與に ラスクさんの[N]おともだちが 見えてるんです[N]ふたりっきりにしてくれって···[NXT],"Polon:
+Rask's friend is visiting.
+He asked me to
+leave them alone...","ポロン:
+今與に ラスクさんの
+おともだちが 見えてるんです
+ふたりっきりにしてくれって···",,
+A9C1B,A9B20,"[DEF]Rask has a place to[N]go home to...[N][PAU:1E]That's normal, but I[N]somehow feel lonely.[END]",[DEF]ラスクさんには 帰る場所が[N]あるんですよね···[N][PAU:1E]あたりまえのことなのに[N]なんだか とても さびしいわ˳[END],"Rask has a place to
+go home to...
+That's normal, but I
+somehow feel lonely.","ラスクさんには 帰る場所が
+あるんですよね···
+あたりまえのことなのに
+なんだか とても さびしいわ˳",,
+A9C5D,A9B5D,"[DEF][TPL:10]Just take it easy.[N][PAU:14]Take a nap, I'll make[N]some chicken soup.[END]",[DEF][TPL:10]無理しないでください[N][PAU:14]今 おかゆを作りますから[N]こちらの部屋で ねていてください˳[END],"Polon:
+Just take it easy.
+Take a nap, I'll make
+some chicken soup.","ポロン:
+無理しないでください
+今 おかゆを作りますから
+こちらの部屋で ねていてください˳",,
+A9C8F,A9B92,[DEF][PAU:1E][TPL:10]Wah-a-a-a-a-ah!![DES],[DEF][PAU:1E][TPL:10]きゃーーーーーーーーーーーーーっ![DES],"Polon:
+Wah-a-a-a-a-ah!!","ポロン:
+きゃーーーーーーーーーーーーーっ!",,
+A9CA6,A9BAC,"[DEF]Oh, little mouse,[N]why am I so lonely...[END]",[DEF]なんでなのかしらね ネズミさん[N]こんなにさびしいのは···˳[END],"Oh, little mouse,
+why am I so lonely...","なんでなのかしらね ネズミさん
+こんなにさびしいのは···˳",,

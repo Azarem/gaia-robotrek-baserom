@@ -1,0 +1,106 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+ABA64,AB97B,"[DEF][TPL:13]This is[N]John Paul Belmont.[N]You call him Count Prinky.[FIN]Count, I was thinking of[N]building a mansion[N]around here...[N][PAU:1E]But there was a problem.[END]",[DEF][TPL:13]こちらに いらっしゃるのは[N]ジャン·ポール·ベルモントポリンキーはくしゃく樣です[FIN]はくしゃく樣は この土地に[N]おやしきを 建てようと[N]お考えだったのですが···[N][PAU:1E]いやはや 不都合がありまして˳[END],"Igor:
+This is
+John Paul Belmont.
+You call him Count Prinky.
+
+Count, I was thinking of
+building a mansion
+around here...
+But there was a problem.","イゴール:
+こちらに いらっしゃるのは
+ジャン·ポール·ベルモントポリンキーはくしゃく樣です
+
+はくしゃく樣は この土地に
+おやしきを 建てようと
+お考えだったのですが···
+いやはや 不都合がありまして˳",,
+ABADB,AB9F2,"[DEF][TPL:13]Sir, this is an[N]unlucky place.[N][PAU:1E]Pick another place.[FIN][TPL:14]...Hmmm.[FIN][PAU:1E]I thought it would be[N]a good spot, but...[N][PAU:1E]I'm sorry.[END]",[DEF][TPL:13]だんな樣 やはりこの場所は[N]えんぎが 悪うございます[N][PAU:1E]場所を変えた方が よろしいかと˳[FIN][TPL:14]···ううむ[N][PAU:1E]せっかく よい場所と[N]思っておったが···[PAU:1E]無念よのう˳[END],"Igor:
+Sir, this is an
+unlucky place.
+Pick another place.
+
+Count Prinky:
+...Hmmm.
+
+I thought it would be
+a good spot, but...
+I'm sorry.","イゴール:
+だんな樣 やはりこの場所は
+えんぎが 悪うございます
+場所を変えた方が よろしいかと˳
+
+ポリンキーはくしゃく:
+···ううむ
+せっかく よい場所と
+思っておったが···無念よのう˳",,
+ABB43,ABA59,[DEF]Well... A mouse?[END],[DEF]はて···ネズミ?[END],Well... A mouse?,はて···ネズミ?,,
+ABBCB,ABADC,"[DEF][TPL:14]It's a good time to come[N]here. Look at this![FIN]There's nothing here,[N]but it's still strange...[N][PAU:1E]If you walk like this, [N][PAL:2]something[PAL:0] is here![FIN]A big place like this[N]would be a good place to[N]build, but....[N][PAU:1E]I have to give up.[END]",[DEF][TPL:14]これは よい所に人が来られた[N]客人 よく見てみるがいい[FIN]この土地には なにもないが[N]さても 不可思誄[N][PAU:1E]こうして 步いてみると[N][PAL:2]なにか[PAL:0]が ここにあるのだ![FIN]広くて よろしき土地にて[N]ここに 我がやしきを建てようと[N]思っておったのだが···[N][PAU:1E]あきらめねば なるまいな˳[END],"Count Prinky:
+It's a good time to come
+here. Look at this!
+
+There's nothing here,
+but it's still strange...
+If you walk like this, 
+something is here!
+
+A big place like this
+would be a good place to
+build, but....
+I have to give up.","ポリンキーはくしゃく:
+これは よい所に人が来られた
+客人 よく見てみるがいい
+
+この土地には なにもないが
+さても 不可思誄
+こうして 步いてみると
+なにかが ここにあるのだ!
+
+広くて よろしき土地にて
+ここに 我がやしきを建てようと
+思っておったのだが···
+あきらめねば なるまいな˳",,
+ABC74,ABB7F,"[DEF][TPL:14]...Igor, did you see that![N]That boy![FIN][TPL:13]Yes, I saw him! He went[N]in where there was[N]nothing, then appeared![FIN][TPL:14]A mysterious boy. I want[N]him to come and play when[N]the house is done.[FIN]Well,[PAU:1E] we have to look[N]for another place.[FIN]I'll build somewhere in[N]this forest. I hope that[N]he will come to visit.[N][PAU:1E]Well, Igor. Let's go.[END]",[DEF][TPL:14]···見たか イゴール![N]あの 少年を![FIN][TPL:13]見ましたとも だんなさま![N]何もない所へ 入り[N]そして あらわれました![FIN][TPL:14]さても ふしぎな少年よ[N]ぜひ我が館が 完成したおりには[N]遊びに来てほしいものだ[FIN]さて [PAU:1E]我らは 館を建てる場所を[N]他に 求めなければいけぬな[FIN]この森の いずこかに建てるゆえ[N]ぜひ たずねてほしく思うぞ[N][PAU:1E]さあ イゴール[N]そろそろ まいろう˳[END],"Count Prinky:
+...Igor, did you see that!
+That boy!
+
+Igor:
+Yes, I saw him! He went
+in where there was
+nothing, then appeared!
+
+Count Prinky:
+A mysterious boy. I want
+him to come and play when
+the house is done.
+
+Well, we have to look
+for another place.
+
+I'll build somewhere in
+this forest. I hope that
+he will come to visit.
+Well, Igor. Let's go.","ポリンキーはくしゃく:
+···見たか イゴール!
+あの 少年を!
+
+イゴール:
+見ましたとも だんなさま!
+何もない所へ 入り
+そして あらわれました!
+
+ポリンキーはくしゃく:
+さても ふしぎな少年よ
+ぜひ我が館が 完成したおりには
+遊びに来てほしいものだ
+
+さて 我らは 館を建てる場所を
+他に 求めなければいけぬな
+
+この森の いずこかに建てるゆえ
+ぜひ たずねてほしく思うぞ
+さあ イゴール
+そろそろ まいろう˳",,
+ABD73,ABC58,[DEF]Hmmm... Such a[N]friendly mouse.[END],[DEF]ふむ ずいぶんと[N]あいきょうのある ネズミだな˳[END],"Hmmm... Such a
+friendly mouse.","ふむ ずいぶんと
+あいきょうのある ネズミだな˳",,

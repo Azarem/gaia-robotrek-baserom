@@ -1,0 +1,108 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+C976A,15961F,[DEF]I'm sorry![N]I won't escape again![N][PAU:78]...What?[N]Are you a Hacker?[END],[DEF]ご·ごめんなさいっ![N]もう にげだしたりしませんっ![N][PAU:78]···なんだ[N]ハッカーの人じゃないのか˳[END],"I'm sorry!
+I won't escape again!
+...What?
+Are you a Hacker?","ご·ごめんなさいっ!
+もう にげだしたりしませんっ!
+···なんだ
+ハッカーの人じゃないのか˳",,
+C979F,159655,"[DEF]I was a Hacker[N]Soldier, but I[N]heard something awful.[N]I got scared and ran.[FIN]The Hackers have built[N]a terrible Laser weapon[N]in order to take over[N]this planet...[FIN]I had no idea they[N]had such a terrible[N]plan in mind...[N][PAU:1E]It makes me shudder.[FIN][::]You should have[N]the Jewel Box that's in[N]this cave. Open it up.[N]I don't want it anymore.[END]",[DEF]ボクは ハッカーの[N]戦闘員をしてたんだけど[N]大変なことを きいて[N]こわくなって にげてきたんだ[FIN]ハッカーは この星を[N]自分の手におさめるために[N]おそろしい レーザー兵器を[N]作ってるんだよ···[FIN]ボク しらなかったんだよ[N]ハッカーが そんな[N]おそろしいことを[N]かんがえてるなんて···[PAU:1E]ぶるぶる[FIN][::]このどうくつの中の宝箱は[N]君が 持っていっていいよ[N]宝箱を あけてみてごらん[N]ボクにはもう いらないものだしね˳[END],"I was a Hacker
+Soldier, but I
+heard something awful.
+I got scared and ran.
+
+The Hackers have built
+a terrible Laser weapon
+in order to take over
+this planet...
+
+I had no idea they
+had such a terrible
+plan in mind...
+It makes me shudder.
+
+You should have
+the Jewel Box that's in
+this cave. Open it up.
+I don't want it anymore.","ボクは ハッカーの
+戦闘員をしてたんだけど
+大変なことを きいて
+こわくなって にげてきたんだ
+
+ハッカーは この星を
+自分の手におさめるために
+おそろしい レーザー兵器を
+作ってるんだよ···
+
+ボク しらなかったんだよ
+ハッカーが そんな
+おそろしいことを
+かんがえてるなんて···ぶるぶる
+
+このどうくつの中の宝箱は
+君が 持っていっていいよ
+宝箱を あけてみてごらん
+ボクにはもう いらないものだしね˳",,
+C98A5,159744,[DEF][JMP:&string_0C979F+M],[DEF][JMP:&string_159655+M],,,,
+C98A9,159748,[END],[END],,,,
+C992A,1597C9,"[DEF]You've found me...[N]I'm Robot K. I'm a[N]programmer.[N]It's not important.[FIN]As a reward, I will[N]give you a hint.[FIN][PAL:2]Scrap 9[PAL:0] and [PAL:2]Scrap 10[PAL:0][N]are the strong parts.[N]They make up the core.[FIN]When you find them[N]don't be in a hurry to[N]combine them find[N]the best combination.[END]",[DEF]よく みつけたな···[N]おれは ロボットK[N]職業は プログラマーだ[N]まあ そんなことはどうでもいい[FIN]わざわざ みつけたんだ[N]合成のヒントでも[N]教えておいてやろう[FIN][PAL:2]スクラップ9[PAL:0]と[PAL:2]スクラップ10[PAL:0]は[N]けっこう 強力な裝備品が[N]合成できる 元になるんだ[FIN]ひろったら すぐに合成を[N]してしまわないで[N]合成できる 組み合わせを見て[N]一番いいものを作るといいぞ˳[END],"You've found me...
+I'm Robot K. I'm a
+programmer.
+It's not important.
+
+As a reward, I will
+give you a hint.
+
+Scrap 9 and Scrap 10
+are the strong parts.
+They make up the core.
+
+When you find them
+don't be in a hurry to
+combine them find
+the best combination.","よく みつけたな···
+おれは ロボットK
+職業は プログラマーだ
+まあ そんなことはどうでもいい
+
+わざわざ みつけたんだ
+合成のヒントでも
+教えておいてやろう
+
+スクラップ9とスクラップ10は
+けっこう 強力な裝備品が
+合成できる 元になるんだ
+
+ひろったら すぐに合成を
+してしまわないで
+合成できる 組み合わせを見て
+一番いいものを作るといいぞ˳",,
+C99E5,1598A2,"[DEF]You're here again?[N]You have lots of free[N]time. Well, I'll tell[N]you something.[NXT]",[DEF]また来たのか?[N]お前も ひまなやつだな[N]じゃあ ひとつだけ[N]いいことを 教えておいてやろう[NXT],"You're here again?
+You have lots of free
+time. Well, I'll tell
+you something.","また来たのか?
+お前も ひまなやつだな
+じゃあ ひとつだけ
+いいことを 教えておいてやろう",,
+C9A1B,1598D4,"[DEF][PAL:2]Empty Pack[PAL:0] and [PAL:2]the Repair[PAL:0],[N]you can make a [PAL:2]Quick Pack[PAL:0].[FIN][PAL:2]Quick Pack[N][PAL:0]can be made as often [N]as you like.[END]",[DEF][PAL:2]パックざんがい[PAL:0]と[PAL:2]しゅうりキット[PAL:0]で[N][PAL:2]クイックパック[PAL:0]が 合成できるぞ[N]これで何度も [PAL:2]クイックパック[PAL:0]を[N]作ることが できるだろ?[END],"Empty Pack and the Repair,
+you can make a Quick Pack.
+
+Quick Pack
+can be made as often 
+as you like.","パックざんがいとしゅうりキットで
+クイックパックが 合成できるぞ
+これで何度も クイックパックを
+作ることが できるだろ?",,
+C9A81,159930,[DEF][PAL:2]Blade 3[PAL:0] and [N][PAL:2]****[PAL:0] can be combined.[N]A Legendary Blade[N]is the result.[NXT],[DEF][PAL:2]レーザーブレイド[PAL:0]と[N][PAL:2]*****[PAL:0]を合成すると[N]伝説の あの ブレイドを[N]作ることができるんだ[NXT],"Blade 3 and 
+**** can be combined.
+A Legendary Blade
+is the result.","レーザーブレイドと
+*****を合成すると
+伝説の あの ブレイドを
+作ることができるんだ",,
+C9AC8,159972,"[DEF]What, a [PAL:2]*****[PAL:0]?[N]You don't have one.[END]",[DEF]なんだ [PAL:2]*****[PAL:0]は[N]持っていないみたいだな˳[END],"What, a *****?
+You don't have one.","なんだ *****は
+持っていないみたいだな˳",,
+C9AE7,159992,[DEF]You must have it.[N]That one.[END],[DEF]お前も 持っているだろ?[N]あれだよ あれ˳[END],"You must have it.
+That one.","お前も 持っているだろ?
+あれだよ あれ˳",,

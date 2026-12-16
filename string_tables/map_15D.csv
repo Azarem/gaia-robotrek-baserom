@@ -1,0 +1,36 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9EF77,9EB88,"[DF2][TPL:B]Oh, Mayor. I have[N]a favor to ask...[FIN][TPL:9]Yes? What is it? Money??[N]Anything, just ask.[FIN][TPL:B]Really?[N][PAU:1E][NAM:0] has 3 stones.[N]I want them.[NXT]",[DF2][TPL:B]ねえ 町長さん[N]おねがいが あるんですけどぉ···[FIN][TPL:9]おお?なんだ?おねだりか?[N]なんでも 言ってみなさい[FIN][TPL:B]本当ね?[N][PAU:1E][NAM:0]って子がもっている[N]3つの宝石がほしいの˳[NXT],"Rose:
+Oh, Mayor. I have
+a favor to ask...
+
+Mayor:
+Yes? What is it? Money??
+Anything, just ask.
+
+Rose:
+Really?
+HERONAM has 3 stones.
+I want them.","ローズ:
+ねえ 町長さん
+おねがいが あるんですけどぉ···
+
+町長:
+おお?なんだ?おねだりか?
+なんでも 言ってみなさい
+
+ローズ:
+本当ね?
+HERONAMって子がもっている
+3つの宝石がほしいの˳",,
+9EFEA,9EBEB,[DF2][TPL:9]They belong to someone?[N][PAU:1E]Nothing else?[N]I'll buy new ones.[NXT],[DF2][TPL:9]ひ·人のものなのか?[N][PAU:1E]他のものでは いかんのか?[N]新しく 買ってやるぞ˳[NXT],"Mayor:
+They belong to someone?
+Nothing else?
+I'll buy new ones.","町長:
+ひ·人のものなのか?
+他のものでは いかんのか?
+新しく 買ってやるぞ˳",,
+9F01F,9EC19,"[DF2][TPL:B]No, only those will do![N][PAU:28]Right.[PAU:1E] I need them [PAU:1E]badly.[END]",[DF2][TPL:B]いいえ あれでなければだめよ![N][PAU:28]そう[PAU:1E] どうしても [PAU:1E]ほしいのよ˳[END],"Rose:
+No, only those will do!
+Right. I need them badly.","ローズ:
+いいえ あれでなければだめよ!
+そう どうしても ほしいのよ˳",,

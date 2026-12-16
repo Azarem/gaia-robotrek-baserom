@@ -1,0 +1,212 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+8C86C,8F6F8,"[DEF][TPL:3]How do you like the ship?[N]It's the ""Metal Ironˮ,[N]and it's all mine![FIN]It's a long story. My[N]business failed, and I[N]put it up as collateral[N]on a loan.[FIN]Then I was told if I spied[N]on a certain kid from a[N]certain planet, they[N]would give it back.[FIN]So [PAU:28]I watched you.[N][PAU:1E]What? Common thief?[N][PAU:1E]Well, That's just a [N]side business.[END]",[DEF][TPL:3]どうだい この宇宙船は?[N]メタルアイアン号ってえんだ[N]このオレ樣の宇宙船よ![FIN]話せば 長くなるがよ[N]オレは ちょいと 商売で失敗してな[N]こいつを ショコラ星に[N]借金のカタに おさえられてたのさ[FIN]だが ショコラ星のやつらに[N]ある星の ある少年の行動を[N]報告すれば この船を返してやるって[N]言われてな[FIN]そう[PAU:28] おまえを見張れってな[N][PAU:1E]なに?コソどろにしか見えなかった?[N][PAU:1E]ま·まあ あれは 言うなれば[N]サイドビジネス···だな˳[END],"Kotetsu:
+How do you like the ship?
+It's the ""Metal Ironˮ,
+and it's all mine!
+
+It's a long story. My
+business failed, and I
+put it up as collateral
+on a loan.
+
+Then I was told if I spied
+on a certain kid from a
+certain planet, they
+would give it back.
+
+So I watched you.
+What? Common thief?
+Well, That's just a 
+side business.","コテツ:
+どうだい この宇宙船は?
+メタルアイアン号ってえんだ
+このオレ樣の宇宙船よ!
+
+話せば 長くなるがよ
+オレは ちょいと 商売で失敗してな
+こいつを ショコラ星に
+借金のカタに おさえられてたのさ
+
+だが ショコラ星のやつらに
+ある星の ある少年の行動を
+報告すれば この船を返してやるって
+言われてな
+
+そう おまえを見張れってな
+なに?コソどろにしか見えなかった?
+ま·まあ あれは 言うなれば
+サイドビジネス···だな˳",,
+8C975,8F803,"[DEF][TPL:3]Why were you in a place[N]like that?[FIN][PAU:3C]...[PAU:3C]What!?[N]Going to the Fortress!?[FIN]You might save her, but[N][PAU:1E]if you make enemies of[N]them, 1000 lives won't[N]be enough![END]",[DEF][TPL:3]しかし おまえ[N]なんで あんな所にいたんだ?[N][PAU:3C]···[PAU:3C]なにーっ!?[N]宇宙要塞に 行くだと!?[FIN]よせよせ![N][PAU:1E]お姫樣救出だか知らんけど[N]あんなもん 敵に回したら[N]命が いくつあってもたりねえぜ˳[END],"Kotetsu:
+Why were you in a place
+like that?
+
+...What!?
+Going to the Fortress!?
+
+You might save her, but
+if you make enemies of
+them, 1000 lives won't
+be enough!","コテツ:
+しかし おまえ
+なんで あんな所にいたんだ?
+···なにーっ!?
+宇宙要塞に 行くだと!?
+
+よせよせ!
+お姫樣救出だか知らんけど
+あんなもん 敵に回したら
+命が いくつあってもたりねえぜ˳",,
+8C9FD,8F87B,[DEF][TPL:3]Who is she! I have[N][PAU:1E]business at the Fortress.[N]I'm a real businessman![FIN][JMP:&string_08CA43+M],[DEF][TPL:3]なんなんだよ あの女はっ![N][PAU:1E]まあ宇宙要塞とは 取引があるからな[N]オレは こう見えても商人なんだぜ[FIN][JMP:&string_08F8C0+M],"Kotetsu:
+Who is she! I have
+business at the Fortress.
+I'm a real businessman!
+
+","コテツ:
+なんなんだよ あの女はっ!
+まあ宇宙要塞とは 取引があるからな
+オレは こう見えても商人なんだぜ
+
+",,
+8CA43,8F8C0,[DEF][TPL:3][::]With Warp we'll get to[N]the Fortress in one jump.[N]Sit down there.[END],[DEF][TPL:3][::]高速ワープで 要塞まで[N]ひとっとびしてやるよ[N]そこの席に 座ってな˳[END],"Kotetsu:
+With Warp we'll get to
+the Fortress in one jump.
+Sit down there.","コテツ:
+高速ワープで 要塞まで
+ひとっとびしてやるよ
+そこの席に 座ってな˳",,
+8CA81,8F8EE,[DEF][TPL:3]We've arrived at the[N]right location. Follow me![FIN][TPL:4]Wait![N]I'll go with you!![NXT],[DEF][TPL:3]さて おのぞみの場所についたぜ[N]オレ樣の後に ついてきな˳[FIN][TPL:4]待ってよ[N]あたしも いっしょに行くわ![NXT],"Kotetsu:
+We've arrived at the
+right location. Follow me!
+
+Mint:
+Wait!
+I'll go with you!!","コテツ:
+さて おのぞみの場所についたぜ
+オレ樣の後に ついてきな˳
+
+ミント:
+待ってよ
+あたしも いっしょに行くわ!",,
+8CAC9,8F92D,[DEF][TPL:3]You're kidding!![FIN][PAU:1E]If you come along it will[N]just complicate things.[N]Stay here![FIN][TPL:4]Excuse me![N]What do you mean by that?![N][PAU:1E]Call me Mint![NXT],[DEF][TPL:3]じょーだんじゃない![N][PAU:1E]おまえが 出てきたら[N]うまくいく話も まとまらないぜ![N]ここで おとなしくしてろよ˳[FIN][TPL:4]失礼ねっ![N]だいたい おまえってなによっ![N][PAU:1E]ミントさん とよびなさいよ![NXT],"Kotetsu:
+You're kidding!!
+
+If you come along it will
+just complicate things.
+Stay here!
+
+Mint:
+Excuse me!
+What do you mean by that?!
+Call me Mint!","コテツ:
+じょーだんじゃない!
+おまえが 出てきたら
+うまくいく話も まとまらないぜ!
+ここで おとなしくしてろよ˳
+
+ミント:
+失礼ねっ!
+だいたい おまえってなによっ!
+ミントさん とよびなさいよ!",,
+8CB3B,8F999,"[DEF][TPL:3]Anyway, [PAU:1E]if I go in[N]I'll talk to them.[N][PAU:1E]Hold down the fort![END]",[DEF][TPL:3]とにかくだ [PAU:1E]中に入ったら[N]オレは ここのやつらと話をする[N][PAU:1E]あとは ひとりでなんとかしろよ˳[END],"Kotetsu:
+Anyway, if I go in
+I'll talk to them.
+Hold down the fort!","コテツ:
+とにかくだ 中に入ったら
+オレは ここのやつらと話をする
+あとは ひとりでなんとかしろよ˳",,
+8CB74,8F9D3,[DEF][TPL:3]The news is out![N][NAM:0] right?[END],[DEF][TPL:3]おいおい バレてんだよ[N][NAM:0]だろ?[END],"Kotetsu:
+The news is out!
+HERONAM right?","コテツ:
+おいおい バレてんだよ
+HERONAMだろ?",,
+8CD0E,8FB68,[DEF][TPL:4]Space![N][PAU:1E]Princess![N][PAU:1E]Fortress![FIN]Like science fiction![N]I can write a good[N]article.[END],[DEF][TPL:4]宇宙![PAU:1E]お姫樣![PAU:1E]要塞![N][PAU:1E]まるで SFみたいじゃない![N]おもしろい記事が 書けそうだわ![END],"Mint:
+Space!
+Princess!
+Fortress!
+
+Like science fiction!
+I can write a good
+article.","ミント:
+宇宙!お姫樣!要塞!
+まるで SFみたいじゃない!
+おもしろい記事が 書けそうだわ!",,
+8CD60,8FBA5,[DEF][TPL:4]Here I go![FIN]Rescuing a Princess.[N]That's how you get to be[N]a man![END],[DEF][TPL:4]がんばるのよ![N]お姫樣救出なんて すてきじゃない[N]男の子は こうでなくっちゃね![END],"Mint:
+Here I go!
+
+Rescuing a Princess.
+That's how you get to be
+a man!","ミント:
+がんばるのよ!
+お姫樣救出なんて すてきじゃない
+男の子は こうでなくっちゃね!",,
+8CD9A,8FBD7,"[POS:8,16][BOX:7,1,0][PAL:3][DLY:6]Heh heh heh.[DLY:0][END]","[POS:8,16][BOX:6,1,0][PAL:3][DLY:6]ふっふっふっふっ[DLY:0][END]",Heh heh heh.,ふっふっふっふっ,,
+8CDB4,8FBED,"[POS:4,16][BOX:C,1,0][PAL:3]I heard that![END]","[POS:4,16][BOX:C,1,0][PAL:3]その話 [PAU:3C]聞かせてもらったわよ![END]",I heard that!,その話 聞かせてもらったわよ!,,
+8CDC7,8FC0A,[DEF][TPL:3]You... [PAU:3C]You...[PAU:3C]Tomboy![N][PAU:1E]How did you get[N]aboard my ship!?[NXT],[DEF][TPL:3]お·[PAU:3C]おまえ···[PAU:3C]はねっかえり女![N][PAU:1E]いつのまにっ![N]だいたい だれにことわって[N]この船に 乘りやがった!?[NXT],"Kotetsu:
+You... You...Tomboy!
+How did you get
+aboard my ship!?","コテツ:
+お·おまえ···はねっかえり女!
+いつのまにっ!
+だいたい だれにことわって
+この船に 乘りやがった!?",,
+8CE02,8FC4B,"[DEF][TPL:4]I know how to tail people.[N][PAU:1E]I was following a man,[N]and found this ship.[NXT]",[DEF][TPL:4]びこうは 事件記者の幽本よ[N][PAU:1E]森で あやしい男をつけていったら[N]この変な乘り物に 来ちゃったのよね[NXT],"Mint:
+I know how to tail people.
+I was following a man,
+and found this ship.","ミント:
+びこうは 事件記者の幽本よ
+森で あやしい男をつけていったら
+この変な乘り物に 来ちゃったのよね",,
+8CE40,8FC8D,[DEF]...By the way ...[N][PAU:14]I heard what you said![N]A Fortress. A Princess.[N]Sounds interesting![FIN][TPL:3]It's not! Getting involved[N]in such a mess.[N]No thanks!![END],[DEF]···ところで···[N][PAU:14]聞いたわよ!今の話![N]宇宙要塞とか お姫樣とか···[N]おもしろそうな話じゃない![FIN][TPL:3]おもしろいもんか![N]オレは ゴタゴタにまきこまれるのは[N]まっぴら ごめんだぜ![END],"...By the way ...
+I heard what you said!
+A Fortress. A Princess.
+Sounds interesting!
+
+Kotetsu:
+It's not! Getting involved
+in such a mess.
+No thanks!!","···ところで···
+聞いたわよ!今の話!
+宇宙要塞とか お姫樣とか···
+おもしろそうな話じゃない!
+
+コテツ:
+おもしろいもんか!
+オレは ゴタゴタにまきこまれるのは
+まっぴら ごめんだぜ!",,
+8CEBE,8FCFC,"[DEF][TPL:4]Wait, [PAU:1E]you![N][PAU:1E]I've been listening.[N]What a coward![NXT]",[DEF][TPL:4]ちょっと[PAU:1E]あんたっ![N][PAU:1E]さっきから だまって聞いてれば[N]情けないわねえ[NXT],"Mint:
+Wait, you!
+I've been listening.
+What a coward!","ミント:
+ちょっとあんたっ!
+さっきから だまって聞いてれば
+情けないわねえ",,
+8CEEB,8FD27,"[DEF]This little boy is going[N]to the Fortress, and you[N]can't help? Are you a[N]man or a mouse!?[FIN][TPL:3]Wha... [PAU:1E]What!?[N][PAU:3C]...[PAU:1E]If you say that, I'll[N]have to do something![FIN]I see. [PAU:1E]Fortress or not,[N]I'll go anywhere![N][PAU:1E]But I'll just go! I won't[N]be responsible![END]",[DEF]こんな 小さな男の子がひとりで[N]その 危険な要塞に行くっていうのに[N]その手助けも できないっての?[N]それでも 男なの!?[FIN][TPL:3]な···[PAU:1E]なにぃっ!?[N][PAU:3C]···[PAU:1E]そこまで 言われたら[N]オレも だまっちゃいられねえな[FIN]わかったよ [PAU:1E]要塞でもどこでも[N]行ってやろうじゃねえか![N][PAU:1E]そのかわり 行くだけだぞ![N]後のことは 責任持たねえからなっ![END],"This little boy is going
+to the Fortress, and you
+can't help? Are you a
+man or a mouse!?
+
+Kotetsu:
+Wha... What!?
+...If you say that, I'll
+have to do something!
+
+I see. Fortress or not,
+I'll go anywhere!
+But I'll just go! I won't
+be responsible!","こんな 小さな男の子がひとりで
+その 危険な要塞に行くっていうのに
+その手助けも できないっての?
+それでも 男なの!?
+
+コテツ:
+な···なにぃっ!?
+···そこまで 言われたら
+オレも だまっちゃいられねえな
+
+わかったよ 要塞でもどこでも
+行ってやろうじゃねえか!
+そのかわり 行くだけだぞ!
+後のことは 責任持たねえからなっ!",,
+8CFBE,8FDEC,[DEF]...Wait![N]A mouse? Here!?[END],[DEF]···ちょっとぉ![N]こんな所にも ネズミがいるの!?[END],"...Wait!
+A mouse? Here!?","···ちょっとぉ!
+こんな所にも ネズミがいるの!?",,

@@ -1,0 +1,53 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6A949,6A7A2,[DEF] Carl found the [PAL:2] Litho.[NXT],[DEF] カールは[N][PAL:2] 光る石版[PAL:0]を 手に入れた![NXT], Carl found the  Litho.," カールは
+ 光る石版を 手に入れた!",,
+6A95E,,[PAL:0],,,,,No JP counterpart: US-only palette reset after the [NXT] page break (the JP string resets the palette inside the preceding string)
+6A960,6A7C2,[DEF][CLR][TPL:7]... What's this?[N][PAU:1E]It's better than [N]Scrap.[NXT],[DEF][CLR][TPL:7]···なんだろ コレ?[N][PAU:1E]でも スクラップより[N]ましだよな[NXT],"Carl:
+... What's this?
+It's better than 
+Scrap.","カール:
+···なんだろ コレ?
+でも スクラップより
+ましだよな",,
+6A985,6A7E9,[END],[END],,,,
+6A986,6A7EA,"[DEF][CLR]There's no treasure. What[N]a shame! But that's OK.[N]Well, let's go.[N][PAU:1E]See ya![END]",[DEF][CLR]宝がないのは くやしいけど[N]おもしろかったから いいか[N]ぼちぼち 帰るとするか[N][PAU:1E]じゃあ またなっ![END],"There's no treasure. What
+a shame! But that's OK.
+Well, let's go.
+See ya!","宝がないのは くやしいけど
+おもしろかったから いいか
+ぼちぼち 帰るとするか
+じゃあ またなっ!",,
+6A9BF,6A822,[DEF][TPL:7][DLY:6]............[N][DLY:0]It's almost empty...[FIN]It was so much work![N][DLY:1]Uhhn...[N][PAU:A]Uhhn...[N][PAU:A]Uhhn...[DLY:0][END],[DEF][TPL:7][DLY:6]············[N][DLY:0]ほとんど 中身が[N]あけられてる···[FIN]あんなに 苦労したのに![N][DLY:1]ちえっ[N][PAU:A]ちえっ[N][PAU:A]ちえっ[DLY:0][END],"Carl:
+............
+It's almost empty...
+
+It was so much work!
+Uhhn...
+Uhhn...
+Uhhn...","カール:
+············
+ほとんど 中身が
+あけられてる···
+
+あんなに 苦労したのに!
+ちえっ
+ちえっ
+ちえっ",,
+6AA18,6A86E,[DEF][TPL:7]I'm obliged to you.[N]We'll split what's[N]left over.[FIN]You take what you want[N]first.[END],[DEF][TPL:7]お前には世話になったからな[N]残っているのを[N]山わけしようぜ[FIN]お前 先に[N]好きな方をあけろよ˳[END],"Carl:
+I'm obliged to you.
+We'll split what's
+left over.
+
+You take what you want
+first.","カール:
+お前には世話になったからな
+残っているのを
+山わけしようぜ
+
+お前 先に
+好きな方をあけろよ˳",,
+6AA5C,6A8A9,"[DEF][TPL:7]Quick, open it![N]What a slowpoke![END]",[DEF][TPL:7]はやく あけろよ[N]とろい奴だなあ˳[END],"Carl:
+Quick, open it!
+What a slowpoke!","カール:
+はやく あけろよ
+とろい奴だなあ˳",,

@@ -1,0 +1,125 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+69DEC,69CC1,"[DEF]Hey![N]Is someone there?[N]Raise the temperature of[N]the boiler a little.[FIN]Do you know how?[N][PAL:2]Push the boiler switch[N]there, and the[N]temperature will go up.[PAL:0][END]",[DEF]うぉーい[N]だれか そこにいるのかあ?[N]ちょっと ボイラーの[N]温度をあげてくれえ[FIN]温度のあげかたは わかるな?[N]そこにある [PAL:2]ボイラーの[N]スイッチをおすと[N]温度があがる[PAL:0]からな˳[END],"Hey!
+Is someone there?
+Raise the temperature of
+the boiler a little.
+
+Do you know how?
+Push the boiler switch
+there, and the
+temperature will go up.","うぉーい
+だれか そこにいるのかあ?
+ちょっと ボイラーの
+温度をあげてくれえ
+
+温度のあげかたは わかるな?
+そこにある ボイラーの
+スイッチをおすと
+温度があがるからな˳",,
+69E73,69D2B,[DEF]Where is the switch??[N]You must be a new worker?[N]It's in the left rear.[N]Where the boiler is.[END],[DEF]スイッチがわからんのか?[N]さては 新入りだな?[N]そこの 左與にある[N]ボイラーの所にあるだろう˳[END],"Where is the switch??
+You must be a new worker?
+It's in the left rear.
+Where the boiler is.","スイッチがわからんのか?
+さては 新入りだな?
+そこの 左與にある
+ボイラーの所にあるだろう˳",,
+69F22,69DD0,[PAU:1E][DEF]Hmmmm...[N]That feels good...[END],[PAU:1E][DEF]うーーーーーーーっ[N]いい感じになってきたなあ˳[END],"Hmmmm...
+That feels good...","うーーーーーーーっ
+いい感じになってきたなあ˳",,
+69F3E,69DEE,[PAU:1E][DEF]Uh-h-mmmmmm[N]Aaaaaaahh[N]Just right![END],[PAU:1E][DEF]うーーーーーーーっ[N]うーーーーーーーっ[N]きくなーーーーーっ![END],"Uh-h-mmmmmm
+Aaaaaaahh
+Just right!","うーーーーーーーっ
+うーーーーーーーっ
+きくなーーーーーっ!",,
+69F60,69E16,"[PAU:1E][DEF]Oh, no...[N]You raised it a little[N]too much![END]",[PAU:1E][DEF]お···おい[N]ち···ちょっと[N]温度あげすぎじゃないか?[END],"Oh, no...
+You raised it a little
+too much!","お···おい
+ち···ちょっと
+温度あげすぎじゃないか?",,
+69F88,69E38,[PAU:1E][DEF]Uh-h-mmmmmm[N]A little more.[N]Stop------![END],[PAU:1E][DEF]うーーーーーーーーっ[N]それ以上あげるのは[N]やめろーーーーーーっ![END],"Uh-h-mmmmmm
+A little more.
+Stop------!","うーーーーーーーーっ
+それ以上あげるのは
+やめろーーーーーーっ!",,
+69FAD,69E62,[PAU:1E][DEF].........[END],[PAU:1E][DEF]·········˳[END],.........,·········˳,,
+6A06B,69F21,[DEF]Meta Crab! What are you[N]doing! It's time to[N]report! Hurry up![END],[DEF]メタクラブ!なにをしてやがる?[N]定時報告の時間だぞ[N]グズグズするんじゃねえぞ![END],"Meta Crab! What are you
+doing! It's time to
+report! Hurry up!","メタクラブ!なにをしてやがる?
+定時報告の時間だぞ
+グズグズするんじゃねえぞ!",,
+6A09F,69F54,"[DEF][DLY:6]..... What??[N][DLY:0]You haven't fixed[N]the screen yet?[N]Well, that's OK.[FIN]The [TPL:0] - [N]have you found it?[N] Yes.[N] What do you mean?",[DEF][DLY:6]······ん?[N][DLY:0]スクリーンを[N]まだなおしてねえのか?[N]ふんっ···まあいい[FIN]ところで [TPL:0]は[N]もう みつかったのか?[N] はい[N] なんのことでしょう?,"..... What??
+You haven't fixed
+the screen yet?
+Well, that's OK.
+
+The Tetron - 
+have you found it?
+ Yes.
+ What do you mean?","······ん?
+スクリーンを
+まだなおしてねえのか?
+ふんっ···まあいい
+
+ところで ティアトロンは
+もう みつかったのか?
+ はい
+ なんのことでしょう?",,
+6A0FD,69FA7,"[CLR]Why didn't you report?[N][PAU:1E]Hmmm...[N][PAU:1E]You're always [N]making up stories![FIN]There's [TPL:0] in the Cave.[N]It's obvious! Let's look[N]really hard for it.[FIN]Make it snappy,[N]or I'll make crab stew[N]out of you![FIN][JMP:&string_06A18A+M]",[CLR]だったら何故 報告しねえんだ?[N][PAU:1E]ふんっ[N][PAU:1E]お前のことだ[N]いつものでまかせだろう?[FIN]いいか?そのどうくつの中に[N][TPL:0] があるのは[N]あきらかなんだ[N]草の根わけても さがしだせ[FIN]ぐずぐずやってると[N]カニなべに しちまうぞ![N][JMP:&string_06A025+M],"Why didn't you report?
+Hmmm...
+You're always 
+making up stories!
+
+There's Tetron in the Cave.
+It's obvious! Let's look
+really hard for it.
+
+Make it snappy,
+or I'll make crab stew
+out of you!
+
+","だったら何故 報告しねえんだ?
+ふんっ
+お前のことだ
+いつものでまかせだろう?
+
+いいか?そのどうくつの中に
+ティアトロン があるのは
+あきらかなんだ
+草の根わけても さがしだせ
+
+ぐずぐずやってると
+カニなべに しちまうぞ!
+",,
+6A18A,6A025,"[CLR]Are you asleep?[N]You're one of the[N]Hacker leaders![FIN]There's [TPL:0] in the Cave.[N]It's obvious! Let's look[N]really hard for it.[FIN]If you don't move, you'll[N]end up in a Crab Jar![FIN][::]Go when you understand.[N]Don't forget[N]the next information![END]",[CLR]なにを ねぼけてやがる?[N]それでも お前は[N]ハッカーの幹部の一員かあ?[FIN]いいか?そのどうくつの中に[N][TPL:0]が あるのは[N]あきらかなんだ![N]草の根わけても さがしだすんだよ[FIN]ぐずぐずやってると[N]カニすきに しちまうぞ![N][::][PAU:1E]わかったら さっさと行け[N]次の報告は わすれるんじゃねえぞ![END],"Are you asleep?
+You're one of the
+Hacker leaders!
+
+There's Tetron in the Cave.
+It's obvious! Let's look
+really hard for it.
+
+If you don't move, you'll
+end up in a Crab Jar!
+
+Go when you understand.
+Don't forget
+the next information!","なにを ねぼけてやがる?
+それでも お前は
+ハッカーの幹部の一員かあ?
+
+いいか?そのどうくつの中に
+ティアトロンが あるのは
+あきらかなんだ!
+草の根わけても さがしだすんだよ
+
+ぐずぐずやってると
+カニすきに しちまうぞ!
+わかったら さっさと行け
+次の報告は わすれるんじゃねえぞ!",,
+6A233,6A0C3,[DEF]Where are you going?[N]You must really think[N]you're someone important[N]to ignore me.[END],[DEF]おいっ どこへ行くんだ?[N]この ブラックモア樣を[N]無視するとは[N]お前も えらくなったじゃねえか˳[END],"Where are you going?
+You must really think
+you're someone important
+to ignore me.","おいっ どこへ行くんだ?
+この ブラックモア樣を
+無視するとは
+お前も えらくなったじゃねえか˳",,

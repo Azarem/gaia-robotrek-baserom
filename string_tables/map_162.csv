@@ -1,0 +1,201 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CE365,AF14F,[DEF][TPL:2]Look at me.[N]He's smiling. He[N]understands me...[NXT],[DEF][TPL:2]ほらほら こっちを見て[N]笑ったぞ とうさんのことが[N]わかるんだなあ˳[NXT],"Akihabara:
+Look at me.
+He's smiling. He
+understands me...","アキハバラ:
+ほらほら こっちを見て
+笑ったぞ とうさんのことが
+わかるんだなあ˳",,
+CE394,AF177,[DEF][PAL:3]Mother:[N][PAL:0]Dear ...[N][PAU:1E]He can't see anything[N]yet...[NXT],[DEF][PAL:3]おかあさん:[N][PAL:0]あなたったら···[N][PAU:1E]まだこの子は 目も見えてないのよ˳[NXT],"Mother:
+Dear ...
+He can't see anything
+yet...","おかあさん:
+あなたったら···
+まだこの子は 目も見えてないのよ˳",,
+CE3C3,AF1A4,[DEF][TPL:2]...[PAU:1E]Right...[N][PAU:3C]But I have to name[N]this child.[FIN][PAL:3]Mother:[N][PAL:0]What are you talking[N]about...[N]I know what you think.[FIN][TPL:2]...[PAU:1E]You're right...[N][PAU:1E][PAL:2][NAM:0][PAL:0][PAU:1E]... [N]How's that?[NXT],[DEF][TPL:2]···[PAU:1E]そうか[N][PAU:3C]そ·それより この子に[N]名前をつけてやらんとな˳[FIN][PAL:3]おかあさん:[N][PAL:0]いまさら そんなこと言って···[N]もうすでに 考えてるんでしょ?[FIN][TPL:2]···[PAU:1E]実は そうなんだ[N][PAU:1E][PAL:2][NAM:0][PAL:0][PAU:1E]···というのは[N]どうだろう?[NXT],"Akihabara:
+...Right...
+But I have to name
+this child.
+
+Mother:
+What are you talking
+about...
+I know what you think.
+
+Akihabara:
+...You're right...
+HERONAM... 
+How's that?","アキハバラ:
+···そうか
+そ·それより この子に
+名前をつけてやらんとな˳
+
+おかあさん:
+いまさら そんなこと言って···
+もうすでに 考えてるんでしょ?
+
+アキハバラ:
+···実は そうなんだ
+HERONAM···というのは
+どうだろう?",,
+CE44C,AF227,[DEF][PAL:3]Mother:[N][PAL:0][NAM:0]...[PAU:1E]a good name.[FIN]Good... [NAM:0][N]a present[N]from your father...[NXT],[DEF][PAL:3]おかあさん:[N][PAL:0][NAM:0]···[PAU:1E]いい名前ね[FIN]よかったわね [NAM:0][N]おとうさんから すてきな[N]おくりものを もらえて···˳[NXT],"Mother:
+HERONAM...a good name.
+
+Good... HERONAM
+a present
+from your father...","おかあさん:
+HERONAM···いい名前ね
+
+よかったわね HERONAM
+おとうさんから すてきな
+おくりものを もらえて···˳",,
+CE48D,AF269,"[TPL:2][NAM:0][PAU:14], be healthy.[N]We'll always watch[N]over you.[END]",[TPL:2][NAM:0][PAU:14] 元気に育てよ[N]とうさんたちは いつも[N]お前のことを 見守ってるからな˳[END],"Akihabara:
+HERONAM, be healthy.
+We'll always watch
+over you.","アキハバラ:
+HERONAM 元気に育てよ
+とうさんたちは いつも
+お前のことを 見守ってるからな˳",,
+CE53E,AF31D,"[DFT][TPL:12]Wait, Rask![N]You don't want to go[N]back to Choco!?[FIN]There are Tetron all[N]over on this planet?[N]Researchers can come here[N]from Choco.[END]",[DFT][TPL:12]ちょっと待ってよ ラスク![N]ショコラ星に帰らないって[N]どういうことなの!?[FIN]ティアトロンが この星に[N]ちりぢりになったからっていうの?[N]ショコラ星の 調査員がくれば[N]すむことじゃないの!?[END],"Cookie:
+Wait, Rask!
+You don't want to go
+back to Choco!?
+
+There are Tetron all
+over on this planet?
+Researchers can come here
+from Choco.","ミルフィ:
+ちょっと待ってよ ラスク!
+ショコラ星に帰らないって
+どういうことなの!?
+
+ティアトロンが この星に
+ちりぢりになったからっていうの?
+ショコラ星の 調査員がくれば
+すむことじゃないの!?",,
+CE5A2,AF38F,"[DFT][TPL:11]Sorry, [PAU:14]Cookie.[N][PAU:14]I knew from looking[N]at the Tetron...[FIN]Tetron would be that[N]way on this planet.[N]But I wanted to[N]come here...[FIN]There's a dream here.[N]Choco has no dreams...[N][PAU:14]No matter how long,[N]I'll keep looking...[END]",[DFT][TPL:11]ごめん[PAU:14] ミルフィ[N][PAU:14]ぼくは···本当は知ってたんだ[N]ティアトロンを のぞいて···[FIN]この星に来れば[N]ティアトロンが ああなることも[N]だけど この星にどうしても[N]来たかったんだ···[FIN]この星には 夢がある[N]ショコラ星にはない 夢が···[N][PAU:14]それに ティアトロンのこともある[N]いくら時間がかかっても さがすよ˳[END],"Rask:
+Sorry, Cookie.
+I knew from looking
+at the Tetron...
+
+Tetron would be that
+way on this planet.
+But I wanted to
+come here...
+
+There's a dream here.
+Choco has no dreams...
+No matter how long,
+I'll keep looking...","ラスク:
+ごめん ミルフィ
+ぼくは···本当は知ってたんだ
+ティアトロンを のぞいて···
+
+この星に来れば
+ティアトロンが ああなることも
+だけど この星にどうしても
+来たかったんだ···
+
+この星には 夢がある
+ショコラ星にはない 夢が···
+それに ティアトロンのこともある
+いくら時間がかかっても さがすよ˳",,
+CE655,AF447,[DFT][TPL:12]...[PAU:14]That's not the only[N][PAU:3C]reason.[PAU:14] I'll explain it[N]on Choco.[FIN]But...[PAU:14] I won't forget[N][PAU:14]about Tetron [PAU:14]and you...[END],[DFT][TPL:12]···[PAU:14]それだけじゃないくせに[N][PAU:3C]わかったわ[PAU:14] ショコラ星には[N]てきとうに 報告しておいてあげる[FIN]でも···[PAU:14]私は[N]あなたのことを 忘れないわよ[N][PAU:14]ティアトロンのことも···[N][PAU:14]あなたのこともね···˳[END],"Cookie:
+...That's not the only
+reason. I'll explain it
+on Choco.
+
+But... I won't forget
+about Tetron and you...","ミルフィ:
+···それだけじゃないくせに
+わかったわ ショコラ星には
+てきとうに 報告しておいてあげる
+
+でも···私は
+あなたのことを 忘れないわよ
+ティアトロンのことも···
+あなたのこともね···˳",,
+CE712,AF51C,[DEF][TPL:11]Gateau... [N]I thought I'd[N]pass this Tetron on...[NXT],[DEF][TPL:11]ガトー···[N]ぼくは これを···ティアトロンを[N]処分しようと思うんだ[NXT],"Rask:
+Gateau... 
+I thought I'd
+pass this Tetron on...","ラスク:
+ガトー···
+ぼくは これを···ティアトロンを
+処分しようと思うんだ",,
+CE73C,AF54A,[DEF]Why do you want to[N]see the future...[N]This invention is[N]not good for people...[END],[DEF]未来の シナリオを見て[N]何に なるんだろう···[N]これは 人のためになる発明では[N]ないような気がするんだ···˳[END],"Why do you want to
+see the future...
+This invention is
+not good for people...","未来の シナリオを見て
+何に なるんだろう···
+これは 人のためになる発明では
+ないような気がするんだ···˳",,
+CE76E,AF58E,"[DEF][TPL:D]You're not greedy, Rask.[N]Why don't you use it??[FIN]If you know the future[N]you can be a hero.[FIN]If you throw the Tetron[N]away I can use it.[N][PAU:3C]What do you think, [PAU:1E]Rask.[NXT]",[DEF][TPL:D]欲がないな ラスク[N]なぜ それを利用しない?[FIN]シナリオが わかっていれば[N]その 主役になることもできる[FIN]ティアトロンを ほうむるというなら[N]この おれが 有効に使ってやる[N][PAU:3C]どうだ?[PAU:1E]ラスク˳[NXT],"Gateau:
+You're not greedy, Rask.
+Why don't you use it??
+
+If you know the future
+you can be a hero.
+
+If you throw the Tetron
+away I can use it.
+What do you think, Rask.","ガトー:
+欲がないな ラスク
+なぜ それを利用しない?
+
+シナリオが わかっていれば
+その 主役になることもできる
+
+ティアトロンを ほうむるというなら
+この おれが 有効に使ってやる
+どうだ?ラスク˳",,
+CE7E8,AF604,[DEF][TPL:11]Gateau...[PAU:3C]What are you[N]thinking...[END],[DEF][TPL:11]ガトー···[PAU:3C]君は一体[N]何を········˳[END],"Rask:
+Gateau...What are you
+thinking...","ラスク:
+ガトー···君は一体
+何を········˳",,
+CE8DF,AF6FB,"[DEF]You plan to escape?[N][PAU:14]In vain, [PAU:14]This space is[N]like your will.[N][PAU:14]You can't escape it.[END]",[DEF]それで にげたつもりなのか?[N][PAU:14]ムダだ [PAU:14]この空間は今や[N]私の 意志も同じ[N][PAU:14]にげることなど できぬのだよ˳[END],"You plan to escape?
+In vain, This space is
+like your will.
+You can't escape it.","それで にげたつもりなのか?
+ムダだ この空間は今や
+私の 意志も同じ
+にげることなど できぬのだよ˳",,
+CE925,AF73F,"[DEF][DLY:5]In the flow of time[N]humans just exist.[N][PAU:1E]Like the things they make,[FIN][PAU:3C]they too will fade [N][PAU:1E]and be forgotten.[FIN]I thought inventions[N]would exceed human power.[N][PAU:78][TPL:0] gave me[N]the opportunity.[FIN]So I got the power to[N]control time.[N][PAU:1E]Now I'll control the[N]fate of humans.[FIN]It's easy to erase you[N]with my own hand...[N][PAU:1E]This is a sign to Rask,[N]maker of the Tetron![END]",[DEF][DLY:5]時の流れの前では 人間など[N]ひとときの 存在にすぎん[N][PAU:1E]人の作りだすものも 同じ[N][PAU:3C]いつかは すたれ[PAU:1E] 忘れさられる[FIN]私は 長いこと考えていた[N]人の力をこえる 発明を···[N][PAU:78][TPL:0]は 私に[N]その機会を あたえてくれたのだ[FIN]そして私は この力を得た[N]時を自在にあやつる 力だ![N][PAU:1E]これからは この私が[N]人の運命を あやつるのだ![FIN]お前を消すことなど たやすいが[N]私の手で ほうむってやろう[N][PAU:1E]ティアトロンを作った ラスクへの[N]せめてもの 感謝のしるしだ![END],"In the flow of time
+humans just exist.
+Like the things they make,
+
+they too will fade 
+and be forgotten.
+
+I thought inventions
+would exceed human power.
+Tetron gave me
+the opportunity.
+
+So I got the power to
+control time.
+Now I'll control the
+fate of humans.
+
+It's easy to erase you
+with my own hand...
+This is a sign to Rask,
+maker of the Tetron!","時の流れの前では 人間など
+ひとときの 存在にすぎん
+人の作りだすものも 同じ
+いつかは すたれ 忘れさられる
+
+私は 長いこと考えていた
+人の力をこえる 発明を···
+ティアトロンは 私に
+その機会を あたえてくれたのだ
+
+そして私は この力を得た
+時を自在にあやつる 力だ!
+これからは この私が
+人の運命を あやつるのだ!
+
+お前を消すことなど たやすいが
+私の手で ほうむってやろう
+ティアトロンを作った ラスクへの
+せめてもの 感謝のしるしだ!",,

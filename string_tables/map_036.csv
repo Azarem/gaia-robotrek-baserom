@@ -1,0 +1,12 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+4E835,4EA65,"[POS:4,13][BOX:D,3,FF][DLY:6][SFX:0]Rococo is a small town[N]with a thriving culture.[N]A livable town.[ESC]","[POS:5,13][BOX:C,3,FF][DLY:6][SFX:0]ロココ町は 小さな町ではあるが[N]それなりに 文明のすすんだ[N]かいてきな 町であった[ESC]","Rococo is a small town
+with a thriving culture.
+A livable town.","ロココ町は 小さな町ではあるが
+それなりに 文明のすすんだ
+かいてきな 町であった",,
+4E876,4EAA2,[CLR][DLY:6][SFX:0]People were happy to[N]live there.[ESC],[CLR][DLY:6][SFX:0]人々は ロココ町で[N]それなりに 幸せにくらしていた[ESC],"People were happy to
+live there.","人々は ロココ町で
+それなりに 幸せにくらしていた",,
+4E894,4EAC7,[CLR][DLY:6][SFX:0]But the peace[N]didn't last long...,[CLR][DLY:6][SFX:0]だが その平和は[N]長くは 続かなかった···,"But the peace
+didn't last long...","だが その平和は
+長くは 続かなかった···",,

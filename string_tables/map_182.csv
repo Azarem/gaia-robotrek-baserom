@@ -1,0 +1,52 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CB27A,AC0B2,[DEF][PAL:2]Soldier A:[N][PAL:0]Did you hear?[N]The Ruler brought the[N]Princess of Choco here.[FIN][PAL:2]Soldier B:[N][PAL:0]Choco couldn't [N]stop the Hackers.[FIN]The Ruler [PAL:2]rules! [PAL:0]Hah hah![N][PAU:1E]Get it?[NXT],[DEF][PAL:2]戦闘員A:[N][PAL:0]ねえねえ 聞いた?[N]総統が ショコラ星のお姫樣を[N]さらって 帰ってきたらしいよ˳[FIN][PAL:2]戦闘員B:[N][PAL:0]ショコラ星も ハッカーに[N]さからえなくなったわけだ[FIN]総統も [PAL:2]そうとう[PAL:0]やるなあー[N][PAU:1E]なんちゃって[NXT],"Soldier A:
+Did you hear?
+The Ruler brought the
+Princess of Choco here.
+
+Soldier B:
+Choco couldn't 
+stop the Hackers.
+
+The Ruler rules! Hah hah!
+Get it?","戦闘員A:
+ねえねえ 聞いた?
+総統が ショコラ星のお姫樣を
+さらって 帰ってきたらしいよ˳
+
+戦闘員B:
+ショコラ星も ハッカーに
+さからえなくなったわけだ
+
+総統も そうとうやるなあー
+なんちゃって",,
+CB313,AC13D,[PAU:3C],[PAU:3C],,,,
+CB315,AC13F,[DEF]...Ah[PAU:3C]...Well...[N][PAU:3C]...Where will the[N]next attack be?[NXT],[DEF]···あ[PAU:3C]···いや···[N][PAU:3C]···ね·ねえっ 次はどこの星を[N]ねらうんだって?[NXT],"...Ah...Well...
+...Where will the
+next attack be?","···あ···いや···
+···ね·ねえっ 次はどこの星を
+ねらうんだって?",,
+CB345,AC16D,[DEF][PAL:2]Soldier C:[N][PAL:0]Probably [N][PAL:2]Quintenix[PAL:0] next.[N]I hear it will be soon.[FIN][PAL:2]Soldier B:[N][PAL:0]Too bad. A little planet[N]like that can't compete[N]with the Fortress.[END],[DEF][PAL:2]戦闘員C:[N][PAL:0]なんでも[N][PAL:2]極楽星[PAL:0]とかいう 小さな星らしい[N]近々 攻擊を始めるという話だ˳[FIN][PAL:2]戦闘員A:[N][PAL:0]かわいそうになあ[N]そんな星じゃ この宇宙要塞の前には[N]手も足も出ないだろう˳[END],"Soldier C:
+Probably 
+Quintenix next.
+I hear it will be soon.
+
+Soldier B:
+Too bad. A little planet
+like that can't compete
+with the Fortress.","戦闘員C:
+なんでも
+極楽星とかいう 小さな星らしい
+近々 攻擊を始めるという話だ˳
+
+戦闘員A:
+かわいそうになあ
+そんな星じゃ この宇宙要塞の前には
+手も足も出ないだろう˳",,
+CB3C7,AC1EC,[DEF][PAL:3]Hacker Soldiers![N]Intruder in the Fortress![N]All personnel![N]Red alert![PAL:0][END],[DEF][PAL:3]ハッカーの 全戦闘員につぐ[N]要塞内に しんにゅう者あり![N]全員 ただちに[N]警かい体制に 入れ![PAL:0][END],"Hacker Soldiers!
+Intruder in the Fortress!
+All personnel!
+Red alert!","ハッカーの 全戦闘員につぐ
+要塞内に しんにゅう者あり!
+全員 ただちに
+警かい体制に 入れ!",,

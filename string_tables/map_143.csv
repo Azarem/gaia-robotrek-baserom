@@ -1,0 +1,107 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+AB559,AB45F,"[DEF]What?[FIN][PAU:1E]I've spent all my money,[N]now I can't open my shop.[N][PAU:1E]I want to be ready when[N]the Mayor's house is done,[FIN]Maybe I can get [N][PAL:2]5000 GP[PAL:0] from[N]some kind person.[N][PAU:1E]Would anyone do that?[FIN]Would you loan[N]me some?[N] Sure I will.[N] No way.",[DEF]なんだい?[PAU:1E]店はまだ開けられないよ[N]開店準備金が 底をついちまってねえ[N][PAU:1E]やれやれ 町長會の完成には[N]まにあわせたかったんだけどな[FIN]だれか 気前のいい人が[N][PAL:2]5000トロン[PAL:0]ぐらい[N]貸してくれねえかなあ[N][PAU:1E]世の中 そんなにあまくねえよなあ[FIN]どうだい にいちゃん[N]あんたが 貸してくれるかい?[N] どんと お貸ししましょう[N] やなこったい,"What?
+
+I've spent all my money,
+now I can't open my shop.
+I want to be ready when
+the Mayor's house is done,
+
+Maybe I can get 
+5000 GP from
+some kind person.
+Would anyone do that?
+
+Would you loan
+me some?
+ Sure I will.
+ No way.","なんだい?店はまだ開けられないよ
+開店準備金が 底をついちまってねえ
+やれやれ 町長會の完成には
+まにあわせたかったんだけどな
+
+だれか 気前のいい人が
+5000トロンぐらい
+貸してくれねえかなあ
+世の中 そんなにあまくねえよなあ
+
+どうだい にいちゃん
+あんたが 貸してくれるかい?
+ どんと お貸ししましょう
+ やなこったい",,
+AB619,AB524,"[DEF]You shouldn't make such[N]a cute woman worry.[N][PAU:1E]But looking at him,[N]he seems henpecked.[END]",[DEF]だめだよ おにーちゃん[N]あんなかわいい娘を 心配させちゃ[N][PAU:1E]しかしあの樣子だと だいぶ[N]しりに ひかれてるようだねえ˳[END],"You shouldn't make such
+a cute woman worry.
+But looking at him,
+he seems henpecked.","だめだよ おにーちゃん
+あんなかわいい娘を 心配させちゃ
+しかしあの樣子だと だいぶ
+しりに ひかれてるようだねえ˳",,
+AB657,AB569,[CLR]Oh... [PAU:14]Really?![N][PAU:14]I'm moved by people's[N]kindness! Thank you![FIN] [NAM:0] handed over [N][PAL:2] 5000 GP[PAL:0]![END],[CLR]ほ·[PAU:14]ほんとうかい?![N][PAU:14]くーっ 人の情けが身にしみる![N]ありがたく 借りることにするよ[FIN] [NAM:0]は[N][PAL:2] 5000トロン[PAL:0]を わたした![END],"Oh... Really?!
+I'm moved by people's
+kindness! Thank you!
+
+ HERONAM handed over 
+ 5000 GP!","ほ·ほんとうかい?!
+くーっ 人の情けが身にしみる!
+ありがたく 借りることにするよ
+
+ HERONAMは
+ 5000トロンを わたした!",,
+AB6A8,AB5BA,[CLR]Ha ha. Just kidding.[N]Don't worry.[END],[CLR]ははは じょうだんだって[N]気にするなよ˳[END],"Ha ha. Just kidding.
+Don't worry.","ははは じょうだんだって
+気にするなよ˳",,
+AB6C4,AB5D1,[CLR]Don't pretend. You don't[N]have that kind of money.[END],[CLR]みえはっちゃって そんなに[N]お金を 持ってないくせに˳[END],"Don't pretend. You don't
+have that kind of money.","みえはっちゃって そんなに
+お金を 持ってないくせに˳",,
+AB6E8,AB5F0,[DEF][STR:@actor_05F238.string_05F5F1],[DEF][STR:@string_05F14B],,,,
+AB6EE,AB5F6,[DEF]Come to the shop! I'll[N]treat you right![END],[DEF]店が 開店したら来てくれよな[N]サービスさせてもらうよ![END],"Come to the shop! I'll
+treat you right!","店が 開店したら来てくれよな
+サービスさせてもらうよ!",,
+AB710,AB619,[CLR][STR:@actor_05F238.string_05F5A9][END],[CLR][STR:@string_05F0FF][END],,,,
+AB716,AB61F,[DEF][STR:@actor_05F238.string_05F5C5][END],[DEF][STR:@string_05F11C][END],,,,
+AB7CA,AB6D3,[DEF]...[PAU:3C][DLY:1][PAL:2]Rask[PAL:0]!![N]I was looking for you![N][DLY:0][PAU:1E]Hey! Anybody home?[N]It's [PAU:1E][PAL:3]Cookie[PAL:0]![FIN]...[PAU:1E]I can't talk here.[N]OK?[PAU:1E] Out in the[N][PAL:2]Forest of Illusion[PAL:0] I hid[N]our [PAL:2]spaceship[PAL:0].[NXT],[DEF]···[PAU:3C][DLY:1][PAL:2]ラスク[PAL:0]じゃないっ!![N]さがしたのよ!心配したのよ![N][DLY:0][PAU:1E]どうしたの?ぼおっとして[N]あたしよ [PAU:1E][PAL:3]ミルフィ[PAL:0]よ![FIN]···[PAU:1E]ここでは ゆっくり話せないわ[N]いい?[PAU:1E]ここの住民たちが[N][PAL:2]┌迷いの森┘[PAL:0]とよんでる 森の中に[N]私たちの[PAL:2]宇宙船[PAL:0]が かくしてあるわ[NXT],"...Rask!!
+I was looking for you!
+Hey! Anybody home?
+It's Cookie!
+
+...I can't talk here.
+OK? Out in the
+Forest of Illusion I hid
+our spaceship.","···ラスクじゃないっ!!
+さがしたのよ!心配したのよ!
+どうしたの?ぼおっとして
+あたしよ ミルフィよ!
+
+···ここでは ゆっくり話せないわ
+いい?ここの住民たちが
+┌迷いの森┘とよんでる 森の中に
+私たちの宇宙船が かくしてあるわ",,
+AB863,AB779,[DEF]Did you lose your glasses?[N]We can't find the ship[N]without them.[N]I'll give you these.[FIN] [NAM:0] received the [N][PAL:2] Chameleon Glasses[PAL:0]!,[DEF]あなた カメレオングラスは[N]どうしたの?なくしたの?[N]それが なくちゃ宇宙船の場所が[N]わからないわ わたしておくわね[FIN] [NAM:0]は[N][PAL:2] カメレオングラス[PAL:0]を 手に入れた!,"Did you lose your glasses?
+We can't find the ship
+without them.
+I'll give you these.
+
+ HERONAM received the 
+ Chameleon Glasses!","あなた カメレオングラスは
+どうしたの?なくしたの?
+それが なくちゃ宇宙船の場所が
+わからないわ わたしておくわね
+
+ HERONAMは
+ カメレオングラスを 手に入れた!",,
+AB8C3,AB7DB,[DEF]What happened to[N]the Glasses?[N]Your Inventory's full.[N]Please straighten it up![END],[DEF]あなた カメレオングラスは[N]どうしたの?[N]それに 持ち物がいっぱいじゃない[N]新しいのをわたすわ 片づけて![END],"What happened to
+the Glasses?
+Your Inventory's full.
+Please straighten it up!","あなた カメレオングラスは
+どうしたの?
+それに 持ち物がいっぱいじゃない
+新しいのをわたすわ 片づけて!",,
+AB8FE,AB818,[DEF]I'm going to the ship.[FIN]I'll tell [PAL:2]Gateau[PAL:0].[N]Let's talk about it.[N][PAU:1E]OK?[PAL:2] The Forest of Illusion[PAL:0][PAU:1E][N]is waiting.[END],[DEF]私は先に 宇宙船にもどって[N][PAL:2]ガトー[PAL:0]たちに 知らせてくるわ[N]4人でゆっくり 話しあいましょう[N][PAU:1E]いい?[PAL:2]迷いの森[PAL:0]よ[PAU:1E] 待ってるわね˳[END],"I'm going to the ship.
+
+I'll tell Gateau.
+Let's talk about it.
+OK? The Forest of Illusion
+is waiting.","私は先に 宇宙船にもどって
+ガトーたちに 知らせてくるわ
+4人でゆっくり 話しあいましょう
+いい?迷いの森よ 待ってるわね˳",,
+AB955,AB871,"[DEF]Oh, a quiet mouse.[END]",[DEF]あら おとなしいネズミね˳[END],"Oh, a quiet mouse.",あら おとなしいネズミね˳,,

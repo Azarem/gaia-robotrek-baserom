@@ -1,0 +1,138 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+682CD,682A6,[DEF]Dr.Einst used[N]a bomb to blow up[N]the fallen rocks.[N]That's good.[END],[DEF]ペッパー博士が[N]爆彈で くずれた岩を[N]ふきとばしてくれるそうだ[N]いやあ 助かったよ˳[END],"Dr.Einst used
+a bomb to blow up
+the fallen rocks.
+That's good.","ペッパー博士が
+爆彈で くずれた岩を
+ふきとばしてくれるそうだ
+いやあ 助かったよ˳",,
+68306,682DA,[DEF]Hey! Kid!![N]Stop right there!![END],[DEF]ぼうや だめだよ![N]前に行ったら あぶないよ![END],"Hey! Kid!!
+Stop right there!!","ぼうや だめだよ!
+前に行ったら あぶないよ!",,
+68325,682F5,[DEF][DLY:7].........[N][DLY:0][PAU:3C]Let's go back to town[N]and figure out[N]what to do![END],[DEF][DLY:7]··········[N][DLY:0][PAU:3C]とりあえず 町に帰って[N]対策を考えましょう![END],".........
+Let's go back to town
+and figure out
+what to do!","··········
+とりあえず 町に帰って
+対策を考えましょう!",,
+683D4,6839C,"[DEF]They say he's a great[N]inventor. The Mayor[N]vouched for him, so[N]he must be good.[END]",[DEF]この おじさん[N]えらい発明家なんだとさ[N]町長の 保証つきらしいから[N]うでは いいんじゃない?[END],"They say he's a great
+inventor. The Mayor
+vouched for him, so
+he must be good.","この おじさん
+えらい発明家なんだとさ
+町長の 保証つきらしいから
+うでは いいんじゃない?",,
+684CE,6848A,"[DEF]Hey, did you[N]see a bomb around here?[FIN]I thought I'd get it[N]back, but it's empty. If[N]a dangerous thing like[N]that is misused...[END]",[DEF]むっ···お前か[N]おいっ ここにあった[N]爆彈を知らんか?[FIN]回収しようと思ったら[N]中が カラになっているんだ[N]あんな ぶっそうなものを[N]悪用されたら···˳[END],"Hey, did you
+see a bomb around here?
+
+I thought I'd get it
+back, but it's empty. If
+a dangerous thing like
+that is misused...","むっ···お前か
+おいっ ここにあった
+爆彈を知らんか?
+
+回収しようと思ったら
+中が カラになっているんだ
+あんな ぶっそうなものを
+悪用されたら···˳",,
+68528,684E5,"[DEF]Or maybe it was you?![N]Tell the truth, and[N]I might forgive you.[END]",[DEF]本当に[N]お前じゃないんだろうな?[N]正直に話せば 今日の所は[N]かんべんしてもいいぞ˳[END],"Or maybe it was you?!
+Tell the truth, and
+I might forgive you.","本当に
+お前じゃないんだろうな?
+正直に話せば 今日の所は
+かんべんしてもいいぞ˳",,
+6855D,68519,[DEF]Hey [NAM:0]![N][PAU:1E]Don't be rude!![N][PAU:1E]Look at the invention[N]before you go![END],[DEF]こらっ![NAM:0][N][PAU:1E]博士に 失礼だろう![N][PAU:1E]帰るなら 博士の発明を[N]しっかり見てからにしろ![END],"Hey HERONAM!
+Don't be rude!!
+Look at the invention
+before you go!","こらっ!HERONAM
+博士に 失礼だろう!
+帰るなら 博士の発明を
+しっかり見てからにしろ!",,
+68592,68553,"[DEF]Oh, you again![N]Right now the inventor[N]is helping to find[N]the lost children.[END]",[DEF]むむっ またお前かっ![N]今なあ 発明家の先生が[N]行方不明の 子供さがしに[N]協力してくださってるんだ˳[END],"Oh, you again!
+Right now the inventor
+is helping to find
+the lost children.","むむっ またお前かっ!
+今なあ 発明家の先生が
+行方不明の 子供さがしに
+協力してくださってるんだ˳",,
+685D2,68596,"[DEF]They're both inventors,[N]but there's a lot of [N]difference between them![N]Wah ha ha![END]",[DEF]同じ 発明家でも[N]どこかの だれかとは[N]ちがうと 思わんか?[N]ふわっはっはっはっ˳[END],"They're both inventors,
+but there's a lot of 
+difference between them!
+Wah ha ha!","同じ 発明家でも
+どこかの だれかとは
+ちがうと 思わんか?
+ふわっはっはっはっ˳",,
+6879F,68748,[DF2][TPL:5][DLY:6]........[N][DLY:0]What's that look...[FIN]Inventions are always[N]failures. I'm annoyed[N]by those who don't[N]understand them![FIN]I don't want to cooperate[N]with you any more![N][PAU:1E]Tell the Mayor I worked[N]for that money![END],[DF2][TPL:5][DLY:6]········[N][DLY:0]なんだ その目は···[FIN]発明というものには 常に[N]失敗が つきものなのだぞ[N]これだから発明のなんたるかを[N]知らん奴らは 困る![FIN]これ以上 お前たちに[N]協力する気もおきん!帰るぞ![N][PAU:1E]もらった金は 手間貫がわりだと[N]町長に 伝えておけ![END],"Dr.Einst:
+........
+What's that look...
+
+Inventions are always
+failures. I'm annoyed
+by those who don't
+understand them!
+
+I don't want to cooperate
+with you any more!
+Tell the Mayor I worked
+for that money!","ペッパー:
+········
+なんだ その目は···
+
+発明というものには 常に
+失敗が つきものなのだぞ
+これだから発明のなんたるかを
+知らん奴らは 困る!
+
+これ以上 お前たちに
+協力する気もおきん!帰るぞ!
+もらった金は 手間貫がわりだと
+町長に 伝えておけ!",,
+68831,687E8,[DFT][TPL:5]Hey! Get out![END],[DFT][TPL:5]えーーーーいっ![N]じゃまだっ!どけっ![END],"Dr.Einst:
+Hey! Get out!","ペッパー:
+えーーーーいっ!
+じゃまだっ!どけっ!",,
+68840,68801,[DEF][TPL:5]What! What![N]Are you trying to bother[N]me? Get out![END],[DEF][TPL:5]なんだなんだ[N]わしの じゃまをするのか?[N]おとなしく さがってろ![END],"Dr.Einst:
+What! What!
+Are you trying to bother
+me? Get out!","ペッパー:
+なんだなんだ
+わしの じゃまをするのか?
+おとなしく さがってろ!",,
+6886A,68826,[DF2][TPL:5]Now I will rescue[N]the children locked up[N]in the cave.[FIN][PAL:2]Dr.Einst[PAL:0] will blow up[N]the wall with a special[N]bomb he invented.[N]Everyone step back.[END],[DF2][TPL:5]それでは ただいまより[N]どうくつに とじこめられた[N]子供たちを 助けるべく[FIN]この [PAL:2]天才発明家ペッパー[PAL:0]めが[N]自ら発明した スペシャル爆彈で[N]このかべを ふきとばします[N]みなさま 一步おさがりください˳[END],"Dr.Einst:
+Now I will rescue
+the children locked up
+in the cave.
+
+Dr.Einst will blow up
+the wall with a special
+bomb he invented.
+Everyone step back.","ペッパー:
+それでは ただいまより
+どうくつに とじこめられた
+子供たちを 助けるべく
+
+この 天才発明家ペッパーめが
+自ら発明した スペシャル爆彈で
+このかべを ふきとばします
+みなさま 一步おさがりください˳",,
+688DA,688A4,[DF2][TPL:5]I'm going to detonate it.[N]It will be an[N]impressive scene![END],[DF2][TPL:5]それでは 爆破をおこないます[N]美しくも 感動的なシーンの[N]はじまりであります![END],"Dr.Einst:
+I'm going to detonate it.
+It will be an
+impressive scene!","ペッパー:
+それでは 爆破をおこないます
+美しくも 感動的なシーンの
+はじまりであります!",,
+6890E,688D7,[DF2][TPL:5]It was a success! All[N]the children are safe![N]As a show of thanks...[END],[DF2][TPL:5]爆破は 大成功です!これで[N]子供たちは助かったも同然![N]いや お礼なんかは···˳[END],"Dr.Einst:
+It was a success! All
+the children are safe!
+As a show of thanks...","ペッパー:
+爆破は 大成功です!これで
+子供たちは助かったも同然!
+いや お礼なんかは···˳",,
+68965,6892F,[DEF] There are lots of bombs[N] in the box.[END],[DEF] 箱の中には 爆彈がたくさん[N] 入っているようだ˳[END]," There are lots of bombs
+ in the box."," 箱の中には 爆彈がたくさん
+ 入っているようだ˳",,
+68981,6894F,[DEF] The box of bombs was[N] broken. And empty!![END],[DEF] 爆彈が 入っていた箱は[N] こわされていて 中はからっぽだ![END]," The box of bombs was
+ broken. And empty!!"," 爆彈が 入っていた箱は
+ こわされていて 中はからっぽだ!",,

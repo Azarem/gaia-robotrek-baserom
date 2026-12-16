@@ -1,0 +1,207 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+98AED,98A79,"[DEF]Hey, hey.[N]I'm still cleaning there.[N]You can't come in.[END]",[DEF]おいおい[N]そこは まだそうじ中なんだよ[N]勝手に入らねえでくれよ˳[END],"Hey, hey.
+I'm still cleaning there.
+You can't come in.","おいおい
+そこは まだそうじ中なんだよ
+勝手に入らねえでくれよ˳",,
+98B82,98B0E,[DEF]What? [PAU:1E][NAM:0]?![N]It's me![N]Don't you recognize me?[N]Wait over there.[END],[DEF]お?[PAU:1E][NAM:0]じゃねえか![N]俺だよ 俺···っと[N]このカッコじゃわからねえか[N]ちょっと そこで待ってな[END],"What? HERONAM?!
+It's me!
+Don't you recognize me?
+Wait over there.","お?HERONAMじゃねえか!
+俺だよ 俺···っと
+このカッコじゃわからねえか
+ちょっと そこで待ってな",,
+98C22,98BB7,"[DF2]It's me, Kotetsu.[N][N]The invitation tricked[N]you, too? What a shame.[END]",[DF2]俺だよ コテツだよ[N][N]なんだよ お前もにせ招待状に[N]だまされたのか?なさけないねえ˳[END],"It's me, Kotetsu.
+
+The invitation tricked
+you, too? What a shame.","俺だよ コテツだよ
+
+なんだよ お前もにせ招待状に
+だまされたのか?なさけないねえ˳",,
+98C5D,98BEA,[DEF]What are you doing here?[N]...Be quiet! This is one[N]of my important jobs.[FIN]Aren't you the one having[N]trouble getting out?[N][PAU:14]There's something I want[N]to loan you. Come with me![END],[DEF]え?ここで何してるかって?[N]···うるせえなあ これも[N]大切なお仕事のひとつなんだよ[FIN]お前こそ ここから出られなくて[N]困ってるんじゃねえのか?[N][PAU:14]まあ お前には借りもあるしな[N]ちょっと こっちに来な![END],"What are you doing here?
+...Be quiet! This is one
+of my important jobs.
+
+Aren't you the one having
+trouble getting out?
+There's something I want
+to loan you. Come with me!","え?ここで何してるかって?
+···うるせえなあ これも
+大切なお仕事のひとつなんだよ
+
+お前こそ ここから出られなくて
+困ってるんじゃねえのか?
+まあ お前には借りもあるしな
+ちょっと こっちに来な!",,
+98EFD,98E50,[DEF][TPL:4][NAM:0]![N]Good timing! I have[N]something to ask you![FIN]Dr.Einst has disappeared[N]in here. Can you look for[N]him? I can't let him run[N]around loose like this![FIN]Why can't I look myself?[N][PAU:14]It's the men's room![N][PAL:3]Women[PAL:0] can't wander around[N]in here![END],[DEF][TPL:4][NAM:0]じゃない![N]いい所に来てくれたわ![N]お願いがあるのよ![FIN]あいつ···ペッパーが[N]この先に にげこんだのよ[N]ちょっと さがしてきてくれない?[N]このまま野放しにできないわ![FIN]なんで自分で見にいかないかって?[N][PAU:14]···ここ男子便所でしょっ![N][PAL:3]レディ[PAL:0]が うろうろできるわけ[N]ないでしょっ![END],"Mint:
+HERONAM!
+Good timing! I have
+something to ask you!
+
+Dr.Einst has disappeared
+in here. Can you look for
+him? I can't let him run
+around loose like this!
+
+Why can't I look myself?
+It's the men's room!
+Women can't wander around
+in here!","ミント:
+HERONAMじゃない!
+いい所に来てくれたわ!
+お願いがあるのよ!
+
+あいつ···ペッパーが
+この先に にげこんだのよ
+ちょっと さがしてきてくれない?
+このまま野放しにできないわ!
+
+なんで自分で見にいかないかって?
+···ここ男子便所でしょっ!
+レディが うろうろできるわけ
+ないでしょっ!",,
+98FBA,98EF8,"[DEF][TPL:4]We don't know what that[N]fake inventor is going[N]to do! Quick, find him![END]",[DEF][TPL:4]あのいかさま発明家のことだもの[N]なにをしでかすか わからないわ[N]お願い!早くさがしてきて![END],"Mint:
+We don't know what that
+fake inventor is going
+to do! Quick, find him!","ミント:
+あのいかさま発明家のことだもの
+なにをしでかすか わからないわ
+お願い!早くさがしてきて!",,
+98FF0,98F2E,"[DEF][TPL:4]How was it?[PAU:1E] What?[FIN][PAU:1E][N]He's not there??[N]Did you look?[N]Please!! Look again!![FIN]He's a fake, he's not a[N]real inventor![N]I've reported on[N]everything he's done.[FIN]He's up to something new![END]",[DEF][TPL:4]どうだった?[PAU:1E]え?[PAU:1E]いない?[N][PAU:1E]本当にさがしたの?[N]お願い!もっとよく探してきてよ[FIN]あいつは いかさま発明家なのよ![N]あいつが おこした事件は[N]いくつも取材してきたんだから![N]今度もきっと 何かしでかす気よ![END],"Mint:
+How was it? What?
+
+
+He's not there??
+Did you look?
+Please!! Look again!!
+
+He's a fake, he's not a
+real inventor!
+I've reported on
+everything he's done.
+
+He's up to something new!","ミント:
+どうだった?え?いない?
+本当にさがしたの?
+お願い!もっとよく探してきてよ
+
+あいつは いかさま発明家なのよ!
+あいつが おこした事件は
+いくつも取材してきたんだから!
+今度もきっと 何かしでかす気よ!",,
+99080,98FAC,"[DEF][TPL:4]Did you find him?[PAU:14] What?[N]No one there? A dead end?[N][PAU:1E]... Oh, well. [PAU:14][FIN]There's still something[N]here, I'll check around.[N]Well, [NAM:0],[N]be careful![END]",[DEF][TPL:4]どう?見つかった?[PAU:14]え?[N]行き止まりでだれもいなかった?[N][PAU:1E]···そう[PAU:14] しかたないわね[FIN]わかったわ あたしは他をさがすわ[N]ここには まだ何かありそうだし[N]じゃあね [NAM:0][N]君も 気をつけるのよ![END],"Mint:
+Did you find him? What?
+No one there? A dead end?
+... Oh, well. 
+
+There's still something
+here, I'll check around.
+Well, HERONAM,
+be careful!","ミント:
+どう?見つかった?え?
+行き止まりでだれもいなかった?
+···そう しかたないわね
+
+わかったわ あたしは他をさがすわ
+ここには まだ何かありそうだし
+じゃあね HERONAM
+君も 気をつけるのよ!",,
+992EE,99217,[DEF]The Chief made a[N][PAL:2]Mouse Machine[PAL:0].[N]You be careful.[FIN]And that [PAU:1E][N]conversation is [PAL:3]secret[PAL:0].[END],[DEF]ここの所長は 気に入らない奴を[N][PAL:2]ネズミに変身させる機械[PAL:0]を作ったんだ[N]君も 気をつけてね[N]それと [PAU:1E]あの話は[PAL:3]ナイショ[PAL:0]だよ˳[END],"The Chief made a
+Mouse Machine.
+You be careful.
+
+And that 
+conversation is secret.","ここの所長は 気に入らない奴を
+ネズミに変身させる機械を作ったんだ
+君も 気をつけてね
+それと あの話はナイショだよ˳",,
+99342,9926F,"[DEF]I can't believe this is[N]South Isle. I have to work[N]in this dark Lab every[N]day. I can't stand it![FIN]But it's better than HQ.[N][PAU:A]Anyway, don't you think[N]the new boss is awful?[FIN]He holds a grudge against[N]Rococo, so he kidnaps[N]the villagers and makes[N]them work. [PAU:A]It's terrible.[FIN]But if you oppose him[N]you have to do[N][PAL:2]Toilet cleaning[PAL:0].[FIN]If you're bad, you'll[N]be changed into a[N][PAL:2]Mouse[PAL:0]![FIN][N]Gotta be careful.[END]",[DEF]はあ···やってられないよな[N]せっかくの南の島だっていうのに[N]こんな暗い研究所で 每日每日[N]はたらかされてさあっ[FIN]でも 本部の雪山よりはマシだよ[N][PAU:A][N]ところでさ 今度来た所長って[N]いやな奴だと思わない?[FIN]やっぱり そう思う?[N]あの人ロココ町にうらみがあるから[N]わざわざ 町の人たちをさらって[N]働かせてるんでしょ?[PAU:A]暗いよね[FIN]でも あの人に逆らうと[N]よくてむこうしばらく[PAL:2]トイレそうじ[N][PAL:0]悪いと 変な発明品で[N][PAL:2]ネズミ[PAL:0]にされちゃうらしいよ[FIN][N]ふぅん きをつけようっと[END],"I can't believe this is
+South Isle. I have to work
+in this dark Lab every
+day. I can't stand it!
+
+But it's better than HQ.
+Anyway, don't you think
+the new boss is awful?
+
+He holds a grudge against
+Rococo, so he kidnaps
+the villagers and makes
+them work. It's terrible.
+
+But if you oppose him
+you have to do
+Toilet cleaning.
+
+If you're bad, you'll
+be changed into a
+Mouse!
+
+
+Gotta be careful.","はあ···やってられないよな
+せっかくの南の島だっていうのに
+こんな暗い研究所で 每日每日
+はたらかされてさあっ
+
+でも 本部の雪山よりはマシだよ
+
+ところでさ 今度来た所長って
+いやな奴だと思わない?
+
+やっぱり そう思う?
+あの人ロココ町にうらみがあるから
+わざわざ 町の人たちをさらって
+働かせてるんでしょ?暗いよね
+
+でも あの人に逆らうと
+よくてむこうしばらくトイレそうじ
+悪いと 変な発明品で
+ネズミにされちゃうらしいよ
+
+
+ふぅん きをつけようっと",,
+99493,9938B,[DEF][N][DLY:7]...........[DLY:0][END],[DEF][N][DLY:7]··········[DLY:0][END],"
+...........","
+··········",,
+994A5,9939C,[DEF]Hey! [PAU:A]Hey! [PAU:A]Hey![FIN]Did you hear us talking?[N]Plan to tell anyone?[N] I'm not saying.[N] I won't tell anyone.,[DEF]ねっ![PAU:A]ねっ![PAU:A]ねっ![N]今の話 聞いてた!?[N]だれかに 話すつもり!?[N] それは ひみつです[N] 話したりしないよ,"Hey! Hey! Hey!
+
+Did you hear us talking?
+Plan to tell anyone?
+ I'm not saying.
+ I won't tell anyone.","ねっ!ねっ!ねっ!
+今の話 聞いてた!?
+だれかに 話すつもり!?
+ それは ひみつです
+ 話したりしないよ",,
+994FC,993DD,"[CLR]Please! Oh, please!![N]Keep it to yourself![N]We'll be turned into Mice![END]",[CLR]うわーっ お·おねがいっ![N]所長には ナイショにしてよーっ[N]ネズミにされちゃうよーっ![END],"Please! Oh, please!!
+Keep it to yourself!
+We'll be turned into Mice!","うわーっ お·おねがいっ!
+所長には ナイショにしてよーっ
+ネズミにされちゃうよーっ!",,
+99540,99416,"[CLR]Good....good![N][PAU:1E]Keep quiet and I'll put a[N][PAL:2]Stamp[PAL:0] on your hand![FIN]With one of these, you[N]can get into most parts[N]of the Lab.[N]But it's a [PAL:3]Secret[PAL:0].[FIN] [NAM:0] received a[N][PAL:2] Stamp [PAL:0][N] from the Soldier![END]",[CLR]そ·そっか···よかった![N][PAU:1E]そ·そうだ!口止め料がわりに[N][PAL:2]スタンプ[PAL:0]を手におしてあげる![FIN]これが おしてあれば[N]この研究所の たいていの所には[N]出入りすることができるからね[N]でも所長には [PAL:3]ナイショ[PAL:0]だよ˳[FIN] [NAM:0]は 戦闘員に[N][PAL:2] スタンプ[PAL:0]を おしてもらった![END],"Good....good!
+Keep quiet and I'll put a
+Stamp on your hand!
+
+With one of these, you
+can get into most parts
+of the Lab.
+But it's a Secret.
+
+ HERONAM received a
+ Stamp 
+ from the Soldier!","そ·そっか···よかった!
+そ·そうだ!口止め料がわりに
+スタンプを手におしてあげる!
+
+これが おしてあれば
+この研究所の たいていの所には
+出入りすることができるからね
+でも所長には ナイショだよ˳
+
+ HERONAMは 戦闘員に
+ スタンプを おしてもらった!",,
+99611,994E1,"[DEF]Please, [N]get out of here fast.[N]You'll be suspected![END]",[DEF]たのむよぉ[N]早くここから 出てってくれよ[N]あやしまれちゃうだろ![END],"Please, 
+get out of here fast.
+You'll be suspected!","たのむよぉ
+早くここから 出てってくれよ
+あやしまれちゃうだろ!",,

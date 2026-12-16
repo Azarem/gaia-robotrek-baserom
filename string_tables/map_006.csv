@@ -1,0 +1,11 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+4E740,4E970,"[POS:4,13][BOX:D,3,FF][DLY:6][SFX:0] Space...[ESC]","[POS:5,13][BOX:C,3,FF][DLY:6][SFX:0]  無限にひろがる 大宇宙[ESC]", Space...,  無限にひろがる 大宇宙,,
+4E755,4E98E,[CLR][DLY:6][SFX:0] Many forms of life[N] exist there.[ESC],[CLR][DLY:6][SFX:0] その中では さまざまな[N] 生命の いとなみが[N] おこなわれていた[ESC]," Many forms of life
+ exist there."," その中では さまざまな
+ 生命の いとなみが
+ おこなわれていた",,
+4E77A,4E9B8,[CLR][DLY:6][SFX:0]Somewhere in space lies[N]a planet called Quintenix[N]and a town called Rococo.,[CLR][DLY:6][SFX:0]その大宇宙の どこかに[N]極楽星という 小さな星があり[N]ロココ町という 町があった···,"Somewhere in space lies
+a planet called Quintenix
+and a town called Rococo.","その大宇宙の どこかに
+極楽星という 小さな星があり
+ロココ町という 町があった···",,

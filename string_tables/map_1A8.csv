@@ -1,0 +1,16 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+CE036,AEE4F,[DEF] [NAM:0] set up[N] the [PAL:2]Red Jar[PAL:0]![END],[DEF][PAL:2] レッドポット[PAL:0]を[N] しかけた![END]," HERONAM set up
+ the Red Jar!"," レッドポットを
+ しかけた!",,
+CE052,AEE66,[DEF] [NAM:0] took back[N] the [PAL:2]Red Jar[PAL:0]![END],[DEF][PAL:2] レッドポット[PAL:0]を[N] とりはずした![END]," HERONAM took back
+ the Red Jar!"," レッドポットを
+ とりはずした!",,
+CE071,AEE7F,"[DEF] Items are full, you[N] can't take it back...[END]",[DEF] アイテムがいっぱいで[N] とりはずせない···˳[END]," Items are full, you
+ can't take it back..."," アイテムがいっぱいで
+ とりはずせない···˳",,
+CE0DB,AEEE1,[DEF] [NAM:0] set up[N] the [PAL:2]Yellow Jar[PAL:0]![END],[DEF][PAL:2] イエローポット[PAL:0]を[N] しかけた![END]," HERONAM set up
+ the Yellow Jar!"," イエローポットを
+ しかけた!",,
+CE0FA,AEEF9,[DEF] [NAM:0] took back[N] the [PAL:2]Yellow Jar[PAL:0]![END],[DEF][PAL:2] イエローポット[PAL:0]を[N] とりはずした![END]," HERONAM took back
+ the Yellow Jar!"," イエローポットを
+ とりはずした!",,

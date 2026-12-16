@@ -1,0 +1,128 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+5C126,5BE6B,[DEF]What?[PAU:1E] What?[N][PAU:14]I'm a little hard of[N]hearing. Can you[N]talk a little louder?[FIN]What?[PAU:1E] Inventor?[N][PAU:14]Even if you're young[N]you can invent lots of[N]things for people.[END],[DEF]え?[PAU:1E]なに?[N][PAU:14]あたしは少し 耳が遠くてね[N]もう少し大きな声で[N]話しておくれ[FIN]え?[PAU:1E]発明家?[N][PAU:14]そうかい 若いのにえらいねえ[N]じゃあ みんなのためになる[N]発明をたくさんしておくれ˳[END],"What? What?
+I'm a little hard of
+hearing. Can you
+talk a little louder?
+
+What? Inventor?
+Even if you're young
+you can invent lots of
+things for people.","え?なに?
+あたしは少し 耳が遠くてね
+もう少し大きな声で
+話しておくれ
+
+え?発明家?
+そうかい 若いのにえらいねえ
+じゃあ みんなのためになる
+発明をたくさんしておくれ˳",,
+5C19C,5BED8,[DEF]My son hasn't been very[N]well lately...[N]Could you have a[N]little talk with him?[END],[DEF]どうも うちの息子が最近[N]元気がなくてね···[N]少し 話でも[N]聞いてやってくれないかい?[END],"My son hasn't been very
+well lately...
+Could you have a
+little talk with him?","どうも うちの息子が最近
+元気がなくてね···
+少し 話でも
+聞いてやってくれないかい?",,
+5C1D4,5BF0F,[DEF]What?[PAU:1E] My son?[N][PAU:1E]He's gone somewhere.[N][PAU:1E]I told him to do[N]whatever he wants.[END],[DEF]え?[PAU:1E]うちの息子かい?[N][PAU:1E]どこかに 行っちまったよ[N][PAU:1E]あたしは 言ってやったんだよ[N]お前の好きにおし···ってね˳[END],"What? My son?
+He's gone somewhere.
+I told him to do
+whatever he wants.","え?うちの息子かい?
+どこかに 行っちまったよ
+あたしは 言ってやったんだよ
+お前の好きにおし···ってね˳",,
+5C218,5BF53,"[DEF]I feel sorry for Pops.[N]He cared so much[N]about his daughter...[FIN]Because of my age,[N]taking care of myself...[N]It's strange. But I'm[N]when my son is here...[END]",[DEF]ペプシさんには 悪いことをしたねえ[N]あんなに 娘さんを[N]かわいがっていたのに···[FIN]あたしも 年のせいか[N]身のまわりのことをするのが[N]大変でねえ 息子がいる時は[N]楽だったんだけどねえ˳[END],"I feel sorry for Pops.
+He cared so much
+about his daughter...
+
+Because of my age,
+taking care of myself...
+It's strange. But I'm
+when my son is here...","ペプシさんには 悪いことをしたねえ
+あんなに 娘さんを
+かわいがっていたのに···
+
+あたしも 年のせいか
+身のまわりのことをするのが
+大変でねえ 息子がいる時は
+楽だったんだけどねえ˳",,
+5C292,5BFBD,[DEF]What?[PAU:1E] My son?[N][PAU:1E]He's at Pops's house.[N][PAU:1E]He's making arrangements[N]for the wedding.[END],[DEF]え?[PAU:1E]うちの息子かい?[N][PAU:1E]ペプシさんの家に行ってるよ[N][PAU:1E]もうすぐ けっこんするんで[N]その うちあわせらしいよ˳[END],"What? My son?
+He's at Pops's house.
+He's making arrangements
+for the wedding.","え?うちの息子かい?
+ペプシさんの家に行ってるよ
+もうすぐ けっこんするんで
+その うちあわせらしいよ˳",,
+5C2D8,5BFFF,[DEF]I'm glad that he's[N]marrying such a fine[N]young lady. I'm glad[N]that I lived to see it.[END],[DEF]ペプシさんのおじょうさんみたいな[N]いい娘さんが およめさんに[N]きてくれるなんて うれしくてね[N]長生きは してみるもんだよ˳[END],"I'm glad that he's
+marrying such a fine
+young lady. I'm glad
+that I lived to see it.","ペプシさんのおじょうさんみたいな
+いい娘さんが およめさんに
+きてくれるなんて うれしくてね
+長生きは してみるもんだよ˳",,
+5C31B,5C043,[DEF]My health is not so[N]good... I sure could use[N]a helper...[END],[DEF]体の調子が 悪くてねえ···[N]お手伝いさんでもいれば[N]助かるんだけどねえ···˳[END],"My health is not so
+good... I sure could use
+a helper...","体の調子が 悪くてねえ···
+お手伝いさんでもいれば
+助かるんだけどねえ···˳",,
+5C347,5C074,"[DEF]Huh...[PAU:1E] What..[N][PAU:1E]What's that big thing?![N][PAU:1E]What?[PAU:1E] A Robot helper?[N][PAU:14]Oh, you're a good kid![FIN]My health is not[N]very good lately...[FIN]Oh, if I had a helper[N]that worked like that...[N] I'll loan it to you.[N] I can't get by without it.",[DEF]ひ·[PAU:1E]ひゃあっ[N][PAU:1E]なんだい その 大きいのは?![N][PAU:1E]え?[PAU:1E]お手伝いをする ろぼっと?[N][PAU:14]そうかい いい子なんだねえ[FIN]あたしも最近 体の調子が[N]よくなくってねえ···[FIN]そういう はたらきものが[N]いてくれれば 助かるんだけどねえ[N] おばあさんに貸してあげます[N] 世の中うまくはいきません,"Huh... What..
+What's that big thing?!
+What? A Robot helper?
+Oh, you're a good kid!
+
+My health is not
+very good lately...
+
+Oh, if I had a helper
+that worked like that...
+ I'll loan it to you.
+ I can't get by without it.","ひ·ひゃあっ
+なんだい その 大きいのは?!
+え?お手伝いをする ろぼっと?
+そうかい いい子なんだねえ
+
+あたしも最近 体の調子が
+よくなくってねえ···
+
+そういう はたらきものが
+いてくれれば 助かるんだけどねえ
+ おばあさんに貸してあげます
+ 世の中うまくはいきません",,
+5C3F3,5C115,[CLR]Thank you. That[N]would make me happy.[END],[CLR]そうかい ありがとうよ[N]これで少しは 楽できそうだねえ˳[END],"Thank you. That
+would make me happy.","そうかい ありがとうよ
+これで少しは 楽できそうだねえ˳",,
+5C40B,5C135,"[CLR]Oh, no. That's too bad.[END]",[CLR]そうかい ざんねんだねえ˳[END],"Oh, no. That's too bad.",そうかい ざんねんだねえ˳,,
+5C41B,5C144,"[DEF]He can't talk, but he's[N]a kind, gentle kid. Thank[N]you, you've saved me.[END]",[DEF]この子は 口はきけないけど[N]気のやさしい いい子だねえ[N]おかげで 助かってるよ˳[END],"He can't talk, but he's
+a kind, gentle kid. Thank
+you, you've saved me.","この子は 口はきけないけど
+気のやさしい いい子だねえ
+おかげで 助かってるよ˳",,
+5C455,5C173,[DEF]...It's a mouse.[N]Go home before a[N]cat catches you.[END],[DEF]···おやまあ ネズミだよ[N]ネコに 追い回されないうちに[N]とっとと お帰りよ˳[END],"...It's a mouse.
+Go home before a
+cat catches you.","···おやまあ ネズミだよ
+ネコに 追い回されないうちに
+とっとと お帰りよ˳",,
+5C4E3,5C205,[DEF]Meow?[END],[DEF]にゃにっ?[END],Meow?,にゃにっ?,,
+5C4EA,5C20C,[DEF]Whew![END],[DEF]ふーっ![END],Whew!,ふーっ!,,
+5C4F1,5C214,[DEF]My master is worried[N]about her son. Meow.[END],[DEF]ご主人さまは 息子さんを[N]とても 心配してるんだニャ˳[END],"My master is worried
+about her son. Meow.","ご主人さまは 息子さんを
+とても 心配してるんだニャ˳",,
+5C511,5C239,[DEF]My master's son[N]eloped with Mr.Pops's[N]daughter. Meow.[FIN]My master has worried so[N]much she's gotten sick.[N]I can only encourage her.[N]It's frustrating. Meow![END],[DEF]ご主人さまの 息子さんは[N]ペプシさんの娘さんと[N]かけおちしちゃったんだニャン[FIN]ご主人さまは 心配のあまり[N]病気になってしまったんだニャ[N]はげますことしかできなくて[N]はがゆいニャン˳[END],"My master's son
+eloped with Mr.Pops's
+daughter. Meow.
+
+My master has worried so
+much she's gotten sick.
+I can only encourage her.
+It's frustrating. Meow!","ご主人さまの 息子さんは
+ペプシさんの娘さんと
+かけおちしちゃったんだニャン
+
+ご主人さまは 心配のあまり
+病気になってしまったんだニャ
+はげますことしかできなくて
+はがゆいニャン˳",,
+5C58A,5C2A8,"[DEF]When my master[N]is happy, I'm happy, too.[N]Meow.[END]",[DEF]ご主人さまが うれしそうだと[N]ネコのおいらまで[N]うれしくなる ニャーン˳[END],"When my master
+is happy, I'm happy, too.
+Meow.","ご主人さまが うれしそうだと
+ネコのおいらまで
+うれしくなる ニャーン˳",,

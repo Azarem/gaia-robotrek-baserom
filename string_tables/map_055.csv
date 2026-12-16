@@ -1,0 +1,98 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6E785,6E339,"[DEF][TPL:14]Sir, thank you for[N]taking part.[NXT]",[DEF][TPL:14]客人よ さきほどの[N]そなたのかつやくには[N]まことに 感謝いたす[NXT],"Count Prinky:
+Sir, thank you for
+taking part.","ポリンキーはくしゃく:
+客人よ さきほどの
+そなたのかつやくには
+まことに 感謝いたす",,
+6E7A1,6E360,"[DEF]Have you looked at the[N]well? [PAL:2]If you look at the[N]source of the light,[N][PAL:0]a road will open up.[FIN]In front of it, your[N]friend waits to[N]be rescued.[NXT]",[DEF]時に 井戸の中はよく調べたか?[N][PAL:2]光のもとで よく見れば[N][PAL:0]新たな道が 開けることもあろう[FIN]その先で そなたの知りあいの[N]娘が 助けをまっておるぞ[NXT],"Have you looked at the
+well? If you look at the
+source of the light,
+a road will open up.
+
+In front of it, your
+friend waits to
+be rescued.","時に 井戸の中はよく調べたか?
+光のもとで よく見れば
+新たな道が 開けることもあろう
+
+その先で そなたの知りあいの
+娘が 助けをまっておるぞ",,
+6E820,6E3BB,"[DEF]If you need[N]some, you can go in this[N]room and use what[N]Rask left behind.[FIN]Sir, the [PAU:1E][PAL:2]Dolls[PAL:0][N]bear watching. They[N]have a strange power,[N]and bring misfortune.[END]",[DEF]必要とあらば[N]この おくの部屋へ入られよ[N]そなたならば ラスクの遺產を[N]使うことができよう[FIN]そして 客人よ[N][PAU:1E][PAL:2]人形[PAL:0]には 気をつけられよ[N]あれは 不思誄な力をもって[N]わざわいを もたらすものだ˳[END],"If you need
+some, you can go in this
+room and use what
+Rask left behind.
+
+Sir, the Dolls
+bear watching. They
+have a strange power,
+and bring misfortune.","必要とあらば
+この おくの部屋へ入られよ
+そなたならば ラスクの遺產を
+使うことができよう
+
+そして 客人よ
+人形には 気をつけられよ
+あれは 不思誄な力をもって
+わざわいを もたらすものだ˳",,
+6E8A7,6E435,"[DEF][TPL:14]Sir, there's bad news.[N][PAU:1E]That white pest is[N]still in here.[FIN][JMP:&string_06E903+M]",[DEF][TPL:14]客人よ よくない知らせがある[N][PAU:1E]あの 白きまものは[N]いまだ この中にいるのだ[FIN][JMP:&string_06E494+M],"Count Prinky:
+Sir, there's bad news.
+That white pest is
+still in here.
+
+","ポリンキーはくしゃく:
+客人よ よくない知らせがある
+あの 白きまものは
+いまだ この中にいるのだ
+
+",,
+6E8DB,6E468,[DEF][TPL:14]We meet again.[N]Did you think about[N]about it?[FIN][JMP:&string_06E903+M],[DEF][TPL:14]またお会いしたな 客人[N]さて 先の件は[N]お考え いただけたか?[FIN][JMP:&string_06E494+M],"Count Prinky:
+We meet again.
+Did you think about
+about it?
+
+","ポリンキーはくしゃく:
+またお会いしたな 客人
+さて 先の件は
+お考え いただけたか?
+
+",,
+6E903,6E494,"[DEF]Welcome, sir.[N][PAU:1E]I'm the master[N]of the hall.[N][PAU:1E][PAL:2]Count Prinky [PAL:0]is my name.[FIN]Anyway sir,[N][PAU:1E]there's a [PAL:2]white pest[PAL:0][N]in this room.[N]What a bother.[FIN][::]Would you bring that[N][PAL:2]white pest[PAL:0] into this room?[N] Sure.[N] No way.",[DEF]ようこそ 客人[N][PAU:1E]わたしは この館の主で[N][PAU:1E][PAL:2]ポリンキーはくしゃく[PAL:0]と もうす者[FIN]ところで 客人[N][PAU:1E]この部屋に [PAL:2]白きまもの[PAL:0]が入りこみ[N]困っておるのだ[FIN][::]この部屋の中の [PAL:2]白きまもの[PAL:0]を[N]連れさっては くれぬだろうか?[N] おやすいご用です[N] やなこったい,"Welcome, sir.
+I'm the master
+of the hall.
+Count Prinky is my name.
+
+Anyway sir,
+there's a white pest
+in this room.
+What a bother.
+
+Would you bring that
+white pest into this room?
+ Sure.
+ No way.","ようこそ 客人
+わたしは この館の主で
+ポリンキーはくしゃくと もうす者
+
+ところで 客人
+この部屋に 白きまものが入りこみ
+困っておるのだ
+
+この部屋の中の 白きまものを
+連れさっては くれぬだろうか?
+ おやすいご用です
+ やなこったい",,
+6E9BA,6E532,"[CLR][TPL:14]Oh! I'm indebted[N]to you.[N][PAU:1E]Well, [PAU:1E]come in.[END]",[CLR][TPL:14]おお!それは大いに[N]感謝せねばなるまい[N][PAU:1E]ささ [PAU:1E]中に入られよ˳[END],"Count Prinky:
+Oh! I'm indebted
+to you.
+Well, come in.","ポリンキーはくしゃく:
+おお!それは大いに
+感謝せねばなるまい
+ささ 中に入られよ˳",,
+6E9E0,6E55D,"[CLR][TPL:14]...I regret[N]it, but there was nothing[N]else I could do.[END]",[CLR][TPL:14]···さようか[N]いささか いかんではあるが[N]しかたあるまい˳[END],"Count Prinky:
+...I regret
+it, but there was nothing
+else I could do.","ポリンキーはくしゃく:
+···さようか
+いささか いかんではあるが
+しかたあるまい˳",,

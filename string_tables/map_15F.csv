@@ -1,0 +1,58 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+AA704,AA654,"[DEF][TPL:12]Wait![N]Not going back to Choco?[N]Explain, Rask.[FIN][TPL:11]I'm not going back.[N]I have something I have[N]to do on this planet.[FIN][TPL:12]You're a Choco scientist.[N][PAU:14]The [TPL:0] has[N]shown you, right?[FIN]Choco will be invaded[N]in the future...[N][PAU:28]How can you tell the King[N]to prepare for it now!?[NXT]",[DEF][TPL:12]ちょっと![N]ショコラ星に帰らないですって?[N]どういうことなの ラスク˳[FIN][TPL:11]どうもこうも 帰らないんだよ[N]ボクにはこの星で やらなければ[N]いけないことが 残されているんだ˳[FIN][TPL:12]あなたは ショコラ星の科学者なのよ[N][PAU:14]それに あなたも[TPL:0]で[N]見たでしょう?[FIN]未来のショコラ星が 何者かに[N]しんりゃくされていたのを···[N][PAU:28]その 対策を考えようって時に[N]王樣に なんて言えっていうのよ!?[NXT],"Cookie:
+Wait!
+Not going back to Choco?
+Explain, Rask.
+
+Rask:
+I'm not going back.
+I have something I have
+to do on this planet.
+
+Cookie:
+You're a Choco scientist.
+The Tetron has
+shown you, right?
+
+Choco will be invaded
+in the future...
+How can you tell the King
+to prepare for it now!?","ミルフィ:
+ちょっと!
+ショコラ星に帰らないですって?
+どういうことなの ラスク˳
+
+ラスク:
+どうもこうも 帰らないんだよ
+ボクにはこの星で やらなければ
+いけないことが 残されているんだ˳
+
+ミルフィ:
+あなたは ショコラ星の科学者なのよ
+それに あなたもティアトロンで
+見たでしょう?
+
+未来のショコラ星が 何者かに
+しんりゃくされていたのを···
+その 対策を考えようって時に
+王樣に なんて言えっていうのよ!?",,
+AA7D9,AA73A,[DEF][TPL:12]It's Cookie.[N][PAU:28]... What?[N][PAU:3C]OK.[PAU:1E] I'm coming.[NXT],[DEF][TPL:12]はい ミルフィです[N][PAU:28]···なんですって?[N][PAU:3C]···わかった[PAU:1E] すぐもどるわ˳[NXT],"Cookie:
+It's Cookie.
+... What?
+OK. I'm coming.","ミルフィ:
+はい ミルフィです
+···なんですって?
+···わかった すぐもどるわ˳",,
+AA804,AA76A,"[DEF][TPL:12]That was Napoleon.[N][PAU:1E]Something's happened, I [N]must return to the ship.[FIN]OK?[PAU:1E] I'm going. You must [N]change your mind by then![END]",[DEF][TPL:12]ナポレオンからよ[N][PAU:1E]大変なことになってるらしいの[N]一度 宇宙船にもどるわ[FIN]いい?[PAU:1E]すぐにもどってくるわ[N]それまでに 考えなおすのよ![END],"Cookie:
+That was Napoleon.
+Something's happened, I 
+must return to the ship.
+
+OK? I'm going. You must 
+change your mind by then!","ミルフィ:
+ナポレオンからよ
+大変なことになってるらしいの
+一度 宇宙船にもどるわ
+
+いい?すぐにもどってくるわ
+それまでに 考えなおすのよ!",,

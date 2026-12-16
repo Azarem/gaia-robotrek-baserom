@@ -1,0 +1,49 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+C951C,1593C5,[DEF]What?[PAU:1E] A Count's mansion?[FIN]What are you talking[N]about? This place[N]has been in ruins[N]for ten years.[FIN]Before that it was the[N]mansion of a man[N]named Polinki.[END],[DEF]え?[PAU:1E]はくしゃくのおやしき?[N][PAU:1E]何を言っているんだね 君は[N]ここは 何十年も前から[N]このとおり はいきょになってるんだ[FIN]たしかに とりこわしになる前は[N]ポリンキーとかいう人の[N]おやしきだったと 聞いてるがね˳[END],"What? A Count's mansion?
+
+What are you talking
+about? This place
+has been in ruins
+for ten years.
+
+Before that it was the
+mansion of a man
+named Polinki.","え?はくしゃくのおやしき?
+何を言っているんだね 君は
+ここは 何十年も前から
+このとおり はいきょになってるんだ
+
+たしかに とりこわしになる前は
+ポリンキーとかいう人の
+おやしきだったと 聞いてるがね˳",,
+C959B,15943D,"[DEF]This stuff came up[N]from the ground[N]when it rained.[FIN]It's just old junk...[N]Would you like it?[N] Yes, please![N] No, I don't want it.",[DEF]いやあ 雨がふった時に[N]地面の中から[N]こんなものが 出てきたんだよ[FIN]ガラクタみたいなんだが···[N]あんた いるかい?[N] ちょうだいちょうだい[N] そんなものいらないよ,"This stuff came up
+from the ground
+when it rained.
+
+It's just old junk...
+Would you like it?
+ Yes, please!
+ No, I don't want it.","いやあ 雨がふった時に
+地面の中から
+こんなものが 出てきたんだよ
+
+ガラクタみたいなんだが···
+あんた いるかい?
+ ちょうだいちょうだい
+ そんなものいらないよ",,
+C95FA,159499,[CLR]Fine.[N]Just take it.[FIN] [NAM:0] [N] got[PAL:2] Scrap B[PAL:0]!,[CLR]そうかい[N]じゃあ 持っていってくれよ[FIN] [NAM:0]は[N][PAL:2] スクラップB[PAL:0]を 手に入れた!,"Fine.
+Just take it.
+
+ HERONAM 
+ got Scrap B!","そうかい
+じゃあ 持っていってくれよ
+
+ HERONAMは
+ スクラップBを 手に入れた!",,
+C961C,1594CB,[CLR]...OK.[N]It's just some junk.[END],[CLR]···そうか[N]やっぱり ガラクタじゃあな˳[END],"...OK.
+It's just some junk.","···そうか
+やっぱり ガラクタじゃあな˳",,
+C9630,1594E4,"[CLR]...Oh, oh.[N]Your inventory is full.[END]",[CLR]···なんだ[N]持ち物が いっぱいじゃないか˳[END],"...Oh, oh.
+Your inventory is full.","···なんだ
+持ち物が いっぱいじゃないか˳",,
+C9647,1594FE,"[DEF]Hey, a mouse.[END]",[DEF]なんだ ネズミか˳[END],"Hey, a mouse.",なんだ ネズミか˳,,

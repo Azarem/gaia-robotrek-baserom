@@ -1,0 +1,12 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+6C45B,6C17D,"[DEF] I can't tell, but[N] something's suspicious...[END]",[DEF]暗くて よく見えないけど[N]なんか あやしい···˳[END]," I can't tell, but
+ something's suspicious...","暗くて よく見えないけど
+なんか あやしい···˳",,
+6C486,6C19A,[DEF] [NAM:0] checked out the[N][PAL:2] Wall[PAL:0].[FIN][PAU:14] There was a hidden[N] passage on[N] the other side![END],[DEF] [NAM:0]は[PAL:2]カベ[PAL:0]を 調べた[N][PAU:14] よく見ると カベのむこうは[N] かくし通路に なっていた![END]," HERONAM checked out the
+ Wall.
+
+ There was a hidden
+ passage on
+ the other side!"," HERONAMはカベを 調べた
+ よく見ると カベのむこうは
+ かくし通路に なっていた!",,

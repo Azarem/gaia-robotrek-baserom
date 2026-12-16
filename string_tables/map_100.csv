@@ -1,0 +1,377 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+ACD04,8ACB7,[DEF]My name is [PAL:2]Dr.G[PAL:0].[N]I'm a computer engineer.[N]I programmed this whole[N]Hacker computer.[FIN]Want to hear about[N]my latest invention?[N] Tell me.[N] Not really.,[DEF]私の名前は[PAL:2]ドクターG[N][PAL:0]天才電算科学者であーる[N]このハッカーのコンピューターも[N]すべて私が設計したものであーる[FIN]私の 新しい発明の話を[N]聞きたいだろう?[N] 聞かせてください[N] 別に 聞きたくないや,"My name is Dr.G.
+I'm a computer engineer.
+I programmed this whole
+Hacker computer.
+
+Want to hear about
+my latest invention?
+ Tell me.
+ Not really.","私の名前はドクターG
+天才電算科学者であーる
+このハッカーのコンピューターも
+すべて私が設計したものであーる
+
+私の 新しい発明の話を
+聞きたいだろう?
+ 聞かせてください
+ 別に 聞きたくないや",,
+ACD91,8AD3E,"[CLR]OK, I will tell you.[N][JMP:&string_0ACDA4+M]",[CLR]そうかそうか 特別に教えてやろう[N][JMP:&string_08AD56+M],"OK, I will tell you.
+","そうかそうか 特別に教えてやろう
+",,
+ACDA4,8AD56,[CLR]Just listen to me.[N][::]A [PAL:2]Humans entering[N]computers project[PAL:0][N]is under way.[FIN]First a [PAL:2]Mouse[PAL:0][N]experiment is necessary.[N]But there's no mice here.[N]Want to be my subject?[END],[CLR]まあ そう言わずに聞きなさーい[N][::]実は[PAL:2]人間が コンピューター内部に[N]入ることができる[PAL:0]裝置を[N]開発中なのだ[FIN]とりあえず[PAL:2]ネズミ[PAL:0]で[N]実驗しようと思っているのだが[N]この雪山では ネズミもいなくてな[N]何なら キミが実驗台になるかね?[END],"Just listen to me.
+A Humans entering
+computers project
+is under way.
+
+First a Mouse
+experiment is necessary.
+But there's no mice here.
+Want to be my subject?","まあ そう言わずに聞きなさーい
+実は人間が コンピューター内部に
+入ることができる裝置を
+開発中なのだ
+
+とりあえずネズミで
+実驗しようと思っているのだが
+この雪山では ネズミもいなくてな
+何なら キミが実驗台になるかね?",,
+ACE3B,8ADEE,[DEF]Something [PAL:3]squeaked[PAL:0]![N]Assistant A! No funny[N]noises! It bothers me.[END],[DEF]なにが [PAL:3]チュウ[PAL:0]だ[N]助手A!変な音をたてるな![N]気持ち悪いではないか![END],"Something squeaked!
+Assistant A! No funny
+noises! It bothers me.","なにが チュウだ
+助手A!変な音をたてるな!
+気持ち悪いではないか!",,
+ACE81,8AE1F,[DEF][TPL:16]Assistant A! Know the[N]procedure?[NXT],[DEF][TPL:16]助手A!手順はわかってるな?[N]たのんだぞ[NXT],"Dr.G:
+Assistant A! Know the
+procedure?","ドクターG:
+助手A!手順はわかってるな?
+たのんだぞ",,
+ACEA3,8AE3B,"[DEF][TPL:17]Yes, Dr.G! I fasten[N]this to him![FIN]It's easier than[N]washing your pants![FIN][PAL:2][N] [NAM:0]'s ear has[N] something attached![PAL:0][END]",[DEF][TPL:17]あいあいさー ドクターG![N]こいつに あの裝置を[N]つけるんですね![N]パンツのせんたくより楽なもんだ[FIN][PAL:2][N][NAM:0][PAL:0] の耳に[N]何かが とりつけられた![END],"Assistant A:
+Yes, Dr.G! I fasten
+this to him!
+
+It's easier than
+washing your pants!
+
+
+ HERONAM's ear has
+ something attached!","助手A:
+あいあいさー ドクターG!
+こいつに あの裝置を
+つけるんですね!
+パンツのせんたくより楽なもんだ
+
+
+HERONAM の耳に
+何かが とりつけられた!",,
+ACF03,8AE94,"[DEF][TPL:16]Assistant A! Look![N]The mouse came back![FIN][TPL:17]It's a was success![N]Dr.G![N]Congratulations![FIN][TPL:16]Quick! Take the[N]stuff off of him! Let's[N]go into the computer![FIN][TPL:17]Yes, sir, Dr.G![N]It's easier than washing[N]your pants![END]",[DEF][TPL:16]おおっ!助手A 見たまえ![N]ネズミが もどってきたぞ![FIN][TPL:17]ってことは 実驗成功ですね![N]ドクターG![N]おめでとうございます![FIN][TPL:16]よし!早速ネズミから[N]例のものをはずせ!我々も[N]コンピューターの中に 入るぞ![FIN][TPL:17]わかりましたーっ ドクターG![N]パンツのせんたくより[N]おやすいもんです![END],"Dr.G:
+Assistant A! Look!
+The mouse came back!
+
+Assistant A:
+It's a was success!
+Dr.G!
+Congratulations!
+
+Dr.G:
+Quick! Take the
+stuff off of him! Let's
+go into the computer!
+
+Assistant A:
+Yes, sir, Dr.G!
+It's easier than washing
+your pants!","ドクターG:
+おおっ!助手A 見たまえ!
+ネズミが もどってきたぞ!
+
+助手A:
+ってことは 実驗成功ですね!
+ドクターG!
+おめでとうございます!
+
+ドクターG:
+よし!早速ネズミから
+例のものをはずせ!我々も
+コンピューターの中に 入るぞ!
+
+助手A:
+わかりましたーっ ドクターG!
+パンツのせんたくより
+おやすいもんです!",,
+ACFB6,8AF44,"[DEF][TPL:16]Oh, we managed to[N]get out...[NXT]",[DEF][TPL:16]ふうっ なんとか出ることが[N]できたか···[NXT],"Dr.G:
+Oh, we managed to
+get out...","ドクターG:
+ふうっ なんとか出ることが
+できたか···",,
+ACFD2,8AF5E,"[DEF]OK, OK. I will keep[N]my promise![N]Assistant A! Do you[N]have any money!?[NXT]",[DEF]や·やくそくは 守るぞ[N]私も 男だからなっ![N]おいっ 助手A![N]金を 持ってるか!?[NXT],"OK, OK. I will keep
+my promise!
+Assistant A! Do you
+have any money!?","や·やくそくは 守るぞ
+私も 男だからなっ!
+おいっ 助手A!
+金を 持ってるか!?",,
+AD010,8AF91,"[DEF][TPL:17]What?[PAU:14] What?[PAU:14] What?[N][PAU:3C]M...my money!?[FIN][TPL:16]The Assistant's money is[N]the Doctor's money! Give[N]him all you have![FIN][TPL:17]I ... I understand.[N][PAU:3C]I don't make much money,[N]this is all I have...[FIN] [NAM:0] received [PAL:2]500 GP[PAL:0]!",[DEF][TPL:17]え?[PAU:14]え?[PAU:14]え?[N][PAU:3C]わ·わたしの お金ですかっ!?[FIN][TPL:16]助手のものは 博士のもの![N]この少年に 君のあり金全部を[N]わたしたまえ![FIN][TPL:17]わ·わかりましたよぉ[N][PAU:3C]あの···私 お給料が少なくて[N]これしかないんですけど···[FIN] [NAM:0]は[N][PAL:2] 500トロン[PAL:0]を 手に入れた!,"Assistant A:
+What? What? What?
+M...my money!?
+
+Dr.G:
+The Assistant's money is
+the Doctor's money! Give
+him all you have!
+
+Assistant A:
+I ... I understand.
+I don't make much money,
+this is all I have...
+
+ HERONAM received 500 GP!","助手A:
+え?え?え?
+わ·わたしの お金ですかっ!?
+
+ドクターG:
+助手のものは 博士のもの!
+この少年に 君のあり金全部を
+わたしたまえ!
+
+助手A:
+わ·わかりましたよぉ
+あの···私 お給料が少なくて
+これしかないんですけど···
+
+ HERONAMは
+ 500トロンを 手に入れた!",,
+AD0CA,8B032,"[DEF]Oh, I remember. The man[N]in the white suit.[FIN]His memory is in the[N][PAL:2]Mainframe[PAL:0].[N]It was saved there.[FIN]But my [N][PAL:2]Protector[PAL:0] is[N]guarding it. It won't be[N]easy to get in there.[FIN]Well, do what you can.[N]It will be a good chance[N]to test the circuit.[N]I will give you this.[NXT]",[DEF]わかってる わかってる[N]あの 白衣の男のことだったな[FIN]あの男の きおくは[N][PAL:2]メインコンピューター[PAL:0]に[N]インプットされておる[FIN]しかし 私の作った[N][PAL:2]プロテクト[PAL:0]が 守っているからな[N]そう かんたんには[N]てだしは できんぞ[FIN]まあ やれるだけやってみるがいい[N]私の作った プロテクトを[N]ためす いいチャンスだ![N]これを 君にくれてやろう[NXT],"Oh, I remember. The man
+in the white suit.
+
+His memory is in the
+Mainframe.
+It was saved there.
+
+But my 
+Protector is
+guarding it. It won't be
+easy to get in there.
+
+Well, do what you can.
+It will be a good chance
+to test the circuit.
+I will give you this.","わかってる わかってる
+あの 白衣の男のことだったな
+
+あの男の きおくは
+メインコンピューターに
+インプットされておる
+
+しかし 私の作った
+プロテクトが 守っているからな
+そう かんたんには
+てだしは できんぞ
+
+まあ やれるだけやってみるがいい
+私の作った プロテクトを
+ためす いいチャンスだ!
+これを 君にくれてやろう",,
+AD1A4,8B0F1,[DEF]That was the key[N]I will give to you![NXT],[DEF]そうそう カギだったな[N]ほら くれてやる![NXT],"That was the key
+I will give to you!","そうそう カギだったな
+ほら くれてやる!",,
+AD1BD,8B10A,[DEF] [NAM:0] received the [PAL:2]Key![PAL:0],[DEF] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 手に入れた!, HERONAM received the Key!," HERONAMは
+ カギを 手に入れた!",,
+AD1D6,8B124,[DEF]Your inventory is[N]full. I can't give[N]you the key.[END],[DEF]にもつが いっぱいじゃないか![N]それでは カギをわたすことも[N]できんな ぷんぷん˳[END],"Your inventory is
+full. I can't give
+you the key.","にもつが いっぱいじゃないか!
+それでは カギをわたすことも
+できんな ぷんぷん˳",,
+AD1F6,8B151,"[DEF]I'm done now, I'm going[N]home. I'm busy with[N]my next project![END]",[DEF]用がすんだら 帰りたまえ[N]私は 次の研究の準備で[N]いそがしいのであーる![END],"I'm done now, I'm going
+home. I'm busy with
+my next project!","用がすんだら 帰りたまえ
+私は 次の研究の準備で
+いそがしいのであーる!",,
+AD3BE,8B313,"[DEF]I am[N][PAL:2]Dr.G[PAL:0]'s Assistant[N]He says Doctor, but he's[N]a computer specialist.[FIN]He's trying to[N][PAL:2]save a person's memory in[N]the computer[PAL:0].[N]Results are good.[FIN]The subject had[N][PAL:2]memory loss[PAL:0], but...[END]",[DEF]わたしは こちらの[N][PAL:2]ドクターG[PAL:0]の 助手をしています[N]ドクターとは言っても[N]專門はコンピューターですけどね[FIN]ドクターGは この間[N][PAL:2]人間のきおくを コンピューターに[N]保存する[PAL:0]実驗に成功したんです[FIN]もっとも 実驗者は[N][PAL:2]きおくそうしつ[PAL:0]になりましたけど˳[END],"I am
+Dr.G's Assistant
+He says Doctor, but he's
+a computer specialist.
+
+He's trying to
+save a person's memory in
+the computer.
+Results are good.
+
+The subject had
+memory loss, but...","わたしは こちらの
+ドクターGの 助手をしています
+ドクターとは言っても
+專門はコンピューターですけどね
+
+ドクターGは この間
+人間のきおくを コンピューターに
+保存する実驗に成功したんです
+
+もっとも 実驗者は
+きおくそうしつになりましたけど˳",,
+AD46E,8B3B6,"[DEF]""Assistantˮ sounds good,[N]but it's a hard job.[N]I even have to wash[N]Dr.G's pants.[END]",[DEF]助手ってのは 聞こえはいいですが[N]大変な 仕事ですよ[N]時にはドクターGの パンツの[N]せんたくまで させられるんです˳[END],"""Assistantˮ sounds good,
+but it's a hard job.
+I even have to wash
+Dr.G's pants.","助手ってのは 聞こえはいいですが
+大変な 仕事ですよ
+時にはドクターGの パンツの
+せんたくまで させられるんです˳",,
+AD4B4,8B3FE,[DEF]A mouse...?[N]...What? [PAU:1E]A mouse!?[END],[DEF]なんだ ネズミか···[N]···え?[PAU:1E]ネズミ!?[END],"A mouse...?
+...What? A mouse!?","なんだ ネズミか···
+···え?ネズミ!?",,
+AD4D2,8B41C,[DEF][TPL:17]...Dr.G![N]A... a mouse![FIN][TPL:16]Don't talk nonsense.[N]A mouse here?...[N][PAU:1E][DLY:1]What?[NXT],[DEF][TPL:17]···ドクターG![N]ね·ネズミです!ネズミ˳[FIN][TPL:16]なにを ねぼけたことを[N]こんな雪山に ネズ···[N][PAU:1E][DLY:1]なにっ?[NXT],"Assistant A:
+...Dr.G!
+A... a mouse!
+
+Dr.G:
+Don't talk nonsense.
+A mouse here?...
+What?","助手A:
+···ドクターG!
+ね·ネズミです!ネズミ˳
+
+ドクターG:
+なにを ねぼけたことを
+こんな雪山に ネズ···
+なにっ?",,
+AD513,8B464,[DEF][DLY:9].........[DLY:1]Hey![N][PAU:1E]A present from above?![N][PAU:1E][DLY:0]Assistant A! A test!![N]We'll use this mouse![FIN][TPL:17]Roger wilco![N]A test![END],[DEF][DLY:9]·········[DLY:1]なんと![N][PAU:1E]これは天からの おくりものかっ![N][PAU:1E][DLY:0]助手A!実驗だ!![N]このネズミで 実驗をするぞ![FIN][TPL:17]わかりました!博士![N]実驗ですね![END],".........Hey!
+A present from above?!
+Assistant A! A test!!
+We'll use this mouse!
+
+Assistant A:
+Roger wilco!
+A test!","·········なんと!
+これは天からの おくりものかっ!
+助手A!実驗だ!!
+このネズミで 実驗をするぞ!
+
+助手A:
+わかりました!博士!
+実驗ですね!",,
+AD57E,8B4C8,"[DEF]I hear people who work[N]with computers are[N]strange, and it's true.[N]Be careful.[END]",[DEF]コンピューターの仕事をしてる人って[N]かわった人が 多いと聞きますけど[N]本当に そう思いますよ[N]あなたも 気をつけてくださいね˳[END],"I hear people who work
+with computers are
+strange, and it's true.
+Be careful.","コンピューターの仕事をしてる人って
+かわった人が 多いと聞きますけど
+本当に そう思いますよ
+あなたも 気をつけてくださいね˳",,
+AD5BE,8B515,"[DEF]Uhmmm....[N][PAU:1E]Doc... Dr.G[N]asked me to [N]give you [PAL:3]my [PAL:0]money.[FIN]If you give it back[N]I will tell you about him.[N] I will give it back.[N] No, it's mine.",[DEF]あ·あのぉ···[N][PAU:1E]ど·ドクターGは[N]ああ 言ってますけど[N]さっきさしあげた [PAL:3]私の[PAL:0]お金を[FIN]返してくれたら あの男のことを[N]私が 教えてもいいんですよ[N] お返ししましょう[N] もらった金は 返さないよ,"Uhmmm....
+Doc... Dr.G
+asked me to 
+give you my money.
+
+If you give it back
+I will tell you about him.
+ I will give it back.
+ No, it's mine.","あ·あのぉ···
+ど·ドクターGは
+ああ 言ってますけど
+さっきさしあげた 私のお金を
+
+返してくれたら あの男のことを
+私が 教えてもいいんですよ
+ お返ししましょう
+ もらった金は 返さないよ",,
+AD62F,8B58A,"[CLR]If... If you change your[N]mind, come and[N]talk to me.[N][PAU:1E]...Sniff![END]",[CLR]わ·わかりました[N]気が かわりましたら[N]いつでも 言ってくださいね[N][PAU:1E]···シクシク˳[END],"If... If you change your
+mind, come and
+talk to me.
+...Sniff!","わ·わかりました
+気が かわりましたら
+いつでも 言ってくださいね
+···シクシク˳",,
+AD663,8B5BC,"[CLR]Oh, thank you![N]In exchange I will give[N]you this. Please rearrange[N]your inventory.[END]",[CLR]あ·ありがとうございます![N]でも お礼にわたしたいものが[N]あるんです ちょっとおにもつを[N]片づけていただけませんか?[END],"Oh, thank you!
+In exchange I will give
+you this. Please rearrange
+your inventory.","あ·ありがとうございます!
+でも お礼にわたしたいものが
+あるんです ちょっとおにもつを
+片づけていただけませんか?",,
+AD6A2,8B5FA,"[CLR][N] [NAM:0] handed over the[N][PAL:2] 500 GP[PAL:0]![FIN]Oh, thank you. Now[N]I can pay my[N]bills this month.[FIN]In the [PAL:2]Mainframe[PAL:0][N]his memory is stored.[FIN]But it's confidential.[N]It should be protected.[FIN]I will give you these.[N]The [PAL:2]Mainframe Room[PAL:0][N]will be accessible.[N]It's Dr.G's secret.[FIN] [NAM:0] received the [PAL:2]key![PAL:0]",[CLR][N] [NAM:0]は[N][PAL:2] 500トロン[PAL:0]を わたした![FIN]ううう ありがとうございます[N]これで 今月も[N]くらしていけます[FIN]あの男の きおくは[N][PAL:2]メインコンピューター[PAL:0]の中に[N]入れられているはずです[FIN]だけど 重要機密ですからね[N]何かに 守られているはずです[FIN]それと これをさしあげます[N]これで[PAL:2]メインコンピューター室[PAL:0]に[N]入ることが できるでしょう[N]ドクターGには ナイショですよ˳[FIN] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 手に入れた!,"
+ HERONAM handed over the
+ 500 GP!
+
+Oh, thank you. Now
+I can pay my
+bills this month.
+
+In the Mainframe
+his memory is stored.
+
+But it's confidential.
+It should be protected.
+
+I will give you these.
+The Mainframe Room
+will be accessible.
+It's Dr.G's secret.
+
+ HERONAM received the key!","
+ HERONAMは
+ 500トロンを わたした!
+
+ううう ありがとうございます
+これで 今月も
+くらしていけます
+
+あの男の きおくは
+メインコンピューターの中に
+入れられているはずです
+
+だけど 重要機密ですからね
+何かに 守られているはずです
+
+それと これをさしあげます
+これでメインコンピューター室に
+入ることが できるでしょう
+ドクターGには ナイショですよ˳
+
+ HERONAMは
+ カギを 手に入れた!",,
+AD794,8B6EA,[CLR]You... You[N]don't have the money?![N]You spent it all?[N]That's mean! Sniff![END],[CLR]あ·あなた[N]お金を持ってないじゃないですか![N]もう 使っちゃうなんて[N]あんまりだっ!うえーーん![END],"You... You
+don't have the money?!
+You spent it all?
+That's mean! Sniff!","あ·あなた
+お金を持ってないじゃないですか!
+もう 使っちゃうなんて
+あんまりだっ!うえーーん!",,
+AD80B,8B75F,[DEF]The computers in this[N]Fortress are all on[N]a network.[FIN]This is the [PAL:2]Mainframe[PAL:0].[N]Only Dr.G can enter[N]The Mainframe room.[END],[DEF]この要塞の コンピューターは[N]すべて ネットワークで[N]つながっているんですよ[FIN]その中心部が[N][PAL:2]メインコンピューター[PAL:0]ですが[N]メインコンピューター室には[N]ドクターGしか 入れないんです˳[END],"The computers in this
+Fortress are all on
+a network.
+
+This is the Mainframe.
+Only Dr.G can enter
+The Mainframe room.","この要塞の コンピューターは
+すべて ネットワークで
+つながっているんですよ
+
+その中心部が
+メインコンピューターですが
+メインコンピューター室には
+ドクターGしか 入れないんです˳",,
+AD875,8B7D0,[DEF]Dr.G hasn't come out of[N]the Computer...[N][PAU:1E]Something happen in there?[END],[DEF]ドクターGが[N]コンピューターの中に入ったまま[N]帰ってこないんです···[N][PAU:1E]中で 何かあったんでしょうか?[END],"Dr.G hasn't come out of
+the Computer...
+Something happen in there?","ドクターGが
+コンピューターの中に入ったまま
+帰ってこないんです···
+中で 何かあったんでしょうか?",,
+AD8B4,8B810,[DEF]I thought it had[N]failed again.[END],[DEF]また 実驗が失敗したのかと[N]思っちゃいましたよ˳[END],"I thought it had
+failed again.","また 実驗が失敗したのかと
+思っちゃいましたよ˳",,
+AD944,8B8A5,[DEF] [NAM:0] found a book.[N] The [PAL:2]Cyberjack[PAL:0] was[N] described there.[END],[DEF] [NAM:0]は 本をみつけた[N] 本には [PAL:2]サイバージャック[PAL:0]の[N] ことが 書かれていた˳[END]," HERONAM found a book.
+ The Cyberjack was
+ described there."," HERONAMは 本をみつけた
+ 本には サイバージャックの
+ ことが 書かれていた˳",,
+AD97A,8B8D7,"[DEF]Hey, that's important[N]research information.[N]Don't touch it![END]",[DEF]あ·こら[N]それは 重要な研究資料だ[N]勝手にさわっちゃ イカーン![END],"Hey, that's important
+research information.
+Don't touch it!","あ·こら
+それは 重要な研究資料だ
+勝手にさわっちゃ イカーン!",,
+AD9AB,8B903,[DEF][PAL:3] A test! A test![N] I'm so happy![N] A test! A test![N] I'm so glad![PAL:0],[DEF][PAL:3]  じっけん じっけん[N]  たのしーなーっ[N]  じっけん じっけん[N]  うれしいなあ[PAL:0]," A test! A test!
+ I'm so happy!
+ A test! A test!
+ I'm so glad!","  じっけん じっけん
+  たのしーなーっ
+  じっけん じっけん
+  うれしいなあ",,

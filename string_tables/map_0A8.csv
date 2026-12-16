@@ -1,0 +1,44 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+7EE89,7E79A,[DEF]I... I'll have to break[N]this one down too...[N][PAU:A]S.. s.. stand back...[END],[DEF]こ···このかべも[N]こわ···さ·ないと[N][PAU:A]キ·ミは···後ろ···さがって˳[END],"I... I'll have to break
+this one down too...
+S.. s.. stand back...","こ···このかべも
+こわ···さ·ないと
+キ·ミは···後ろ···さがって˳",,
+7EEC2,7E7C9,[DEF]Th... this... one...[N]too... St...[N]stand... back...[END],[DEF]こ···の···かべも[N]こ···わさな···い···と[N]··う·し·ろ·さが··って˳[END],"Th... this... one...
+too... St...
+stand... back...","こ···の···かべも
+こ···わさな···い···と
+··う·し·ろ·さが··って˳",,
+7EEF6,7E7F6,[DEF]...G... g... got... it...[N]L... let's... go...[END],[DEF]···あいた···ようだ[N]さ·さあ 行こう˳[END],"...G... g... got... it...
+L... let's... go...","···あいた···ようだ
+さ·さあ 行こう˳",,
+7EF25,7E80F,[DEF][DLY:4]... It... it's no good...[N]I... I'm worn out...[N]Running out of time...[FIN]... Soon I'll just be...[N]Scrap metal...[N]Save the pieces...[N]I'll protect you.[FIN]One more thing to ask...[N]Please carry out [N][PAL:2]Rask[PAL:0]'s will...[DLY:0][END],[DEF][DLY:4]···もうダメ···だ[N]エネルギーが···なくなった[N]だが···まにあってよかった[FIN]···できることなら···[N]スクラップとなる ワタシの···[N]かけらでも···ひろってくれ[N]キミを 見守れる[FIN]あとのことは···たのむ[N][PAL:2]ラスク[PAL:0]さまの···意志を[N]···ついでくれ˳[DLY:0][END],"... It... it's no good...
+I... I'm worn out...
+Running out of time...
+
+... Soon I'll just be...
+Scrap metal...
+Save the pieces...
+I'll protect you.
+
+One more thing to ask...
+Please carry out 
+Rask's will...","···もうダメ···だ
+エネルギーが···なくなった
+だが···まにあってよかった
+
+···できることなら···
+スクラップとなる ワタシの···
+かけらでも···ひろってくれ
+キミを 見守れる
+
+あとのことは···たのむ
+ラスクさまの···意志を
+···ついでくれ˳",,
+7EFDB,7E8AD,[DEF] [NAM:0] received[PAL:2] Scrap A[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] スクラップA[PAL:0]を 手に入れた!, HERONAM received Scrap A!," HERONAMは
+ スクラップAを 手に入れた!",,
+7EFF2,7E8CB,[DEF] [NAM:0] found[N][PAL:2] Scrap A[PAL:0]![N][PAU:1E] Your inventory's full.[END],[DEF] [NAM:0]は[N][PAL:2] スクラップA[PAL:0]を 見つけた![N][PAU:1E] だが 持ち物がいっぱいだった˳[END]," HERONAM found
+ Scrap A!
+ Your inventory's full."," HERONAMは
+ スクラップAを 見つけた!
+ だが 持ち物がいっぱいだった˳",,

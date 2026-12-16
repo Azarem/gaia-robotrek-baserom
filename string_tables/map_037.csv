@@ -1,0 +1,101 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+C9DFD,159C9E,[DF2].....[PAU:1E]Hah...[END],[DF2]·····[PAU:1E]はあっ·····[END],.....Hah...,·····はあっ·····,,
+C9E0C,159CAF,"[DEF]...Oh, a mouse![N]Get out of here![END]",[DEF]···ふんっ ネズミかっ![N]じゃまだっ!あっちへいけっ![END],"...Oh, a mouse!
+Get out of here!","···ふんっ ネズミかっ!
+じゃまだっ!あっちへいけっ!",,
+C9E28,159CCF,[DEF]...[PAU:14]Oh! Oh! [PAU:14]It's you![FIN][DLY:1]Get out! Get out![N][DLY:0]An awful thing happened[N]to me because of you![FIN]The ship was wrecked. It[N]was a remote island - no[N]materials to repair it![N]Like salt in my wounds![END],[DEF]···[PAU:14]お·お·お·[PAU:14]お·お前はっ![FIN][DLY:1]出てけ 出てけ 出てけーっ![N][DLY:0]お前のせいで ひどい目に[N]あったんだっ![FIN]船は そうなんするわ[N]ついた所が へんぴな島で[N]修理する 部品はないわ![N]もう ふんだりけったりだっ![END],"...Oh! Oh! It's you!
+
+Get out! Get out!
+An awful thing happened
+to me because of you!
+
+The ship was wrecked. It
+was a remote island - no
+materials to repair it!
+Like salt in my wounds!","···お·お·お·お·お前はっ!
+
+出てけ 出てけ 出てけーっ!
+お前のせいで ひどい目に
+あったんだっ!
+
+船は そうなんするわ
+ついた所が へんぴな島で
+修理する 部品はないわ!
+もう ふんだりけったりだっ!",,
+C9ED4,159D50,[DEF]Everything that's[N]happened to me has been[N]your fault!![N]What can I do?![END],[DEF]この天才発明家 ペッパーさまが[N]こんな目にあうのも[N]みんな お前のせいだっ![N]どーーーーしてくれるんだっ![END],"Everything that's
+happened to me has been
+your fault!!
+What can I do?!","この天才発明家 ペッパーさまが
+こんな目にあうのも
+みんな お前のせいだっ!
+どーーーーしてくれるんだっ!",,
+C9F02,159D92,[DEF]What? You're looking for[N]the Fever Flower?[N]Then bring me the[N][PAL:2]ship parts[PAL:0]![FIN]I'm missing [PAL:2]Scrap 7[PAL:0]![N]If you can arrange that[N]I'll listen to you![END],[DEF]なにっ?熱病にきく花を[N]さがしてるだと?[N]この私に たのみごとをしたければ[N][PAL:2]船の修理の部品を[PAL:0] 持ってこい![FIN]たりない部品は[N][PAL:2]スクラップ7[PAL:0]だっ![N]それが 用意できたら[N]話を きいてやらんでもないぞ![END],"What? You're looking for
+the Fever Flower?
+Then bring me the
+ship parts!
+
+I'm missing Scrap 7!
+If you can arrange that
+I'll listen to you!","なにっ?熱病にきく花を
+さがしてるだと?
+この私に たのみごとをしたければ
+船の修理の部品を 持ってこい!
+
+たりない部品は
+スクラップ7だっ!
+それが 用意できたら
+話を きいてやらんでもないぞ!",,
+C9F6F,159E0F,"[DEF]That... [PAU:14]that's[N][PAL:2]Scrap 7[PAL:0]![N][PAU:1E]Give it to me![PAU:A] [PAU:A]Bring[N]it over here![FIN]What?![N][PAU:A]The Fever Flower?[FIN]It might not work, but[N][PAL:2]it grows under the tree[N]behind this house![PAL:0][PAU:14] [N]Help yourself![FIN] [NAM:0] has lost[N][PAL:2] Scrap 7[PAL:0]![FIN]All right...[N]Now I can get off[N]of this remote island![END]",[DEF]そ·[PAU:14]それは[N][PAL:2]スクラップ7[PAL:0]ではないかっ![N][PAU:1E]くれっ![PAU:A]いや [PAU:A]よこせっ![N]それを こっちへよこせっ![FIN]なにっ?![N][PAU:A]熱病にきく花をさがしてるだと?[FIN]熱病に きくかどうかは知らんが[N][PAL:2]花なら この家の裹の[N]木の下に生えておる![PAL:0][PAU:14]わかったら[N]さっさと それをよこせっ![FIN] [NAM:0]は[N][PAL:2] スクラップ7[PAL:0]を うばわれた![FIN]やれやれ···[N]これで このいまいましい[N]はなれ島から 出られるわい![END],"That... that's
+Scrap 7!
+Give it to me! Bring
+it over here!
+
+What?!
+The Fever Flower?
+
+It might not work, but
+it grows under the tree
+behind this house! 
+Help yourself!
+
+ HERONAM has lost
+ Scrap 7!
+
+All right...
+Now I can get off
+of this remote island!","そ·それは
+スクラップ7ではないかっ!
+くれっ!いや よこせっ!
+それを こっちへよこせっ!
+
+なにっ?!
+熱病にきく花をさがしてるだと?
+
+熱病に きくかどうかは知らんが
+花なら この家の裹の
+木の下に生えておる!わかったら
+さっさと それをよこせっ!
+
+ HERONAMは
+ スクラップ7を うばわれた!
+
+やれやれ···
+これで このいまいましい
+はなれ島から 出られるわい!",,
+CA054,159EF1,"[DFT]OK?![N][PAU:14]I'm not trying to[N]run away![N]If the user wants,[FIN]I'll be back with an[N]exciting new plan![N]Until then,[PAU:14] See ya![N][PAU:14]Wah hah hah![END]",[DFT]いいかっ?![N][PAU:14]別に 私はにげるわけではないぞ![N]ユーザーのみなさまの[N]あつーい リクエストがあれば[FIN]私はまた 新たな野望をもって[N]あらわれるであろうっ![N]その時まで[PAU:14] さらばだっ![N][PAU:14]むははははっ![END],"OK?!
+I'm not trying to
+run away!
+If the user wants,
+
+I'll be back with an
+exciting new plan!
+Until then, See ya!
+Wah hah hah!","いいかっ?!
+別に 私はにげるわけではないぞ!
+ユーザーのみなさまの
+あつーい リクエストがあれば
+
+私はまた 新たな野望をもって
+あらわれるであろうっ!
+その時まで さらばだっ!
+むははははっ!",,

@@ -1,0 +1,94 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+9D5A8,9D27D,"[DF2][PAL:3]Woman:[N][PAL:0]What, [PAU:1E]I can't pass?[N]But someone's sick...[N][PAU:1E]If I don't hurry home...[FIN][TPL:8]Forget about him![N]How about me?[FIN]Huh? That's not a[N]nice thing to say![FIN][PAL:3]Woman:[N][PAL:0]Uhmmm... Oh my...[N].......Uhmmm...[N][PAU:1E][DLY:1]You....![DLY:0][END]",[DF2][PAL:3]女の子:[N][PAL:0]あの [PAU:1E]通していただけないですか?[N]家に病人が いるんです[N][PAU:1E]いそいで 帰らないと···˳[FIN][TPL:8]病人なんて ほっといてさ[N]ボクちゃんと つきあわない?[N]ね?[PAU:1E]かわいこちゃん˳[FIN][PAL:3]女の子:[N][PAL:0]あの···こまります···[N]···········あっ[N][PAU:1E][DLY:1]あなたは····![DLY:0][END],"Woman:
+What, I can't pass?
+But someone's sick...
+If I don't hurry home...
+
+Soldier:
+Forget about him!
+How about me?
+
+Huh? That's not a
+nice thing to say!
+
+Woman:
+Uhmmm... Oh my...
+.......Uhmmm...
+You....!","女の子:
+あの 通していただけないですか?
+家に病人が いるんです
+いそいで 帰らないと···˳
+
+戦闘員:
+病人なんて ほっといてさ
+ボクちゃんと つきあわない?
+ね?かわいこちゃん˳
+
+女の子:
+あの···こまります···
+···········あっ
+あなたは····!",,
+9D663,9D324,"[DFT][TPL:8]Hmmm![FIN][PAU:1E]What is this?[N]An Eavesdropper![N]Well, now for some fun![FIN]I'm a [PAL:2]theft ring[PAL:0][N]member![N]You cross me, and[N]you'll be sorry![END]",[DFT][TPL:8]むっ![N][PAU:1E]なんなの この[PAL:2]でばがめ[PAL:0]はっ![N]せっかく いい所なのにさ![FIN]おいらは [PAL:2]ローズとうぞく団[PAL:0]の[N]一員よ![N]おいらの じゃまをすると[N]痛い目に あっちゃうんだからね![END],"Soldier:
+Hmmm!
+
+What is this?
+An Eavesdropper!
+Well, now for some fun!
+
+I'm a theft ring
+member!
+You cross me, and
+you'll be sorry!","戦闘員:
+むっ!
+なんなの このでばがめはっ!
+せっかく いい所なのにさ!
+
+おいらは ローズとうぞく団の
+一員よ!
+おいらの じゃまをすると
+痛い目に あっちゃうんだからね!",,
+9D718,9D3E2,[DFT][TPL:8]Wow![N]I'll tell Rose![N]Remember that!![END],[DFT][TPL:8]ち·ちくしょぉーっ[N]ローズ樣に 言いつけてやる![N]おぼえてろよっ!![END],"Soldier:
+Wow!
+I'll tell Rose!
+Remember that!!","戦闘員:
+ち·ちくしょぉーっ
+ローズ樣に 言いつけてやる!
+おぼえてろよっ!!",,
+9D73A,9D40E,"[DEF]Hmmm! What, little mouse![N]Get out![END]",[DEF]むっ!なんだ このネズミ![N]じゃまだ!あっちにいっちゃえ![END],"Hmmm! What, little mouse!
+Get out!","むっ!なんだ このネズミ!
+じゃまだ!あっちにいっちゃえ!",,
+9D7B2,9D478,"[DEF][PAL:3]Woman:[N][PAL:0]Are you better now?[N]You were so sick.[N]You won't need this...[FIN]Uhmmm... [PAU:1E]I'm sorry.[N][PAU:1E]You were asleep, and[N]didn't know.[N][PAU:1E]I'm [PAL:3]Polon[PAL:0].[FIN]You fell by the river.[N]I found you, and[N]took you to my house.[N][PAU:1E]You were badly injured...[FIN]Let's go to my house.[N]You should try to[N]take it easy...[PAU:3C]OK?[END]",[DEF][PAL:3]女の子:[N][PAL:0]あなた ぐあいはもういいの?[N]あんなに 熱を出していたのに[N]それに 今だって無理して···[FIN]あ···[PAU:1E]ごめんなさいね[N][PAU:1E]あなたは ねていたんだもの[N]何も 知らないわよね[N][PAU:1E]わたしは [PAL:3]ポロン[PAL:0]っていいます[FIN]河原でたおれていた[N]あなたを 見つけて[N]私の家に つれてきたの[N][PAU:1E]あなた ひどいケガだったし···[FIN]とにかく 私の家に帰りましょう[N]あなたも まだ無理しない方が[N]いいと思うから···[PAU:3C]ね?[END],"Woman:
+Are you better now?
+You were so sick.
+You won't need this...
+
+Uhmmm... I'm sorry.
+You were asleep, and
+didn't know.
+I'm Polon.
+
+You fell by the river.
+I found you, and
+took you to my house.
+You were badly injured...
+
+Let's go to my house.
+You should try to
+take it easy...OK?","女の子:
+あなた ぐあいはもういいの?
+あんなに 熱を出していたのに
+それに 今だって無理して···
+
+あ···ごめんなさいね
+あなたは ねていたんだもの
+何も 知らないわよね
+わたしは ポロンっていいます
+
+河原でたおれていた
+あなたを 見つけて
+私の家に つれてきたの
+あなた ひどいケガだったし···
+
+とにかく 私の家に帰りましょう
+あなたも まだ無理しない方が
+いいと思うから···ね?",,

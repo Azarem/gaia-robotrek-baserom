@@ -1,0 +1,38 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+5F767,5F2A8,"[DEF][TPL:7]The door is shut.[N]It was open before.[FIN]It looks pretty old.[N]If we both push, it[N]will probably open.[N][PAU:1E]OK?[PAU:2A] Push![END]",[DEF][TPL:7]ちえっ ドアがしめられてるよ[N]前に来た時は あいてたのになあ[FIN]でもこのドア ボロいから[N]力入れておしたら あくかもな[N]いっしょに おしてみようぜ[N][PAU:1E]いいか?[PAU:2A] せーのっ![END],"Carl:
+The door is shut.
+It was open before.
+
+It looks pretty old.
+If we both push, it
+will probably open.
+OK? Push!","カール:
+ちえっ ドアがしめられてるよ
+前に来た時は あいてたのになあ
+
+でもこのドア ボロいから
+力入れておしたら あくかもな
+いっしょに おしてみようぜ
+いいか? せーのっ!",,
+5F7C4,5F310,"[DEF][TPL:7]Hey, are you pushing?[FIN]Feels like I'm doing[N]all the work! Put some[N]weight into it![N][END]",[DEF][TPL:7]おいっ!ちゃんとおしてるのかよぉ[N]お前のために やってるんだから[N]まじめに おせよな![END],"Carl:
+Hey, are you pushing?
+
+Feels like I'm doing
+all the work! Put some
+weight into it!
+","カール:
+おいっ!ちゃんとおしてるのかよぉ
+お前のために やってるんだから
+まじめに おせよな!",,
+5F80A,5F340,[DEF][TPL:7]I'll stand guard here.[N]You go in.[N]Go get 'em![END],[DEF][TPL:7]おれは ここで[N]見張りをしていてやるよ[N]がんばって行ってこいよ![END],"Carl:
+I'll stand guard here.
+You go in.
+Go get 'em!","カール:
+おれは ここで
+見張りをしていてやるよ
+がんばって行ってこいよ!",,
+5F832,5F367,[DEF][TPL:7][N]U-u-u-h-h-nnnn![END],[DEF][TPL:7][N]うーーーーーーーーーんっ![END],"Carl:
+
+U-u-u-h-h-nnnn!","カール:
+
+うーーーーーーーーーんっ!",,

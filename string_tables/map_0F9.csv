@@ -1,0 +1,41 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+AC086,8A10C,[DEF][STR:@actor_0AC0CF.string_0AC0FC][FIN]What? It's stupid not[N]to guard the doors?[N][PAU:28][DLY:8]...[DLY:0]You're right![N]Thanks for telling me![END],[DEF][STR:@string_08A183][FIN]え?それなら 出入口を[N]見張らないと 意味がないって?[N][PAU:28][DLY:8]···[DLY:0]それも そうだね[N]教えてくれて ありがとう![END],"
+
+What? It's stupid not
+to guard the doors?
+...You're right!
+Thanks for telling me!","
+
+え?それなら 出入口を
+見張らないと 意味がないって?
+···それも そうだね
+教えてくれて ありがとう!",,
+AC0F6,8A17D,[DEF][STR:@string_0AC0FC][END],[DEF][STR:@string_08A183][END],,,,
+AC0FC,8A183,What are you doing here?[N]The [PAL:2]Meeting Room[PAL:0] is in use.[N]I'm guarding it so[N]no one gets in.,え?ここで何してるかって?[N]今 [PAL:2]会誄室[PAL:0]で 朝礼してるから[N]外部から 人がこないように[N]見張ってるんだよ˳,"What are you doing here?
+The Meeting Room is in use.
+I'm guarding it so
+no one gets in.","え?ここで何してるかって?
+今 会誄室で 朝礼してるから
+外部から 人がこないように
+見張ってるんだよ˳",,
+AC1C6,8A243,"[DEF]Hey, you. There's[N]a [PAL:2]Meeting[PAL:0] going on.[N]Suspicious lads like you[N]can't pass.[END]",[DEF]なんだお前 見かけない顔だな[N]今は[PAL:2]朝礼中[PAL:0]だからな[N]お前みたいな あやしい奴を[N]通すわけにはいかないな˳[END],"Hey, you. There's
+a Meeting going on.
+Suspicious lads like you
+can't pass.","なんだお前 見かけない顔だな
+今は朝礼中だからな
+お前みたいな あやしい奴を
+通すわけにはいかないな˳",,
+AC205,8A286,[DEF]The morning meeting[N]will start soon.[N]Blackmore has some[N]important news.[END],[DEF]もうすぐ 朝礼が始まります[N]ブラックモア樣から[N]重大な発表があるそうです[N]お早く お入りください˳[END],"The morning meeting
+will start soon.
+Blackmore has some
+important news.","もうすぐ 朝礼が始まります
+ブラックモア樣から
+重大な発表があるそうです
+お早く お入りください˳",,
+AC23C,8A2C5,[DEF]You... [PAU:1E]You were in the [N]Leaders class.[N]I'm so sorry![N]Go on in![END],[DEF]こ·[PAU:1E]これは[N]幹部クラスの方でしたか![N]失礼しました![N]どうぞ お通りください![END],"You... You were in the 
+Leaders class.
+I'm so sorry!
+Go on in!","こ·これは
+幹部クラスの方でしたか!
+失礼しました!
+どうぞ お通りください!",,

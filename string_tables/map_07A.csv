@@ -1,0 +1,102 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+7D1E2,7CCD9,"[DF2][PAL:2]Shaman:[N][PAL:0]Elder! The Deity wants the[N]treasure back, or the[N]Volcano will blow![FIN]I'm taking it back![NXT]",[DF2][PAL:2]きとうし:[N][PAL:0]村長!神樣 宝返すように言ってる[N]このままだと 火山どっかーん![N]だから 早く神樣の宝返す![NXT],"Shaman:
+Elder! The Deity wants the
+treasure back, or the
+Volcano will blow!
+
+I'm taking it back!","きとうし:
+村長!神樣 宝返すように言ってる
+このままだと 火山どっかーん!
+だから 早く神樣の宝返す!",,
+7D238,7CD23,[DF2][PAL:2]Elder:[N][PAL:0]The Deity is good! He[N]wouldn't do that! It's my[N]job to guard the treasure.[FIN]I can't hand it over![NXT],[DF2][PAL:2]村長:[N][PAL:0]神樣 いい神樣 そんなことしない[N]村長 神樣の宝守るのが仕事[N]神樣の宝 わたせない˳[NXT],"Elder:
+The Deity is good! He
+wouldn't do that! It's my
+job to guard the treasure.
+
+I can't hand it over!","村長:
+神樣 いい神樣 そんなことしない
+村長 神樣の宝守るのが仕事
+神樣の宝 わたせない˳",,
+7D298,7CD68,[DF2][PAL:2]Shaman:[N][PAL:0]You're stubborn![FIN]Something bad will happen![N]You'd better change[N]your mind! I'll be back!![END],[DF2][PAL:2]きとうし:[N][PAL:0]村長 ごうじょう![N]きっと よくないことおきる![N]早く考え変える!またくる![END],"Shaman:
+You're stubborn!
+
+Something bad will happen!
+You'd better change
+your mind! I'll be back!!","きとうし:
+村長 ごうじょう!
+きっと よくないことおきる!
+早く考え変える!またくる!",,
+7D2F1,7CD9F,[DFT]You're defying the Shaman![N]You are impudent![N]Get out![END],[DFT]えらい きとう師の前立つ[N]とても なまいき![N]おまえ そこどくっ![END],"You're defying the Shaman!
+You are impudent!
+Get out!","えらい きとう師の前立つ
+とても なまいき!
+おまえ そこどくっ!",,
+7D31B,7CDC5,"[DF2][PAL:2]Shaman:[N][PAL:0]He doesn't listen to the[N]Deity, so the Deity[N]talks to me![FIN]That's why I turned the[N]villagers into mice! You'd[N]better listen! Tell me[N]where the treasure is![END]",[DF2][PAL:2]きとうし:[N][PAL:0]村長 神樣の言うこときかない![N]だから神樣 きとう師に言った[FIN]これで 村の人ネズミにする![N]言うこときかないとダメ![N]神樣の宝のある場所 教える![END],"Shaman:
+He doesn't listen to the
+Deity, so the Deity
+talks to me!
+
+That's why I turned the
+villagers into mice! You'd
+better listen! Tell me
+where the treasure is!","きとうし:
+村長 神樣の言うこときかない!
+だから神樣 きとう師に言った
+
+これで 村の人ネズミにする!
+言うこときかないとダメ!
+神樣の宝のある場所 教える!",,
+7D3B3,7CE30,"[DF2][PAL:2]Elder:[N][PAL:0]The Deity wouldn't do[N]that. It's my job to guard[N]the treasure.[FIN]I can't hand it over.[FIN][PAL:2]Shaman:[N][PAL:0]You're stubborn, as usual![N]It's the Deity's magic![FIN]Anyone who doesn't listen[N]to the Deity is turned[N]into a mouse! Watch![END]",[DF2][PAL:2]村長:[N][PAL:0]神樣 そんなことしない[N]村長 神樣の宝守るのが仕事[N]神樣の宝 わたせない˳[FIN][PAL:2]きとうし:[N][PAL:0]村長 あいかわらず ごうじょう![N]これ 神樣がくれたまほう![FIN]神樣 言うこときかない奴[N]ネズミに変えてしまえと言った[N]これを 見るいい![END],"Elder:
+The Deity wouldn't do
+that. It's my job to guard
+the treasure.
+
+I can't hand it over.
+
+Shaman:
+You're stubborn, as usual!
+It's the Deity's magic!
+
+Anyone who doesn't listen
+to the Deity is turned
+into a mouse! Watch!","村長:
+神樣 そんなことしない
+村長 神樣の宝守るのが仕事
+神樣の宝 わたせない˳
+
+きとうし:
+村長 あいかわらず ごうじょう!
+これ 神樣がくれたまほう!
+
+神樣 言うこときかない奴
+ネズミに変えてしまえと言った
+これを 見るいい!",,
+7D47C,7CECA,[DF2]That's how everyone[N]became mice.[N]And now you![N]......Huh?[END],[DF2]これで 村の人[N]みんな ネズミになった[N]あとは 村長だけ![N]······むっ?[END],"That's how everyone
+became mice.
+And now you!
+......Huh?","これで 村の人
+みんな ネズミになった
+あとは 村長だけ!
+······むっ?",,
+7D4AC,7CEF9,[DFT]You're intruding again![N]The Shaman is angry. He'll[N]turn you into a Mouse![N]It's the Deity's curse![FIN][DLY:9].........[N][PAU:1E][N][DLY:1]???????????[DLY:0][END],[DFT]おまえ またじゃまする[N]えらいきとう師 おこった[N]おまえを ネズミにする![N]神の たたり![FIN][DLY:9]·········[N][PAU:1E][N][DLY:1]???????????[DLY:0][END],"You're intruding again!
+The Shaman is angry. He'll
+turn you into a Mouse!
+It's the Deity's curse!
+
+.........
+
+???????????","おまえ またじゃまする
+えらいきとう師 おこった
+おまえを ネズミにする!
+神の たたり!
+
+·········
+
+???????????",,
+7D520,7CF4B,[DEF]Why have I become a[N]Mouse!? Change me back![N]Change me back! The[N]Deity's curse on you![END],[DEF]なんで えらいきとう師[N]ねずみになる!?[N]元にもどせ!もどさないと[N]神のたたり きっと落ちる![END],"Why have I become a
+Mouse!? Change me back!
+Change me back! The
+Deity's curse on you!","なんで えらいきとう師
+ねずみになる!?
+元にもどせ!もどさないと
+神のたたり きっと落ちる!",,

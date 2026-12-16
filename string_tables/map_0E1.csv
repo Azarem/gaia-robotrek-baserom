@@ -1,0 +1,24 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+88928,888A6,[DEF] [NAM:0] got[PAL:2] Stone1[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 石1[PAL:0]を 手に入れた!, HERONAM got Stone1!," HERONAMは
+ 石1を 手に入れた!",,
+8893D,888BF,"[DEF][PAL:3]Ha ha ha.[N]Well done, kid. I was[N]worried about not[N]finding the last stone.[FIN]This [TPL:0][PAL:3][N]will be used for[N]something important.[N][PAU:1E]Thanks, [PAU:1E]kid.[PAL:0][END]",[DEF][PAL:3]ほほほほっ[N]ごくろうだったわね ぼうや[N]最後のひとつが 見つからなくって[N]困ってたところだったのよ[FIN]この [TPL:0][PAL:3]は[N]我々 ハッカーが[N]大切に 使わせていただくわ[N][PAU:1E]ありがとうね [PAU:1E]ぼうや˳[PAL:0][END],"Ha ha ha.
+Well done, kid. I was
+worried about not
+finding the last stone.
+
+This Tetron
+will be used for
+something important.
+Thanks, kid.","ほほほほっ
+ごくろうだったわね ぼうや
+最後のひとつが 見つからなくって
+困ってたところだったのよ
+
+この ティアトロンは
+我々 ハッカーが
+大切に 使わせていただくわ
+ありがとうね ぼうや˳",,
+889B3,88931,[DEF][N] [NAM:0] lost[PAL:2] Stone1[PAL:0]![END],[DEF][N] [NAM:0]は[N][PAL:2] 石1[PAL:0]を うばわれてしまった![END],"
+ HERONAM lost Stone1!","
+ HERONAMは
+ 石1を うばわれてしまった!",,

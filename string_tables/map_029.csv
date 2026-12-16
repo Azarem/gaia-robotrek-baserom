@@ -1,0 +1,9 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+691B4,69137,[DEF]Where did you come from?[N]You can't come in here.[N]Get out! Get out![N][PAU:1E]Get away![END],[DEF]どこから入ってきたんだ?[N]ここは来ちゃダメだよ[N]帰った 帰った![N][PAU:1E]しっしっ![END],"Where did you come from?
+You can't come in here.
+Get out! Get out!
+Get away!","どこから入ってきたんだ?
+ここは来ちゃダメだよ
+帰った 帰った!
+しっしっ!",,
+691EA,69167,[DEF][DLY:9]Ah......![DLY:0][END],[DEF][DLY:9]あっ······![DLY:0][END],Ah......!,あっ······!,,

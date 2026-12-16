@@ -1,0 +1,57 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+7DAC8,7D477,"[DEF]Well, it's Dr.Akihabara[N]and Flavon! It will take[N]both of you to[N]investigate us Hackers![FIN]...Or so he said.[N]If you don't want to[N]get hurt, you'd better[N]come along quietly.[END]",[DEF]やい やい やい[N]アキハバラとフラボノだな![N]我々ハッカーの研究のためには[N]おふたりの力が必要だ![FIN]···と えらい人が言ってるので[N]痛い思いを したくなかったら[N]おとなしく いっしょに[N]来てちょうだい˳[END],"Well, it's Dr.Akihabara
+and Flavon! It will take
+both of you to
+investigate us Hackers!
+
+...Or so he said.
+If you don't want to
+get hurt, you'd better
+come along quietly.","やい やい やい
+アキハバラとフラボノだな!
+我々ハッカーの研究のためには
+おふたりの力が必要だ!
+
+···と えらい人が言ってるので
+痛い思いを したくなかったら
+おとなしく いっしょに
+来てちょうだい˳",,
+7DBA6,7D543,"[DEF][TPL:2]Flavon,[N]You run. I'll take[N]care of him.[FIN][TPL:F]But... but...[FIN][TPL:2]Wah ha ha. I'm an inventor![FIN]I'm preparing a couple of[N]things that would help[N]at a time like this.[FIN]Well,[PAU:1E] get back, it's[N]dangerous. I can[N]take care of them.[END]",[DEF][TPL:2]フラボノ君[N]君は このままにげたまえ[N]こいつは 私がなんとかしよう[FIN][TPL:F]し·しかし···[FIN][TPL:2]わはは わたしは発明家だぞ?[N]こんな時のために役立つものを[N]ひとつふたつ用意してあるんだ[FIN]さあ[N][PAU:1E]危ないから 後ろに下がるんだ[N]なに こんな奴ら[N]あっという間に ふきとばしてやる˳[END],"Akihabara:
+Flavon,
+You run. I'll take
+care of him.
+
+Flavon:
+But... but...
+
+Akihabara:
+Wah ha ha. I'm an inventor!
+
+I'm preparing a couple of
+things that would help
+at a time like this.
+
+Well, get back, it's
+dangerous. I can
+take care of them.","アキハバラ:
+フラボノ君
+君は このままにげたまえ
+こいつは 私がなんとかしよう
+
+フラボノ:
+し·しかし···
+
+アキハバラ:
+わはは わたしは発明家だぞ?
+こんな時のために役立つものを
+ひとつふたつ用意してあるんだ
+
+さあ
+危ないから 後ろに下がるんだ
+なに こんな奴ら
+あっという間に ふきとばしてやる˳",,
+7DDF4,7D77D,[DEF][TPL:F][DLY:6]...........[N][PAU:1E]...[DLY:0]Akihabara...[END],[DEF][TPL:F][DLY:6]············[N][PAU:1E]···[DLY:0]アキハバラ君···˳[END],"Flavon:
+...........
+...Akihabara...","フラボノ:
+············
+···アキハバラ君···˳",,

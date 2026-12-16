@@ -1,0 +1,59 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+99BE5,99A52,"[DEF]Be quiet![N]The Chief spent our whole[N]budget on research, I[N]can't make a decent meal![END]",[DEF]てやんでいっ[N]所長の奴が 本部からの予算を[N]全部 研究につぎこんじまうから[N]ロクな料理が 作れやしねえよ![END],"Be quiet!
+The Chief spent our whole
+budget on research, I
+can't make a decent meal!","てやんでいっ
+所長の奴が 本部からの予算を
+全部 研究につぎこんじまうから
+ロクな料理が 作れやしねえよ!",,
+99C2F,99A99,"[DEF]Good timing![N]Have you got a minute?[N] Sure, I've got time.[N] No, I'm too busy.",[DEF]おおっ!いい所に人が来たぜ![N]お前さん 今ヒマかい?[N] はい ヒマでーす[N] 今 いそがしいでーす,"Good timing!
+Have you got a minute?
+ Sure, I've got time.
+ No, I'm too busy.","おおっ!いい所に人が来たぜ!
+お前さん 今ヒマかい?
+ はい ヒマでーす
+ 今 いそがしいでーす",,
+99C6E,99AD9,"[CLR]Good! We're short-handed,[N]it's a real problem.[N][PAL:2]Will you take some food[N]to R & D for me?[FIN][PAL:0]Say you're from Catering,[N]and they'll let you in.[N]Just do this for me![N][PAU:14]Oh! I'm so busy![END]",[CLR]それは よかったぜ![N]人手が足りなくて 困ってたんだよ[N][PAL:2]研究開発室に 出前を[N]とどけてくれねえかい?[FIN][PAL:0]食堂の出前だって言えば[N]開けてくれるからよ[N]わりいな たのんだぜ![N][PAU:14]ああ いそがしいいそがしい![END],"Good! We're short-handed,
+it's a real problem.
+Will you take some food
+to R & D for me?
+
+Say you're from Catering,
+and they'll let you in.
+Just do this for me!
+Oh! I'm so busy!","それは よかったぜ!
+人手が足りなくて 困ってたんだよ
+研究開発室に 出前を
+とどけてくれねえかい?
+
+食堂の出前だって言えば
+開けてくれるからよ
+わりいな たのんだぜ!
+ああ いそがしいいそがしい!",,
+99CFB,99B55,[CLR]Unbelievable![N]Kids these days have no[N]time for anything! They're[N]so rude! Don't go![END],[CLR]てやんでいっ![N]最近の 若いもんはすぐに[N]いそがしいで にげやがる![N]じゃまだじゃまだ 出ていきなっ![END],"Unbelievable!
+Kids these days have no
+time for anything! They're
+so rude! Don't go!","てやんでいっ!
+最近の 若いもんはすぐに
+いそがしいで にげやがる!
+じゃまだじゃまだ 出ていきなっ!",,
+99D40,99B8E,[DEF][PAL:2]R & D[PAL:0] is → from the[N]Lunchroom.[N]Don't get lost.[END],[DEF][PAL:2]研究開発室[PAL:0]は 食堂を出て[N]→の方だからな[N]いいかい まちがえるんじゃねえぞ˳[END],"R & D is → from the
+Lunchroom.
+Don't get lost.","研究開発室は 食堂を出て
+→の方だからな
+いいかい まちがえるんじゃねえぞ˳",,
+99D6B,99BC5,"[DEF]Recently no one's coming[N]to eat. They're afraid[N]of the ferocious mice.[FIN]I can't help feeding[N]the mice. They never[N]complain, and they're[N]so polite.[END]",[DEF]最近よぉ きょう暴なネズミが[N]出るっつうんで みんなこわがって[N]だれも食事に こなくなっちまった[FIN]仕方ねえから ネズミどもに[N]めしを くわしてやってるんだ[N]ま 文句を言わねえ分[N]あいつらの方が かわいいもんさ˳[END],"Recently no one's coming
+to eat. They're afraid
+of the ferocious mice.
+
+I can't help feeding
+the mice. They never
+complain, and they're
+so polite.","最近よぉ きょう暴なネズミが
+出るっつうんで みんなこわがって
+だれも食事に こなくなっちまった
+
+仕方ねえから ネズミどもに
+めしを くわしてやってるんだ
+ま 文句を言わねえ分
+あいつらの方が かわいいもんさ˳",,

@@ -1,0 +1,11 @@
+Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
+4E9DC,4EC10,"[POS:6,F][BOX:C,3,FF][DLY:1][SFX:0][N]   ...Robbing...[ESC]","[POS:6,F][BOX:C,3,FF][DLY:1][SFX:0][N]  ···ぬすみ···[ESC]","
+   ...Robbing...","
+  ···ぬすみ···",,
+4E9F9,4EC28,[CLR][ESC],[CLR][ESC],,,,
+4E9FB,4EC2A,[CLR][DLY:1][SFX:0][N]  ...Destroying...[ESC],[CLR][DLY:1][SFX:0][N]  ···はかい···[ESC],"
+  ...Destroying...","
+  ···はかい···",,
+4EA14,4EC3C,[CLR][DLY:1][SFX:0][N]  ...Disrupting...,[CLR][DLY:1][SFX:0][N]  ···などなど···,"
+  ...Disrupting...","
+  ···などなど···",,
