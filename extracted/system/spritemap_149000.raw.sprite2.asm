@@ -507,6 +507,6 @@ sprite_group2_149987 [
     sprite_part2 < #30, #30, #00, #$1DEA >   ;01
     sprite_part2 < #00, #60, #30, #$1DE7 >   ;02
     sprite_part2 < #60, #00, #30, #$1DE7 >   ;03
-    sprite_end2 <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

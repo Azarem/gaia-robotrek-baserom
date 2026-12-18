@@ -124,7 +124,7 @@ spritemap_1700B3_sprite_group_00013A [
 
 spritemap_1700B3_sprite_group_00014E [
   sprite_group < #08, #08, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$42AC >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$42AC >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

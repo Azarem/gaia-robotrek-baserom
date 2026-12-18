@@ -309,6 +309,6 @@ spritemap_025DAE_sprite_group_0003D7 [
   sprite_group < #04, #04, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #00, #00, #00, #08, #00, #$04FF >   ;00
     sprite_part < #00, #00, #00, #00, #08, #$04EF >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

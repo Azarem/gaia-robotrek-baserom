@@ -234,6 +234,6 @@ spritemap_02741A_sprite_group_0002B2 [
     sprite_part < #01, #00, #0F, #05, #13, #$022A >   ;02
     sprite_part < #01, #07, #08, #0D, #0B, #$0202 >   ;03
     sprite_part < #01, #07, #08, #18, #00, #$0208 >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

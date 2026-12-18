@@ -422,7 +422,7 @@ sprite_group2_13E725 [
 
 sprite_group2_13E7AE [
   sprite_group2 < #40, #00, #C8, #FF, #60, #00, #00, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part2 < #00, #00, #00, #$1D00 >   ;00
-    sprite_end2 <  >   ;01
-  ] >
+    sprite_part2 < #00, #00, #00, #$1D00 >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

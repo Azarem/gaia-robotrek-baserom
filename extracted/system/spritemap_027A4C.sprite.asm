@@ -241,6 +241,6 @@ spritemap_027A4C_sprite_group_0002DF [
   sprite_group < #08, #09, #1B, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #01, #00, #00, #0B, #$42C4 >   ;00
     sprite_part < #01, #00, #01, #0B, #00, #$02C6 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

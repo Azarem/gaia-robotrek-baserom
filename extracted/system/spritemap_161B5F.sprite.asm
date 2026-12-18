@@ -274,6 +274,6 @@ spritemap_161B5F_sprite_group_00047B [
     sprite_part < #01, #00, #19, #10, #00, #$42E6 >   ;03
     sprite_part < #01, #10, #09, #10, #00, #$42E4 >   ;04
     sprite_part < #01, #00, #19, #00, #10, #$42E2 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

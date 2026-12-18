@@ -223,6 +223,6 @@ spritemap_02491F_sprite_group_0003A6 [
     sprite_part < #00, #00, #0E, #0D, #13, #$443F >   ;02
     sprite_part < #00, #00, #0E, #15, #0B, #$C43F >   ;03
     sprite_part < #00, #08, #06, #15, #0B, #$843F >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

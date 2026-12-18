@@ -378,7 +378,7 @@ spritemap_1503D3_sprite_group_000676 [
 
 spritemap_1503D3_sprite_group_00068A [
   sprite_group < #0A, #06, #20, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #10, #$C082 >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #10, #$C082 >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

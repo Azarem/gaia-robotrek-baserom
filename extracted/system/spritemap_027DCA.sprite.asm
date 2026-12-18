@@ -192,6 +192,6 @@ spritemap_027DCA_sprite_group_000258 [
     sprite_part < #01, #00, #0A, #06, #02, #$0824 >   ;00
     sprite_part < #01, #0A, #00, #00, #08, #$0800 >   ;01
     sprite_part < #01, #0A, #00, #08, #00, #$0806 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

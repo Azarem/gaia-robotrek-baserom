@@ -555,6 +555,6 @@ sprite_group_0EA67C [
     sprite_part < #00, #05, #08, #0B, #11, #$00B7 >   ;00
     sprite_part < #01, #00, #05, #00, #14, #$400E >   ;01
     sprite_part < #01, #05, #00, #14, #00, #$008A >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

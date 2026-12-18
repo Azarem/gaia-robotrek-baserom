@@ -297,6 +297,6 @@ spritemap_0255E7_sprite_group_00042E [
     sprite_part < #01, #00, #10, #08, #0C, #$0A46 >   ;01
     sprite_part < #01, #10, #00, #08, #0C, #$0A40 >   ;02
     sprite_part < #01, #00, #10, #00, #14, #$0A66 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -370,7 +370,7 @@ spritemap_152877_sprite_group_0005A5 [
 
 spritemap_152877_sprite_group_0005B9 [
   sprite_group < #08, #08, #14, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #04, #$022A >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #04, #$022A >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

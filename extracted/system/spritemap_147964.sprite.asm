@@ -380,6 +380,6 @@ spritemap_147964_sprite_group_000654 [
   sprite_group < #0A, #06, #17, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #00, #00, #08, #00, #0F, #$08FC >   ;00
     sprite_part < #00, #08, #00, #00, #0F, #$48FC >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -344,6 +344,6 @@ spritemap_151A43_sprite_group_000576 [
     sprite_part < #00, #38, #00, #1B, #1D, #$405C >   ;05
     sprite_part < #00, #1D, #1B, #38, #00, #$805D >   ;06
     sprite_part < #00, #00, #38, #1D, #1B, #$005C >   ;07
-    sprite_end <  >   ;08
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

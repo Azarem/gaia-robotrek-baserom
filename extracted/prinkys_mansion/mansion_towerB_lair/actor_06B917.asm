@@ -1,3 +1,5 @@
+?BANK 06
+
 ?INCLUDE 'actor_06BAD7'
 ?INCLUDE 'chunk_038000'
 

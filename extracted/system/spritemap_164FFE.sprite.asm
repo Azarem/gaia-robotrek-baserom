@@ -185,6 +185,6 @@ spritemap_164FFE_sprite_group_0002CF [
     sprite_part < #00, #00, #10, #10, #00, #$4C78 >   ;03
     sprite_part < #00, #08, #08, #10, #00, #$4C77 >   ;04
     sprite_part < #00, #10, #00, #10, #00, #$4C76 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

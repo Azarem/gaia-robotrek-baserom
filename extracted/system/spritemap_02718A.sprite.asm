@@ -243,6 +243,6 @@ spritemap_02718A_sprite_group_0002CE [
     sprite_part < #00, #00, #08, #14, #00, #$0236 >   ;00
     sprite_part < #01, #00, #00, #00, #0C, #$0227 >   ;01
     sprite_part < #01, #00, #00, #0C, #00, #$022D >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

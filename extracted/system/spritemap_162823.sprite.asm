@@ -241,6 +241,6 @@ spritemap_162823_sprite_group_0003AB [
     sprite_part < #00, #08, #10, #18, #00, #$42FE >   ;07
     sprite_part < #00, #00, #18, #08, #10, #$42E1 >   ;08
     sprite_part < #00, #00, #18, #10, #08, #$42BD >   ;09
-    sprite_end <  >   ;0A
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

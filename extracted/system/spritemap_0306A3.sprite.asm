@@ -218,6 +218,6 @@ spritemap_0306A3_sprite_group_00029B [
   sprite_group < #08, #09, #1A, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #01, #00, #0A, #$4004 >   ;00
     sprite_part < #01, #01, #00, #0A, #00, #$0026 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

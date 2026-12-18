@@ -490,6 +490,6 @@ spritemap_15216C_sprite_group_0008B8 [
   sprite_group < #08, #18, #0C, #04, #F0, #F0, #02, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #10, #00, #00, #$08C7 >   ;00
     sprite_part < #01, #10, #00, #00, #00, #$08C9 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

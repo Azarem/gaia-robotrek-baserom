@@ -519,6 +519,6 @@ spritemap_015C47_sprite_group_0006C9 [
     sprite_part < #01, #09, #07, #03, #0C, #$0ACC >   ;04
     sprite_part < #01, #01, #0F, #0E, #01, #$0AC9 >   ;05
     sprite_part < #01, #10, #00, #0E, #01, #$4AC9 >   ;06
-    sprite_end <  >   ;07
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

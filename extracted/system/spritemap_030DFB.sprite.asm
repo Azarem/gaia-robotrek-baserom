@@ -197,6 +197,6 @@ spritemap_030DFB_sprite_group_000257 [
   sprite_group < #08, #08, #1C, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #0C, #00, #$4822 >   ;00
     sprite_part < #01, #00, #00, #00, #0C, #$4804 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -403,6 +403,6 @@ spritemap_0211F9_sprite_group_00055E [
     sprite_part < #01, #10, #00, #10, #00, #$48AE >   ;01
     sprite_part < #01, #00, #10, #00, #10, #$08AC >   ;02
     sprite_part < #01, #10, #00, #00, #10, #$48AC >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

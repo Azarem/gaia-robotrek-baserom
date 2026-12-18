@@ -754,6 +754,6 @@ spritemap_00537F_sprite_group_000AD8 [
     sprite_part < #00, #01, #0D, #0D, #08, #$0828 >   ;07
     sprite_part < #00, #09, #05, #0D, #08, #$4828 >   ;08
     sprite_part < #00, #0E, #00, #00, #15, #$081E >   ;09
-    sprite_end <  >   ;0A
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

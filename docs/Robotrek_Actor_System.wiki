@@ -1,0 +1,1999 @@
+__TOC__
+
+The '''Robotrek Actor System''' is the core scene logic engine in ''[[Robotrek]]'' (''Slapstick'' in Japan), a Super Nintendo RPG developed by Quintet. All overworld scene logic—NPC behavior, cutscenes, map transitions, combat triggers, dialog, animation, and player control—is driven by lightweight scripted objects called '''actors'''. Actors execute 65816 machine code peppered with calls to a custom '''COP dispatch system''' that provides 251 high-level script opcodes ({{code|$00}}–{{code|$FA}}), covering everything from dialog boxes to orbital motion interpolation.
+
+This page provides a comprehensive developer-oriented overview of the actor system, its memory layout, scheduling model, scripting conventions, and opcode families. For the complete opcode-by-opcode reference (all 251 slots, 23,605 call sites, 64 family documents), see the [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/index.md canonical COP documentation on GitHub].
+
+== Architecture overview ==
+
+=== What is an actor? ===
+
+An '''actor''' is a small scriptable entity that lives inside a scene (map). Each actor consists of:
+
+* A '''5-byte header''' describing its behavior class, spawn parameters, and flags
+* A '''body''' of 65816 native code that invokes the SNES <code>COP</code> (Coprocessor) instruction to call high-level scripted operations
+
+Actors are not sprites per se—they are ''logic objects'' that may or may not have a visible sprite. A single NPC typically involves at least two actors: a '''main-chain actor''' running the NPC's behavioral logic, and a '''render-chain actor''' managing its sprite animation and DMA.
+
+The game contains '''866''' actor definitions distributed across ROM banks under <code>extracted/</code>.
+
+=== The COP instruction ===
+
+The SNES 65816 CPU's <code>COP</code> instruction (opcode <code>$02</code>) triggers a software interrupt, similar to <code>BRK</code>. Robotrek repurposes this mechanism as a scripting bytecode interpreter:
+
+# The actor's native code executes <code>COP $XX</code> where <code>$XX</code> is a script opcode
+# The COP vector jumps to the dispatcher at <code>code_009EE8</code>
+# The dispatcher reads the opcode byte from the actor's script pointer (<code>[$2C]</code>), advances the pointer, and indexes into a 251-entry jump table at <code>code_list_009F10</code>
+# The handler executes, consuming any inline operands from the script stream, and either continues to the next instruction or yields back to the scheduler
+
+This design gives actors the convenience of a bytecode scripting language while retaining the full power of 65816 native code between COP calls.
+
+=== Key files and data sources ===
+
+{| class="wikitable"
+! File / Location !! Role
+|-
+| <code>extracted/system/chunk_008000.asm</code> || COP handlers and jump table (<code>code_list_009F10</code>)
+|-
+|-
+| <code>extracted/system/script_meta_028000.asm</code> || Scene spawn lists (which actors appear on which maps)
+|-
+| <code>extracted/*.asm</code> || Actor definition source files (866 actors across multiple ROM banks)
+|-
+| <code>us/structs.json</code> || Actor header structure definition
+|}
+
+== Actor structure ==
+
+=== On-disk record format ===
+
+Each actor is serialized as:
+
+<syntaxhighlight lang="text">
+actor < Byte, Byte, Byte, Byte, Byte, Code >
+</syntaxhighlight>
+
+The five header bytes are followed by the actor's executable code body. '''866''' actor definitions have been identified across the ROM.
+
+=== Header fields ===
+
+{| class="wikitable"
+! Field !! Offset !! Common values !! Inferred role
+|-
+| Field 0 || 0 || <code>#00</code> (760), <code>#01</code> (41), <code>#02</code> (20), <code>#03</code> (13) || Spawn subtype / facing seed
+|-
+| Field 1 || 1 || <code>#00</code> (863), <code>#30</code> (2), <code>#10</code> (1) || Secondary subtype
+|-
+| Field 2 || 2 || See [[#Behavior classes|behavior classes]] || Behavior class
+|-
+| Field 3 || 3 || <code>#00</code> (709), <code>#80</code> (85), <code>#20</code> (61) || Flags (see [[#Actor header flags|below]])
+|-
+| Field 4 || 4 || <code>#00</code> (745), <code>#01</code> (99), <code>#20</code> (13) || Extra parameter
+|}
+
+=== Behavior classes ===
+
+Field 2 of the header identifies the actor's ''behavior class'', which broadly determines its role in the scene. The game uses the following classes:
+
+{| class="wikitable sortable"
+! Class !! Count !! Inferred role !! Typical COP usage
+|-
+| <code>#49</code> || 355 || '''NPC / townsfolk''' || <code>[44]</code> solid, <code>[22]</code> interact, <code>[80]</code>/<code>[97]</code> anim, <code>[1D]</code> dialog, <code>[0B]</code> flags
+|-
+| <code>#69</code> || 165 || '''Object / trigger / interactable''' || <code>[22]</code>/<code>[CB]</code>, dialog, often with subtype flags
+|-
+| <code>#68</code> || 143 || '''Scene director / cutscene controller''' || <code>[AA]</code>/<code>[AE]</code> spawn children, <code>[18]</code> map request, <code>[D0]</code> delays
+|-
+| <code>#48</code> || 98 || '''Animated puppet / prop sprite''' || <code>[80]</code>–<code>[98]</code> animation loops
+|-
+| <code>#42</code> || 56 || '''Enemy / battle actor''' || <code>[E1]</code>/<code>[EB]</code>/<code>[EC]</code>/<code>[E8]</code> combat + walk
+|-
+| <code>#60</code> || 19 || '''UI / menu / prologue manager''' || <code>[AC]</code>/<code>[AA]</code> spawn, <code>[C8]</code>/<code>[32]</code> UI setup
+|-
+| <code>#4A</code> || 11 || '''Door / warp / portal''' || Heavy <code>[73]</code> + flag gates
+|-
+| <code>#4C</code> || 9 || '''Named character sprite''' || <code>[C9]</code> + animation
+|-
+| <code>#44</code> || 4 || '''Player / party host''' || <code>[36]</code> pad profile, <code>[AA]</code> helpers, writes <code>$0EEE</code>
+|-
+| <code>#40</code> || 1 || '''Boot / logo''' || Special boot sequence
+|}
+
+=== Actor header flags ===
+
+Field 3 of the header encodes actor-level flags:
+
+{| class="wikitable"
+! Value !! Count !! Notes
+|-
+| <code>#00</code> || 709 || Default—no special flags
+|-
+| <code>#80</code> || 85 || "Special/interact" bit (often talkable NPCs and objects)
+|-
+| <code>#20</code> || 61 || Common on enemy-class actors
+|-
+| <code>#24</code> || 10 || Mostly <code>#42</code> enemy actors
+|-
+| <code>#A0</code> || 1 || Rare combination of <code>$80|$20</code>
+|}
+
+=== Top header combinations ===
+
+The most common actor configurations in the ROM:
+
+{| class="wikitable"
+! Header !! Count !! Typical role
+|-
+| <code>< #00, #00, #49, #00, #00 ></code> || 262 || Standard NPC
+|-
+| <code>< #00, #00, #68, #00, #00 ></code> || 128 || Scene director
+|-
+| <code>< #00, #00, #69, #00, #01 ></code> || 83 || Interactable object
+|-
+| <code>< #00, #00, #69, #80, #00 ></code> || 62 || Special interactable
+|-
+| <code>< #00, #00, #48, #00, #00 ></code> || 57 || Animated prop
+|-
+| <code>< #00, #00, #42, #20, #00 ></code> || 46 || Standard enemy
+|}
+
+== Execution model ==
+
+=== The execution chain ===
+
+All active actors are linked into a single '''doubly-linked list''' (the "execution chain") through per-actor link pointers at offsets <code>$24</code> (prev) and <code>$26</code> (next). Two global pointers mark the endpoints:
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0EF4</code> || '''Chain head''' (highest execution priority)
+|-
+| <code>$0EF6</code> || '''Chain tail''' (lowest execution priority)
+|}
+
+Actors are traversed '''head → tail''' each frame. The scheduler walks the chain through multiple '''phases''', each filtering actors by their <code>$06</code> flags:
+
+{| class="wikitable"
+! Phase !! Routine !! <code>$06</code> filter !! Purpose
+|-
+| Render tick || <code>code_00E71C</code> || Bit <code>#$0800</code> required || Render-chain actors (spritemaps, DMA)
+|-
+| General tick || <code>code_00E62D</code> || Skip if bit 15 set || Main script execution for all non-UI actors
+|-
+| Counter pass || <code>code_00E6A6</code> || Bit <code>#$0001</code> || Counts active actors into <code>$005A</code>/<code>$005C</code>
+|-
+| UI-focus tick || <code>code_00E7E8</code> || Bit 15 required + <code>$0B70 == $04</code> || UI overlay actors; focus mismatch → self-destruct
+|-
+| Render cull || <code>code_00E846</code> || Walks tail → head || Marks off-screen actors <code>$06 |= #$4000</code>
+|}
+
+=== Cooperative multitasking ===
+
+The actor system uses '''cooperative multitasking'''. Each actor runs until it explicitly ''yields'' control back to the scheduler. There is no preemption within a phase—an actor that enters an infinite loop will hang the game.
+
+The per-actor tick works as follows:
+
+<syntaxhighlight lang="asm">
+TAX; TCD            ; DP = actor slot
+LDA $06 → filter   ; phase-specific skip logic
+DEC $0E             ; delay counter
+BPL skip_resume     ; still sleeping → skip
+STZ $0E
+push $2A, ($28-1)   ; fake RTL return address
+RTL                 ; enter script at saved resume point
+</syntaxhighlight>
+
+=== Execution priority ===
+
+An actor's position in the chain determines when it runs each frame:
+
+* First-spawned scene actors sit at the '''head''' (<code>$0EF4</code>) and run first
+* '''<code>[A2]</code> head-insert''' gives highest priority—used for system overlays and screen effects
+* '''<code>[AA]</code>/<code>[AD]</code> tail-append''' gives lowest priority—used for child rendering actors
+* Within each phase, actors are visited strictly in chain order (head → tail)
+
+=== The delay counter (<code>$0E</code>) ===
+
+Every actor has a 16-bit delay counter at direct page offset <code>$0E</code>. The scheduler decrements this every frame for every actor in the chain:
+
+{| class="wikitable"
+! <code>$0E</code> value !! Effect
+|-
+| 0 || Actor runs this frame
+|-
+| N > 0 || Actor is skipped for N frames, then runs
+|}
+
+The delay counter is the primary mechanism for timed waits. <code>COP [D0]</code> (<code>delay_frames</code>) sets it from a Word operand—this is the standard "sleep N frames" instruction (762 call sites). Other yield-family opcodes (<code>[CD]</code>, <code>[CE]</code>, <code>[CF]</code>) also manipulate <code>$0E</code>.
+
+=== Actor lifecycle ===
+
+# '''Spawn''': An actor is allocated from the free pool stack at <code>$56</code> via <code>code_0481EE</code>, initialized via <code>code_00E587</code>, and linked into the execution chain
+# '''Run''': Each frame, the scheduler enters the actor at its saved resume point (<code>$28</code>/<code>$2A</code>). The actor executes COP instructions until it yields
+# '''Yield''': The actor returns control to the scheduler via <code>PLA; PLA; RTL</code>. It will resume at the saved point next frame (or after <code>$0E</code> delay frames)
+# '''Destroy''': <code>COP [B2]</code> (<code>destroy_self</code>) unlinks the actor from the chain and pushes its slot back onto the free pool. <code>COP [B3]</code> also destroys child actors first
+
+=== Spawn types ===
+
+Actors can be spawned through two chains:
+
+{| class="wikitable"
+! Chain !! Opcodes !! Insertion point !! Typical use
+|-
+| '''Main chain''' || <code>[A2]</code>–<code>[A8]</code> || Head (<code>$0EF4</code>) or before parent || System overlays, logic controllers
+|-
+| '''Render chain''' || <code>[A9]</code>–<code>[B1]</code> || Tail (<code>$0EF6</code>) or after parent || Visual actors, sprite renderers
+|}
+
+See the full documentation for each: [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/actor_spawn.md Actor Spawn (main chain)] and [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/actor_spawn_render.md Actor Spawn (render chain)].
+
+== COP dispatch system ==
+
+=== Dispatch mechanism ===
+
+When actor code executes <code>COP $XX</code>, the processor vectors to the COP handler at <code>code_009EE8</code>:
+
+<syntaxhighlight lang="asm">
+code_009EE8:        ; COP entry point
+  REP #$20
+  TXY                    ; X/Y = actor slot
+  ...
+  LDA [$2C]              ; read opcode byte from script stream
+  INC $2C                ; advance script pointer past opcode
+  AND #$00FF
+  ASL : TAX              ; opcode × 2 → jump table index
+  JMP (code_list_009F10, X)
+</syntaxhighlight>
+
+The jump table at <code>code_list_009F10</code> contains '''251 entries''' (opcodes <code>$00</code>–<code>$FA</code>). One slot (<code>$7F</code>) is the unused/crash sentinel.
+
+=== Handler epilogue conventions ===
+
+Every COP handler exits through one of two conventions:
+
+{| class="wikitable"
+! Epilogue !! Mnemonic !! Effect
+|-
+| <code>STA $02,S</code> / <code>RTI</code> || '''Continue''' || Script pointer is patched on the stack; the interpreter continues to the next COP instruction ''in the same tick''
+|-
+| <code>PLA</code> / <code>PLA</code> / <code>RTL</code> || '''Yield''' || Returns to the scheduler; the actor sleeps until its next scheduled frame
+|}
+
+'''Rule of thumb''': setup/branch/mutate operations use '''continue''' (RTI), while wait/poll/block operations use '''yield''' (RTL).
+
+For branch-not-taken paths, skip helpers advance the script pointer past unused operands:
+* <code>code_009F00</code> — skip 2 operand bytes (Word or <code>&Code</code>) and continue
+* <code>code_009F07</code> — skip 4 operand bytes and continue
+
+=== Operand reading convention ===
+
+Handlers consume operands sequentially from the script stream at <code>[$2C]</code>:
+
+{| class="wikitable"
+! Type !! Size !! Read pattern !! Examples
+|-
+| '''Byte''' || 1 || <code>LDA [$2C]; INC $2C</code> (low byte only) || Animation ID, facing direction, mode flags
+|-
+| '''Word''' || 2 || <code>LDA [$2C]; INC $2C; INC $2C</code> || Flag IDs, delays, counters
+|-
+| '''&Code''' || 2 || Same as Word || Same-bank branch target (→ <code>STA $02,S; RTI</code>)
+|-
+| '''@Code''' || 3 || Three sequential byte reads || Far pointer (→ <code>$28</code>/<code>$2A</code>)
+|-
+| '''Address''' || 3 || Three byte reads (bank + word) || Spritemap pointers, bitmap addresses
+|}
+
+Conditional branches read operands only on the taken path. The not-taken path uses the skip helpers to advance past the correct number of bytes.
+
+=== Opcode encoding patterns ===
+
+Many COP families use '''sequential opcode numbers''' to encode optional operand dimensions, creating a combinatorial encoding. The programmer selects the variant matching which trailing operands are needed:
+
+{| class="wikitable"
+! Family !! Encoding !! Examples
+|-
+| Animation Setup <code>[80]</code>–<code>[87]</code> || 3-bit: (speed)(vx)(vy) || <code>[80]</code>=none, <code>[84]</code>=speed, <code>[87]</code>=all three
+|-
+| Script Yield <code>[CB]</code>–<code>[D0]</code> || 2×2: resume × yield + delay || <code>[CB]</code>=save+continue, <code>[CC]</code>=save+yield, <code>[D0]</code>=save+delay+yield
+|-
+| Render Spawn <code>[A9]</code>–<code>[B1]</code> || chain × position × flags × counter || 9 variants; <code>[AD]</code>=facing offset (247 sites)
+|-
+| Party Swap <code>[ED]</code>–<code>[F0]</code> || direction × phase || <code>[ED]</code>=prev/start, <code>[EF]</code>=prev/exec
+|}
+
+Unused combinations often still have valid handlers with 0 call sites.
+
+== Memory map ==
+
+=== Per-actor direct page ===
+
+When an actor is running, the SNES direct page register is set to the actor's slot base address. These offsets are relative to that base:
+
+{| class="wikitable"
+! Offset !! Size !! Role !! Notes
+|-
+| <code>$00</code> || Word || '''Actor world X position''' || Sprite anchored at cell+8 pixels
+|-
+| <code>$02</code> || Word || '''Actor world Y position''' || Sprite anchored at cell+16 pixels
+|-
+| <code>$04</code> || Word || '''Instance / spawn parameter''' || Also focus ID when set by <code>[32]</code> as <code>#$01xx</code>; <code>[25]</code> switch key
+|-
+| <code>$06</code> || Word || '''Actor/engine flags''' || Controls scheduling, rendering, interaction—see [[#The $06 flag word|below]]
+|-
+| <code>$08</code> || Word || '''Render flags''' || Bit <code>#$0800</code>=sprmap reload, <code>#$4000</code>=sprmap active, <code>#$8000</code>=bitmap mode
+|-
+| <code>$0A</code> || Word || '''Sprite attributes''' || Low byte: logic flags; High byte: SNES OAM attribs (<code>vhoopppc</code>)
+|-
+| <code>$0C</code> || Word || '''Facing / step direction''' || Bits 0–3 typical; snapshotted to <code>$0BAA</code> for proximity tests
+|-
+| <code>$0E</code> || Word || '''Delay counter''' || Decremented each tick; actor skipped while nonzero
+|-
+| <code>$10</code> / <code>$12</code> || Word × 2 || '''Animation progress / frame counter''' || <code>$10</code>=current frame, <code>$12</code>=total/speed
+|-
+| <code>$1C</code> / <code>$1E</code> || Word × 2 || '''Velocity X / Y''' || Set by animation, movement, velocity opcodes
+|-
+| <code>$20</code> || Word || '''Multipurpose''' || Chase-slot index for <code>[2F]</code>/<code>[30]</code>; general counter
+|-
+| <code>$22</code> || Word || '''Actor-local counter / mode''' || <code>[26]</code> switch key; scripts use <code>INC</code>/<code>STZ</code>
+|-
+| <code>$24</code> / <code>$26</code> || Word × 2 || '''Chain links (prev / next)''' || Doubly-linked execution chain pointers
+|-
+| <code>$28</code> / <code>$2A</code> || Word / Byte || '''Saved resume pointer''' || Script resumes here when <code>$0E</code> reaches 0
+|-
+| <code>$2C</code> / <code>$2E</code> || Word / Byte || '''Script read pointer (24-bit)''' || COP dispatcher reads opcodes from <code>[$2C]</code>
+|-
+| <code>$30</code> / <code>$32</code> || Word × 2 || '''Script temporaries''' || <code>$30</code> receives tile/collision results; <code>$32</code>=frame counter
+|-
+| <code>$34</code> / <code>$36</code> || Word × 2 || '''Scratch / target coords''' || Used by smooth move, velocity accel, probe points
+|}
+
+=== Per-actor extended RAM (<code>$7Fxxxx,X</code>) ===
+
+Additional per-actor state is stored in bank <code>$7F</code>, indexed by the actor's slot number (X register):
+
+{| class="wikitable"
+! Address !! Role !! Used by
+|-
+| <code>$7F0000,X</code> / <code>$7F0002,X</code> || '''Spritemap bank pointer''' (24-bit: lo word / bank byte) || Render config <code>[91]</code>–<code>[94]</code>, source load <code>[C8]</code>, anim init <code>[D5]</code>/<code>[D6]</code>
+|-
+| <code>$7F000C,X</code> || '''Current animation ID''' || Animation setup <code>[80]</code>–<code>[8C]</code>, render config, player idle, smooth move (37 opcodes reference this)
+|-
+| <code>$7F000E,X</code> / <code>$7F0010,X</code> || Footprint origin offsets (multi-tile) || Collision <code>[44]</code>–<code>[49]</code>, tile checks <code>[BA]</code>–<code>[BD]</code>
+|-
+| <code>$7F0012,X</code> / <code>$7F0014,X</code> || '''Footprint W/H''' (tiles) || Collision <code>[44]</code>–<code>[49]</code> for multi-tile actors; movement <code>[51]</code>/<code>[52]</code>
+|-
+| <code>$7F001A,X</code> || '''Near gosub return address''' || <code>[00]</code>/<code>[01]</code> (also reused by <code>[27]</code>/<code>[37]</code>)
+|-
+| <code>$7F001C,X</code> / <code>$7F001E,X</code> || '''Far gosub return PC / bank''' || <code>[03]</code>/<code>[04]</code>
+|-
+| <code>$7F0020,X</code> || '''Multipurpose word''' || Chase-slot index; general counter; child sprite link
+|-
+| <code>$7F0022,X</code> || '''Parent actor link''' || Set by spawn ops <code>[A2]</code>–<code>[B1]</code>; used by destroy <code>[B3]</code>
+|-
+| <code>$7F0024,X</code> || '''Main/idle resume PC''' ''or'' '''repeat loop head''' (shared!) || <code>[02]</code> returns here; <code>[05]</code> writes head; <code>[06]</code>/<code>[07]</code> rewind
+|-
+| <code>$7F0026,X</code> || '''Repeat remaining count''' || <code>[05]</code>/<code>[06]</code>/<code>[07]</code>
+|-
+| <code>$7F0028,X</code> || '''Primary interact/talk script''' (<code>&Code</code>) || <code>[22]</code> sets; dispatched by <code>code_0BE478</code>
+|-
+| <code>$7F002C,X</code> || Animation base / idle anim selector || Player idle <code>[D8]</code>/<code>[D9]</code>; facing control
+|-
+| <code>$7F002E,X</code> / <code>$7F0030,X</code> || '''Bitmap overlay pointer''' (24-bit) || Render config <code>[95]</code>/<code>[96]</code>, bitmap load <code>[C9]</code>, portrait <code>[CA]</code>
+|-
+| <code>$7F0032,X</code>–<code>$7F0035,X</code> || '''Orbital motion accumulators''' || <code>[F8]</code> initializes; <code>[F9]</code> adds deltas per frame
+|-
+| <code>$7F100C,X</code> || Party AI state || <code>[E7]</code> writes; <code>[E6]</code> tests
+|-
+| <code>$7F101A,X</code> || '''Move/step profile''' (velocity-table band) || <code>[2A]</code> sets; consumed by <code>code_00E3BA</code>
+|-
+| <code>$7F1028,X</code> || '''Follower slot index''' || <code>[2C]</code> claim; <code>[2D]</code> follow step
+|-
+| <code>$7F1036,X</code> || '''Deferred-interact latch''' || <code>[59]</code> writes binding; <code>[7E]</code> polls
+|-
+| <code>$7F2032,X</code> || Alternate interact script || <code>[23]</code> sets; fallback in <code>code_0BE478</code>
+|}
+
+=== The <code>$06</code> flag word ===
+
+The per-actor <code>$06</code> word is the central scheduling/rendering/lifecycle control register. Bits are set/cleared by COP handlers and the engine via <code>TSB $06</code> / <code>TRB $06</code>:
+
+{| class="wikitable"
+! Bit !! Mask !! Name !! Role
+|-
+| 0 || <code>#$0001</code> || Active/counted || Counted by <code>code_00E6A6</code>; party/interaction helpers
+|-
+| 5 || <code>#$0020</code> || Pad dispatch C || <code>[37]</code> routes to handler slot <code>$0014</code>
+|-
+| 6 || <code>#$0040</code> || Pad dispatch B || <code>[37]</code> routes to handler slot <code>$0012</code>
+|-
+| 7 || <code>#$0080</code> || Parent death flag || <code>[FA]</code> checks parent's bit 7 to trigger child self-destruct
+|-
+| 8 || <code>#$0100</code> || Pad dispatch A || <code>[37]</code> routes to handler slot <code>$000E</code>
+|-
+| 9 || <code>#$0200</code> || Interaction-capable || Enables proximity scan after tick
+|-
+| 10 || <code>#$0400</code> || Secondary party member || Camera clamp path; party AI/proximity system
+|-
+| 11 || <code>#$0800</code> || '''Render-chain actor''' || Required for render phase <code>code_00E71C</code>; set by <code>[A9]</code>–<code>[B1]</code>
+|-
+| 12 || <code>#$1000</code> || Velocity/post-tick select || Paired with bit 13; selects alternate post-resume path
+|-
+| 13 || <code>#$2000</code> || '''Spawned/script-active''' || Set by <code>code_00E587</code> on all spawns; gates resume path
+|-
+| 14 || <code>#$4000</code> || '''Off-screen / interaction-busy''' || Set by render cull when off-screen; <code>[6F]</code>/<code>[71]</code>/<code>[9A]</code> test it
+|-
+| 15 || <code>#$8000</code> || UI-focus / negative class || Negative <code>$06</code> → UI-focus tick path; general tick skips these
+|}
+
+=== Global WRAM addresses ===
+
+These global addresses are frequently referenced by COP handlers and actor scripts:
+
+==== Player state ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0BA6</code> / <code>$0BA8</code> || '''Player cell X / Y''' (player <code>$00</code>−8, player <code>$02</code>−16); used by proximity <code>[0E]</code>–<code>[16]</code>
+|-
+| <code>$0BB2</code> / <code>$0BB4</code> || Player cell X/Y >> 4 (coarse tile coordinates)
+|-
+| <code>$0BAA</code> || '''Player facing''' (copy of player <code>$0C</code>); facing filter for proximity tests
+|-
+| <code>$0BAC</code> / <code>$0BAE</code> || Player move mode / move profile
+|-
+| <code>$0EEE</code> || '''Player actor slot''' (index into actor pool); <code>[27]</code> targets this
+|-
+| <code>$0EEC</code> || Last choice index for <code>[1C]</code>/<code>[1E]</code> choice menus
+|}
+
+==== Map and scene ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$05A8</code> || '''Current map/scene ID''' (<code>[1A]</code> tests this; loaded from pending <code>$05A6</code>)
+|-
+| <code>$05A6</code> || '''Pending map ID''' for next load (<code>[18]</code> writes this)
+|-
+| <code>$05AC</code> / <code>$05B6</code> || Entrance/transition mode + param
+|-
+| <code>$05BA</code> / <code>$05BE</code> || Primary camera/spawn cell X/Y
+|}
+
+==== Event system ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0730+</code> || '''Event flag bitfield''' (tested by <code>code_00DBEF</code>, set/cleared by <code>code_00DBBD</code>)
+|-
+| <code>$0553</code> || Sticky latch cleared by <code>[1B]</code>
+|}
+
+==== Input system ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0560</code> / <code>$0562</code> || Live pad bits / post-mask pad snapshot
+|-
+| <code>$056E</code> || '''Pad input inhibit mask''' — bits set here are stripped from <code>$0560</code>
+|-
+| <code>$056A</code> || Pad ack/consume mask — bits TRB'd from <code>$0560</code> next poll
+|-
+| <code>$0574</code>–<code>$058B</code> || '''12 pad-handler vectors''' (word each)
+|-
+| <code>$0572</code> || Pad bits eligible for <code>[37]</code> dispatch (AND mask)
+|}
+
+==== Audio ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0872</code> || '''Music track request ID''' (1-based); dialog yields while ≠ 0
+|-
+| <code>$0870</code> || Sticky music ID for <code>[3E] #FF</code> restore
+|-
+| <code>$0876</code> || Music/DMA busy latch — NMI skips SFX port drain when ≠ 0
+|-
+| <code>$0878</code> / <code>$0879</code> || '''SFX latch''' (lo/hi) — NMI copies to <code>$APUIO2</code>/<code>$APUIO3</code>
+|}
+
+==== Collision and tiles ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$7FA000</code> || '''Collision/occupancy map''' — lo nibble = terrain type; hi <code>#$F0</code> = actor solid
+|-
+| <code>$7EA000</code> || '''Per-cell metatile ID''' (raw map byte)
+|-
+| <code>$7E2000</code> || '''Metatile graphics table''' — 8 bytes per tile ID
+|-
+| <code>$7EF000</code> / <code>$7EF040</code> || Tilemap attribute buffer (<code>[24]</code> paints here)
+|-
+| <code>$095E</code> || '''BG/tile-update queue cursor''' — ≥ <code>$80</code> → tile-write COPs yield (back-pressure)
+|}
+
+==== Screen and camera ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0860</code> / <code>$0862</code> || Screen edge left / top (world pixels)
+|-
+| <code>$0864</code> / <code>$0866</code> || Screen edge right / bottom (world pixels)
+|-
+| <code>$0BC0</code>–<code>$0BC8</code> || '''Screen effect state''' — <code>$0BC0</code> bit 15 = active; type, params, X/Y velocity
+|}
+
+==== Miscellaneous ====
+
+{| class="wikitable"
+! Address !! Role
+|-
+| <code>$0529</code>–<code>$0538</code> || PRNG state (LFSR); <code>$052A</code> = latest random byte
+|-
+| <code>$0B70</code> || '''UI/script focus ID''' (<code>#$01xx</code>) — must match actor <code>$04</code>
+|-
+| <code>$0676</code> / <code>$0678</code> || Focus / selected tracked IDs
+|-
+| <code>$56</code> || '''Actor free pool stack pointer''' — grows downward on allocation
+|-
+| <code>$06E6</code> / <code>$06E8</code> || '''GP (gold) counter''' — 5-digit BCD
+|-
+| <code>$7E4222</code> || '''BCD counter storage''' (general purpose; not saved to SRAM)
+|-
+| <code>$7E4102</code> / <code>$7E4192</code> || '''Tracked-ID tables''' A (ids ≥ <code>#48</code>) and B (ids < <code>#48</code>)
+|-
+| <code>$09C8</code> || '''Follower occupancy bitmask''' (bits 0–5, max 6 followers)
+|-
+| <code>$09E2</code> || '''Chase-slot count''' (0–8)
+|-
+| <code>$0EE2</code> || '''DMA slot bitmask''' — prevents duplicate DMA queuing
+|}
+
+== NMI / VBlank pipeline ==
+
+The NMI handler (<code>code_0BFB43</code>) runs each VBlank and performs these steps in order:
+
+# Scroll registers + OAM DMA
+# <code>$0EE2</code> bit <code>#$10</code>: tile upload queue drain from <code>$0E4E</code> → VRAM
+# <code>$0EE2</code> bit <code>#$08</code>: font/bitmap buffer DMA from <code>$7FF800</code>
+# General DMA queue drain; clears <code>$0EE2</code> bits <code>#$06</code>
+# VRAM stack drain; '''<code>STZ $095E</code>''' (clears tile-write queue cursor)
+# Layer/mode register restore from <code>$05A0</code>–<code>$05A4</code>
+# Pad poll (<code>$0566</code>/<code>$0568</code>)
+# '''SFX latch drain''': if <code>$0876 == 0</code>, copies <code>$0878</code> → <code>$APUIO2</code> on even frames, then <code>STZ $0878</code>
+# Frame counters <code>INC $30</code> / <code>INC $32</code>
+
+'''Back-pressure mechanism''': Tile-write COPs (<code>[4C]</code>–<code>[50]</code>) check <code>$095E</code> and yield instead of queuing when ≥ <code>$80</code>, preventing queue overflow. The queue is drained and reset to 0 during NMI step 5.
+
+== COP opcode families — complete command reference ==
+
+The 251 opcodes are organized into '''64 families''' grouped by shared handlers and memory, not by jump-table adjacency. Every family below includes a complete command table with operand signatures sufficient to author actor scripts. For deep handler analysis, each family links to its full GitHub documentation.
+
+'''Operand notation''': <code>Byte</code> = 1-byte immediate; <code>Word</code> = 2-byte immediate; <code>&Code</code> = 2-byte same-bank branch target; <code>@Code</code> = 3-byte far pointer; <code>Address</code> = 3-byte far data pointer; <code>()</code> = no operands. Opcodes marked ''unused'' have valid handlers but zero call sites in the ROM.
+
+=== Control flow ===
+'''1,037 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/control_flow.md Full documentation]
+
+Script subroutine call/return, counted repeats, far goto, and player script hijack. These ops move the per-actor script PC (<code>$2C</code>/<code>$2A</code>) and use return slots in <code>$7F001A</code> / <code>$7F001C</code>/<code>$7F001E</code> / <code>$7F0024</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$00</code> || <code>gosub</code> || <code>&Code</code> || 143 || Near subroutine call. Saves return PC in <code>$7F001A,X</code>; jumps to <code>&Code</code>
+|-
+| <code>$01</code> || <code>return</code> || () || 114 || Return from near gosub. Resumes from <code>$7F001A,X</code>; empty slot → end tick
+|-
+| <code>$02</code> || <code>return_main</code> || () || 14 || Return to main/idle resume point stored in <code>$7F0024,X</code>; clears gosub slot
+|-
+| <code>$03</code> || <code>gosub_far</code> || <code>@Code</code> || 68 || Far subroutine call (24-bit). Saves return PC+bank in <code>$7F001C</code>/<code>$7F001E,X</code>
+|-
+| <code>$04</code> || <code>return_far</code> || () || 35 || Return from far gosub. Restores PC and bank from <code>$7F001C</code>/<code>$7F001E,X</code>
+|-
+| <code>$05</code> || <code>repeat_begin</code> || <code>Word</code> || 233 || Begin counted loop. <code>Word</code> = iteration count → <code>$7F0026,X</code>; saves loop head → <code>$7F0024,X</code>
+|-
+| <code>$06</code> || <code>repeat_yield</code> || () || 219 || Decrement loop count; if > 0 rewind to head and '''yield'''; else continue past loop
+|-
+| <code>$07</code> || <code>repeat_continue</code> || () || 19 || Decrement loop count; if > 0 rewind to head '''same tick''' (no yield); else continue
+|-
+| <code>$09</code> || <code>goto_far</code> || <code>@Code</code> || 25 || Unconditional far jump (24-bit). No return saved
+|-
+| <code>$27</code> || <code>queue_player_script</code> || <code>Byte, &Code</code> || 167 || Hijack player actor (<code>$0EEE</code>). <code>Byte</code> = cleanup mode index; <code>&Code</code> = player script entry (<code>#$0000</code> = cleanup only)
+|}
+
+=== Event flags ===
+'''2,263 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/event_flags.md Full documentation]
+
+Read/write the story bitfield at <code>$0730+</code> via <code>code_00DBEF</code> (test) and <code>code_00DBBD</code> (set/clear). Largest non-movement family. Flag words use bit 15 for polarity: <code>#$8xxx</code> = set/true, <code>#$0xxx</code> = clear/false.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$08</code> || <code>wait_flag</code> || <code>Word</code> || 65 || Yield until flag condition met. <code>Word</code> = flag ID + polarity (bit 15)
+|-
+| <code>$0A</code> || <code>set_flag</code> || <code>Word</code> || 1,077 || Set or clear a flag. Bit 15 = 1 → set; bit 15 = 0 → clear. Low bits = flag index
+|-
+| <code>$0B</code> || <code>branch_if_flag</code> || <code>Word, &Code</code> || 863 || Test single flag; branch to <code>&Code</code> if condition matches polarity
+|-
+| <code>$0C</code> || <code>branch_if_flags</code> || <code>Word, Word…, &Code</code> || 214 || Evaluate boolean expression over multiple flags (AND/OR/AND-NOT chain). Variable-length operands; bits 11–15 encode operators
+|-
+| <code>$0D</code> || <code>give_reward</code> || <code>Word</code> || 40 || Set flag + publish reward. Bit 15 clear: write to <code>$05EE</code> + set <code>id+$400</code>; bit 15 set: raise flag <code>$0D</code>, wait for ack
+|-
+| <code>$1B</code> || <code>apply_flag_reset</code> || <code>Word</code> || 4 || Write flag via <code>code_00DBBD</code>; always clears sticky latch <code>$0553</code>
+|}
+
+=== Proximity / player position ===
+'''308 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/proximity.md Full documentation]
+
+Branch when the player matches a geometric/facing test. Handlers read globals <code>$0BA6</code>/<code>$0BA8</code>/<code>$0BAA</code> (filled by <code>code_00FA5E</code>), not the player actor directly.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$0E</code> || <code>branch_if_in_rect</code> || <code>Byte, Word, Word, &Code</code> || 47 || <code>Byte</code> = facing filter + invert; <code>Word</code> × 2 = min/max corners (packed X/Y); branch if player in rect
+|-
+| <code>$0F</code> || <code>branch_if_near</code> || <code>Byte×5, &Code</code> || 61 || <code>Byte</code> = facing/polarity; 4 bytes = relative rect from actor (dx0,dy0,dx1,dy1); branch if player inside
+|-
+| <code>$10</code> || <code>branch_if_at_xy_facing</code> || <code>Byte, Byte, Byte, &Code</code> || 145 || Absolute cell X, Y; facing (<code>#FF</code> = any); branch if player matches
+|-
+| <code>$11</code> || <code>branch_if_rel_xy_facing</code> || <code>Byte, Byte, Byte, &Code</code> || 32 || Relative dx, dy from actor; facing; branch if player matches
+|-
+| <code>$12</code> || <code>branch_if_x_facing</code> || <code>Byte, Byte, &Code</code> || 5 || Absolute X + facing; Y ignored
+|-
+| <code>$13</code> || <code>branch_if_y_facing</code> || <code>Byte, Byte, &Code</code> || 18 || Absolute Y + facing; X ignored
+|-
+| <code>$14</code> || <code>branch_if_rel_x_facing</code> || <code>Byte, Byte, &Code</code> || 0 || ''Unused''. Relative X + facing variant
+|-
+| <code>$15</code> || <code>branch_if_rel_y_facing</code> || <code>Byte, Byte, &Code</code> || 0 || ''Unused''. Relative Y + facing variant
+|-
+| <code>$16</code> || <code>branch_if_actor_at_xy</code> || <code>Byte×4, &Code</code> || 0 || ''Unused''. Test arbitrary actor at absolute X/Y + facing
+|}
+
+=== Map / placement ===
+'''362 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/map_placement.md Full documentation]
+
+Teleport actors, request/queue map loads, and test current map ID.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$17</code> || <code>teleport_xy_facing</code> || <code>Byte, Byte, Byte</code> || 127 || Teleport this actor: cell X, cell Y, facing direction. Clears old solid occupancy
+|-
+| <code>$18</code> || <code>request_map</code> || <code>Word, Byte, Byte, Byte, Byte</code> || 127 || <code>Word</code> = map ID → <code>$05A6</code>; mode → <code>$05AC</code>; param → <code>$05B6</code>; camera X/Y → <code>$05BA</code>/<code>$05BE</code>
+|-
+| <code>$19</code> || <code>queue_map_alt</code> || <code>Word, Byte, Byte, Byte, Byte</code> || 1 || Same as <code>[18]</code> but writes to deferred/alternate slots (<code>$05E8</code>, <code>$05E0</code>–<code>$05E6</code>)
+|-
+| <code>$1A</code> || <code>branch_if_map</code> || <code>Word, &Code</code> || 107 || <code>Word</code> = map ID (+ <code>$8000</code> invert bit); branch if <code>$05A8</code> matches
+|}
+
+=== Dialog / choice ===
+'''2,049 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/dialog.md Full documentation]
+
+Show dialog strings and present choice menus. Second-largest family by usage. Variants differ by string bank, yield policy, and music-busy stalling.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$1C</code> || <code>choice_menu</code> || <code>Word, &&Code</code> || 60 || <code>Word</code> = menu layout ID; <code>&&Code</code> = handler table (one <code>&Code</code> per choice). Result in <code>$0EEC</code>
+|-
+| <code>$1D</code> || <code>show_dialog</code> || <code>&String</code> || 1,754 || Same-bank text pointer. Yields while dialog box or music loading is busy
+|-
+| <code>$1E</code> || <code>choice_menu_no_bank</code> || <code>Word, &&Code</code> || 1 || Same as <code>[1C]</code> without bank setup; uses caller's data bank
+|-
+| <code>$1F</code> || <code>show_dialog_now</code> || <code>&String$$</code> || 213 || Text in current bank; no busy-wait stalling (immediate display)
+|-
+| <code>$20</code> || <code>show_dialog_bank8</code> || <code>&String$8</code> || 16 || String resolved in bank <code>$88</code>; yields while busy
+|-
+| <code>$21</code> || <code>show_dialog_far</code> || <code>Byte, Word</code> || 5 || <code>Byte</code> = string bank; <code>Word</code> = string pointer. No busy waits
+|}
+
+=== Interact hooks ===
+'''563 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/interact.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$22</code> || <code>set_interact</code> || <code>&Code</code> || 560 || Register primary talk/activate script → <code>$7F0028,X</code>. Dispatched by <code>code_0BE478</code>
+|-
+| <code>$23</code> || <code>set_interact_alt</code> || <code>&Code</code> || 3 || Register alternate interact script → <code>$7F2032,X</code> (companion <code>#$4C</code> mode)
+|}
+
+=== BG tile attributes ===
+'''60 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/bg_tile_attrs.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$24</code> || <code>paint_tile_attrs</code> || <code>Byte, Word, Byte</code> || 60 || <code>Byte</code> = attribute nibble (palette bits); <code>Word</code> = start tile in <code>$7EF000</code>; <code>Byte</code> = count−1
+|}
+
+=== Switch tables ===
+'''19 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/switch.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$25</code> || <code>switch_param</code> || <code>Byte, Byte, &Code…</code> || 14 || Switch on actor <code>$04</code>. Bytes = valid range lo/hi; followed by <code>&Code</code> table indexed by <code>$04 − lo</code>. Variable length
+|-
+| <code>$26</code> || <code>switch_counter</code> || <code>Byte, Byte, &Code…</code> || 5 || Switch on actor counter <code>$22</code>. Same variable-length format as <code>[25]</code>
+|}
+
+=== Wander / step profile ===
+'''99 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/wander.md Full documentation]
+
+Random walk inside a cell rectangle. Consumes the same step bracket (<code>[51]</code>/<code>[52]</code>) as movement ops.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$28</code> || <code>wander_rect</code> || <code>Byte×4</code> || 77 || Cell bounds: xmin, xmax, ymin, ymax. One random step/bounce per call
+|-
+| <code>$29</code> || <code>wander_rect_anim</code> || <code>Byte×6</code> || 8 || anim_base, bounce_add, xmin, xmax, ymin, ymax. Custom walk/bounce animations
+|-
+| <code>$2A</code> || <code>set_move_profile</code> || <code>Byte</code> || 14 || <code>Byte</code> = movement profile index → <code>$7F101A,X</code> (velocity band for wander/follow step helpers)
+|}
+
+=== Party follow ===
+'''57 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_follow.md Full documentation]
+
+Recruit/claim follower slots and step toward the player track tables. Max '''6''' followers via <code>$09C8</code> bits.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$2B</code> || <code>snap_to_player_if_flag</code> || <code>Word, &Code</code> || 9 || <code>Word</code> = flag + polarity; <code>&Code</code> = join body. If flag set: warp to player and jump
+|-
+| <code>$2C</code> || <code>claim_follower_slot</code> || () || 24 || Claims lowest free follower bit in <code>$09C8</code>; clears interact. Skips 15 bytes if pool full
+|-
+| <code>$2D</code> || <code>follower_step</code> || <code>Byte, Word</code> || 12 || <code>Byte</code> = anim adjustment; <code>Word</code> = exit/dismiss flag (<code>#$FFFF</code> = never). One step toward player track
+|-
+| <code>$2E</code> || <code>follower_step_anim</code> || <code>Byte×3, Word</code> || 12 || anim_base, bounce_add, anim_adj, exit_flag. Handler reads 5 bytes; remaining stream bytes are a packed epilogue (<code>COP [98]</code> + <code>BRA loop</code> + interact-restore <code>&Code</code>)
+|}
+
+=== Chase / herd ===
+'''3 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/chase.md Full documentation]
+
+Independent chase AI using a separate slot pool (max '''8'''), not the party-follower tables.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$2F</code> || <code>chase_step</code> || () || 2 || One chase step toward player via <code>$09E2</code>/<code>$09E4</code> chase pool
+|-
+| <code>$30</code> || <code>chase_step_anim</code> || <code>Byte, Byte</code> || 1 || anim_base → <code>$0004</code>; bounce_add → <code>$0006</code>. Custom chase animation
+|}
+
+=== RNG ===
+'''89 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/rng.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$31</code> || <code>rng_tick</code> || () || 89 || Advance PRNG (LFSR over <code>$0529</code>–<code>$0538</code>). Read random result from <code>$052A</code> immediately after
+|}
+
+=== UI focus ===
+'''146 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/ui_focus.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$32</code> || <code>set_focus_id</code> || <code>Byte</code> || 146 || <code>Byte</code> = focus tag. Sets actor <code>$04 = #$0100|Byte</code> and global <code>$0B70</code>. Gated for actors with <code>$06</code> bit <code>$8000</code>
+|}
+
+=== Input / pad ===
+'''838 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/input.md Full documentation]
+
+Pad inhibit masks, handler vector install/dispatch, and wait/branch on live pad bits.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$33</code> || <code>unmask_input</code> || <code>Word</code> || 278 || Clear inhibit bits: <code>$056E &= ~Word</code>. Re-enables specified buttons
+|-
+| <code>$34</code> || <code>mask_input</code> || <code>Word</code> || 337 || Set inhibit bits: <code>$056E |= Word</code>; also clears matching bits in live <code>$0560</code>
+|-
+| <code>$35</code> || <code>bind_pad_handler</code> || <code>Byte, &Code</code> || 44 || <code>Byte</code> = slot offset in <code>$0574</code> table; <code>&Code</code> = handler (<code>#$0000</code> to clear)
+|-
+| <code>$36</code> || <code>install_pad_profile</code> || <code>&unk21$B</code> || 108 || 12-entry handler table + trailer; bulk-loads <code>$0574</code>, <code>$056E</code>, <code>$0572</code>
+|-
+| <code>$37</code> || <code>dispatch_pad</code> || <code>&Code</code> || 6 || <code>&Code</code> = idle fallback. Polls <code>$0560</code> masked by <code>$056E</code>/<code>$0572</code>; routes to bound handlers via <code>$06</code> bits
+|-
+| <code>$38</code> || <code>wait_pad</code> || <code>Word</code> || 3 || <code>Word</code> = button mask. Yield until any masked bit pressed
+|-
+| <code>$39</code> || <code>wait_pad_ack</code> || <code>Word</code> || 5 || Same as <code>[38]</code> but writes matched bits to <code>$056A</code> (consume/acknowledge)
+|-
+| <code>$3A</code> || <code>branch_if_pad</code> || <code>Word, &Code</code> || 12 || Branch if any masked button currently pressed
+|-
+| <code>$3B</code> || <code>branch_if_pad_clear</code> || <code>Word, &Code</code> || 45 || Branch if no masked button pressed
+|}
+
+=== Audio (music + SFX) ===
+'''450 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/audio.md Full documentation]
+
+Background music queue (<code>$0872</code>/<code>$0870</code>) and SFX latch (<code>$0878</code>/<code>$0879</code> → APU ports).
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$3C</code> || <code>play_music</code> || <code>Byte</code> || 37 || <code>Byte</code> = 1-based BGM track ID. Hard stop + load; updates <code>$0872</code>/<code>$0870</code>
+|-
+| <code>$3D</code> || <code>play_music_fade</code> || <code>Byte</code> || 7 || <code>Byte</code> = track ID. Fade-out current then load new
+|-
+| <code>$3E</code> || <code>restore_music</code> || <code>Byte</code> || 31 || <code>#FF</code> = restore sticky BGM from <code>$0870+1</code>; else set sticky and play <code>Byte+1</code>
+|-
+| <code>$3F</code> || <code>apu_write_0</code> || <code>Byte</code> || 0 || ''Unused''. Raw write to <code>$APUIO0</code>
+|-
+| <code>$40</code> || <code>apu_write_1</code> || <code>Byte</code> || 0 || ''Unused''. Raw write to <code>$APUIO1</code>
+|-
+| <code>$41</code> || <code>queue_sfx_3</code> || <code>Byte</code> || 277 || <code>Byte</code> = SFX high byte → <code>$0879</code> (drained to <code>$APUIO3</code> by NMI)
+|-
+| <code>$42</code> || <code>queue_sfx_2</code> || <code>Byte</code> || 98 || <code>Byte</code> = SFX low byte → <code>$0878</code> (drained to <code>$APUIO2</code>)
+|-
+| <code>$43</code> || <code>queue_sfx_word</code> || <code>Word</code> || 0 || ''Unused''. Full SFX word to <code>$0878</code>/<code>$0879</code>
+|}
+
+=== Collision / solid ===
+'''905 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/collision.md Full documentation]
+
+Occupy or vacate cells in <code>$7FA000</code>. High nibble <code>#$F0</code> = actor solid; low nibble = terrain type.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$44</code> || <code>solid_on</code> || () || 453 || Mark actor footprint occupied in collision map (writes <code>#$F0</code> high nibble)
+|-
+| <code>$45</code> || <code>solid_off</code> || () || 213 || Clear actor footprint occupancy
+|-
+| <code>$46</code> || <code>solid_on_at</code> || <code>Byte, Byte</code> || 145 || Signed cell offset dx, dy from actor; mark that cell occupied
+|-
+| <code>$47</code> || <code>solid_off_at</code> || <code>Byte, Byte</code> || 82 || Signed dx, dy; clear occupancy at offset cell
+|-
+| <code>$48</code> || <code>sample_tile_at</code> || <code>Byte, Byte</code> || 3 || Signed dx, dy; terrain type (low nibble only) → <code>$30</code>. Ignores actor occupancy
+|-
+| <code>$49</code> || <code>probe_blocked</code> || () || 9 || Test tile at actor position; <code>$30</code> = <code>#$0F</code> if blocked, else terrain type
+|}
+
+=== Metatile ID ===
+'''272 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/metatiles.md Full documentation]
+
+Branch on or rewrite per-cell metatile IDs in <code>$7EA000</code>, with graphics from <code>$7E2000+id×8</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$4A</code> || <code>branch_if_tile</code> || <code>Byte, &Code</code> || 11 || <code>Byte</code> = tile ID; branch if tile under actor matches in <code>$7EA000</code>
+|-
+| <code>$4B</code> || <code>branch_if_tile_at</code> || <code>Byte, Byte, Byte, &Code</code> || 19 || Signed dx, dy; tile_id; branch if tile at offset matches
+|-
+| <code>$4C</code> || <code>set_tile</code> || <code>Byte, Byte, Byte</code> || 24 || Absolute cell_x, cell_y, tile_id. Updates <code>$7EA000</code>/<code>$7FA000</code> + queues gfx
+|-
+| <code>$4D</code> || <code>set_tile_at</code> || <code>Byte, Word</code> || 84 || <code>Byte</code> = dx; <code>Word</code> packs dy (high) + tile_id (low). Relative write from actor pos
+|-
+| <code>$4E</code> || <code>draw_tile_at</code> || <code>Byte, Byte, Byte</code> || 6 || Signed dx, dy, tile_id. Blits graphics/collision only; does NOT update <code>$7EA000</code>
+|-
+| <code>$4F</code> || <code>refresh_tile_at</code> || <code>Byte, Byte</code> || 0 || ''Unused''. Redraw existing tile from <code>$7EA000</code>
+|-
+| <code>$50</code> || <code>redraw_tile_rows</code> || <code>Byte×6</code> || 128 || row_limit, width−1, x0, y0, x1, y1. Cooperative multi-row redraw; '''yields per row'''
+|}
+
+=== Movement / walk steps ===
+'''1,851 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/movement.md Full documentation]
+
+Scripted walk packets and the step bracket. <code>[51]</code>/<code>[52]</code> are always used as a pair (662 sites each).
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$51</code> || <code>step_begin</code> || () || 662 || Occupy destination cell; set <code>$0C</code> bit 15 (step in progress)
+|-
+| <code>$52</code> || <code>step_end</code> || () || 662 || Clear bit 15; vacate previous cell. Always follows a <code>[51]</code>+wait sequence
+|-
+| <code>$53</code> || <code>walk_to_x</code> || <code>Byte, Byte, Byte</code> || 202 || anim_id, step_index, target_cell_x. Horizontal walk packet; skips 8 bytes on arrival
+|-
+| <code>$54</code> || <code>walk_to_y</code> || <code>Byte, Byte, Byte</code> || 281 || anim_id, step_index, target_cell_y. Vertical walk packet
+|-
+| <code>$55</code> || <code>walk_seeks</code> || <code>Byte×4</code> || 44 || dir_a, dir_b, anim_base, step_index. Multi-phase pathfinder; self-clocking via <code>$30</code>
+|}
+
+=== Tracked IDs ===
+'''143 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/tracked_ids.md Full documentation]
+
+Globally tracked instance IDs in <code>$7E4102</code>/<code>$7E4192</code> and focus ID <code>$0676</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$56</code> || <code>claim_id</code> || <code>Byte, &Code</code> || 31 || <code>Byte</code> = tracked ID; <code>&Code</code> = branch if table full
+|-
+| <code>$57</code> || <code>release_id</code> || <code>Byte</code> || 25 || Free <code>Byte</code> from global table; clears <code>$0676</code> if match
+|-
+| <code>$58</code> || <code>branch_if_slots_below</code> || <code>Byte, &Code</code> || 6 || <code>Byte</code> = min free slots; branch if table A has fewer
+|-
+| <code>$5A</code> || <code>branch_if_id_claimed</code> || <code>Byte, &Code</code> || 8 || Branch if <code>Byte</code> is claimed in table A or <code>$0676</code>
+|-
+| <code>$5B</code> || <code>branch_if_focus_id</code> || <code>Byte, &Code</code> || 73 || Branch if <code>Byte</code> matches global focus <code>$0676</code>
+|}
+
+=== Focus / interact binding ===
+'''17 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/focus_interact.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$59</code> || <code>set_focus_bind</code> || <code>Word, Word</code> or <code>Word, &Code</code> || 12 || Focus/interact descriptor. Second operand form depends on byte at offset 3 bit 7 → <code>$7F002C</code>/<code>$7F002A,X</code>
+|-
+| <code>$7E</code> || <code>resume_deferred_interact</code> || () || 5 || If <code>$7F1036,X</code> nonzero, jump to stored deferred interact address and clear latch
+|}
+
+=== Currency (GP) ===
+'''18 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/currency.md Full documentation]
+
+5-digit BCD gold counter at <code>$06E6</code>/<code>$06E8</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$5C</code> || <code>add_gp</code> || <code>Word</code> || 7 || <code>Word</code> = BCD gold amount. Adds; saturates at 99999
+|-
+| <code>$5D</code> || <code>spend_gp</code> || <code>Word, &Code</code> || 7 || <code>Word</code> = BCD amount (<code>#$FFFF</code> zeroes GP); <code>&Code</code> if insufficient funds
+|-
+| <code>$5E</code> || <code>branch_if_can_afford</code> || <code>Word, &Code</code> || 4 || Non-destructive affordability test; <code>&Code</code> if player can afford <code>Word</code>
+|}
+
+=== Shop ===
+'''7 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/shop.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$5F</code> || <code>load_shop_inventory</code> || <code>Byte×7</code> || 7 || 5 item IDs → <code>$0B86</code>–<code>$0B8E</code>; mode → <code>$0B90</code>; reserved → <code>$0B92</code>. Sets flag <code>#$000E</code>
+|}
+
+=== Progression (EXP / level) ===
+'''35 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/progression.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$60</code> || <code>award_exp</code> || <code>Word</code> || 0 || ''Unused''. <code>Word</code> = BCD EXP (×16). Would add to <code>$06DE</code>/<code>$06E0</code> and trigger level-up
+|-
+| <code>$61</code> || <code>branch_if_level_ge</code> || <code>Byte, &Code</code> || 35 || <code>Byte</code> = level threshold; branch if player level <code>$0686</code> ≥ threshold
+|}
+
+=== Party check ===
+'''233 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_check.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$62</code> || <code>branch_if_companions</code> || <code>Word, &Code</code> || 233 || <code>Word</code> = required companion count. Tests <code>#$004C</code>/<code>#$004D</code> in <code>$0676</code>/<code>$0678</code>. All 233 uses require exactly <code>#$0002</code>
+|}
+
+=== Interact wait ===
+'''334 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/interact_wait.md Full documentation]
+
+The primary NPC "idle → ready to talk" primitive.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$63</code> || <code>wait_facing</code> || <code>&Code</code> || 311 || Yield until player adjacent + facing this actor; resume at <code>&Code</code>. Uses animation base 0
+|-
+| <code>$64</code> || <code>wait_facing_anim</code> || <code>Byte, &Code</code> || 23 || <code>Byte</code> = custom animation base; <code>&Code</code> = success resume
+|}
+
+=== Menu / save ===
+'''10 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/menu.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$65</code> || <code>open_status_menu</code> || () || 4 || Open status/diary/save menu (<code>code_04BF87</code>). Masks all input during call
+|-
+| <code>$66</code> || <code>open_robot_config_menu</code> || () || 3 || Open robot program/equipment screen (<code>code_04C305</code>)
+|-
+| <code>$67</code> || <code>save_game</code> || () || 3 || Play SFX <code>#$28</code>; write game state to SRAM via <code>code_0AF2E4</code>
+|}
+
+=== Camera ===
+'''122 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/camera.md Full documentation]
+
+Camera scroll, screen bounds, and visual effects for cinematics.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$68</code> || <code>camera_scroll</code> || <code>Byte×4</code> || 44 || mode (<code>#00</code>=start, <code>#01</code>=chain), delta_x, delta_y, speed. Spawns scroll child actor
+|-
+| <code>$69</code> || <code>camera_return</code> || <code>Byte</code> || 10 || <code>Byte</code> = direction. Returns camera to saved position; yields until done
+|-
+| <code>$6A</code> || <code>screen_shake</code> || <code>Byte×10</code> || 15 || frame_count, step, target_top/bot/left/right, init_top/bot/left/right. Bounds interpolation
+|-
+| <code>$6B</code> || <code>camera_scroll_await</code> || <code>Word, Byte×6</code> || 2 || <code>Word</code> = wait flag (<code>#$FFFF</code> = skip); speed, step, bound top/bot/left/right
+|-
+| <code>$6C</code> || <code>spawn_screen_effect</code> || <code>Byte</code> || 6 || <code>Byte</code> = duration. Spawns screen flash/color-math child using SNES windowing registers
+|-
+| <code>$6D</code> || <code>camera_y_shake</code> || () || 45 || Uses pre-loaded <code>$30</code> as frame counter; adds Y jitter from 4-entry lookup to <code>$080E</code>
+|}
+
+=== NPC lifecycle ===
+'''29 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/npc_lifecycle.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$6E</code> || <code>npc_spawn_gate</code> || () || 15 || If flag <code>#$000F</code> set, self-destruct immediately via <code>code_04FD4E</code>
+|-
+| <code>$6F</code> || <code>npc_idle_guard</code> || () || 14 || If <code>#$000F</code> set → walk-off-screen destroy; if <code>$06</code> bit <code>$4000</code> → yield; else continue
+|-
+| <code>$70</code> || <code>npc_busy_wait</code> || <code>Byte</code> || 0 || ''Unused''. Simplified variant: yield while <code>$06</code> bit <code>$4000</code> set
+|}
+
+=== Combat / encounter ===
+'''88 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/combat.md Full documentation]
+
+Pre-battle setup, in-battle polling, and post-battle result dispatch.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$71</code> || <code>combat_solid_gate</code> || () || 13 || If combat active (<code>$06</code> bit <code>$4000</code>), clear solid and self-destruct
+|-
+| <code>$72</code> || <code>combat_result_poll</code> || <code>Byte</code> || 31 || <code>Byte</code> consumed but unused. Saves PC to battle slot table; yields until result in <code>$7E3ED4,X</code>
+|-
+| <code>$73</code> || <code>encounter_gate</code> || <code>Word, Word, @Code, @Code</code> || 44 || <code>Word</code> = flag_id (<code>#$C0xx</code>); <code>Word</code> = param; <code>@Code</code> = win handler; <code>@Code</code> = lose handler (24-bit each)
+|}
+
+=== Spawn gate ===
+'''385 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/spawn_gate.md Full documentation]
+
+Conditional self-destruction at spawn time. Bit 15 of flag word encodes polarity.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$74</code> || <code>gate_flag_expr</code> || <code>Word, Word…</code> || 108 || Variable-length flag expression (AND/OR/AND-NOT). Destroy if expression result matches polarity
+|-
+| <code>$75</code> || <code>gate_flag</code> || <code>Word</code> || 271 || Single flag test. <code>#$8xxx</code> = destroy when SET (85% of uses); <code>#$0xxx</code> = destroy when CLEAR
+|-
+| <code>$76</code> || <code>gate_map</code> || <code>Word</code> || 6 || Test <code>$05A8</code> vs map ID + polarity. Destroy if condition met
+|}
+
+=== BCD counter ===
+'''19 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/bcd_counter.md Full documentation]
+
+General-purpose BCD counters at <code>$7E4222</code>. '''Not saved to SRAM''' — reset on scene change.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$77</code> || <code>branch_if_counter</code> || <code>Byte, Word, &Code</code> || 11 || <code>Byte</code> bits 0–6 = counter index, bit 7 = compare mode (0=equal, 1=≥); <code>Word</code> = BCD threshold; <code>&Code</code> on match
+|-
+| <code>$78</code> || <code>set_counter</code> || <code>Byte, Word</code> || 8 || <code>Byte</code> bits 0–5 = index, bits 6–7 = op (set/add/subtract); <code>Word</code> = BCD value
+|}
+
+=== Spawn effect ===
+'''7 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/spawn_effect.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$79</code> || <code>spawn_effect</code> || <code>Byte×5</code> || 7 || start_x, start_y, target_x, target_y (tile coords); flags+duration. Spawns particle child that self-destructs after countdown
+|}
+
+=== Proximity 3-way ===
+'''9 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/proximity_3way.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$7A</code> || <code>branch_x_3way</code> || <code>Word, &Code, &Code, &Code</code> || 7 || <code>Word</code> = pixel threshold; three targets: far LEFT, NEAR, far RIGHT of actor
+|-
+| <code>$7B</code> || <code>branch_y_3way</code> || <code>Word, &Code, &Code, &Code</code> || 2 || Same for Y axis: far ABOVE, NEAR, far BELOW
+|}
+
+=== Companion sprite ===
+'''23 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/companion_sprite.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$7C</code> || <code>companion_sprite_reset</code> || () || 21 || If <code>$0676 == #$004C</code>, reset companion spritemap to <code>spritemap_0E8000</code> (normal)
+|-
+| <code>$7D</code> || <code>companion_sprite_set</code> || <code>Byte</code> || 2 || <code>#00</code> = normal spritemap; <code>#01</code> = alternate (<code>spritemap_0EC000</code>). Updates <code>$0678</code>
+|}
+
+=== Unused ops ===
+'''0 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/unused_ops.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$7F</code> || <code>unused_crash</code> || — || 0 || Jump table entry is <code>#$FFFF</code>. Would jump to <code>$00:FFFF</code> (interrupt vector) and '''crash'''. The sole truly dead slot
+|}
+
+=== Animation setup ===
+'''2,220 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/anim_setup.md Full documentation]
+
+Core eight (<code>[80]</code>–<code>[87]</code>) form a combinatorial 3-bit set: (speed)(vel_x)(vel_y). Velocity indices reference lookup table <code>unk29_list_01C3B9</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$80</code> || <code>set_anim</code> || <code>Byte</code> || 1,247 || <code>Byte</code> = animation ID → <code>$7F000C,X</code>; clears frame timer <code>$10</code>. '''#1 most-used COP'''
+|-
+| <code>$81</code> || <code>set_anim_vx</code> || <code>Byte, Byte</code> || 78 || anim_id; vel_x table index → <code>$1C</code>
+|-
+| <code>$82</code> || <code>set_anim_vy</code> || <code>Byte, Byte</code> || 57 || anim_id; vel_y table index → <code>$1E</code>
+|-
+| <code>$83</code> || <code>set_anim_vxy</code> || <code>Byte×3</code> || 8 || anim_id; vel_x index; vel_y index
+|-
+| <code>$84</code> || <code>set_anim_spd</code> || <code>Byte, Byte</code> || 354 || anim_id; speed → <code>$12</code> (frame duration for <code>[98]</code>)
+|-
+| <code>$85</code> || <code>set_anim_spd_vx</code> || <code>Byte×3</code> || 149 || anim_id; speed; vel_x index
+|-
+| <code>$86</code> || <code>set_anim_spd_vy</code> || <code>Byte×3</code> || 220 || anim_id; speed; vel_y index
+|-
+| <code>$87</code> || <code>set_anim_spd_vxy</code> || <code>Byte×4</code> || 2 || anim_id; speed; vel_x index; vel_y index
+|-
+| <code>$88</code> || <code>set_anim_step</code> || <code>Byte</code> || 2 || anim_id; primes <code>$0E24</code> step counter (consumed by <code>[9B]</code>)
+|-
+| <code>$89</code> || <code>set_anim_facing</code> || <code>Byte</code> || 60 || base_anim_id; adds +1 if facing left (<code>$0A</code> bit <code>$4000</code>)
+|-
+| <code>$8A</code> || <code>set_anim_spd_facing</code> || <code>Byte, Byte</code> || 2 || speed; base_anim_id (facing-conditional like <code>[89]</code>)
+|-
+| <code>$8B</code> || <code>set_anim_sprmap</code> || <code>Byte, Byte</code> || 33 || spritemap_index (via <code>code_08F322</code>); anim_id. Sets <code>$08</code> bit <code>$0800</code>. Pair with <code>[99]</code>
+|-
+| <code>$8C</code> || <code>set_anim_accel</code> || <code>Byte×3</code> || 8 || anim_id; vel_x index; vel_y index + acceleration via lookup
+|}
+
+=== Child sprite spawn ===
+'''60 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/child_sprite.md Full documentation]
+
+Spawn child rendering actors for visual effects. Parent→child link in <code>$7F0020,X</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$8D</code> || <code>spawn_child_guarded</code> || <code>Byte, Byte</code> || 5 || tile_frame; palette_flag. Spawn only if no child alive; parent '''continues'''
+|-
+| <code>$8E</code> || <code>spawn_child_guarded_w</code> || <code>Byte×3</code> || 10 || tile_frame; extra_tile (16-bit frame data → <code>$7F0D60,X</code>); palette_flag. Guarded
+|-
+| <code>$8F</code> || <code>spawn_child</code> || <code>Byte, Byte</code> || 40 || tile_frame; palette_flag. Always spawns; parent '''yields'''
+|-
+| <code>$90</code> || <code>spawn_child_w</code> || <code>Byte×3</code> || 5 || tile_frame; extra_tile; palette_flag. Always spawns + yields
+|}
+
+=== Render configuration ===
+'''204 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/render_config.md Full documentation]
+
+Configure actor rendering mode and drive render ticks. Split range: <code>$91</code>–<code>$96</code> (setup) and <code>$9D</code>–<code>$A1</code> (tick/wait).
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$91</code> || <code>set_sprmap_render</code> || <code>Byte, Address</code> || 55 || anim_id; 24-bit spritemap bank → <code>$7F0000</code>/<code>$7F0002,X</code>. Sets <code>$08</code> bit <code>$4000</code>
+|-
+| <code>$92</code> || <code>set_sprmap_render_spd</code> || <code>Byte, Byte, Word, Byte</code> || 7 || speed → <code>$12</code>; then same as <code>[91]</code>
+|-
+| <code>$93</code> || <code>spawn_render_actor</code> || <code>Byte, Byte, Address</code> || 20 || child_mode; anim_id; spritemap. Spawns render child then configures parent
+|-
+| <code>$94</code> || <code>spawn_render_actor_spd</code> || <code>Byte×3, Address</code> || 12 || speed; then <code>[93]</code> operands
+|-
+| <code>$95</code> || <code>set_bitmap_overlay</code> || <code>Byte, Byte</code> || 5 || anim_id; bitmap_index into <code>word_04B879</code> table
+|-
+| <code>$96</code> || <code>set_bitmap_overlay_spd</code> || <code>Byte×3</code> || 0 || ''Unused''. speed + <code>[95]</code> operands
+|-
+| <code>$9D</code> || <code>copy_oam_block</code> || <code>Byte</code> || 6 || OAM slot index. Copies 32 bytes <code>$7F:0A00</code> → <code>$7E:3800</code> via MVN
+|-
+| <code>$9E</code> || <code>sprmap_render_wait</code> || () || 75 || One spritemap render tick; queues VRAM DMA; clears <code>$08</code> bit <code>$4000</code>; enables interact
+|-
+| <code>$9F</code> || <code>sprmap_render_wait_multi</code> || () || 19 || Loops <code>[9E]</code> for <code>$12</code> frames (speed set by prior op)
+|-
+| <code>$A0</code> || <code>bitmap_render_wait</code> || () || 5 || One bitmap overlay render tick
+|-
+| <code>$A1</code> || <code>bitmap_render_wait_multi</code> || () || 0 || ''Unused''. Loops <code>[A0]</code> for <code>$12</code> frames
+|}
+
+=== Animation wait / tick ===
+'''3,141 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/anim_wait.md Full documentation]
+
+The '''largest family by call sites'''. Six parameterless yield/wait ops. Five use shared helper <code>code_04FC71</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$97</code> || <code>wait_anim_done</code> || () || 2,076 || Yield until animation completes (carry clear from <code>code_04FC71</code>). '''#1 most-used COP'''
+|-
+| <code>$98</code> || <code>wait_anim_frames</code> || () || 931 || Loop animation until <code>$12</code> frame count exhausted or anim ends
+|-
+| <code>$99</code> || <code>wait_anim_clear_sprmap</code> || () || 33 || Like <code>[97]</code> but clears <code>$08</code> bit <code>$0800</code> after. Pair of <code>[8B]</code>
+|-
+| <code>$9A</code> || <code>anim_until_interact_destroy</code> || () || 46 || Animate until done or <code>$06</code> bit <code>$4000</code> set → self-destruct via <code>code_04FD4E</code>
+|-
+| <code>$9B</code> || <code>anim_step_tick</code> || () || 2 || Decrement <code>$0E24</code> step counter (set by <code>[88]</code>); multi-step animation tick
+|-
+| <code>$9C</code> || <code>child_wait</code> || () || 53 || Yield until child sprite (from <code>[8D]</code>–<code>[90]</code>) is dead
+|}
+
+=== Actor spawn — main chain ===
+'''27 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/actor_spawn.md Full documentation]
+
+Allocate new actors and link into the main execution chain (<code>$0EF4</code>).
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$A2</code> || <code>spawn_actor_head</code> || <code>@Code, Word</code> || 22 || <code>@Code</code> = child script; <code>Word</code> = flags | <code>#$2000</code> → <code>$06</code>. Inserts at chain '''head''' (highest priority)
+|-
+| <code>$A3</code> || <code>spawn_actor_child</code> || <code>@Code</code> || 2 || Child script only. Links as child of caller before parent in chain
+|-
+| <code>$A4</code> || <code>spawn_actor_child_flags</code> || <code>@Code, Word</code> || 0 || ''Unused''. <code>@Code</code> + <code>Word</code> raw flags
+|-
+| <code>$A5</code> || <code>spawn_actor_child_offset</code> || <code>@Code, Word, Word</code> || 3 || <code>@Code</code>; X offset (facing-relative); Y offset
+|-
+| <code>$A6</code> || <code>spawn_actor_child_offset_flags</code> || <code>@Code, Word×3</code> || 0 || ''Unused''. <code>[A5]</code> + flags word
+|-
+| <code>$A7</code> || <code>spawn_actor_child_xy</code> || <code>@Code, Word×2</code> || 0 || ''Unused''. <code>@Code</code> + absolute X/Y
+|-
+| <code>$A8</code> || <code>spawn_actor_child_xy_flags</code> || <code>@Code, Word×3</code> || 0 || ''Unused''. <code>[A7]</code> + flags word
+|}
+
+=== Actor spawn — render chain ===
+'''819 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/actor_spawn_render.md Full documentation]
+
+The '''second-largest family'''. Render-chain mirror of <code>[A2]</code>–<code>[A8]</code>, linking into <code>$0EF6</code> (tail).
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$A9</code> || <code>spawn_render_head</code> || <code>@Code, Word</code> || 14 || <code>@Code</code>; <code>Word</code> raw flags. Inserts at chain '''tail'''
+|-
+| <code>$AA</code> || <code>spawn_render_child</code> || <code>@Code</code> || 206 || Script-only spawn. Most-used general spawner
+|-
+| <code>$AB</code> || <code>spawn_render_child_counter</code> || <code>@Code, Word</code> || 43 || <code>@Code</code>; <code>Word</code> → actor counter <code>$22</code>
+|-
+| <code>$AC</code> || <code>spawn_render_child_flags</code> || <code>@Code, Word</code> || 138 || <code>@Code</code>; <code>Word</code> → <code>$06</code> flags
+|-
+| <code>$AD</code> || <code>spawn_render_child_offset</code> || <code>@Code, Word, Word</code> || 247 || <code>@Code</code>; facing-relative X offset; Y offset. '''Primary spawn mechanism'''
+|-
+| <code>$AE</code> || <code>spawn_render_child_offset_flags</code> || <code>@Code, Word×3</code> || 110 || <code>[AD]</code> + flags word
+|-
+| <code>$AF</code> || <code>spawn_render_child_xy</code> || <code>@Code, Word, Word</code> || 24 || <code>@Code</code>; absolute X; absolute Y
+|-
+| <code>$B0</code> || <code>spawn_render_child_xy_flags</code> || <code>@Code, Word×3</code> || 4 || <code>[AF]</code> + flags word
+|-
+| <code>$B1</code> || <code>spawn_render_child_offset_counter</code> || <code>@Code, Word×3</code> || 33 || <code>[AD]</code> + counter word → <code>$22</code>
+|}
+
+=== Actor destroy ===
+'''540 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/actor_destroy.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$B2</code> || <code>destroy_self</code> || () || 534 || Unlink from chain; free slot via <code>code_04FD4E</code>. Standard actor termination
+|-
+| <code>$B3</code> || <code>destroy_self_and_children</code> || () || 6 || Walk forward child chain, destroy consecutive children sharing parent ref, then self
+|}
+
+=== Velocity set ===
+'''10 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/velocity_set.md Full documentation]
+
+Set velocity via lookup table <code>unk29_list_01C3B9</code> without resetting animation state.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$B4</code> || <code>set_velocity_x</code> || <code>Byte</code> || 10 || Table index → <code>$1C</code> (X velocity)
+|-
+| <code>$B5</code> || <code>set_velocity_y</code> || <code>Byte</code> || 0 || ''Unused''. Table index → <code>$1E</code>
+|-
+| <code>$B6</code> || <code>set_velocity_xy</code> || <code>Byte×2</code> || 0 || ''Unused''. Two indices → <code>$1C</code> and <code>$1E</code>
+|}
+
+=== Position adjust ===
+'''72 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/position_adjust.md Full documentation]
+
+Instant position delta (not velocity-based). X is facing-relative.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$B7</code> || <code>adjust_pos_x</code> || <code>Word</code> || 24 || Signed X offset; negated if facing left (<code>$0A</code> bit <code>$4000</code>)
+|-
+| <code>$B8</code> || <code>adjust_pos_y</code> || <code>Word</code> || 27 || Signed Y offset (always direct, not facing-relative)
+|-
+| <code>$B9</code> || <code>adjust_pos_xy</code> || <code>Word, Word</code> || 21 || X offset (facing-relative); Y offset (direct)
+|}
+
+=== Tile collision ===
+'''10 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/tile_collision.md Full documentation]
+
+Read-only tile probes. Result in <code>$30</code>: 0 = passable, <code>#$0F</code> = solid, other = special terrain.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$BA</code> || <code>check_tile_right</code> || () || 2 || Probe tile to the right of actor; terrain type → <code>$30</code>
+|-
+| <code>$BB</code> || <code>check_tile_left</code> || () || 2 || Probe left; result → <code>$30</code>
+|-
+| <code>$BC</code> || <code>check_tile_up</code> || () || 2 || Probe above; result → <code>$30</code>
+|-
+| <code>$BD</code> || <code>check_tile_down</code> || () || 4 || Probe below; result → <code>$30</code>
+|}
+
+=== Player move response ===
+'''5 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/player_move_response.md Full documentation]
+
+Player host actor only. Reads <code>$30</code> from a prior <code>[BA]</code>–<code>[BD]</code> check.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$BE</code> || <code>move_response_horiz</code> || <code>Byte, &Code</code> || 2 || <code>Byte</code> = special tile enable; <code>&Code</code> = branch if blocked. Sets walk anim + horizontal velocity
+|-
+| <code>$BF</code> || <code>move_response_vert</code> || <code>Byte, &Code</code> || 2 || Same for vertical axis
+|-
+| <code>$C0</code> || <code>move_response_idle</code> || <code>Byte</code> || 1 || <code>Byte</code> = special tile enable. Sets idle animation; clears both velocities
+|}
+
+=== Screen edge branch ===
+'''12 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/screen_edge_branch.md Full documentation]
+
+Player host only. Branch when actor nears screen boundary.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$C1</code> || <code>branch_screen_top</code> || <code>Byte, &Code</code> || 3 || <code>Byte</code> = margin pixels; branch if Y − margin < screen top <code>$0862</code>
+|-
+| <code>$C2</code> || <code>branch_screen_bottom</code> || <code>Byte, &Code</code> || 3 || Branch if Y + margin ≥ screen bottom <code>$0866</code>
+|-
+| <code>$C3</code> || <code>branch_screen_left</code> || <code>Byte, &Code</code> || 3 || Branch if X − margin < screen left <code>$0860</code>
+|-
+| <code>$C4</code> || <code>branch_screen_right</code> || <code>Byte, &Code</code> || 3 || Branch if X + margin ≥ screen right <code>$0864</code>
+|}
+
+=== Sprite attribute set ===
+'''111 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/sprite_attribs.md Full documentation]
+
+Write SNES OAM attribute fields into actor <code>$0A</code>. Operands are pre-positioned in OAM bit layout.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$C5</code> || <code>set_sprite_priority</code> || <code>Byte</code> || 54 || Pre-shifted priority (bits 12–13 of <code>$0A</code>). E.g. <code>#$30</code> = priority 3
+|-
+| <code>$C6</code> || <code>set_sprite_palette</code> || <code>Byte</code> || 33 || Pre-shifted palette (bits 9–11). E.g. <code>#$0E</code> = palette 7
+|-
+| <code>$C7</code> || <code>set_sprite_nametable</code> || <code>Byte</code> || 24 || Pre-shifted name table page (bit 8). E.g. <code>#$01</code> = page 1
+|}
+
+=== Render source load ===
+'''148 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/render_source_load.md Full documentation]
+
+Load graphics source data pointers directly.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$C8</code> || <code>load_spritemap</code> || <code>@Binary, Byte</code> || 73 || 24-bit spritemap pointer → <code>$7F0000</code>/<code>$7F0002,X</code>; <code>Byte</code> ≠ 0 → reset anim to frame 0 + set collision box
+|-
+| <code>$C9</code> || <code>load_bitmap</code> || <code>Address</code> || 24 || 24-bit bitmap source → <code>$7F002E</code>/<code>$7F0030,X</code>. Enables bitmap overlay (<code>$08</code> bit <code>$8000</code>)
+|-
+| <code>$CA</code> || <code>load_portrait</code> || <code>Byte</code> || 51 || 1-based portrait ID. DMAs bitmap from <code>rawbitmap_158000</code>; copies palette to <code>$7E:38E0</code>; '''yields'''
+|}
+
+=== Script yield / resume ===
+'''2,063 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/script_yield.md Full documentation]
+
+Control actor scheduling. All write <code>$28</code>/<code>$2A</code> (resume pointer) and optionally yield.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$CB</code> || <code>mark_resume</code> || () || 744 || Save current PC/bank to <code>$28</code>/<code>$2A</code>; '''continue''' immediately (RTI). Loop-head marker
+|-
+| <code>$CC</code> || <code>yield</code> || () || 393 || Save current PC/bank; '''yield''' one tick (RTL)
+|-
+| <code>$CD</code> || <code>yield_to_delay</code> || <code>@Code, Word</code> || 6 || <code>@Code</code> = explicit resume; <code>Word</code> = delay → <code>$0E</code>; yield
+|-
+| <code>$CE</code> || <code>yield_to</code> || <code>@Code</code> || 7 || <code>@Code</code> = resume address; clear <code>$0E</code>; yield immediately
+|-
+| <code>$CF</code> || <code>set_resume</code> || <code>@Code</code> || 151 || <code>@Code</code> = resume address; clear <code>$0E</code>; '''continue''' (RTI). Takes effect on next yield
+|-
+| <code>$D0</code> || <code>delay_frames</code> || <code>Word</code> || 762 || <code>Word</code> = frame delay → <code>$0E</code>; save current PC; yield. Standard "sleep N frames" instruction
+|}
+
+=== Screen effect ===
+'''69 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/screen_effect.md Full documentation]
+
+Global screen effects (fades, shakes, transitions) via <code>$0BC0</code>–<code>$0BC8</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$D1</code> || <code>start_screen_effect</code> || <code>Byte×3</code> || 34 || effect_type, param1, param2. Sets <code>$0BC0</code> bit <code>$8000</code>; busy-waits if effect active
+|-
+| <code>$D2</code> || <code>start_screen_effect_vx</code> || <code>Byte×4</code> || 12 || <code>[D1]</code> params + velocity table index → <code>$0BC6</code> (X scroll velocity)
+|-
+| <code>$D3</code> || <code>start_screen_effect_vy</code> || <code>Byte×4</code> || 21 || <code>[D1]</code> params + Y velocity index → <code>$0BC8</code>
+|-
+| <code>$D4</code> || <code>wait_screen_effect</code> || () || 2 || Busy-wait until <code>$0BC0</code> = 0 (effect complete)
+|}
+
+=== Anim source init ===
+'''28 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/anim_source_init.md Full documentation]
+
+Combined animation ID + spritemap pointer load + name table clear + resume save in one instruction.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$D5</code> || <code>init_anim_spritemap</code> || <code>Byte, Address</code> || 26 || anim_id; 24-bit spritemap pointer. Clears name-table bit; saves resume to <code>$28</code>
+|-
+| <code>$D6</code> || <code>init_anim_spritemap_spd</code> || <code>Byte, Byte, Address</code> || 2 || anim_id; speed → <code>$12</code>; spritemap pointer
+|}
+
+=== Player idle / interact ===
+'''62 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/player_idle.md Full documentation]
+
+System-only. Player host idle/interact loop via <code>code_03CD92</code> and <code>code_00CDFB</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$D7</code> || <code>player_idle_facing</code> || () || 1 || Primary idle. Facing-dependent anim (2/3); checks interact via <code>$05CC</code>
+|-
+| <code>$D8</code> || <code>player_idle</code> || () || 58 || Secondary idle. Uses <code>$05CE</code>; anim from <code>$7F002C,X</code>. When interact triggers, skips 4 bytes into handler
+|-
+| <code>$D9</code> || <code>player_idle_base</code> || <code>Byte</code> || 3 || <code>Byte</code> = animation base → <code>$7F002C,X</code>; then falls through to <code>[D8]</code> logic
+|}
+
+=== Smooth movement ===
+'''117 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/smooth_move.md Full documentation]
+
+Three-phase interpolated movement using SNES hardware divide/multiply.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$DA</code> || <code>calc_target_pos</code> || <code>Byte, Word</code> || 33 || <code>Byte</code> = mode (slot selection/teleport); <code>Word</code> = Y offset. Computes target → <code>$34</code>/<code>$36</code>
+|-
+| <code>$DB</code> || <code>setup_smooth_move</code> || <code>Byte, Word</code> || 42 || <code>Byte</code> = anim ID; <code>Word</code> low = step count, high = frame limit (<code>$FF</code> = unlimited)
+|-
+| <code>$DC</code> || <code>exec_smooth_move</code> || () || 42 || One interpolation step per tick via hardware math; decrements step counter <code>$30</code>; '''yields per step'''
+|}
+
+=== Facing control ===
+'''168 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/facing_control.md Full documentation]
+
+Modify facing/flip in <code>$0A</code>. All advance one animation frame via <code>code_04FC71</code>.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$DD</code> || <code>toggle_facing</code> || () || 24 || Toggle horizontal flip (<code>$0A</code> bit <code>$4000</code>)
+|-
+| <code>$DE</code> || <code>toggle_vflip</code> || () || 0 || ''Unused''. Toggle vertical flip (<code>$0A</code> bit <code>$8000</code>)
+|-
+| <code>$DF</code> || <code>face_right</code> || () || 21 || Clear h-flip (face right)
+|-
+| <code>$E0</code> || <code>face_left</code> || () || 20 || Set h-flip (face left)
+|-
+| <code>$E1</code> || <code>face_toward</code> || () || 103 || Face toward target party member position (looks up via <code>$7F0008,X</code> → <code>$0A02,Y</code>)
+|-
+| <code>$E2</code> || <code>proximity_branch_toward</code> || <code>Word, &Code×3</code> || 0 || ''Unused''. Proximity-based 3-way branch toward party member
+|}
+
+=== Party AI control ===
+'''220 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_ai.md Full documentation]
+
+System-only. Party member AI state machine.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$E3</code> || <code>branch_party_slot</code> || <code>&Code, &Code, &Code</code> || 57 || 3-way branch: previous slot found, own slot, next slot (primary entity search)
+|-
+| <code>$E4</code> || <code>branch_no_prev_partner</code> || <code>&Code</code> || 17 || Branch if previous party member absent in secondary group
+|-
+| <code>$E5</code> || <code>branch_no_next_partner</code> || <code>&Code</code> || 17 || Branch if next party member absent
+|-
+| <code>$E6</code> || <code>branch_if_state</code> || <code>Byte, &Code</code> || 20 || <code>Byte</code> = expected state in <code>$7F0006,X</code>; branch on match
+|-
+| <code>$E7</code> || <code>set_state_yield</code> || <code>Byte, &Code</code> || 19 || <code>Byte</code> → <code>$7F100C,X</code>; <code>&Code</code> = resume after 2-frame delay; yield
+|-
+| <code>$E8</code> || <code>branch_party_near</code> || <code>Word, &Code</code> || 90 || <code>Word</code> = pixel distance threshold; branch if party member within facing-adjusted range
+|-
+| <code>$E9</code> || <code>branch_party_near_behind</code> || <code>Word, &Code</code> || 0 || ''Unused''. Reverse-facing proximity (measures from actor's back)
+|}
+
+=== Party step ===
+'''199 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_step.md Full documentation]
+
+System-only. Tile-aware directional movement for party members.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$EA</code> || <code>tile_scan_classify</code> || <code>Byte, &Code</code> || 17 || <code>Byte</code> = scan direction/mode; classifies terrain → <code>$30</code> (0=occupied, 1=solid, 2–4=special); <code>&Code</code> if blocked
+|-
+| <code>$EB</code> || <code>party_step_start</code> || <code>Byte, &Code</code> || 91 || <code>Byte</code> low 7 = step count, bit 7 = facing inversion. <code>&Code</code> = fallback if blocked. Initiates directional step
+|-
+| <code>$EC</code> || <code>party_step_tick</code> || () || 91 || Decrement direction counter in <code>$7F0028,X</code>; yield until movement complete
+|}
+
+=== Party swap ===
+'''268 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_swap.md Full documentation]
+
+System-only. Two-phase position swap. Perfect symmetry: all four ops have exactly 67 sites.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$ED</code> || <code>swap_prev_start</code> || <code>&Code</code> || 67 || <code>&Code</code> = completion handler. Phase 1: snapshot + stage swap with previous member (slot−2)
+|-
+| <code>$EE</code> || <code>swap_next_start</code> || <code>&Code</code> || 67 || <code>&Code</code> = completion handler. Phase 1: swap with next member (slot+2)
+|-
+| <code>$EF</code> || <code>swap_prev_exec</code> || () || 67 || Phase 2: execute previous-member position swap
+|-
+| <code>$F0</code> || <code>swap_next_exec</code> || () || 67 || Phase 2: execute next-member position swap
+|}
+
+=== Party render init ===
+'''131 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_render.md Full documentation]
+
+System-only. Configure rendering for party member child actors.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$F1</code> || <code>branch_party_type</code> || <code>Byte, &Code, &Code, &Code</code> || 15 || <code>Byte</code> = member index; three targets for type < 4, type 4–6, type ≥ 7 (from <code>$06C5</code> table)
+|-
+| <code>$F2</code> || <code>init_party_render_facing</code> || <code>Byte×3</code> || 8 || member_index, anim_id, velocity_index. Facing-dependent anim; loads spritemap from parent
+|-
+| <code>$F3</code> || <code>init_party_render_sfx</code> || <code>Byte×4</code> || 27 || spritemap_bank, anim_id, velocity_index, sfx_number
+|-
+| <code>$F4</code> || <code>init_party_render</code> || <code>Word, Word, Byte</code> || 81 || <code>Word</code> flags → <code>$06</code>; <code>Word</code> render flags → <code>$08</code>; <code>Byte</code> spritemap bank index
+|}
+
+=== Party register ===
+'''4 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_register.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$F5</code> || <code>register_party_member</code> || <code>Byte, Word, Word, &Code</code> || 4 || <code>Byte</code> = state mode; <code>Word×2</code> = flags; <code>&Code</code> = fallback on failure (0 = self-destruct). Registers into <code>$0A08,Y</code>
+|}
+
+=== Anim frame remap ===
+'''4 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/anim_frame_remap.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$F6</code> || <code>init_anim_with_remap</code> || <code>Byte</code> || 4 || Low 7 bits = anim ID; bit 7 set = copy parent spritemap with palette remapping from actor <code>$02</code>
+|}
+
+=== Party state reset ===
+'''6 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/party_state_reset.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$F7</code> || <code>reset_party_state</code> || () || 6 || Bulk-clear 13 actor RAM fields: <code>$0E</code>, <code>$1C</code>/<code>$1E</code>, <code>$7F1026</code>/<code>$7F1028</code>, <code>$7F0020</code>, and 7 <code>$7F2xxx</code> state fields
+|}
+
+=== Orbital motion ===
+'''12 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/orbital_motion.md Full documentation]
+
+System-only. Accumulator-based curved/orbital position interpolation via sine/cosine lookup.
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$F8</code> || <code>set_orbit_accum</code> || <code>Word, Word</code> || 4 || Initial values for accumulators: <code>Word</code> → <code>$7F0032,X</code>; <code>Word</code> → <code>$7F0034,X</code>
+|-
+| <code>$F9</code> || <code>orbit_step</code> || <code>Word, Word</code> || 8 || Per-frame deltas: <code>Word</code> added to acc1; <code>Word</code> to acc2. Converts to X/Y via trig tables; decrements <code>$30</code>; '''yields'''
+|}
+
+=== Child render tick ===
+'''25 call sites''' — [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/families/child_render_tick.md Full documentation]
+
+{| class="wikitable"
+! Op !! Name !! Operands !! Uses !! Description
+|-
+| <code>$FA</code> || <code>child_render_yield</code> || <code>Byte</code> || 25 || <code>Byte</code> = frame limit for animation acceleration. Auto-destructs if parent <code>$0006</code> bit 7 set. Sets delay <code>$0E</code> and yields
+|}
+
+== Top opcodes by usage ==
+
+The 25 most frequently used COP opcodes across the entire game:
+
+{| class="wikitable sortable"
+! Rank !! Op !! Name !! Uses !! Family
+|-
+| 1 || <code>$97</code> || <code>wait_anim_done</code> || 2,076 || [[#Animation wait / tick|anim_wait]]
+|-
+| 2 || <code>$1D</code> || <code>show_dialog</code> || 1,754 || [[#Dialog / choice|dialog]]
+|-
+| 3 || <code>$80</code> || <code>set_anim</code> || 1,247 || [[#Animation setup|anim_setup]]
+|-
+| 4 || <code>$0A</code> || <code>set_flag</code> || 1,077 || [[#Event flags|event_flags]]
+|-
+| 5 || <code>$98</code> || <code>wait_anim_frames</code> || 931 || [[#Animation wait / tick|anim_wait]]
+|-
+| 6 || <code>$0B</code> || <code>branch_if_flag</code> || 863 || [[#Event flags|event_flags]]
+|-
+| 7 || <code>$D0</code> || <code>delay_frames</code> || 762 || [[#Script yield / resume|script_yield]]
+|-
+| 8 || <code>$CB</code> || <code>mark_resume</code> || 744 || [[#Script yield / resume|script_yield]]
+|-
+| 9 || <code>$51</code> || <code>step_begin</code> || 662 || [[#Movement / walk steps|movement]]
+|-
+| 10 || <code>$52</code> || <code>step_end</code> || 662 || [[#Movement / walk steps|movement]]
+|-
+| 11 || <code>$22</code> || <code>set_interact</code> || 560 || Interact hooks
+|-
+| 12 || <code>$B2</code> || <code>destroy_self</code> || 534 || Actor destroy
+|-
+| 13 || <code>$44</code> || <code>solid_on</code> || 453 || [[#Collision / solid|collision]]
+|-
+| 14 || <code>$CC</code> || <code>yield</code> || 393 || [[#Script yield / resume|script_yield]]
+|-
+| 15 || <code>$84</code> || <code>set_anim_spd</code> || 354 || [[#Animation setup|anim_setup]]
+|-
+| 16 || <code>$34</code> || <code>mask_input</code> || 337 || Input/pad
+|-
+| 17 || <code>$63</code> || <code>wait_facing</code> || 311 || Interact wait
+|-
+| 18 || <code>$54</code> || <code>walk_to_y</code> || 281 || [[#Movement / walk steps|movement]]
+|-
+| 19 || <code>$33</code> || <code>unmask_input</code> || 278 || Input/pad
+|-
+| 20 || <code>$41</code> || <code>queue_sfx_3</code> || 277 || Audio
+|-
+| 21 || <code>$75</code> || <code>gate_flag</code> || 271 || Spawn gate
+|-
+| 22 || <code>$AD</code> || <code>spawn_render_child_offset</code> || 247 || [[#Actor spawn (render chain)|actor_spawn_render]]
+|-
+| 23 || <code>$62</code> || <code>branch_if_companions</code> || 233 || Party check
+|-
+| 24 || <code>$86</code> || <code>set_anim_spd_vy</code> || 220 || [[#Animation setup|anim_setup]]
+|-
+| 25 || <code>$06</code> || <code>repeat_yield</code> || 219 || [[#Control flow|control_flow]]
+|}
+
+== Scripting conventions and patterns ==
+
+This section describes the common multi-opcode patterns used by actors. These are conventions, not enforced by the engine.
+
+=== NPC initialization triad ===
+
+Found in '''251 actors''' (virtually all class <code>#49</code> NPCs):
+
+<syntaxhighlight lang="asm">
+COP [44]                    ; solid_on — occupy tile in collision map
+COP [22] ( &handler )       ; set_interact — register the talk callback
+COP [63] ( &idle_loop )     ; wait_facing — yield until player faces this NPC
+</syntaxhighlight>
+
+This sequence makes the NPC solid (so the player can't walk through it), registers a script to run when the player interacts, and enters an idle loop waiting for interaction. Nearly every talkable NPC in the game begins with these three instructions.
+
+=== Idle loop ===
+
+Found in '''109 actors'''. A 4-COP cycle that keeps an NPC alive and waiting:
+
+<syntaxhighlight lang="asm">
+idle:
+    COP [CB]                ; mark_resume — save this address as resume point
+    COP [63] ( &idle )      ; wait_facing — yield until player approaches
+    COP [80] ( #XX )        ; set_anim — play idle animation
+    COP [97]                ; wait_anim_done — yield until animation completes
+    BRA idle                ; loop forever
+</syntaxhighlight>
+
+=== Animation dyad ===
+
+Found at '''1,245 of the 1,247''' <code>[80]</code> call sites. Almost every animation setup is immediately followed by its wait:
+
+<syntaxhighlight lang="asm">
+COP [80] ( #XX )            ; set_anim — configure animation ID
+COP [97]                    ; wait_anim_done — block until it plays through
+</syntaxhighlight>
+
+=== Step bracket ===
+
+Found at '''662 sites'''. <code>[51]</code> and <code>[52]</code> are always used as a pair, bracketing an animation wait:
+
+<syntaxhighlight lang="asm">
+COP [53] ( #XX, #YY, #ZZ ) ; walk_to_x (or [54]/[55]/[28] for Y/seek/wander)
+COP [51]                    ; step_begin — mark solid, set step-in-progress flag
+COP [97]                    ; wait_anim_done (or [98] for multi-frame walk)
+COP [52]                    ; step_end — clear solid, clear step flag
+</syntaxhighlight>
+
+=== Smooth move trio ===
+
+Found at '''42 sites'''. A three-phase interpolated movement:
+
+<syntaxhighlight lang="asm">
+COP [DA] ( mode, offset )  ; calc_target_pos — compute destination from party member
+COP [DB] ( anim, steps )   ; setup_smooth_move — configure linear interpolation
+COP [DC]                    ; exec_smooth_move — execute one step per frame
+</syntaxhighlight>
+
+=== Party swap pair ===
+
+Found at '''67 sites each'''. Always used as an immediate pair:
+
+<syntaxhighlight lang="asm">
+COP [ED] ( &completion )    ; swap_prev_start (or [EE] for next member)
+COP [EF]                    ; swap_prev_exec  (or [F0] for next member)
+</syntaxhighlight>
+
+=== Spawn gate pattern ===
+
+Found at '''385 sites'''. Conditional self-destruction at spawn time, before the actor ever executes its main logic:
+
+<syntaxhighlight lang="asm">
+COP [75] ( #$818D )         ; gate_flag — destroy self if flag $018D is SET
+; ...actor body continues only if the gate passes...
+COP [44]                    ; solid_on
+COP [22] ( &talk )          ; set_interact
+</syntaxhighlight>
+
+Bit 15 of the flag word encodes polarity: <code>#$8xxx</code> = destroy when flag IS set (85% of uses); <code>#$0xxx</code> = destroy when flag is NOT set.
+
+=== Cutscene director pattern ===
+
+Common in class <code>#68</code> actors. Directors spawn child actors, orchestrate timing, and trigger map transitions:
+
+<syntaxhighlight lang="asm">
+COP [34] ( #$F0F0 )        ; mask_input — disable player controls
+COP [AA] ( @child_actor )  ; spawn_render_child — spawn an animated actor
+COP [80] ( #03 )            ; set_anim — play the director's animation
+COP [D0] ( #$001E )        ; delay_frames — wait 30 frames
+COP [1D] ( &dialog_str )   ; show_dialog — display text
+COP [0A] ( #$8014 )        ; set_flag — mark story progress
+COP [41] ( #$0D )           ; queue_sfx_3 — play sound effect
+COP [33] ( #$F0F0 )        ; unmask_input — restore player controls
+COP [18] ( ... )            ; request_map — transition to next scene
+COP [B2]                    ; destroy_self
+</syntaxhighlight>
+
+== System-only vs general-use opcodes ==
+
+'''76 opcodes''' (30%) appear exclusively in system files (<code>chunk_038000.asm</code>, <code>chunk_048000.asm</code>, <code>actor_04B*.asm</code>). The remaining '''175 opcodes''' appear in regular map actor files across multiple ROM banks.
+
+=== System-only ranges ===
+
+* '''<code>$D7</code>–<code>$FA</code>''' — The entire party/player subsystem (party AI, party step, party swap, party render, orbital motion, etc.)
+* '''<code>$BE</code>–<code>$C4</code>''' — Player move response and screen edge branch (player host actor only)
+* '''<code>$65</code>–<code>$67</code>''' — Menu and save (system-level invocations only)
+* '''<code>$8D</code>/<code>$8E</code>, <code>$91</code>–<code>$96</code>, <code>$9D</code>–<code>$9F</code>''' — Child sprite spawn, render configuration (cutscene directors and system helpers)
+
+=== General-use workhorses ===
+
+These opcodes appear across 8+ ROM banks and form the core NPC/cutscene scripting toolkit:
+
+<code>[97]</code> <code>[1D]</code> <code>[80]</code> <code>[0A]</code> <code>[0B]</code> <code>[D0]</code> <code>[CB]</code> <code>[51]</code> <code>[52]</code> <code>[44]</code> <code>[22]</code>
+
+Any developer working with Robotrek actor scripts will encounter these opcodes constantly.
+
+== Scene spawn system ==
+
+Actors are placed into scenes via the '''script_meta''' system in <code>extracted/system/script_meta_028000.asm</code>. Each scene has a spawn list (<code>unk1_XXXXXX</code>) containing discriminated records:
+
+{| class="wikitable"
+! Kind !! Discriminator !! Payload !! Role
+|-
+| <code>spawn_full</code> || <code>$00</code> || 5 param bytes + @actor + @unk11 || Full spawn with spritemap/hitbox data
+|-
+| <code>spawn_simple</code> || <code>$FE</code> || 1 param byte + @actor || Lightweight spawn (param + actor only)
+|-
+| <code>spawn_xy</code> || <code>$FD</code> || X, Y, slot/ID + @actor || Positioned spawn at specific coordinates
+|-
+| <code>spawn_full_alt</code> || <code>$FC</code> || Same width as spawn_full || Rare full-spawn variant (2 occurrences)
+|-
+| delimiter || <code>$FF</code> || — || End of scene actor list
+|}
+
+Record counts across the ROM: <code>spawn_full</code> (1,252), <code>spawn_xy</code> (855), <code>spawn_simple</code> (481), <code>spawn_full_alt</code> (2).
+
+The <code>unk11</code> data bundle associated with <code>spawn_full</code> records contains:
+* <code>part0</code> — Spritemap pointer
+* <code>part1</code> / <code>part2</code> — Sprite group bits
+* <code>part3</code> / <code>part4</code> — Collision/bounding box data
+
+=== Scene statistics ===
+
+{| class="wikitable"
+! Metric !! Value
+|-
+| Scene blocks (<code>unk1_*</code>) || 454
+|-
+| Pointer table entries || 500 (456 non-null)
+|}
+
+== Unused and dead opcodes ==
+
+Several opcodes exist in the jump table but have zero call sites:
+
+{| class="wikitable"
+! Op !! Name !! Notes
+|-
+| <code>$14</code> || <code>branch_if_rel_x_facing</code> || Unused proximity variant
+|-
+| <code>$15</code> || <code>branch_if_rel_y_facing</code> || Unused proximity variant
+|-
+| <code>$16</code> || <code>branch_if_actor_at_xy</code> || Unused actor position test
+|-
+| <code>$3F</code> || <code>apu_write_0</code> || Raw APU port write
+|-
+| <code>$40</code> || <code>apu_write_1</code> || Raw APU port write
+|-
+| <code>$43</code> || <code>queue_sfx_word</code> || SFX with full word
+|-
+| <code>$4F</code> || <code>refresh_tile_at</code> || Tile refresh
+|-
+| <code>$60</code> || <code>award_exp</code> || EXP award (unused—combat awards EXP directly) but handler is fully traced
+|-
+| <code>$70</code> || <code>npc_busy_wait</code> || Simplified NPC lifecycle variant
+|-
+| <code>$7F</code> || <code>unused_crash</code> || '''Jump table entry is <code>#$FFFF</code>''' — would crash if reached. The sole truly dead slot
+|-
+| <code>$96</code> || <code>set_bitmap_overlay_spd</code> || Speed variant of <code>[95]</code>
+|-
+| <code>$A1</code> || <code>bitmap_render_wait_multi</code> || Multi-frame bitmap wait
+|-
+| <code>$A4</code>–<code>$A8</code> || Various spawn variants || Working handlers but 0 call sites
+|-
+| <code>$B5</code> / <code>$B6</code> || <code>set_velocity_y</code> / <code>set_velocity_xy</code> || Velocity table variants
+|-
+| <code>$DE</code> || <code>toggle_vflip</code> || V-flip toggle
+|-
+| <code>$E2</code> || <code>proximity_branch_toward</code> || Unused proximity-based 3-way branch
+|-
+| <code>$E9</code> || <code>branch_party_near_behind</code> || Reverse-facing proximity
+|}
+
+Notably, unused opcodes with ''valid handlers'' represent combinatorial variants that Quintet's developers implemented but never used. These are available for modders and could potentially expand actor capabilities.
+
+== Example actor code ==
+
+=== Minimal talkable NPC ===
+
+<syntaxhighlight lang="asm">
+    ; Minimal NPC actor (class #49)
+    COP [44]                          ; solid_on — occupy collision cell
+    COP [22] ( &on_talk )             ; set_interact — register talk handler
+idle:
+    COP [CB]                          ; mark_resume — loop point
+    BRA idle                          ; yield and loop forever
+
+on_talk:
+    COP [1D] ( &string_hello )        ; show_dialog — display text
+    COP [41] ( #13 )                  ; queue_sfx_3 — play sound effect
+    COP [0A] ( #$8001 )               ; set_flag — mark conversation as seen
+    RTL                               ; return to idle loop
+</syntaxhighlight>
+
+=== Flag-gated NPC with alternate dialog ===
+
+<syntaxhighlight lang="asm">
+actor_XXXXXX:
+    COP [74] ( #$1169, #$0087 )      ; gate_flag_expr — destroy if flag expression fails
+    COP [44]                          ; solid_on
+    COP [22] ( &talk )                ; set_interact
+
+idle:
+    COP [CB]                          ; mark_resume
+    COP [63] ( &idle )                ; wait_facing — wait for player interaction
+    COP [80] ( #00 )                  ; set_anim — idle anim
+    COP [97]                          ; wait_anim_done
+    BRA idle
+
+talk:
+    COP [0B] ( #$818D, &alt_dialog )  ; branch_if_flag — if flag $018D is set, go to alt
+    COP [1D] ( &str_before )          ; show_dialog — pre-event dialog
+    COP [0A] ( #$8014 )              ; set_flag — mark progress
+    RTL
+
+alt_dialog:
+    COP [1D] ( &str_after )           ; show_dialog — post-event dialog
+    RTL
+</syntaxhighlight>
+
+=== Map transition actor ===
+
+<syntaxhighlight lang="asm">
+    COP [17] ( #07, #26, #00 )        ; teleport_xy_facing — position the trigger
+    COP [44]                          ; solid_on
+    COP [18] ( #$0090, #04, #01, #16, #39 )  ; request_map — load destination map
+    COP [CB]                          ; mark_resume
+    ; Actor stays alive as a dormant trigger
+</syntaxhighlight>
+
+== Family boundary rationale ==
+
+Families are grouped by '''shared handlers and memory''', not by jump-table order. This is important because adjacent opcodes in the table often belong to completely different subsystems. Some notable false-neighbor boundaries:
+
+{| class="wikitable"
+! Adjacent opcodes !! Why they are different families
+|-
+| <code>[08]</code> ↔ <code>[09]</code> ↔ <code>[0A]</code> || wait/branch flags vs '''far goto''' vs set_flag
+|-
+| <code>[24]</code> ↔ <code>[25]</code> || BG attribute paint vs '''switch tables'''
+|-
+| <code>[27]</code> ↔ <code>[28]</code> || Player script hijack vs '''random wander'''
+|-
+| <code>[2E]</code> ↔ <code>[2F]</code> || Party follow (6-slot pool) vs '''chase/herd''' (8-slot pool)
+|-
+| <code>[49]</code> ↔ <code>[4A]</code> || <code>$7FA000</code> collision probe vs <code>$7EA000</code> metatile branch
+|-
+| <code>[5B]</code> ↔ <code>[5C]</code> || Focus ID branch vs '''GP currency add''' (completely unrelated)
+|-
+| <code>[6D]</code> ↔ <code>[6E]</code> || Camera Y jitter vs '''NPC spawn gate''' (completely unrelated)
+|-
+| <code>[7E]</code> ↔ <code>[7F]</code> || Deferred interact resume vs '''unused crash slot'''
+|-
+| <code>[8C]</code> ↔ <code>[8D]</code> || Animation accel setup vs '''child sprite spawn''' (different system)
+|-
+| <code>[A8]</code> ↔ <code>[A9]</code> || Main chain spawn (<code>$0EF4</code>) vs '''render chain spawn''' (<code>$0EF6</code>)
+|}
+
+Non-adjacent opcodes can belong to the same family:
+* <code>[59]</code> + <code>[7E]</code> share focus/interact binding despite being 37 opcodes apart
+* <code>[91]</code>–<code>[96]</code> + <code>[9D]</code>–<code>[A1]</code> share the render configuration subsystem despite <code>[97]</code>–<code>[9C]</code> (animation wait) sitting between them
+
+For the complete false-neighbor analysis, see the [https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/index.md#false-neighbors-do-not-merge canonical documentation].
+
+== Statistics ==
+
+{| class="wikitable"
+! Metric !! Value
+|-
+| Actor definitions || 866
+|-
+| COP opcodes || 251
+|-
+| Jump table slots || 251 (including unused <code>#$FFFF</code>)
+|-
+| Deep-audited opcodes || <code>$00</code>–<code>$FA</code> (251 — '''complete''')
+|-
+| Total call sites || 23,605
+|-
+| Family documents || 64
+|-
+| Scene spawn blocks || 454
+|-
+| Pointer table entries || 500 (456 non-null)
+|}
+
+== Further reading ==
+
+* '''[https://github.com/Azarem/gaia-robotrek-baserom/blob/main/docs/cop/index.md Complete COP documentation]''' — the canonical opcode-by-opcode reference with full handler analysis
+* '''[https://github.com/Azarem/gaia-robotrek-baserom/tree/main/docs/cop/families Per-family documentation]''' — 64 in-depth documents covering every opcode family
+* <code>extracted/system/chunk_008000.asm</code> — The COP handler source code and jump table
+* <code>extracted/system/script_meta_028000.asm</code> — Scene spawn list data
+
+== See also ==
+
+* [[Robotrek]] — The game overview
+* [[65816]] — The SNES CPU architecture
+* [[SNES]] — Super Nintendo Entertainment System technical reference
+
+[[Category:Robotrek]]
+[[Category:SNES games]]
+[[Category:Game engines]]
+[[Category:Reverse engineering]]

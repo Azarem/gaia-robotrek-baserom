@@ -464,7 +464,7 @@ spritemap_150B67_sprite_group_0007DA [
 
 spritemap_150B67_sprite_group_0007EE [
   sprite_group < #08, #08, #11, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #01, #$0CAE >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #01, #$0CAE >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

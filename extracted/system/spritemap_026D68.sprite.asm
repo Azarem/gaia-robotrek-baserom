@@ -262,6 +262,6 @@ spritemap_026D68_sprite_group_000313 [
   sprite_group < #07, #09, #1A, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #00, #0A, #$0C60 >   ;00
     sprite_part < #01, #00, #00, #09, #01, #$0C4E >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

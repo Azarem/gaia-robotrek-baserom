@@ -315,6 +315,6 @@ spritemap_0241F9_sprite_group_000555 [
     sprite_part < #01, #00, #08, #00, #04, #$4A2E >   ;00
     sprite_part < #00, #10, #00, #08, #04, #$0A3F >   ;01
     sprite_part < #00, #10, #00, #00, #0C, #$0A2F >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

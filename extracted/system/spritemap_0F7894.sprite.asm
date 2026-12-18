@@ -635,6 +635,6 @@ spritemap_0F7894_sprite_group_000CB4 [
     sprite_part < #01, #38, #00, #15, #1B, #$082E >   ;0F
     sprite_part < #01, #38, #00, #05, #2B, #$080E >   ;10
     sprite_part < #01, #28, #10, #15, #1B, #$084C >   ;11
-    sprite_end <  >   ;12
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

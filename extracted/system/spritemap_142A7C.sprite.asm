@@ -385,6 +385,6 @@ spritemap_142A7C_sprite_group_0006B4 [
     sprite_part < #00, #20, #00, #08, #28, #$C454 >   ;0C
     sprite_part < #00, #18, #08, #08, #28, #$8454 >   ;0D
     sprite_part < #00, #18, #08, #00, #30, #$0454 >   ;0E
-    sprite_end <  >   ;0F
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

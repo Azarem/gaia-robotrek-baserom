@@ -165,6 +165,6 @@ spritemap_0313D4_sprite_group_000207 [
   sprite_group < #08, #09, #1C, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #01, #00, #0C, #$4228 >   ;00
     sprite_part < #01, #01, #00, #0C, #00, #$4246 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

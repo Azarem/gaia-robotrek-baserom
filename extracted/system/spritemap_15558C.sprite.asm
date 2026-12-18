@@ -338,6 +338,6 @@ spritemap_15558C_sprite_group_0005DD [
     sprite_part < #00, #00, #31, #18, #00, #$0C18 >   ;07
     sprite_part < #00, #00, #31, #10, #08, #$0C19 >   ;08
     sprite_part < #00, #00, #31, #08, #10, #$0C2E >   ;09
-    sprite_end <  >   ;0A
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

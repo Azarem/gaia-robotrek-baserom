@@ -295,6 +295,6 @@ spritemap_156D1A_sprite_group_0004DB [
     sprite_part < #00, #00, #08, #00, #19, #$4ED3 >   ;05
     sprite_part < #00, #00, #08, #08, #11, #$4EE5 >   ;06
     sprite_part < #00, #08, #00, #08, #11, #$4EE0 >   ;07
-    sprite_end <  >   ;08
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

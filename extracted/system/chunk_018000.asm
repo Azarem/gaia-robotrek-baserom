@@ -5371,107 +5371,106 @@ byte_01C7BF #01
 ---------------------------------------------
 
 unk31_01C7C0 [
-  unk31 < #$001E, &binary_01C7EE >   ;00
-  unk31 < #$0021, &binary_01C7FC >   ;01
-  unk31 < #$0026, &binary_01C80A >   ;02
-  unk31 < #$0082, &binary_01C826 >   ;03
-  unk31 < #$0090, &binary_01C8B8 >   ;04
-  unk31 < #$014B, &binary_01C8EA >   ;05
-  unk31 < #$014C, &binary_01C8F8 >   ;06
-  unk31 < #$0167, &binary_01C818 >   ;07
-  unk31 < #$017C, &binary_01C906 >   ;08
-  unk31 < #$01A8, &binary_01C998 >   ;09
-  unk31 < #$01BC, &binary_01C9E2 >   ;0A
+  unk31 < #$001E, &current_zone_01C7EE >   ;00
+  unk31 < #$0021, &current_zone_01C7FC >   ;01
+  unk31 < #$0026, &current_zone_01C80A >   ;02
+  unk31 < #$0082, &current_zone_01C826 >   ;03
+  unk31 < #$0090, &current_zone_01C8B8 >   ;04
+  unk31 < #$014B, &current_zone_01C8EA >   ;05
+  unk31 < #$014C, &current_zone_01C8F8 >   ;06
+  unk31 < #$0167, &current_zone_01C818 >   ;07
+  unk31 < #$017C, &current_zone_01C906 >   ;08
+  unk31 < #$01A8, &current_zone_01C998 >   ;09
+  unk31 < #$01BC, &current_zone_01C9E2 >   ;0A
 ]
 
-binary_01C7EE #000014040104509800001CCAFFFF
+current_zone_01C7EE [
+  current_zone < #$0000, #14, #04, #01, #04, #50, #98, #$0000, &current_speed_01CA1C >
+]
 
-binary_01C7FC #000003090B0253981CCA0000FFFF
+current_zone_01C7FC [
+  current_zone < #$0000, #03, #09, #0B, #02, #53, #98, &current_speed_01CA1C, #$0000 >
+]
 
-binary_01C80A #0000020D1C0352982CCA0000FFFF
+current_zone_01C80A [
+  current_zone < #$0000, #02, #0D, #1C, #03, #52, #98, &current_speed_01CA2C, #$0000 >
+]
 
-binary_01C818 #000003090B0253981CCA0000FFFF
+current_zone_01C818 [
+  current_zone < #$0000, #03, #09, #0B, #02, #53, #98, &current_speed_01CA1C, #$0000 >
+]
 
-binary_01C826 #7601141C0107010000002CCA76010B1C0107000000001CCA76010C1B080102002CCA00007601061B050102002CCA0000760105160105000000001CCA760105210107000000001CCA0000141C0107000000001CCA00000B1C0107010000002CCA00000C1B080103001CCA00000000061B050103001CCA0000000005160105010000002CCA000005210107010000002CCAFFFF
+current_zone_01C826 [
+  current_zone < #$0176, #14, #1C, #01, #07, #01, #00, #$0000, &current_speed_01CA2C >   ;00
+  current_zone < #$0176, #0B, #1C, #01, #07, #00, #00, #$0000, &current_speed_01CA1C >   ;01
+  current_zone < #$0176, #0C, #1B, #08, #01, #02, #00, &current_speed_01CA2C, #$0000 >   ;02
+  current_zone < #$0176, #06, #1B, #05, #01, #02, #00, &current_speed_01CA2C, #$0000 >   ;03
+  current_zone < #$0176, #05, #16, #01, #05, #00, #00, #$0000, &current_speed_01CA1C >   ;04
+  current_zone < #$0176, #05, #21, #01, #07, #00, #00, #$0000, &current_speed_01CA1C >   ;05
+  current_zone < #$0000, #14, #1C, #01, #07, #00, #00, #$0000, &current_speed_01CA1C >   ;06
+  current_zone < #$0000, #0B, #1C, #01, #07, #01, #00, #$0000, &current_speed_01CA2C >   ;07
+  current_zone < #$0000, #0C, #1B, #08, #01, #03, #00, &current_speed_01CA1C, #$0000 >   ;08
+  current_zone < #$0000, #06, #1B, #05, #01, #03, #00, &current_speed_01CA1C, #$0000 >   ;09
+  current_zone < #$0000, #05, #16, #01, #05, #01, #00, #$0000, &current_speed_01CA2C >   ;0A
+  current_zone < #$0000, #05, #21, #01, #07, #01, #00, #$0000, &current_speed_01CA2C >   ;0B
+]
 
-binary_01C8B8 #760113330105000000001CCA760119330105000000001CCA000013330105010000002CCA000019330105010000002CCAFFFF
+current_zone_01C8B8 [
+  current_zone < #$0176, #13, #33, #01, #05, #00, #00, #$0000, &current_speed_01CA1C >   ;00
+  current_zone < #$0176, #19, #33, #01, #05, #00, #00, #$0000, &current_speed_01CA1C >   ;01
+  current_zone < #$0000, #13, #33, #01, #05, #01, #00, #$0000, &current_speed_01CA2C >   ;02
+  current_zone < #$0000, #19, #33, #01, #05, #01, #00, #$0000, &current_speed_01CA2C >   ;03
+]
 
-binary_01C8EA #000014040104509800001CCAFFFF
+current_zone_01C8EA [
+  current_zone < #$0000, #14, #04, #01, #04, #50, #98, #$0000, &current_speed_01CA1C >
+]
 
-binary_01C8F8 #000003090B0253981CCA0000FFFF
+current_zone_01C8F8 [
+  current_zone < #$0000, #03, #09, #0B, #02, #53, #98, &current_speed_01CA1C, #$0000 >
+]
 
-binary_01C906 #9E011704010A000000001CCA9E010C0E0B0102002CCA00009E010B0F0106010000002CCA9E010615050103001CCA00009E010B160102010000002CCA9E010C180B0102002CCA000000001704010A010000002CCA00000C0E0B0103001CCA000000000B0F0106000000001CCA00000615050102002CCA000000000B160102000000001CCA00000C180B0103001CCA0000FFFF
+current_zone_01C906 [
+  current_zone < #$019E, #17, #04, #01, #0A, #00, #00, #$0000, &current_speed_01CA1C >   ;00
+  current_zone < #$019E, #0C, #0E, #0B, #01, #02, #00, &current_speed_01CA2C, #$0000 >   ;01
+  current_zone < #$019E, #0B, #0F, #01, #06, #01, #00, #$0000, &current_speed_01CA2C >   ;02
+  current_zone < #$019E, #06, #15, #05, #01, #03, #00, &current_speed_01CA1C, #$0000 >   ;03
+  current_zone < #$019E, #0B, #16, #01, #02, #01, #00, #$0000, &current_speed_01CA2C >   ;04
+  current_zone < #$019E, #0C, #18, #0B, #01, #02, #00, &current_speed_01CA2C, #$0000 >   ;05
+  current_zone < #$0000, #17, #04, #01, #0A, #01, #00, #$0000, &current_speed_01CA2C >   ;06
+  current_zone < #$0000, #0C, #0E, #0B, #01, #03, #00, &current_speed_01CA1C, #$0000 >   ;07
+  current_zone < #$0000, #0B, #0F, #01, #06, #00, #00, #$0000, &current_speed_01CA1C >   ;08
+  current_zone < #$0000, #06, #15, #05, #01, #02, #00, &current_speed_01CA2C, #$0000 >   ;09
+  current_zone < #$0000, #0B, #16, #01, #02, #00, #00, #$0000, &current_speed_01CA1C >   ;0A
+  current_zone < #$0000, #0C, #18, #0B, #01, #03, #00, &current_speed_01CA1C, #$0000 >   ;0B
+]
 
-binary_01C998 #AF01271A010D010000002CCAAF0127080109010000002CCAAF01051D0108010000002CCA0000271A010D000000001CCA000027080109000000001CCA0000051D0108000000001CCAFFFF
+current_zone_01C998 [
+  current_zone < #$01AF, #27, #1A, #01, #0D, #01, #00, #$0000, &current_speed_01CA2C >   ;00
+  current_zone < #$01AF, #27, #08, #01, #09, #01, #00, #$0000, &current_speed_01CA2C >   ;01
+  current_zone < #$01AF, #05, #1D, #01, #08, #01, #00, #$0000, &current_speed_01CA2C >   ;02
+  current_zone < #$0000, #27, #1A, #01, #0D, #00, #00, #$0000, &current_speed_01CA1C >   ;03
+  current_zone < #$0000, #27, #08, #01, #09, #00, #00, #$0000, &current_speed_01CA1C >   ;04
+  current_zone < #$0000, #05, #1D, #01, #08, #00, #00, #$0000, &current_speed_01CA1C >   ;05
+]
 
-binary_01C9E2 #AF01070D010A000000001CCA0000070D010A010000002CCAFFFF
+current_zone_01C9E2 [
+  current_zone < #$01AF, #07, #0D, #01, #0A, #00, #00, #$0000, &current_speed_01CA1C >   ;00
+  current_zone < #$0000, #07, #0D, #01, #0A, #01, #00, #$0000, &current_speed_01CA2C >   ;01
+]
 ---------------------------------------------
 
-byte_01C9FC [
-  #01   ;00
-  #01   ;01
-  #01   ;02
-  #01   ;03
-  #12   ;04
-  #02   ;05
-  #03   ;06
-  #01   ;07
-  #01   ;08
-  #01   ;09
-  #03   ;0A
-  #01   ;0B
-  #02   ;0C
-  #02   ;0D
-  #07   ;0E
-  #01   ;0F
-  #02   ;10
-  #01   ;11
-  #02   ;12
-  #01   ;13
-  #11   ;14
-  #02   ;15
-  #04   ;16
-  #01   ;17
-  #02   ;18
-  #01   ;19
-  #04   ;1A
-  #01   ;1B
-  #01   ;1C
-  #02   ;1D
-  #08   ;1E
-  #01   ;1F
-  #01   ;20
-  #01   ;21
-  #01   ;22
-  #01   ;23
-  #01   ;24
-  #01   ;25
-  #03   ;26
-  #01   ;27
-  #01   ;28
-  #01   ;29
-  #03   ;2A
-  #01   ;2B
-  #03   ;2C
-  #01   ;2D
-  #07   ;2E
-  #01   ;2F
-  #02   ;30
-  #01   ;31
-  #02   ;32
-  #01   ;33
-  #02   ;34
-  #01   ;35
-  #04   ;36
-  #01   ;37
-  #02   ;38
-  #01   ;39
-  #04   ;3A
-  #01   ;3B
-  #04   ;3C
-  #01   ;3D
-  #08   ;3E
-  #01   ;3F
+current_speed_01C9FC [
+  current_speed < #$0101, #$0101, #$0212, #$0103, #$0101, #$0103, #$0202, #$0107 >   ;00
+  current_speed < #$0102, #$0102, #$0211, #$0104, #$0102, #$0104, #$0201, #$0108 >   ;01
+]
+
+current_speed_01CA1C [
+  current_speed < #$0101, #$0101, #$0101, #$0103, #$0101, #$0103, #$0103, #$0107 >
+]
+
+current_speed_01CA2C [
+  current_speed < #$0102, #$0102, #$0102, #$0104, #$0102, #$0104, #$0104, #$0108 >
 ]
 ---------------------------------------------
 

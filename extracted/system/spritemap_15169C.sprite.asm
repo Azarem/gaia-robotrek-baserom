@@ -368,6 +368,6 @@ spritemap_15169C_sprite_group_00068A [
     sprite_part < #01, #06, #10, #00, #12, #$4A0E >   ;03
     sprite_part < #01, #02, #14, #0A, #08, #$0A4C >   ;04
     sprite_part < #00, #00, #1E, #12, #08, #$0A6A >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

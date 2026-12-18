@@ -528,6 +528,6 @@ spritemap_142EE6_sprite_group_00097E [
     sprite_part < #00, #18, #10, #08, #10, #$400A >   ;07
     sprite_part < #00, #10, #18, #08, #10, #$400B >   ;08
     sprite_part < #00, #08, #20, #08, #10, #$400C >   ;09
-    sprite_end <  >   ;0A
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

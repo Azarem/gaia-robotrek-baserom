@@ -245,6 +245,6 @@ spritemap_164E8D_sprite_group_000340 [
     sprite_part < #01, #01, #00, #00, #0F, #$0EA2 >   ;00
     sprite_part < #00, #00, #09, #10, #07, #$4EB5 >   ;01
     sprite_part < #00, #08, #01, #10, #07, #$4EB4 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

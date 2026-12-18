@@ -160,18 +160,17 @@
         "types": [ "Word", "Word", "Word", "&sprite_group2" ]
     },
     "sprite_end": {
-        "parent": "sprite_part",
+        "parent": "sprite_group",
         "discriminator": 65535,
         "types": [ ]
     },
     "sprite_group": {
-        "discriminator": 8,
-        "discriminatorLogic": "&",
-        "parent": "sprite_part",
-        "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "sprite_part" ]
+        "discriminator": 0,
+        "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "sprite_part[@12]" ]
     },
     "sprite_group2": {
-        "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "sprite_part2" ]
+        "discriminator": 0,
+        "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "sprite_part2[@16]" ]
     },
     "sprite_part": {
         "discriminator": 0,
@@ -182,7 +181,7 @@
         "types": [ "Byte", "Byte", "Byte", "Word" ]
     },
     "sprite_end2": {
-        "parent": "sprite_part2",
+        "parent": "sprite_group2",
         "discriminator": 65535,
         "types": [ ]
     },
@@ -276,7 +275,14 @@
     },
     "unk31": {
         "delimiter": 65535,
-        "types": [ "Word", "&Binary" ]
+        "types": [ "Word", "&current_zone" ]
+    },
+    "current_zone": {
+        "delimiter": 65535,
+        "types": [ "Word", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "&current_speed", "&current_speed" ]
+    },
+    "current_speed": {
+        "types": [ "Word", "Word", "Word", "Word", "Word", "Word", "Word", "Word" ]
     },
     "unk32": {
         "types": [ "Word", "Word" ]

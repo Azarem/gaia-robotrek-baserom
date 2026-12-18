@@ -348,6 +348,6 @@ spritemap_144037_sprite_group_00064E [
   sprite_group < #08, #17, #1B, #00, #F8, #F0, #01, #01, #F8, #F0, #20, #10, #02, [
     sprite_part < #01, #00, #0F, #00, #0B, #$4E4E >   ;00
     sprite_part < #01, #0F, #00, #00, #0B, #$4E2C >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

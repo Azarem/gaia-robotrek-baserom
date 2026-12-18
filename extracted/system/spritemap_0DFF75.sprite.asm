@@ -93,6 +93,6 @@ spritemap_0DFF75_sprite_group_0000EF [
     sprite_part < #01, #00, #00, #00, #12, #$00EE >   ;00
     sprite_part < #01, #00, #00, #09, #09, #$00E4 >   ;01
     sprite_part < #01, #00, #00, #12, #00, #$00EA >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -390,6 +390,6 @@ spritemap_1409BC_sprite_group_00076F [
     sprite_part < #00, #10, #00, #00, #15, #$4A28 >   ;00
     sprite_part < #00, #08, #08, #00, #15, #$4A29 >   ;01
     sprite_part < #00, #00, #10, #00, #15, #$4A2A >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

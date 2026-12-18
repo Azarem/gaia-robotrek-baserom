@@ -227,6 +227,6 @@ sprite_group2_1483A9 [
     sprite_part2 < #10, #30, #20, #$5DD6 >   ;27
     sprite_part2 < #08, #38, #20, #$5DD7 >   ;28
     sprite_part2 < #08, #38, #18, #$5DC7 >   ;29
-    sprite_end2 <  >   ;2A
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

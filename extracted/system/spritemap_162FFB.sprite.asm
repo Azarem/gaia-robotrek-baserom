@@ -235,6 +235,6 @@ spritemap_162FFB_sprite_group_0003CE [
     sprite_part < #00, #10, #00, #10, #08, #$4483 >   ;04
     sprite_part < #00, #0F, #01, #18, #00, #$4480 >   ;05
     sprite_part < #00, #07, #09, #18, #00, #$0480 >   ;06
-    sprite_end <  >   ;07
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -1045,6 +1045,6 @@ spritemap_1136D0_sprite_group_0018B0 [
     sprite_part < #01, #10, #00, #00, #18, #$4803 >   ;01
     sprite_part < #01, #10, #00, #10, #08, #$C803 >   ;02
     sprite_part < #01, #00, #10, #10, #08, #$8803 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

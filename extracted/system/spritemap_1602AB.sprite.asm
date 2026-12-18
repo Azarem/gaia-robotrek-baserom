@@ -307,6 +307,6 @@ spritemap_1602AB_sprite_group_00054E [
   sprite_group < #07, #37, #05, #05, #F0, #F0, #02, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #00, #00, #36, #00, #02, #$421C >   ;00
     sprite_part < #00, #36, #00, #02, #00, #$421D >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

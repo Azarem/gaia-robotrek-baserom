@@ -312,7 +312,7 @@ spritemap_156A38_sprite_group_0004F8 [
 
 spritemap_156A38_sprite_group_000513 [
   sprite_group < #08, #08, #15, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #05, #$0E2C >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #05, #$0E2C >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

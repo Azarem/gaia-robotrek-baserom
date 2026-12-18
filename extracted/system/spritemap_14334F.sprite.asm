@@ -396,6 +396,6 @@ spritemap_14334F_sprite_group_000705 [
     sprite_part < #01, #05, #16, #1A, #00, #$468C >   ;08
     sprite_part < #00, #15, #0E, #22, #00, #$469B >   ;09
     sprite_part < #00, #08, #1B, #12, #10, #$46F8 >   ;0A
-    sprite_end <  >   ;0B
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

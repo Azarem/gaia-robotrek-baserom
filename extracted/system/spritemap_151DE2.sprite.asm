@@ -529,6 +529,6 @@ spritemap_151DE2_sprite_group_00084B [
   sprite_group < #05, #03, #6E, #00, #F0, #F0, #02, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #00, #00, #00, #06, #60, #$0426 >   ;00
     sprite_part < #00, #00, #00, #00, #66, #$0436 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

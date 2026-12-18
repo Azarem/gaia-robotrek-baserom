@@ -35,6 +35,6 @@ sprite_group_12C80A [
     sprite_part < #01, #20, #10, #40, #10, #$0284 >   ;15
     sprite_part < #01, #30, #00, #40, #10, #$0286 >   ;16
     sprite_part < #01, #30, #00, #50, #00, #$02A6 >   ;17
-    sprite_end <  >   ;18
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

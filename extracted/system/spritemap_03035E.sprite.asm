@@ -181,6 +181,6 @@ spritemap_03035E_sprite_group_00021E [
     sprite_part < #01, #00, #00, #00, #08, #$44C6 >   ;00
     sprite_part < #00, #08, #00, #10, #00, #$04F1 >   ;01
     sprite_part < #00, #00, #08, #10, #00, #$04F0 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

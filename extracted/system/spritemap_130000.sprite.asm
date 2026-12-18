@@ -537,6 +537,6 @@ spritemap_130000_sprite_group_000BAE [
     sprite_part < #01, #10, #00, #10, #18, #$CAE6 >   ;01
     sprite_part < #01, #10, #00, #00, #28, #$0AE8 >   ;02
     sprite_part < #01, #00, #10, #10, #18, #$CAE8 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -253,6 +253,6 @@ spritemap_163F6C_sprite_group_0003DB [
     sprite_part < #00, #00, #10, #10, #09, #$4A03 >   ;03
     sprite_part < #00, #10, #00, #19, #00, #$4A02 >   ;04
     sprite_part < #00, #08, #08, #19, #00, #$0A02 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

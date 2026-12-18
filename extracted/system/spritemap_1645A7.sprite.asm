@@ -220,6 +220,6 @@ spritemap_1645A7_sprite_group_000328 [
   sprite_group < #04, #04, #30, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #00, #00, #00, #00, #28, #$02A1 >   ;00
     sprite_part < #00, #00, #00, #08, #20, #$02B1 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

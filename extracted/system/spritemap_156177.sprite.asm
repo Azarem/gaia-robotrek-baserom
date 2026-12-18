@@ -306,7 +306,7 @@ spritemap_156177_sprite_group_000521 [
 
 spritemap_156177_sprite_group_000535 [
   sprite_group < #08, #08, #0F, #01, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$C4E2 >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$C4E2 >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

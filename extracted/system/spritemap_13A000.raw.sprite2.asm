@@ -371,6 +371,6 @@ sprite_group2_13A5CF [
     sprite_part2 < #10, #08, #00, #$DDCF >   ;2D
     sprite_part2 < #08, #10, #00, #$9DCF >   ;2E
     sprite_part2 < #00, #18, #00, #$9DCE >   ;2F
-    sprite_end2 <  >   ;30
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

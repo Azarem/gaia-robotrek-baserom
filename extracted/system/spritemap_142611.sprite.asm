@@ -514,6 +514,6 @@ spritemap_142611_sprite_group_000929 [
     sprite_part < #00, #0D, #06, #13, #00, #$4A37 >   ;03
     sprite_part < #00, #05, #0E, #13, #00, #$4A37 >   ;04
     sprite_part < #01, #09, #02, #02, #09, #$4A06 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

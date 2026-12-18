@@ -557,6 +557,6 @@ spritemap_01046E_sprite_group_0007C5 [
     sprite_part < #00, #0A, #00, #06, #01, #$4839 >   ;01
     sprite_part < #00, #05, #05, #06, #01, #$483A >   ;02
     sprite_part < #00, #00, #0A, #07, #00, #$C838 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

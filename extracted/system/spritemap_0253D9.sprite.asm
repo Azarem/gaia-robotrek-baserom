@@ -308,6 +308,6 @@ spritemap_0253D9_sprite_group_00041D [
   sprite_group < #08, #09, #15, #01, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #01, #00, #00, #06, #$0800 >   ;00
     sprite_part < #01, #00, #01, #06, #00, #$4808 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

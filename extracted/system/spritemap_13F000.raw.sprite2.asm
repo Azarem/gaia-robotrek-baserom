@@ -144,6 +144,6 @@ sprite_group2_13F188 [
     sprite_part2 < #20, #20, #68, #$5DF6 >   ;2D
     sprite_part2 < #20, #20, #00, #$DDF6 >   ;2E
     sprite_part2 < #28, #18, #00, #$DDF5 >   ;2F
-    sprite_end2 <  >   ;30
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

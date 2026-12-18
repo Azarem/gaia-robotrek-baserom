@@ -789,6 +789,6 @@ sprite_group2_14AE2A [
     sprite_part2 < #08, #10, #88, #$1DD7 >   ;25
     sprite_part2 < #00, #18, #88, #$1DD6 >   ;26
     sprite_part2 < #00, #18, #80, #$1DC6 >   ;27
-    sprite_end2 <  >   ;28
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

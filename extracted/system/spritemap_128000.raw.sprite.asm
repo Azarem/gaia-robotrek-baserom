@@ -1035,6 +1035,6 @@ sprite_group_128F8A [
     sprite_part < #01, #00, #08, #00, #04, #$8EE2 >   ;00
     sprite_part < #00, #10, #00, #00, #0C, #$0EE3 >   ;01
     sprite_part < #00, #10, #00, #08, #04, #$0EF3 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

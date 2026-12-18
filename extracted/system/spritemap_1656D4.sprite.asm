@@ -173,6 +173,6 @@ spritemap_1656D4_sprite_group_00026D [
     sprite_part < #00, #00, #18, #18, #08, #$4E6F >   ;05
     sprite_part < #01, #08, #08, #18, #00, #$4E6D >   ;06
     sprite_part < #00, #08, #10, #10, #10, #$4E7C >   ;07
-    sprite_end <  >   ;08
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

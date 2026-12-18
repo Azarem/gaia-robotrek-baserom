@@ -469,7 +469,7 @@ spritemap_0D7B42_sprite_group_000860 [
 
 spritemap_0D7B42_sprite_group_0008B3 [
   sprite_group < #05, #0B, #18, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #08, #$44CA >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #08, #$44CA >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

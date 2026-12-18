@@ -161,6 +161,6 @@ spritemap_166D9F_sprite_group_000235 [
     sprite_part < #01, #00, #10, #00, #10, #$4C8A >   ;01
     sprite_part < #01, #00, #10, #10, #00, #$4CAE >   ;02
     sprite_part < #01, #10, #00, #10, #00, #$4CAC >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

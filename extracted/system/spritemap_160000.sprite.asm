@@ -268,6 +268,6 @@ spritemap_160000_sprite_group_000472 [
     sprite_part < #00, #10, #00, #10, #09, #$8C8D >   ;03
     sprite_part < #00, #10, #00, #08, #11, #$0C9D >   ;04
     sprite_part < #00, #10, #00, #00, #19, #$0C8D >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

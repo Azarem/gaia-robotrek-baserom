@@ -134,7 +134,7 @@ spritemap_107F2C_sprite_group_000180 [
 
 spritemap_107F2C_sprite_group_000194 [
   sprite_group < #09, #07, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$424E >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$424E >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

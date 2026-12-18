@@ -419,6 +419,6 @@ spritemap_1437A9_sprite_group_000777 [
     sprite_part < #01, #0D, #00, #10, #00, #$C280 >   ;01
     sprite_part < #01, #00, #0D, #00, #10, #$4282 >   ;02
     sprite_part < #01, #00, #0D, #10, #00, #$C282 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

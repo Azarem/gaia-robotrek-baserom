@@ -237,6 +237,6 @@ spritemap_1638DF_sprite_group_000338 [
     sprite_part < #00, #00, #0A, #08, #0B, #$04E3 >   ;00
     sprite_part < #01, #02, #00, #00, #0B, #$44E6 >   ;01
     sprite_part < #00, #05, #05, #13, #00, #$44F3 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

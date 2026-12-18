@@ -229,6 +229,6 @@ spritemap_14FEC5_sprite_group_0002A7 [
   sprite_group < #07, #09, #1A, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #00, #0A, #$4468 >   ;00
     sprite_part < #01, #00, #00, #0A, #00, #$4486 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

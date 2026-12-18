@@ -333,6 +333,6 @@ spritemap_1542E1_sprite_group_00057C [
     sprite_part < #01, #06, #00, #01, #00, #$02C8 >   ;00
     sprite_part < #00, #00, #0E, #00, #09, #$028D >   ;01
     sprite_part < #00, #00, #0E, #08, #01, #$029D >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

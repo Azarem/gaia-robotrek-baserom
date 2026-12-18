@@ -205,6 +205,6 @@ spritemap_057E2A_sprite_group_00030A [
     sprite_part < #01, #08, #08, #00, #21, #$40AB >   ;02
     sprite_part < #01, #10, #00, #10, #11, #$40CC >   ;03
     sprite_part < #01, #08, #08, #21, #00, #$00AD >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

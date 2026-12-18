@@ -129,6 +129,6 @@ sprite_group2_14B1DB [
     sprite_part2 < #28, #10, #08, #$9DEB >   ;29
     sprite_part2 < #28, #10, #00, #$9DFB >   ;2A
     sprite_part2 < #30, #08, #10, #$9DDC >   ;2B
-    sprite_end2 <  >   ;2C
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

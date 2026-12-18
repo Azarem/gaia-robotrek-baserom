@@ -812,6 +812,6 @@ sprite_group2_139EFF [
     sprite_part2 < #40, #00, #18, #$5DFD >   ;16
     sprite_part2 < #38, #08, #18, #$5DFE >   ;17
     sprite_part2 < #30, #10, #18, #$5DFF >   ;18
-    sprite_end2 <  >   ;19
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

@@ -45,5 +45,3 @@ actor_07DD6B [
 ]
 
 string_07DDF4 `[DEF][TPL:F][DLY:6]...........[N][PAU:1E]...[DLY:0]Akihabara...[END]`
-
-string_07DE19 `[DEF][N]Squeak! Squeak![END]`

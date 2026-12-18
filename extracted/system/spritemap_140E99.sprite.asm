@@ -447,6 +447,6 @@ spritemap_140E99_sprite_group_0007E8 [
   sprite_group < #08, #08, #25, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #0A, #0B, #$0EA6 >   ;00
     sprite_part < #01, #00, #00, #00, #15, #$4EA6 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

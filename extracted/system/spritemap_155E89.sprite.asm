@@ -371,7 +371,7 @@ spritemap_155E89_sprite_group_00067A [
 
 spritemap_155E89_sprite_group_00068E [
   sprite_group < #08, #08, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$C26A >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$C26A >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

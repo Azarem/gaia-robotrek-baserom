@@ -221,6 +221,6 @@ spritemap_13DEB8_sprite_group_0002A7 [
     sprite_part < #01, #05, #04, #0D, #00, #$0206 >   ;01
     sprite_part < #00, #11, #00, #00, #15, #$0226 >   ;02
     sprite_part < #00, #00, #11, #00, #15, #$4226 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

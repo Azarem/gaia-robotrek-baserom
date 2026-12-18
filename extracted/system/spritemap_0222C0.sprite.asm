@@ -451,6 +451,6 @@ spritemap_0222C0_sprite_group_00062F [
     sprite_part < #01, #00, #00, #00, #06, #$0E4A >   ;00
     sprite_part < #00, #08, #00, #09, #05, #$0E59 >   ;01
     sprite_part < #00, #00, #08, #09, #05, #$0E49 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

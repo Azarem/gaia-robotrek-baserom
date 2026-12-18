@@ -594,7 +594,7 @@ sprite_group2_14CB75 [
 
 sprite_group2_14CB8B [
   sprite_group2 < #00, #00, #08, #00, #18, #00, #00, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part2 < #00, #00, #00, #$19CA >   ;00
-    sprite_end2 <  >   ;01
-  ] >
+    sprite_part2 < #00, #00, #00, #$19CA >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

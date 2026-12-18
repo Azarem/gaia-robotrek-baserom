@@ -62,6 +62,6 @@ spritemap_138F97_sprite_group_00009A [
   sprite_group < #07, #09, #19, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #00, #09, #$08EA >   ;00
     sprite_part < #01, #00, #00, #09, #00, #$48EE >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

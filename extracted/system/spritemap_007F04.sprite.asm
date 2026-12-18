@@ -206,7 +206,7 @@ spritemap_007F04_sprite_group_0001FE [
 
 spritemap_007F04_sprite_group_000212 [
   sprite_group < #08, #08, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$004C >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$004C >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

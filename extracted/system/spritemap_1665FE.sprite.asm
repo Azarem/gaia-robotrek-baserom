@@ -156,6 +156,6 @@ spritemap_1665FE_sprite_group_000216 [
     sprite_part < #01, #00, #10, #10, #03, #$44CA >   ;01
     sprite_part < #01, #10, #00, #04, #0F, #$44EA >   ;02
     sprite_part < #01, #10, #00, #13, #00, #$C4EA >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

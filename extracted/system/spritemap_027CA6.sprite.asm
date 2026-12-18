@@ -202,6 +202,6 @@ spritemap_027CA6_sprite_group_00027A [
   sprite_group < #07, #09, #1D, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #0D, #00, #$466A >   ;00
     sprite_part < #01, #00, #00, #00, #0D, #$464C >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

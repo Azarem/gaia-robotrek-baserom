@@ -369,6 +369,6 @@ spritemap_141D0C_sprite_group_0006D6 [
     sprite_part < #00, #18, #08, #18, #10, #$4858 >   ;08
     sprite_part < #00, #00, #20, #08, #20, #$4857 >   ;09
     sprite_part < #00, #00, #20, #10, #18, #$4863 >   ;0A
-    sprite_end <  >   ;0B
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

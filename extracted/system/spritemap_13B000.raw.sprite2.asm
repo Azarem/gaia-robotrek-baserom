@@ -398,6 +398,6 @@ sprite_group2_13B6B1 [
     sprite_part2 < #28, #10, #10, #$5DF1 >   ;29
     sprite_part2 < #28, #10, #28, #$DDF1 >   ;2A
     sprite_part2 < #10, #28, #28, #$9DF1 >   ;2B
-    sprite_end2 <  >   ;2C
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

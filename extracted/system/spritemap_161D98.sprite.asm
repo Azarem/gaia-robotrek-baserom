@@ -235,7 +235,7 @@ spritemap_161D98_sprite_group_00042C [
 
 spritemap_161D98_sprite_group_000440 [
   sprite_group < #04, #04, #19, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #00, #00, #00, #00, #11, #$0A10 >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #00, #00, #00, #00, #11, #$0A10 >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

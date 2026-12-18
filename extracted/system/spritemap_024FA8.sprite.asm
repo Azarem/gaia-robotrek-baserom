@@ -361,6 +361,6 @@ spritemap_024FA8_sprite_group_00049C [
     sprite_part < #00, #01, #07, #13, #01, #$0458 >   ;00
     sprite_part < #01, #00, #00, #0C, #00, #$4422 >   ;01
     sprite_part < #01, #00, #00, #00, #0C, #$4404 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

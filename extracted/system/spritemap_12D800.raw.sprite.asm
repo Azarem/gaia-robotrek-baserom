@@ -280,6 +280,6 @@ sprite_group_12DC25 [
     sprite_part < #01, #00, #B0, #00, #20, #$4680 >   ;05
     sprite_part < #01, #98, #18, #00, #20, #$4686 >   ;06
     sprite_part < #01, #B0, #00, #00, #20, #$468C >   ;07
-    sprite_end <  >   ;08
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

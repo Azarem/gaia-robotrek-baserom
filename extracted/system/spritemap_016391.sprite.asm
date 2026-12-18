@@ -412,6 +412,6 @@ spritemap_016391_sprite_group_0005E5 [
     sprite_part < #00, #0D, #00, #07, #01, #$4839 >   ;01
     sprite_part < #00, #05, #08, #07, #01, #$483A >   ;02
     sprite_part < #00, #00, #0D, #08, #00, #$C838 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

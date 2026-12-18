@@ -293,6 +293,6 @@ spritemap_1611EF_sprite_group_000461 [
     sprite_part < #01, #10, #00, #00, #10, #$4A80 >   ;03
     sprite_part < #00, #08, #10, #08, #10, #$4ABF >   ;04
     sprite_part < #01, #00, #10, #00, #10, #$0A80 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

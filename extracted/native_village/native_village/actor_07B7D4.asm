@@ -1,6 +1,6 @@
 ?BANK 07
 
-?INCLUDE 'actor_07DD6B'
+?INCLUDE 'string_07DE19'
 ?INCLUDE 'village_relief_07B2DF'
 
 ---------------------------------------------
@@ -101,7 +101,7 @@ code_07B891 {
 
 code_07B896 {
     COP [branch_if_focus_id] ( #56, &code_07B8A0 )
-    COP [show_dialog] ( &actor_07DD6B.string_07DE19 )
+    COP [show_dialog] ( &string_07DE19 )
     RTL 
 }
 

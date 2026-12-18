@@ -415,7 +415,7 @@ spritemap_1448A8_sprite_group_000850 [
 
 spritemap_1448A8_sprite_group_000864 [
   sprite_group < #08, #08, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$06EC >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$06EC >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

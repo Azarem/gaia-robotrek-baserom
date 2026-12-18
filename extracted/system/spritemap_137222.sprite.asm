@@ -520,7 +520,7 @@ spritemap_137222_sprite_group_0009BC [
 
 spritemap_137222_sprite_group_0009D0 [
   sprite_group < #06, #0A, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$08C6 >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$08C6 >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

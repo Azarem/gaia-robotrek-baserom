@@ -137,6 +137,6 @@ spritemap_031C9E_sprite_group_0001D8 [
     sprite_part < #01, #00, #0F, #0D, #02, #$04EE >   ;00
     sprite_part < #01, #0F, #00, #0D, #02, #$44EE >   ;01
     sprite_part < #01, #07, #08, #00, #0F, #$04EC >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -207,7 +207,7 @@ spritemap_0308C4_sprite_group_00025F [
 
 spritemap_0308C4_sprite_group_00027A [
   sprite_group < #08, #08, #10, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #00, #$046E >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #00, #$046E >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

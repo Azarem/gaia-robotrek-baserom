@@ -165,6 +165,6 @@ spritemap_0321B0_sprite_group_000207 [
   sprite_group < #07, #09, #1B, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #02, [
     sprite_part < #01, #00, #00, #00, #0B, #$4044 >   ;00
     sprite_part < #01, #00, #00, #0B, #00, #$4062 >   ;01
-    sprite_end <  >   ;02
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

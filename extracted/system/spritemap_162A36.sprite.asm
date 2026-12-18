@@ -240,6 +240,6 @@ spritemap_162A36_sprite_group_0003FB [
     sprite_part < #01, #00, #0A, #00, #0E, #$402A >   ;02
     sprite_part < #01, #00, #0A, #0C, #02, #$4003 >   ;03
     sprite_part < #01, #0A, #00, #08, #06, #$4040 >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

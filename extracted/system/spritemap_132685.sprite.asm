@@ -497,6 +497,6 @@ spritemap_132685_sprite_group_000972 [
     sprite_part < #00, #08, #08, #10, #00, #$04BC >   ;02
     sprite_part < #00, #10, #00, #00, #10, #$049D >   ;03
     sprite_part < #00, #10, #00, #08, #08, #$04AD >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -242,6 +242,6 @@ spritemap_0E7DDA_sprite_group_000394 [
     sprite_part < #01, #00, #20, #00, #00, #$08A8 >   ;00
     sprite_part < #01, #10, #10, #00, #00, #$08AA >   ;01
     sprite_part < #01, #20, #00, #00, #00, #$08AC >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

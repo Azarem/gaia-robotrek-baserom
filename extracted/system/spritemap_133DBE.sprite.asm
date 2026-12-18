@@ -436,6 +436,6 @@ spritemap_133DBE_sprite_group_000888 [
     sprite_part < #01, #00, #10, #00, #18, #$46E7 >   ;03
     sprite_part < #00, #00, #18, #08, #18, #$46BB >   ;04
     sprite_part < #00, #18, #00, #08, #18, #$46B8 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

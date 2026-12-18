@@ -2,7 +2,7 @@
 
 ?INCLUDE 'actor_07B409'
 ?INCLUDE 'actor_07CC9E'
-?INCLUDE 'actor_07DD6B'
+?INCLUDE 'string_07DE19'
 ?INCLUDE 'village_relief_07B2DF'
 
 ---------------------------------------------
@@ -107,7 +107,7 @@ code_07BFE2 {
 
 code_07BFE7 {
     COP [branch_if_focus_id] ( #56, &code_07BFF1 )
-    COP [show_dialog] ( &actor_07DD6B.string_07DE19 )
+    COP [show_dialog] ( &string_07DE19 )
     RTL 
 }
 

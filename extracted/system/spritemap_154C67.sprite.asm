@@ -323,6 +323,6 @@ spritemap_154C67_sprite_group_00053C [
     sprite_part < #01, #00, #10, #0F, #11, #$8060 >   ;00
     sprite_part < #01, #10, #00, #10, #10, #$8062 >   ;01
     sprite_part < #01, #0A, #06, #00, #20, #$C05C >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -293,6 +293,6 @@ spritemap_15461A_sprite_group_0004DF [
     sprite_part < #00, #00, #1C, #13, #00, #$401A >   ;04
     sprite_part < #00, #1C, #00, #0E, #05, #$400D >   ;05
     sprite_part < #00, #14, #08, #0E, #05, #$401D >   ;06
-    sprite_end <  >   ;07
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -525,6 +525,6 @@ sprite_group2_13C898 [
     sprite_part2 < #20, #08, #40, #$5DF5 >   ;2D
     sprite_part2 < #10, #18, #40, #$1DF6 >   ;2E
     sprite_part2 < #18, #10, #40, #$5DF6 >   ;2F
-    sprite_end2 <  >   ;30
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

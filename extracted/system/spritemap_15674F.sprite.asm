@@ -283,7 +283,7 @@ spritemap_15674F_sprite_group_0004E3 [
 
 spritemap_15674F_sprite_group_0004F7 [
   sprite_group < #08, #08, #20, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #10, #$4A4C >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #10, #$4A4C >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

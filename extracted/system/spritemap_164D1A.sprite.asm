@@ -209,6 +209,6 @@ spritemap_164D1A_sprite_group_00032D [
     sprite_part < #00, #00, #10, #08, #00, #$4235 >   ;01
     sprite_part < #01, #08, #00, #00, #00, #$4223 >   ;02
     sprite_part < #00, #00, #10, #00, #08, #$4225 >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

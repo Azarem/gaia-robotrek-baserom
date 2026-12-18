@@ -514,6 +514,6 @@ spritemap_023A86_sprite_group_000636 [
     sprite_part < #01, #06, #00, #00, #0A, #$0806 >   ;00
     sprite_part < #01, #06, #00, #0A, #00, #$0828 >   ;01
     sprite_part < #00, #00, #0E, #06, #0C, #$082A >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

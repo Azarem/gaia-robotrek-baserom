@@ -301,6 +301,6 @@ spritemap_147D56_sprite_group_000505 [
     sprite_part < #01, #08, #00, #10, #07, #$4EE8 >   ;05
     sprite_part < #00, #00, #10, #10, #0F, #$4EED >   ;06
     sprite_part < #00, #00, #10, #18, #07, #$4EFD >   ;07
-    sprite_end <  >   ;08
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -167,6 +167,6 @@ spritemap_166B83_sprite_group_000258 [
     sprite_part < #00, #10, #08, #10, #00, #$4A8C >   ;02
     sprite_part < #00, #08, #10, #10, #00, #$0A8C >   ;03
     sprite_part < #01, #10, #00, #00, #08, #$4A8A >   ;04
-    sprite_end <  >   ;05
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

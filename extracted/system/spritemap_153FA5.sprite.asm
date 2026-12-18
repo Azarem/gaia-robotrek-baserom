@@ -317,6 +317,6 @@ spritemap_153FA5_sprite_group_00059B [
     sprite_part < #00, #08, #00, #00, #08, #$C4DD >   ;01
     sprite_part < #00, #00, #08, #00, #08, #$84DD >   ;02
     sprite_part < #00, #00, #08, #08, #00, #$84CD >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

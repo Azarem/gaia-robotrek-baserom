@@ -361,6 +361,6 @@ sprite_group2_13D674 [
     sprite_part2 < #10, #08, #00, #$5DC5 >   ;0D
     sprite_part2 < #10, #08, #18, #$DDC5 >   ;0E
     sprite_part2 < #08, #10, #18, #$9DC5 >   ;0F
-    sprite_end2 <  >   ;10
-  ] >
+  ] >   ;00
+  sprite_end2 <  >   ;01
 ]

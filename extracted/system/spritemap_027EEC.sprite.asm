@@ -186,6 +186,6 @@ spritemap_027EEC_sprite_group_000229 [
     sprite_part < #00, #08, #04, #08, #0B, #$C0E1 >   ;03
     sprite_part < #01, #04, #00, #00, #0B, #$00E2 >   ;04
     sprite_part < #01, #04, #00, #0B, #00, #$00E8 >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -193,6 +193,6 @@ spritemap_127EBB_sprite_group_000285 [
     sprite_part < #01, #08, #00, #10, #00, #$446D >   ;01
     sprite_part < #00, #00, #10, #10, #08, #$446F >   ;02
     sprite_part < #00, #00, #10, #18, #00, #$447F >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

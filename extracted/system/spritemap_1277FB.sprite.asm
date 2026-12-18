@@ -551,6 +551,6 @@ spritemap_1277FB_sprite_group_000AEF [
     sprite_part < #01, #02, #2B, #34, #00, #$0880 >   ;13
     sprite_part < #01, #01, #2C, #2B, #09, #$08A4 >   ;14
     sprite_part < #00, #01, #34, #24, #18, #$0848 >   ;15
-    sprite_end <  >   ;16
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

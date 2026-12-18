@@ -529,6 +529,6 @@ spritemap_130694_sprite_group_000A5E [
     sprite_part < #00, #07, #00, #00, #16, #$4CAD >   ;01
     sprite_part < #00, #07, #00, #08, #0E, #$4CBD >   ;02
     sprite_part < #00, #00, #07, #08, #0E, #$0CBD >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

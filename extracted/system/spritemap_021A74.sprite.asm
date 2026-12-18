@@ -355,7 +355,7 @@ spritemap_021A74_sprite_group_00050C [
 
 spritemap_021A74_sprite_group_000520 [
   sprite_group < #08, #08, #2A, #00, #F8, #F0, #01, #01, #F8, #F0, #10, #10, #01, [
-    sprite_part < #01, #00, #00, #00, #1A, #$8ECE >   ;00
-    sprite_end <  >   ;01
-  ] >
+    sprite_part < #01, #00, #00, #00, #1A, #$8ECE >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

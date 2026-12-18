@@ -51,6 +51,6 @@ spritemap_139F8F_sprite_group_00007A [
     sprite_part < #01, #02, #00, #00, #12, #$4AE8 >   ;00
     sprite_part < #01, #02, #00, #09, #09, #$4AE2 >   ;01
     sprite_part < #01, #00, #02, #12, #00, #$0AE6 >   ;02
-    sprite_end <  >   ;03
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

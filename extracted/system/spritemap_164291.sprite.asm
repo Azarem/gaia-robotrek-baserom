@@ -183,6 +183,6 @@ spritemap_164291_sprite_group_0002C1 [
     sprite_part < #00, #00, #10, #18, #00, #$481F >   ;03
     sprite_part < #00, #10, #00, #00, #18, #$480A >   ;04
     sprite_part < #00, #10, #00, #08, #10, #$481A >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

@@ -261,6 +261,6 @@ spritemap_1623FA_sprite_group_0003FB [
     sprite_part < #00, #00, #10, #00, #11, #$4ADC >   ;03
     sprite_part < #00, #10, #00, #00, #11, #$4ACC >   ;04
     sprite_part < #00, #08, #08, #00, #11, #$4ACE >   ;05
-    sprite_end <  >   ;06
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

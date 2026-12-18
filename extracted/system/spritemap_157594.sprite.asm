@@ -261,6 +261,6 @@ spritemap_157594_sprite_group_000429 [
     sprite_part < #00, #00, #08, #08, #00, #$007E >   ;01
     sprite_part < #00, #00, #08, #00, #08, #$007C >   ;02
     sprite_part < #00, #08, #00, #00, #08, #$007D >   ;03
-    sprite_end <  >   ;04
-  ] >
+  ] >   ;00
+  sprite_end <  >   ;01
 ]

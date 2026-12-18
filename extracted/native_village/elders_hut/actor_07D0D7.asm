@@ -1,5 +1,7 @@
-?INCLUDE 'actor_07DD6B'
+?BANK 07
+
 ?INCLUDE 'chunk_048000'
+?INCLUDE 'string_07DE19'
 
 ---------------------------------------------
 
@@ -89,7 +91,7 @@ code_07D1B3 {
 code_07D1CE {
     COP [branch_if_focus_id] ( #56, &code_07D1DD )
     COP [branch_if_focus_id] ( #4D, &code_07D1DD )
-    COP [show_dialog] ( &actor_07DD6B.string_07DE19 )
+    COP [show_dialog] ( &string_07DE19 )
     RTL 
 }
 
