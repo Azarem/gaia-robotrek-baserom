@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6DAE0,6D6D0,"[DF2]Come in, come in.[N]No, [PAU:1E]I was sure that[N]you would come.[FIN]Oh, I almost forgot.[N]My name is [PAL:2]Igor[PAL:0],[N][PAU:14]I'm in charge here.[N][PAL:2]Prinky[PAL:0] is my boss.[FIN]You're probably tired.[N]I'll prepare a room for[N]you to rest.[N]This way, please.[END]",[DF2]ようこそ おいでくださいました[N]いえ [PAU:1E]あなた樣がおいでになるのは[N]よおっく 知っておりましたですよ[FIN]もうしおくれました[N]わたくしの名は [PAL:2]イゴール[N][PAL:0][PAU:14]この館の 主であらせられる[N][PAL:2]ポリンキー[PAL:0]樣に 仕えております[FIN]ささ おつかれになったでしょう[N]お部屋を 用意いたしましたので[N]まずは お休みくださいませ[N]ご案内 いたしましょう˳[END],"Come in, come in.
+6DAE0,6D6D0,"[DF2]Come in, come in.[N]No, [PAU:1E]I was sure that[N]you would come.[FIN]Oh, I almost forgot.[N]My name is [PAL:2]Igor[PAL:0],[N][PAU:14]I'm in charge here.[N][PAL:2]Prinky[PAL:0] is my boss.[FIN]You're probably tired.[N]I'll prepare a room for[N]you to rest.[N]This way, please.[END]",[DF2]ようこそ おいでくださいました[N]いえ [PAU:1E]あなた様がおいでになるのは[N]よおっく 知っておりましたですよ[FIN]もうしおくれました[N]わたくしの名は [PAL:2]イゴール[N][PAL:0][PAU:14]この館の 主であらせられる[N][PAL:2]ポリンキー[PAL:0]様に 仕えております[FIN]ささ おつかれになったでしょう[N]お部屋を 用意いたしましたので[N]まずは お休みくださいませ[N]ご案内 いたしましょう。[END],"Come in, come in.
 No, I was sure that
 you would come.
 
@@ -12,15 +12,15 @@ You're probably tired.
 I'll prepare a room for
 you to rest.
 This way, please.","ようこそ おいでくださいました
-いえ あなた樣がおいでになるのは
+いえ あなた様がおいでになるのは
 よおっく 知っておりましたですよ
 
 もうしおくれました
 わたくしの名は イゴール
 この館の 主であらせられる
-ポリンキー樣に 仕えております
+ポリンキー様に 仕えております
 
 ささ おつかれになったでしょう
 お部屋を 用意いたしましたので
 まずは お休みくださいませ
-ご案内 いたしましょう˳",,
+ご案内 いたしましょう。",,

@@ -33,6 +33,6 @@ code_05CB4A {
     BRA loc_05CB2F
 }
 
-string_05CB50 `[DEF] [NAM:0] has found the[N][PAL:2] "Nice Ladyˮ book![PAL:0][FIN][PAL:2]Today's Menu:[N] Mushroom yogurt. From[N] now on, a healthy diet.[PAL:0][END]`
+string_05CB50 `[DEF] [NAM:0] has found the[N][PAL:2] “Nice Lady” book![PAL:0][FIN][PAL:2]Today's Menu:[N] Mushroom yogurt. From[N] now on, a healthy diet.[PAL:0][END]`
 
 string_05CBB4 `[DEF] Strange mushrooms, but[N] there's a lot of them...[END]`

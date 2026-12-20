@@ -1,9 +1,9 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-C9DFD,159C9E,[DF2].....[PAU:1E]Hah...[END],[DF2]·····[PAU:1E]はあっ·····[END],.....Hah...,·····はあっ·····,,
-C9E0C,159CAF,"[DEF]...Oh, a mouse![N]Get out of here![END]",[DEF]···ふんっ ネズミかっ![N]じゃまだっ!あっちへいけっ![END],"...Oh, a mouse!
-Get out of here!","···ふんっ ネズミかっ!
+C9DFD,159C9E,[DF2].....[PAU:1E]Hah...[END],[DF2]・・・・・[PAU:1E]はあっ・・・・・[END],.....Hah...,・・・・・はあっ・・・・・,,
+C9E0C,159CAF,"[DEF]...Oh, a mouse![N]Get out of here![END]",[DEF]・・・ふんっ ネズミかっ![N]じゃまだっ!あっちへいけっ![END],"...Oh, a mouse!
+Get out of here!","・・・ふんっ ネズミかっ!
 じゃまだっ!あっちへいけっ!",,
-C9E28,159CCF,[DEF]...[PAU:14]Oh! Oh! [PAU:14]It's you![FIN][DLY:1]Get out! Get out![N][DLY:0]An awful thing happened[N]to me because of you![FIN]The ship was wrecked. It[N]was a remote island - no[N]materials to repair it![N]Like salt in my wounds![END],[DEF]···[PAU:14]お·お·お·[PAU:14]お·お前はっ![FIN][DLY:1]出てけ 出てけ 出てけーっ![N][DLY:0]お前のせいで ひどい目に[N]あったんだっ![FIN]船は そうなんするわ[N]ついた所が へんぴな島で[N]修理する 部品はないわ![N]もう ふんだりけったりだっ![END],"...Oh! Oh! It's you!
+C9E28,159CCF,[DEF]...[PAU:14]Oh! Oh! [PAU:14]It's you![FIN][DLY:1]Get out! Get out![N][DLY:0]An awful thing happened[N]to me because of you![FIN]The ship was wrecked. It[N]was a remote island - no[N]materials to repair it![N]Like salt in my wounds![END],[DEF]・・・[PAU:14]お・お・お・[PAU:14]お・お前はっ![FIN][DLY:1]出てけ 出てけ 出てけーっ![N][DLY:0]お前のせいで ひどい目に[N]あったんだっ![FIN]船は そうなんするわ[N]ついた所が へんぴな島で[N]修理する 部品はないわ![N]もう ふんだりけったりだっ![END],"...Oh! Oh! It's you!
 
 Get out! Get out!
 An awful thing happened
@@ -12,7 +12,7 @@ to me because of you!
 The ship was wrecked. It
 was a remote island - no
 materials to repair it!
-Like salt in my wounds!","···お·お·お·お·お前はっ!
+Like salt in my wounds!","・・・お・お・お・お・お前はっ!
 
 出てけ 出てけ 出てけーっ!
 お前のせいで ひどい目に
@@ -45,7 +45,7 @@ I'll listen to you!","なにっ?熱病にきく花を
 スクラップ7だっ!
 それが 用意できたら
 話を きいてやらんでもないぞ!",,
-C9F6F,159E0F,"[DEF]That... [PAU:14]that's[N][PAL:2]Scrap 7[PAL:0]![N][PAU:1E]Give it to me![PAU:A] [PAU:A]Bring[N]it over here![FIN]What?![N][PAU:A]The Fever Flower?[FIN]It might not work, but[N][PAL:2]it grows under the tree[N]behind this house![PAL:0][PAU:14] [N]Help yourself![FIN] [NAM:0] has lost[N][PAL:2] Scrap 7[PAL:0]![FIN]All right...[N]Now I can get off[N]of this remote island![END]",[DEF]そ·[PAU:14]それは[N][PAL:2]スクラップ7[PAL:0]ではないかっ![N][PAU:1E]くれっ![PAU:A]いや [PAU:A]よこせっ![N]それを こっちへよこせっ![FIN]なにっ?![N][PAU:A]熱病にきく花をさがしてるだと?[FIN]熱病に きくかどうかは知らんが[N][PAL:2]花なら この家の裹の[N]木の下に生えておる![PAL:0][PAU:14]わかったら[N]さっさと それをよこせっ![FIN] [NAM:0]は[N][PAL:2] スクラップ7[PAL:0]を うばわれた![FIN]やれやれ···[N]これで このいまいましい[N]はなれ島から 出られるわい![END],"That... that's
+C9F6F,159E0F,"[DEF]That... [PAU:14]that's[N][PAL:2]Scrap 7[PAL:0]![N][PAU:1E]Give it to me![PAU:A] [PAU:A]Bring[N]it over here![FIN]What?![N][PAU:A]The Fever Flower?[FIN]It might not work, but[N][PAL:2]it grows under the tree[N]behind this house![PAL:0][PAU:14] [N]Help yourself![FIN] [NAM:0] has lost[N][PAL:2] Scrap 7[PAL:0]![FIN]All right...[N]Now I can get off[N]of this remote island![END]",[DEF]そ・[PAU:14]それは[N][PAL:2]スクラップ7[PAL:0]ではないかっ![N][PAU:1E]くれっ![PAU:A]いや [PAU:A]よこせっ![N]それを こっちへよこせっ![FIN]なにっ?![N][PAU:A]熱病にきく花をさがしてるだと?[FIN]熱病に きくかどうかは知らんが[N][PAL:2]花なら この家の裏の[N]木の下に生えておる![PAL:0][PAU:14]わかったら[N]さっさと それをよこせっ![FIN] [NAM:0]は[N][PAL:2] スクラップ7[PAL:0]を うばわれた![FIN]やれやれ・・・[N]これで このいまいましい[N]はなれ島から 出られるわい![END],"That... that's
 Scrap 7!
 Give it to me! Bring
 it over here!
@@ -63,7 +63,7 @@ Help yourself!
 
 All right...
 Now I can get off
-of this remote island!","そ·それは
+of this remote island!","そ・それは
 スクラップ7ではないかっ!
 くれっ!いや よこせっ!
 それを こっちへよこせっ!
@@ -72,14 +72,14 @@ of this remote island!","そ·それは
 熱病にきく花をさがしてるだと?
 
 熱病に きくかどうかは知らんが
-花なら この家の裹の
+花なら この家の裏の
 木の下に生えておる!わかったら
 さっさと それをよこせっ!
 
  HERONAMは
  スクラップ7を うばわれた!
 
-やれやれ···
+やれやれ・・・
 これで このいまいましい
 はなれ島から 出られるわい!",,
 CA054,159EF1,"[DFT]OK?![N][PAU:14]I'm not trying to[N]run away![N]If the user wants,[FIN]I'll be back with an[N]exciting new plan![N]Until then,[PAU:14] See ya![N][PAU:14]Wah hah hah![END]",[DFT]いいかっ?![N][PAU:14]別に 私はにげるわけではないぞ![N]ユーザーのみなさまの[N]あつーい リクエストがあれば[FIN]私はまた 新たな野望をもって[N]あらわれるであろうっ![N]その時まで[PAU:14] さらばだっ![N][PAU:14]むははははっ![END],"OK?!

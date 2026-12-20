@@ -37,12 +37,12 @@ so rude! Don't go!","てやんでいっ!
 最近の 若いもんはすぐに
 いそがしいで にげやがる!
 じゃまだじゃまだ 出ていきなっ!",,
-99D40,99B8E,[DEF][PAL:2]R & D[PAL:0] is → from the[N]Lunchroom.[N]Don't get lost.[END],[DEF][PAL:2]研究開発室[PAL:0]は 食堂を出て[N]→の方だからな[N]いいかい まちがえるんじゃねえぞ˳[END],"R & D is → from the
+99D40,99B8E,[DEF][PAL:2]R & D[PAL:0] is → from the[N]Lunchroom.[N]Don't get lost.[END],[DEF][PAL:2]研究開発室[PAL:0]は 食堂を出て[N]→の方だからな[N]いいかい まちがえるんじゃねえぞ。[END],"R & D is → from the
 Lunchroom.
 Don't get lost.","研究開発室は 食堂を出て
 →の方だからな
-いいかい まちがえるんじゃねえぞ˳",,
-99D6B,99BC5,"[DEF]Recently no one's coming[N]to eat. They're afraid[N]of the ferocious mice.[FIN]I can't help feeding[N]the mice. They never[N]complain, and they're[N]so polite.[END]",[DEF]最近よぉ きょう暴なネズミが[N]出るっつうんで みんなこわがって[N]だれも食事に こなくなっちまった[FIN]仕方ねえから ネズミどもに[N]めしを くわしてやってるんだ[N]ま 文句を言わねえ分[N]あいつらの方が かわいいもんさ˳[END],"Recently no one's coming
+いいかい まちがえるんじゃねえぞ。",,
+99D6B,99BC5,"[DEF]Recently no one's coming[N]to eat. They're afraid[N]of the ferocious mice.[FIN]I can't help feeding[N]the mice. They never[N]complain, and they're[N]so polite.[END]",[DEF]最近よぉ きょう暴なネズミが[N]出るっつうんで みんなこわがって[N]だれも食事に こなくなっちまった[FIN]仕方ねえから ネズミどもに[N]めしを くわしてやってるんだ[N]ま 文句を言わねえ分[N]あいつらの方が かわいいもんさ。[END],"Recently no one's coming
 to eat. They're afraid
 of the ferocious mice.
 
@@ -56,4 +56,4 @@ so polite.","最近よぉ きょう暴なネズミが
 仕方ねえから ネズミどもに
 めしを くわしてやってるんだ
 ま 文句を言わねえ分
-あいつらの方が かわいいもんさ˳",,
+あいつらの方が かわいいもんさ。",,

@@ -1,9 +1,9 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6B9FD,6B72E,[DEF]Ah![N]I... [PAU:1E]I can't move![END],[DEF]えーん[N]か·[PAU:1E]からだが 動かないよぉっ![END],"Ah!
+6B9FD,6B72E,[DEF]Ah![N]I... [PAU:1E]I can't move![END],[DEF]えーん[N]か・[PAU:1E]からだが 動かないよぉっ![END],"Ah!
 I... I can't move!","えーん
-か·からだが 動かないよぉっ!",,
-6BA13,6B748,[DFT]I.... [PAU:1E]I can move![END],[DFT]か·[PAU:1E]からだが 動くっ![END],I.... I can move!,か·からだが 動くっ!,,
-6BA26,6B758,"[DFT]Thank you for saving me.[N]That was a narrow escape.[FIN][TPL:0] is the key. I[N]was told that if I bring[N]it, I can be the leader of[N]the Hackers, but...[FIN]I'm quitting the Hackers[N]and going to look[N]for the simple life.[N][PAU:1E]Well, thank you.[END]",[DFT]助けてくれてありがとう[N]命びろいしたよ[FIN][TPL:0]って石を[N]持ってくれば ハッカーの幹部に[N]してやるって 言われたんだけど[N]もうこんな目は コリゴリだよ[FIN]おれは ハッカーなんかやめて[N]地味でいいから ささやかな幸せを[N]さがすことにするよ[N][PAU:1E]じゃあ ありがとうな˳[END],"Thank you for saving me.
+か・からだが 動かないよぉっ!",,
+6BA13,6B748,[DFT]I.... [PAU:1E]I can move![END],[DFT]か・[PAU:1E]からだが 動くっ![END],I.... I can move!,か・からだが 動くっ!,,
+6BA26,6B758,"[DFT]Thank you for saving me.[N]That was a narrow escape.[FIN][TPL:0] is the key. I[N]was told that if I bring[N]it, I can be the leader of[N]the Hackers, but...[FIN]I'm quitting the Hackers[N]and going to look[N]for the simple life.[N][PAU:1E]Well, thank you.[END]",[DFT]助けてくれてありがとう[N]命びろいしたよ[FIN][TPL:0]って石を[N]持ってくれば ハッカーの幹部に[N]してやるって 言われたんだけど[N]もうこんな目は コリゴリだよ[FIN]おれは ハッカーなんかやめて[N]地味でいいから ささやかな幸せを[N]さがすことにするよ[N][PAU:1E]じゃあ ありがとうな。[END],"Thank you for saving me.
 That was a narrow escape.
 
 Tetron is the key. I
@@ -25,8 +25,8 @@ Well, thank you.","助けてくれてありがとう
 おれは ハッカーなんかやめて
 地味でいいから ささやかな幸せを
 さがすことにするよ
-じゃあ ありがとうな˳",,
-6BC2D,6B942,"[DEF][PAL:3]I thought you'd come.[N][PAU:1E]Are you looking for this[N]stone, too?[FIN]But,[PAU:1E] don't try to fool me[N]just because I'm a doll.[N]I can change shape[N]thanks to this stone.[END]",[DEF][PAL:3]きっと くると思ってたわ[N][PAU:1E]あなたも この石を[N]さがしているんでしょ?[FIN]でもね [PAU:1E]アタシのことを[N]人形だからって バカにしちゃダメよ[N]アタシは この石のおかげで[N]こーんなものに 変身できるのよ˳[END],"I thought you'd come.
+じゃあ ありがとうな。",,
+6BC2D,6B942,"[DEF][PAL:3]I thought you'd come.[N][PAU:1E]Are you looking for this[N]stone, too?[FIN]But,[PAU:1E] don't try to fool me[N]just because I'm a doll.[N]I can change shape[N]thanks to this stone.[END]",[DEF][PAL:3]きっと くると思ってたわ[N][PAU:1E]あなたも この石を[N]さがしているんでしょ?[FIN]でもね [PAU:1E]アタシのことを[N]人形だからって バカにしちゃダメよ[N]アタシは この石のおかげで[N]こーんなものに 変身できるのよ。[END],"I thought you'd come.
 Are you looking for this
 stone, too?
 
@@ -40,34 +40,34 @@ thanks to this stone.","きっと くると思ってたわ
 でもね アタシのことを
 人形だからって バカにしちゃダメよ
 アタシは この石のおかげで
-こーんなものに 変身できるのよ˳",,
-6BCA4,6B9BA,"[DEF][PAL:3]Even if you ran,[N][PAU:1E]if I get your stone[N]I'll be able to[N]use more power.[END]",[DEF][PAL:3]せっかくにげたのに おバカさんね[N][PAU:1E]でも あなたの石ももらえれば[N]きっと もっと すごい力を[N]使えるようになるわね˳[END],"Even if you ran,
+こーんなものに 変身できるのよ。",,
+6BCA4,6B9BA,"[DEF][PAL:3]Even if you ran,[N][PAU:1E]if I get your stone[N]I'll be able to[N]use more power.[END]",[DEF][PAL:3]せっかくにげたのに おバカさんね[N][PAU:1E]でも あなたの石ももらえれば[N]きっと もっと すごい力を[N]使えるようになるわね。[END],"Even if you ran,
 if I get your stone
 I'll be able to
 use more power.","せっかくにげたのに おバカさんね
 でも あなたの石ももらえれば
 きっと もっと すごい力を
-使えるようになるわね˳",,
+使えるようになるわね。",,
 6BCDF,6B9FE,[DEF] [NAM:0] received [PAL:2]Stone 2[PAL:0]![DLY:0],[DEF] [NAM:0]は[N][PAL:2] 石2[PAL:0]を 手に入れた![DLY:0], HERONAM received Stone 2!," HERONAMは
  石2を 手に入れた!",,
-6BCF8,6BA19,[DEF] [NAM:0] found [PAL:2]Stone 2![N][PAL:0] but there was no room.[END],[DEF] [NAM:0]は[N][PAL:2] 石2[PAL:0]を みつけた![N] だが 持ち物がいっぱいだった˳[END]," HERONAM found Stone 2!
+6BCF8,6BA19,[DEF] [NAM:0] found [PAL:2]Stone 2![N][PAL:0] but there was no room.[END],[DEF] [NAM:0]は[N][PAL:2] 石2[PAL:0]を みつけた![N] だが 持ち物がいっぱいだった。[END]," HERONAM found Stone 2!
  but there was no room."," HERONAMは
  石2を みつけた!
- だが 持ち物がいっぱいだった˳",,
-6BD18,6BA42,[DEF][PAL:3]No![N][PAU:3C]I can change form from a[N]boring doll but...[PAL:0][END],[DEF][PAL:3]いやーんっ[N][PAU:3C]せっかく たいくつな人形から[N]変身できたのにぃ·······[PAL:0][END],"No!
+ だが 持ち物がいっぱいだった。",,
+6BD18,6BA42,[DEF][PAL:3]No![N][PAU:3C]I can change form from a[N]boring doll but...[PAL:0][END],[DEF][PAL:3]いやーんっ[N][PAU:3C]せっかく たいくつな人形から[N]変身できたのにぃ・・・・・・・[PAL:0][END],"No!
 I can change form from a
 boring doll but...","いやーんっ
 せっかく たいくつな人形から
-変身できたのにぃ·······",,
-6BD45,6BA74,[DF2][TPL:8]I found it.[PAU:1E] This is it. The[N][TPL:0] is hidden[N]in this doll...[END],[DF2][TPL:8]あった あった[N][PAU:1E]きっと これだな[N][TPL:0]が かくされている[N]人形って言うのは···˳[END],"Soldier:
+変身できたのにぃ・・・・・・・",,
+6BD45,6BA74,[DF2][TPL:8]I found it.[PAU:1E] This is it. The[N][TPL:0] is hidden[N]in this doll...[END],[DF2][TPL:8]あった あった[N][PAU:1E]きっと これだな[N][TPL:0]が かくされている[N]人形って言うのは・・・。[END],"Soldier:
 I found it. This is it. The
 Tetron is hidden
 in this doll...","戦闘員:
 あった あった
 きっと これだな
 ティアトロンが かくされている
-人形って言うのは···˳",,
-6BD79,6BAA6,[DF2][PAL:3]Hey! Idiot.[N]It's not that simple.[FIN]The stone hidden in my[N]body has given me a [N]strange power.[N]I can't give it to you.[FIN]Stay here.[N]You can join us later.[PAL:0][END],[DF2][PAL:3]うふふふ[N]かわいい おバカさんね[N]そんなに かんたんにはいかないわよ[FIN]アタシの体にかくされた 石はね[N]人形のアタシに[N]不思誄な 力をくれたのよ[N]アナタになんか あげられないわ[FIN]しばらく そうしてなさい[N]後で アタシたちの[N]仲間に 加えてあげるわね˳[PAL:0][END],"Hey! Idiot.
+人形って言うのは・・・。",,
+6BD79,6BAA6,[DF2][PAL:3]Hey! Idiot.[N]It's not that simple.[FIN]The stone hidden in my[N]body has given me a [N]strange power.[N]I can't give it to you.[FIN]Stay here.[N]You can join us later.[PAL:0][END],[DF2][PAL:3]うふふふ[N]かわいい おバカさんね[N]そんなに かんたんにはいかないわよ[FIN]アタシの体にかくされた 石はね[N]人形のアタシに[N]不思議な 力をくれたのよ[N]アナタになんか あげられないわ[FIN]しばらく そうしてなさい[N]後で アタシたちの[N]仲間に 加えてあげるわね。[PAL:0][END],"Hey! Idiot.
 It's not that simple.
 
 The stone hidden in my
@@ -82,13 +82,13 @@ You can join us later.","うふふふ
 
 アタシの体にかくされた 石はね
 人形のアタシに
-不思誄な 力をくれたのよ
+不思議な 力をくれたのよ
 アナタになんか あげられないわ
 
 しばらく そうしてなさい
 後で アタシたちの
-仲間に 加えてあげるわね˳",,
-6BEF9,6BC3B,"[DFT]How was it, Igor?[N][PAU:1E]He is a reliable kid.[FIN][PAL:2]Sir, [PAU:1E]I'm shocked.[N][PAU:1E]I was having trouble[N]with that doll, but...[FIN][PAL:0]Finally this house will[N]have the right time.[N][PAU:1E]I can keep my promise[N]to Rask, and rest.[END]",[DFT]どうであった イゴール[N][PAU:1E]まことに たのもしい少年ではないか[FIN][PAL:2]だんなさま [PAU:1E]おどろきましたな[N][PAU:1E]あの人形には ほとほと[N]手をやいておりましたのに···[FIN][PAL:0]これでこの館も 正しい時を[N]きざむことが できるだろう[N][PAU:1E]ラスク君との やくそくも守れ[N]ようやく 安らかにねむれるな˳[END],"How was it, Igor?
+仲間に 加えてあげるわね。",,
+6BEF9,6BC3B,"[DFT]How was it, Igor?[N][PAU:1E]He is a reliable kid.[FIN][PAL:2]Sir, [PAU:1E]I'm shocked.[N][PAU:1E]I was having trouble[N]with that doll, but...[FIN][PAL:0]Finally this house will[N]have the right time.[N][PAU:1E]I can keep my promise[N]to Rask, and rest.[END]",[DFT]どうであった イゴール[N][PAU:1E]まことに たのもしい少年ではないか[FIN][PAL:2]だんなさま [PAU:1E]おどろきましたな[N][PAU:1E]あの人形には ほとほと[N]手をやいておりましたのに・・・[FIN][PAL:0]これでこの館も 正しい時を[N]きざむことが できるだろう[N][PAU:1E]ラスク君との やくそくも守れ[N]ようやく 安らかにねむれるな。[END],"How was it, Igor?
 He is a reliable kid.
 
 Sir, I'm shocked.
@@ -103,12 +103,12 @@ to Rask, and rest.","どうであった イゴール
 
 だんなさま おどろきましたな
 あの人形には ほとほと
-手をやいておりましたのに···
+手をやいておりましたのに・・・
 
 これでこの館も 正しい時を
 きざむことが できるだろう
 ラスク君との やくそくも守れ
-ようやく 安らかにねむれるな˳",,
+ようやく 安らかにねむれるな。",,
 6BFE4,6BD1C,[DEF][TPL:4]I heard that![N]An exclusive![FIN]A stone called the[N][TPL:0] is the[N]goal of the Hackers!?[N]What a scoop![FIN]I'll go back and write[N]an article immediately!![END],[DEF][TPL:4]聞いたわっ!聞いたわっ![N]特ダネよっ![FIN]ハッカーの 目的は[N][TPL:0]とかいう名の[N]石っていうわけね!?[N]いいわいいわ 記事になるわっ![FIN]さっそく町に帰って[N]記事の用意をしなくちゃ!![END],"Mint:
 I heard that!
 An exclusive!

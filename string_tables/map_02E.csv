@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-69DEC,69CC1,"[DEF]Hey![N]Is someone there?[N]Raise the temperature of[N]the boiler a little.[FIN]Do you know how?[N][PAL:2]Push the boiler switch[N]there, and the[N]temperature will go up.[PAL:0][END]",[DEF]うぉーい[N]だれか そこにいるのかあ?[N]ちょっと ボイラーの[N]温度をあげてくれえ[FIN]温度のあげかたは わかるな?[N]そこにある [PAL:2]ボイラーの[N]スイッチをおすと[N]温度があがる[PAL:0]からな˳[END],"Hey!
+69DEC,69CC1,"[DEF]Hey![N]Is someone there?[N]Raise the temperature of[N]the boiler a little.[FIN]Do you know how?[N][PAL:2]Push the boiler switch[N]there, and the[N]temperature will go up.[PAL:0][END]",[DEF]うぉーい[N]だれか そこにいるのかあ?[N]ちょっと ボイラーの[N]温度をあげてくれえ[FIN]温度のあげかたは わかるな?[N]そこにある [PAL:2]ボイラーの[N]スイッチをおすと[N]温度があがる[PAL:0]からな。[END],"Hey!
 Is someone there?
 Raise the temperature of
 the boiler a little.
@@ -15,39 +15,39 @@ temperature will go up.","うぉーい
 温度のあげかたは わかるな?
 そこにある ボイラーの
 スイッチをおすと
-温度があがるからな˳",,
-69E73,69D2B,[DEF]Where is the switch??[N]You must be a new worker?[N]It's in the left rear.[N]Where the boiler is.[END],[DEF]スイッチがわからんのか?[N]さては 新入りだな?[N]そこの 左與にある[N]ボイラーの所にあるだろう˳[END],"Where is the switch??
+温度があがるからな。",,
+69E73,69D2B,[DEF]Where is the switch??[N]You must be a new worker?[N]It's in the left rear.[N]Where the boiler is.[END],[DEF]スイッチがわからんのか?[N]さては 新入りだな?[N]そこの 左奥にある[N]ボイラーの所にあるだろう。[END],"Where is the switch??
 You must be a new worker?
 It's in the left rear.
 Where the boiler is.","スイッチがわからんのか?
 さては 新入りだな?
-そこの 左與にある
-ボイラーの所にあるだろう˳",,
-69F22,69DD0,[PAU:1E][DEF]Hmmmm...[N]That feels good...[END],[PAU:1E][DEF]うーーーーーーーっ[N]いい感じになってきたなあ˳[END],"Hmmmm...
+そこの 左奥にある
+ボイラーの所にあるだろう。",,
+69F22,69DD0,[PAU:1E][DEF]Hmmmm...[N]That feels good...[END],[PAU:1E][DEF]うーーーーーーーっ[N]いい感じになってきたなあ。[END],"Hmmmm...
 That feels good...","うーーーーーーーっ
-いい感じになってきたなあ˳",,
+いい感じになってきたなあ。",,
 69F3E,69DEE,[PAU:1E][DEF]Uh-h-mmmmmm[N]Aaaaaaahh[N]Just right![END],[PAU:1E][DEF]うーーーーーーーっ[N]うーーーーーーーっ[N]きくなーーーーーっ![END],"Uh-h-mmmmmm
 Aaaaaaahh
 Just right!","うーーーーーーーっ
 うーーーーーーーっ
 きくなーーーーーっ!",,
-69F60,69E16,"[PAU:1E][DEF]Oh, no...[N]You raised it a little[N]too much![END]",[PAU:1E][DEF]お···おい[N]ち···ちょっと[N]温度あげすぎじゃないか?[END],"Oh, no...
+69F60,69E16,"[PAU:1E][DEF]Oh, no...[N]You raised it a little[N]too much![END]",[PAU:1E][DEF]お・・・おい[N]ち・・・ちょっと[N]温度あげすぎじゃないか?[END],"Oh, no...
 You raised it a little
-too much!","お···おい
-ち···ちょっと
+too much!","お・・・おい
+ち・・・ちょっと
 温度あげすぎじゃないか?",,
 69F88,69E38,[PAU:1E][DEF]Uh-h-mmmmmm[N]A little more.[N]Stop------![END],[PAU:1E][DEF]うーーーーーーーーっ[N]それ以上あげるのは[N]やめろーーーーーーっ![END],"Uh-h-mmmmmm
 A little more.
 Stop------!","うーーーーーーーーっ
 それ以上あげるのは
 やめろーーーーーーっ!",,
-69FAD,69E62,[PAU:1E][DEF].........[END],[PAU:1E][DEF]·········˳[END],.........,·········˳,,
+69FAD,69E62,[PAU:1E][DEF].........[END],[PAU:1E][DEF]・・・・・・・・・。[END],.........,・・・・・・・・・。,,
 6A06B,69F21,[DEF]Meta Crab! What are you[N]doing! It's time to[N]report! Hurry up![END],[DEF]メタクラブ!なにをしてやがる?[N]定時報告の時間だぞ[N]グズグズするんじゃねえぞ![END],"Meta Crab! What are you
 doing! It's time to
 report! Hurry up!","メタクラブ!なにをしてやがる?
 定時報告の時間だぞ
 グズグズするんじゃねえぞ!",,
-6A09F,69F54,"[DEF][DLY:6]..... What??[N][DLY:0]You haven't fixed[N]the screen yet?[N]Well, that's OK.[FIN]The [TPL:0] - [N]have you found it?[N] Yes.[N] What do you mean?",[DEF][DLY:6]······ん?[N][DLY:0]スクリーンを[N]まだなおしてねえのか?[N]ふんっ···まあいい[FIN]ところで [TPL:0]は[N]もう みつかったのか?[N] はい[N] なんのことでしょう?,"..... What??
+6A09F,69F54,"[DEF][DLY:6]..... What??[N][DLY:0]You haven't fixed[N]the screen yet?[N]Well, that's OK.[FIN]The [TPL:0] - [N]have you found it?[N] Yes.[N] What do you mean?",[DEF][DLY:6]・・・・・・ん?[N][DLY:0]スクリーンを[N]まだなおしてねえのか?[N]ふんっ・・・まあいい[FIN]ところで [TPL:0]は[N]もう みつかったのか?[N] はい[N] なんのことでしょう?,"..... What??
 You haven't fixed
 the screen yet?
 Well, that's OK.
@@ -55,10 +55,10 @@ Well, that's OK.
 The Tetron - 
 have you found it?
  Yes.
- What do you mean?","······ん?
+ What do you mean?","・・・・・・ん?
 スクリーンを
 まだなおしてねえのか?
-ふんっ···まあいい
+ふんっ・・・まあいい
 
 ところで ティアトロンは
 もう みつかったのか?
@@ -116,10 +116,10 @@ the next information!","なにを ねぼけてやがる?
 カニすきに しちまうぞ!
 わかったら さっさと行け
 次の報告は わすれるんじゃねえぞ!",,
-6A233,6A0C3,[DEF]Where are you going?[N]You must really think[N]you're someone important[N]to ignore me.[END],[DEF]おいっ どこへ行くんだ?[N]この ブラックモア樣を[N]無視するとは[N]お前も えらくなったじゃねえか˳[END],"Where are you going?
+6A233,6A0C3,[DEF]Where are you going?[N]You must really think[N]you're someone important[N]to ignore me.[END],[DEF]おいっ どこへ行くんだ?[N]この ブラックモア様を[N]無視するとは[N]お前も えらくなったじゃねえか。[END],"Where are you going?
 You must really think
 you're someone important
 to ignore me.","おいっ どこへ行くんだ?
-この ブラックモア樣を
+この ブラックモア様を
 無視するとは
-お前も えらくなったじゃねえか˳",,
+お前も えらくなったじゃねえか。",,

@@ -123,7 +123,7 @@ string_05B3D0 `[DEF]On Choco,[N]the,[PAL:2] Hackers[PAL:0] have[N]launched an at
 
 string_05B473 `[DEF][TPL:15][DLY:1]Princess![PAU:28] I'll tell him!![N][PAU:28][DLY:0]Your explanation[N]would take so long.[NXT]`
 
-string_05B4AD `[DEF]A [TPL:0] is[N]now in your possession.[N]"Use its powerˮ, [PAL:3]Cookie[PAL:0]'s[N]will said.[FIN]The Hackers have a[N][PAL:2]Fortress[PAL:0] with a[N]strong power. We need the[N][TPL:0] to destroy it.[FIN][TPL:2]Uhn...[N][PAU:1E]It's hard to believe...[FIN][TPL:15]But it's true.[N]In exchange, I[N]will give you this.[FIN]If you help me, you[N]can use this.[N]This will take you to[N]Choco.[NXT]`
+string_05B4AD `[DEF]A [TPL:0] is[N]now in your possession.[N]“Use its power”, [PAL:3]Cookie[PAL:0]'s[N]will said.[FIN]The Hackers have a[N][PAL:2]Fortress[PAL:0] with a[N]strong power. We need the[N][TPL:0] to destroy it.[FIN][TPL:2]Uhn...[N][PAU:1E]It's hard to believe...[FIN][TPL:15]But it's true.[N]In exchange, I[N]will give you this.[FIN]If you help me, you[N]can use this.[N]This will take you to[N]Choco.[NXT]`
 
 string_05B59B `[DEF] [NAM:0] has gotten[N] the [PAL:2]Spaceship[PAL:0]!`
 

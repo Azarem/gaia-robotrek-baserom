@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-8B7E2,8E6B0,"[DEF][TPL:E][NAM:0], welcome. Come in.[N]I was sure that[N]you would come.[FIN]My Consul will give you[N]the details. Please[N]ask him.[END]",[DEF][TPL:E][NAM:0]樣[N]ようこそ おいでくださいました[N]きっと 来てくださると[N]おもっていましたわ[FIN]くわしい話は[N]じいが してくれます[N]どうぞ じいに聞いてくださいませ˳[END],"Tira:
+8B7E2,8E6B0,"[DEF][TPL:E][NAM:0], welcome. Come in.[N]I was sure that[N]you would come.[FIN]My Consul will give you[N]the details. Please[N]ask him.[END]",[DEF][TPL:E][NAM:0]様[N]ようこそ おいでくださいました[N]きっと 来てくださると[N]おもっていましたわ[FIN]くわしい話は[N]じいが してくれます[N]どうぞ じいに聞いてくださいませ。[END],"Tira:
 HERONAM, welcome. Come in.
 I was sure that
 you would come.
@@ -7,34 +7,34 @@ you would come.
 My Consul will give you
 the details. Please
 ask him.","ティラミス:
-HERONAM樣
+HERONAM様
 ようこそ おいでくださいました
 きっと 来てくださると
 おもっていましたわ
 
 くわしい話は
 じいが してくれます
-どうぞ じいに聞いてくださいませ˳",,
-8B83A,8E705,"[DEF][TPL:E]Really, [NAM:0],[N]you're strange. Why do[N]you have such a thing?[END]",[DEF][TPL:E]本当に [NAM:0]樣は[N]ふしぎな方で いらっしゃるのですね[N]なぜ あんなものをお持ちでしたの?[END],"Tira:
+どうぞ じいに聞いてくださいませ。",,
+8B83A,8E705,"[DEF][TPL:E]Really, [NAM:0],[N]you're strange. Why do[N]you have such a thing?[END]",[DEF][TPL:E]本当に [NAM:0]様は[N]ふしぎな方で いらっしゃるのですね[N]なぜ あんなものをお持ちでしたの?[END],"Tira:
 Really, HERONAM,
 you're strange. Why do
 you have such a thing?","ティラミス:
-本当に HERONAM樣は
+本当に HERONAM様は
 ふしぎな方で いらっしゃるのですね
 なぜ あんなものをお持ちでしたの?",,
-8B868,8E73A,"[DEF][TPL:E]Consul, [PAU:1E]I'm going[N]to the Lab, too[N]I'll be right back.[END]",[DEF][TPL:E]じい [PAU:1E]わたしも[N]研究室を 見てまいります[N]すぐに もどります˳[END],"Tira:
+8B868,8E73A,"[DEF][TPL:E]Consul, [PAU:1E]I'm going[N]to the Lab, too[N]I'll be right back.[END]",[DEF][TPL:E]じい [PAU:1E]わたしも[N]研究室を 見てまいります[N]すぐに もどります。[END],"Tira:
 Consul, I'm going
 to the Lab, too
 I'll be right back.","ティラミス:
 じい わたしも
 研究室を 見てまいります
-すぐに もどります˳",,
-8B89C,8E763,[DEF][TPL:15]Princess! Don't[N]bother with that![END],[DEF][TPL:15]姫樣!あまりおじゃまを[N]いたしなさいますな![END],"Valet:
+すぐに もどります。",,
+8B89C,8E763,[DEF][TPL:15]Princess! Don't[N]bother with that![END],[DEF][TPL:15]姫様!あまりおじゃまを[N]いたしなさいますな![END],"Valet:
 Princess! Don't
 bother with that!","じいや:
-姫樣!あまりおじゃまを
+姫様!あまりおじゃまを
 いたしなさいますな!",,
-8B951,8E814,[DEF][TPL:15]Welcome.[N]This is Choco's Lab Chief.[FIN]Please give the Tetron[N]to him.[N]He'll take care of it.[END],[DEF][TPL:15]ようこそ おいでくださいました[N]さっそくですが となりの者が[N]ショコラ星の 研究所長です[FIN]彼に ティアトロンを[N]おあずけください[N]なにとぞ よろしくおねがいします˳[END],"Valet:
+8B951,8E814,[DEF][TPL:15]Welcome.[N]This is Choco's Lab Chief.[FIN]Please give the Tetron[N]to him.[N]He'll take care of it.[END],[DEF][TPL:15]ようこそ おいでくださいました[N]さっそくですが となりの者が[N]ショコラ星の 研究所長です[FIN]彼に ティアトロンを[N]おあずけください[N]なにとぞ よろしくおねがいします。[END],"Valet:
 Welcome.
 This is Choco's Lab Chief.
 
@@ -47,8 +47,8 @@ He'll take care of it.","じいや:
 
 彼に ティアトロンを
 おあずけください
-なにとぞ よろしくおねがいします˳",,
-8B99B,8E875,"[DEF][TPL:15]The [TPL:0] will[N]be combined, bringing[N]back their former power.[FIN][NAM:0], [N]would you like to[N]take a look, too?[END]",[DEF][TPL:15]彼らは [TPL:0]をひとつにし[N]かつての力を[N]みちびき出してくれるでしょう[FIN][NAM:0]樣も[N]その樣を ごらんになっては[N]いかがですか?[END],"Valet:
+なにとぞ よろしくおねがいします。",,
+8B99B,8E875,"[DEF][TPL:15]The [TPL:0] will[N]be combined, bringing[N]back their former power.[FIN][NAM:0], [N]would you like to[N]take a look, too?[END]",[DEF][TPL:15]彼らは [TPL:0]をひとつにし[N]かつての力を[N]みちびき出してくれるでしょう[FIN][NAM:0]様も[N]その様を ごらんになっては[N]いかがですか?[END],"Valet:
 The Tetron will
 be combined, bringing
 back their former power.
@@ -60,10 +60,10 @@ take a look, too?","じいや:
 かつての力を
 みちびき出してくれるでしょう
 
-HERONAM樣も
-その樣を ごらんになっては
+HERONAM様も
+その様を ごらんになっては
 いかがですか?",,
-8B9ED,8E8BB,[DEF][TPL:15]Oh... how embarrassing...[N][PAU:1E]When you get old you can't[N]stand up for long...[FIN]Did you see the Lab?[N]I hope they get something[N]from the Tetron...[FIN]Gateau from the Lab?[N][PAU:1E]He's a hard worker. I[N]think Tira's kind of[N]interested in him.[FIN]I heard about someone[N]with the same name who[N]tried to steal the Tetron.[N][PAU:1E]Maybe just a coincidence.[END],[DEF][TPL:15]あ·いや·おはずかしい所を···[N][PAU:1E]年をとると 立っているのが[N]つらくなりまして···[FIN]研究所は ごらんになりましたかな?[N]これで ティアトロンから[N]よき知らせが 得られれば···[FIN]研究員の ガトーですか?[N][PAU:1E]あれは まじめなよい青年ですよ[N]ティラミス樣も あれのことを[N]たいへん 気に入っておりましてな[FIN]たしかに昔 ティアトロンを[N]うばおうとしていた者が[N]同じ名だったとはきいておりますが[N][PAU:1E]単なる ぐうぜんでございましょう˳[END],"Valet:
+8B9ED,8E8BB,[DEF][TPL:15]Oh... how embarrassing...[N][PAU:1E]When you get old you can't[N]stand up for long...[FIN]Did you see the Lab?[N]I hope they get something[N]from the Tetron...[FIN]Gateau from the Lab?[N][PAU:1E]He's a hard worker. I[N]think Tira's kind of[N]interested in him.[FIN]I heard about someone[N]with the same name who[N]tried to steal the Tetron.[N][PAU:1E]Maybe just a coincidence.[END],[DEF][TPL:15]あ・いや・おはずかしい所を・・・[N][PAU:1E]年をとると 立っているのが[N]つらくなりまして・・・[FIN]研究所は ごらんになりましたかな?[N]これで ティアトロンから[N]よき知らせが 得られれば・・・[FIN]研究員の ガトーですか?[N][PAU:1E]あれは まじめなよい青年ですよ[N]ティラミス様も あれのことを[N]たいへん 気に入っておりましてな[FIN]たしかに昔 ティアトロンを[N]うばおうとしていた者が[N]同じ名だったとはきいておりますが[N][PAU:1E]単なる ぐうぜんでございましょう。[END],"Valet:
 Oh... how embarrassing...
 When you get old you can't
 stand up for long...
@@ -81,31 +81,31 @@ I heard about someone
 with the same name who
 tried to steal the Tetron.
 Maybe just a coincidence.","じいや:
-あ·いや·おはずかしい所を···
+あ・いや・おはずかしい所を・・・
 年をとると 立っているのが
-つらくなりまして···
+つらくなりまして・・・
 
 研究所は ごらんになりましたかな?
 これで ティアトロンから
-よき知らせが 得られれば···
+よき知らせが 得られれば・・・
 
 研究員の ガトーですか?
 あれは まじめなよい青年ですよ
-ティラミス樣も あれのことを
+ティラミス様も あれのことを
 たいへん 気に入っておりましてな
 
 たしかに昔 ティアトロンを
 うばおうとしていた者が
 同じ名だったとはきいておりますが
-単なる ぐうぜんでございましょう˳",,
-8BAF4,8E9B5,[DEF][TPL:15]Now I can see a[N]ray of hope.[N]Thank you.[END],[DEF][TPL:15]これで 希望の光が[N]見えてまいりました[N]ありがとうございます˳[END],"Valet:
+単なる ぐうぜんでございましょう。",,
+8BAF4,8E9B5,[DEF][TPL:15]Now I can see a[N]ray of hope.[N]Thank you.[END],[DEF][TPL:15]これで 希望の光が[N]見えてまいりました[N]ありがとうございます。[END],"Valet:
 Now I can see a
 ray of hope.
 Thank you.","じいや:
 これで 希望の光が
 見えてまいりました
-ありがとうございます˳",,
-8BC68,8EB2F,"[DEF][NAM:0], [PAU:1E]I'll take the [N][TPL:0] if [N]that's OK with you.[FIN]The [TPL:0][N]shows the flow of time,[N]I've heard.[FIN]The [TPL:0] will[N]show the Fortress's weak[N]points, so we can develop[N]weapons to defeat it.[FIN][N] [NAM:0] handed over[N][PAL:2] Stone 1[PAL:0]![FIN][N] [NAM:0]handed over[N][PAL:2] Stone 2[PAL:0]![FIN][N] [NAM:0] handed over[N][PAL:2] Stone 3[PAL:0]![FIN]You have[N][PAU:1E]something unusual.[N][PAL:2]Scrap A [PAL:0]is a [TPL:1A] part.[FIN]I'm studying robots.[N]Let me see it.[N] For a moment.[N] ...No.",[DEF][NAM:0]樣 [PAU:1E]早速ですが[N][TPL:0]をおあずかりして[N]よろしいですか?[FIN]この[TPL:0]は[N]時の流れをうつしだすことのできる[N]発明品だと 聞いています[FIN]この[TPL:0]から あの要塞の[N]弱点を うつしだし[N]あれに 対こうできるものを[N]発明することができるはずです[FIN][N] [NAM:0]は[N][PAL:2] 石1[PAL:0]を わたした[FIN][N] [NAM:0]は[N][PAL:2] 石2[PAL:0]を わたした[FIN][N] [NAM:0]は[N][PAL:2] 石3[PAL:0]を わたした[FIN]···おや?[N][PAU:1E]かわったものを おもちですね[N]その[PAL:2]スクラップA[PAL:0]ですよ[N][TPL:1A]の スクラップですね[FIN]私は ロボットの研究もしてましてね[N]参考に 見せていただけませんか?[N] ちょっとだけだよ[N] ······やだ,"HERONAM, I'll take the 
+ありがとうございます。",,
+8BC68,8EB2F,"[DEF][NAM:0], [PAU:1E]I'll take the [N][TPL:0] if [N]that's OK with you.[FIN]The [TPL:0][N]shows the flow of time,[N]I've heard.[FIN]The [TPL:0] will[N]show the Fortress's weak[N]points, so we can develop[N]weapons to defeat it.[FIN][N] [NAM:0] handed over[N][PAL:2] Stone 1[PAL:0]![FIN][N] [NAM:0]handed over[N][PAL:2] Stone 2[PAL:0]![FIN][N] [NAM:0] handed over[N][PAL:2] Stone 3[PAL:0]![FIN]You have[N][PAU:1E]something unusual.[N][PAL:2]Scrap A [PAL:0]is a [TPL:1A] part.[FIN]I'm studying robots.[N]Let me see it.[N] For a moment.[N] ...No.",[DEF][NAM:0]様 [PAU:1E]早速ですが[N][TPL:0]をおあずかりして[N]よろしいですか?[FIN]この[TPL:0]は[N]時の流れをうつしだすことのできる[N]発明品だと 聞いています[FIN]この[TPL:0]から あの要塞の[N]弱点を うつしだし[N]あれに 対こうできるものを[N]発明することができるはずです[FIN][N] [NAM:0]は[N][PAL:2] 石1[PAL:0]を わたした[FIN][N] [NAM:0]は[N][PAL:2] 石2[PAL:0]を わたした[FIN][N] [NAM:0]は[N][PAL:2] 石3[PAL:0]を わたした[FIN]・・・おや?[N][PAU:1E]かわったものを おもちですね[N]その[PAL:2]スクラップA[PAL:0]ですよ[N][TPL:1A]の スクラップですね[FIN]私は ロボットの研究もしてましてね[N]参考に 見せていただけませんか?[N] ちょっとだけだよ[N] ・・・・・・やだ,"HERONAM, I'll take the 
 Tetron if 
 that's OK with you.
 
@@ -137,7 +137,7 @@ Scrap A is a Robot part.
 I'm studying robots.
 Let me see it.
  For a moment.
- ...No.","HERONAM樣 早速ですが
+ ...No.","HERONAM様 早速ですが
 ティアトロンをおあずかりして
 よろしいですか?
 
@@ -162,7 +162,7 @@ Let me see it.
  HERONAMは
  石3を わたした
 
-···おや?
+・・・おや?
 かわったものを おもちですね
 そのスクラップAですよ
 ロボットの スクラップですね
@@ -170,8 +170,8 @@ Let me see it.
 私は ロボットの研究もしてましてね
 参考に 見せていただけませんか?
  ちょっとだけだよ
- ······やだ",,
-8BDAA,8EC6F,[CLR]Really? [PAU:1E]Thank you.[N]I'm looking for ideas[N]for inventions.[FIN] [NAM:0] loaned him [N][PAL:2] Scrap A[PAL:0].[FIN]Let me borrow it.[N]I'm from the Lab.[N]I'd like to observe it.[END],[CLR]本当ですか?[PAU:1E]ありがとうございます[N]いろんなものを 調べることが[N]発明の ヒントになりますからね[FIN] [NAM:0]は[N][PAL:2] スクラップA[PAL:0]を お貸しした[FIN]では 少しの間お借りします[N]私は 研究所の方にいますので[N]ぜひ 見学にいらしてください˳[END],"Really? Thank you.
+ ・・・・・・やだ",,
+8BDAA,8EC6F,[CLR]Really? [PAU:1E]Thank you.[N]I'm looking for ideas[N]for inventions.[FIN] [NAM:0] loaned him [N][PAL:2] Scrap A[PAL:0].[FIN]Let me borrow it.[N]I'm from the Lab.[N]I'd like to observe it.[END],[CLR]本当ですか?[PAU:1E]ありがとうございます[N]いろんなものを 調べることが[N]発明の ヒントになりますからね[FIN] [NAM:0]は[N][PAL:2] スクラップA[PAL:0]を お貸しした[FIN]では 少しの間お借りします[N]私は 研究所の方にいますので[N]ぜひ 見学にいらしてください。[END],"Really? Thank you.
 I'm looking for ideas
 for inventions.
 
@@ -189,22 +189,22 @@ I'd like to observe it.","本当ですか?ありがとうございます
 
 では 少しの間お借りします
 私は 研究所の方にいますので
-ぜひ 見学にいらしてください˳",,
-8BE20,8ECFB,"[CLR]When you say that, I[N]want to see it more![N] For a minute.[N] No way!.",[CLR]そういわれると ますます[N]見たくなるなあ おねがいしますよ![N] ちょっとだけだよ[N] ······やだ,"When you say that, I
+ぜひ 見学にいらしてください。",,
+8BE20,8ECFB,"[CLR]When you say that, I[N]want to see it more![N] For a minute.[N] No way!.",[CLR]そういわれると ますます[N]見たくなるなあ おねがいしますよ![N] ちょっとだけだよ[N] ・・・・・・やだ,"When you say that, I
 want to see it more!
  For a minute.
  No way!.","そういわれると ますます
 見たくなるなあ おねがいしますよ!
  ちょっとだけだよ
- ······やだ",,
-8BE5A,8ED30,"[DFT][TPL:19]This is terrible! The[N]Tetron, [PAU:1E]Tira, [N][PAU:1E]Gateau... [PAU:1E]All missing![NXT]",[DFT][TPL:19]た·大変です![N]ティアトロンと[PAU:1E] ティラミス樣と[N][PAU:1E]ガトーが [PAU:1E]き·消えました![NXT],"Chief:
+ ・・・・・・やだ",,
+8BE5A,8ED30,"[DFT][TPL:19]This is terrible! The[N]Tetron, [PAU:1E]Tira, [N][PAU:1E]Gateau... [PAU:1E]All missing![NXT]",[DFT][TPL:19]た・大変です![N]ティアトロンと[PAU:1E] ティラミス様と[N][PAU:1E]ガトーが [PAU:1E]き・消えました![NXT],"Chief:
 This is terrible! The
 Tetron, Tira, 
 Gateau... All missing!","研究所長:
-た·大変です!
-ティアトロンと ティラミス樣と
-ガトーが き·消えました!",,
-8BE9C,8ED69,"[DFT][TPL:15]What??[N]Explain it to me.[FIN][TPL:19]I was away from my[N]desk for a moment, and[N]he got out of the Lab![FIN][TPL:15]Don't just stand there![N]Look for them![END]",[DFT][TPL:15]な·なんと!?[N]どういうことだ?説明してみろ˳[FIN][TPL:19]そ·それが···[N]私が 少し席をはずした間に[N]研究所の外に 出たらしいのです˳[FIN][TPL:15]なんということだ![N]さがせ!いそいでさがすのだ![END],"Valet:
+た・大変です!
+ティアトロンと ティラミス様と
+ガトーが き・消えました!",,
+8BE9C,8ED69,"[DFT][TPL:15]What??[N]Explain it to me.[FIN][TPL:19]I was away from my[N]desk for a moment, and[N]he got out of the Lab![FIN][TPL:15]Don't just stand there![N]Look for them![END]",[DFT][TPL:15]な・なんと!?[N]どういうことだ?説明してみろ。[FIN][TPL:19]そ・それが・・・[N]私が 少し席をはずした間に[N]研究所の外に 出たらしいのです。[FIN][TPL:15]なんということだ![N]さがせ!いそいでさがすのだ![END],"Valet:
 What??
 Explain it to me.
 
@@ -216,18 +216,18 @@ he got out of the Lab!
 Valet:
 Don't just stand there!
 Look for them!","じいや:
-な·なんと!?
-どういうことだ?説明してみろ˳
+な・なんと!?
+どういうことだ?説明してみろ。
 
 研究所長:
-そ·それが···
+そ・それが・・・
 私が 少し席をはずした間に
-研究所の外に 出たらしいのです˳
+研究所の外に 出たらしいのです。
 
 じいや:
 なんということだ!
 さがせ!いそいでさがすのだ!",,
-8BF0A,8EDD4,[DFT][TPL:19]Thanks for your help.[N][PAU:1E]I kept the [PAL:2][TPL:1A] Scrap[PAL:0].[FIN]There was something left[N]in the memory.[N][PAU:1E]I shot some film.[N]Take a look.[END],[DFT][TPL:19]おつかれの所 もうしわけありません[N][PAU:1E]実は 以前おあずかりした[N][PAL:2][TPL:1A]のスクラップ[PAL:0]ですが[FIN]メモリー部分に 大変なものが[N]残されていたのです[N][PAU:1E]その映像を とりだしてみましたので[N]まずは ごらんになってください˳[END],"Chief:
+8BF0A,8EDD4,[DFT][TPL:19]Thanks for your help.[N][PAU:1E]I kept the [PAL:2][TPL:1A] Scrap[PAL:0].[FIN]There was something left[N]in the memory.[N][PAU:1E]I shot some film.[N]Take a look.[END],[DFT][TPL:19]おつかれの所 もうしわけありません[N][PAU:1E]実は 以前おあずかりした[N][PAL:2][TPL:1A]のスクラップ[PAL:0]ですが[FIN]メモリー部分に 大変なものが[N]残されていたのです[N][PAU:1E]その映像を とりだしてみましたので[N]まずは ごらんになってください。[END],"Chief:
 Thanks for your help.
 I kept the Robot Scrap.
 
@@ -242,8 +242,8 @@ Take a look.","研究所長:
 メモリー部分に 大変なものが
 残されていたのです
 その映像を とりだしてみましたので
-まずは ごらんになってください˳",,
-8BF65,8EE55,"[DEF][TPL:19]This film was shot in the[N]Fortress's [PAL:2]Engine Room[PAL:0], [N]its nerve center.[FIN]Based on this, we started[N]a secret weapon to[N]destroy the Engine Room.[FIN]When it's done we can stop[N]the Fortress.[N]This, [NAM:0], is all[N]thanks to you.[FIN]I'm going back to the Lab[N]to work on the secret[N]weapon. See ya...[END]",[DEF][TPL:19]この 画面には 宇宙要塞の[N]心臓部とも言える[PAL:2]エンジンルーム[PAL:0]が[N]うつされていました[FIN]我々は これを元に[N]エンジンルームを はかいする[N]秘密兵器を 開発しはじめました[FIN]完成すれば 宇宙要塞を[N]止めることが できるはずです[N]これも [NAM:0]樣のおかげ[N]心から お礼もうしあげます[FIN]さて 私は研究室にもどり[N]秘密兵器の 開発を進めます[N]それでは またのちほど···˳[END],"Chief:
+まずは ごらんになってください。",,
+8BF65,8EE55,"[DEF][TPL:19]This film was shot in the[N]Fortress's [PAL:2]Engine Room[PAL:0], [N]its nerve center.[FIN]Based on this, we started[N]a secret weapon to[N]destroy the Engine Room.[FIN]When it's done we can stop[N]the Fortress.[N]This, [NAM:0], is all[N]thanks to you.[FIN]I'm going back to the Lab[N]to work on the secret[N]weapon. See ya...[END]",[DEF][TPL:19]この 画面には 宇宙要塞の[N]心臓部とも言える[PAL:2]エンジンルーム[PAL:0]が[N]うつされていました[FIN]我々は これを元に[N]エンジンルームを はかいする[N]秘密兵器を 開発しはじめました[FIN]完成すれば 宇宙要塞を[N]止めることが できるはずです[N]これも [NAM:0]様のおかげ[N]心から お礼もうしあげます[FIN]さて 私は研究室にもどり[N]秘密兵器の 開発を進めます[N]それでは またのちほど・・・。[END],"Chief:
 This film was shot in the
 Fortress's Engine Room, 
 its nerve center.
@@ -270,9 +270,9 @@ weapon. See ya...","研究所長:
 
 完成すれば 宇宙要塞を
 止めることが できるはずです
-これも HERONAM樣のおかげ
+これも HERONAM様のおかげ
 心から お礼もうしあげます
 
 さて 私は研究室にもどり
 秘密兵器の 開発を進めます
-それでは またのちほど···˳",,
+それでは またのちほど・・・。",,

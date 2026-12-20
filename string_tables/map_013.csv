@@ -1,9 +1,9 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-5D02E,5CD0D,[DEF]Hey! You! You can't come[N]in the police station[N]without permission![END],[DEF]なんだね きみは?[N]勝手に警察の中に[N]入ってきちゃいかんよ˳[END],"Hey! You! You can't come
+5D02E,5CD0D,[DEF]Hey! You! You can't come[N]in the police station[N]without permission![END],[DEF]なんだね きみは?[N]勝手に警察の中に[N]入ってきちゃいかんよ。[END],"Hey! You! You can't come
 in the police station
 without permission!","なんだね きみは?
 勝手に警察の中に
-入ってきちゃいかんよ˳",,
+入ってきちゃいかんよ。",,
 5D05F,5CD33,"[DEF]Taking the Mayor's things[N]was really stupid.[N][PAU:1E]Well,[PAU:1E] I'll return[N]these to him.[FIN] [NAM:0] has lost[N][PAL:2] Stone 1[PAL:0]![FIN] [NAM:0] has lost[N][PAL:2] Stone 2[PAL:0]![FIN] [NAM:0] has lost[N][PAL:2] Stone 3[PAL:0]![FIN]The Mayor will decide[N]what will happen to you.[N]Until then, stay there[N]and calm down![END]",[DEF]町長のものを取るなんて[N]バカなことをしたもんだな[N][PAU:1E]さあっ [PAU:1E]これは町長に返すんだよ[FIN] [NAM:0]は[N][PAL:2] 石1[PAL:0]を うばわれた![FIN] [NAM:0]は[N][PAL:2] 石2[PAL:0]を うばわれた![FIN] [NAM:0]は[N][PAL:2] 石3[PAL:0]を うばわれた![FIN]お前のことを どうするかは[N]町長が 決めるだろう[N]それまで そこで[N]頭でも 冷やしてろ![END],"Taking the Mayor's things
 was really stupid.
 Well, I'll return
@@ -45,36 +45,36 @@ I'll have to tie you up!","こらっ!
 何を どたばたしているんだ?
 おとなしくしていないと
 なわで ぐるぐるまきにするぞ!",,
-5D164,5CE10,[DEF][DLY:9]...Not here...[DLY:1][N][PAU:28][DLY:0]What happened...[N]The Mayor will be mad.[N]He'll cut my pay.[END],[DEF][DLY:9]········い·[DLY:1]いないっ[N][PAU:28][DLY:0]どうしよう···[N]町長に おこられてしまう[N]給料 下げられちゃうかなあ˳[END],"...Not here...
+5D164,5CE10,[DEF][DLY:9]...Not here...[DLY:1][N][PAU:28][DLY:0]What happened...[N]The Mayor will be mad.[N]He'll cut my pay.[END],[DEF][DLY:9]・・・・・・・・い・[DLY:1]いないっ[N][PAU:28][DLY:0]どうしよう・・・[N]町長に おこられてしまう[N]給料 下げられちゃうかなあ。[END],"...Not here...
 What happened...
 The Mayor will be mad.
-He'll cut my pay.","········い·いないっ
-どうしよう···
+He'll cut my pay.","・・・・・・・・い・いないっ
+どうしよう・・・
 町長に おこられてしまう
-給料 下げられちゃうかなあ˳",,
-5D1AA,5CE52,[DEF]...[PAU:30]What![N]You're here?![N]Don't make any trouble!![N]And be quiet!![END],[DEF]···[PAU:30]なんだっ![N]いるじゃないかっ![N]まったく 人さわがせなっ!![N]いいか!おとなしくしているんだぞ![END],"...What!
+給料 下げられちゃうかなあ。",,
+5D1AA,5CE52,[DEF]...[PAU:30]What![N]You're here?![N]Don't make any trouble!![N]And be quiet!![END],[DEF]・・・[PAU:30]なんだっ![N]いるじゃないかっ![N]まったく 人さわがせなっ!![N]いいか!おとなしくしているんだぞ![END],"...What!
 You're here?!
 Don't make any trouble!!
-And be quiet!!","···なんだっ!
+And be quiet!!","・・・なんだっ!
 いるじゃないかっ!
 まったく 人さわがせなっ!!
 いいか!おとなしくしているんだぞ!",,
-5D1DE,5CE8A,"[DEF]...When did you[N]escape? If you escaped,[FIN]you'll get a stiffer[N]sentence.[N]Behave yourself![END]",[DEF]···まったく[N]いつのまににげだしたんだっ?[N]にげれば つみが重くなるんだぞ![N]今度こそ おとなしくしていろよ![END],"...When did you
+5D1DE,5CE8A,"[DEF]...When did you[N]escape? If you escaped,[FIN]you'll get a stiffer[N]sentence.[N]Behave yourself![END]",[DEF]・・・まったく[N]いつのまににげだしたんだっ?[N]にげれば つみが重くなるんだぞ![N]今度こそ おとなしくしていろよ![END],"...When did you
 escape? If you escaped,
 
 you'll get a stiffer
 sentence.
-Behave yourself!","···まったく
+Behave yourself!","・・・まったく
 いつのまににげだしたんだっ?
 にげれば つみが重くなるんだぞ!
 今度こそ おとなしくしていろよ!",,
-5D22B,5CEC7,[DEF]The Mayor told me[N]that you're innocent.[N]So my pay won't be cut.[N]That's good.[END],[DEF]町長が さっき見えてな[N]君は 無実だって話していったよ[N]これで おれの給料も下がらないし[N]まあ よかったな˳[END],"The Mayor told me
+5D22B,5CEC7,[DEF]The Mayor told me[N]that you're innocent.[N]So my pay won't be cut.[N]That's good.[END],[DEF]町長が さっき見えてな[N]君は 無実だって話していったよ[N]これで おれの給料も下がらないし[N]まあ よかったな。[END],"The Mayor told me
 that you're innocent.
 So my pay won't be cut.
 That's good.","町長が さっき見えてな
 君は 無実だって話していったよ
 これで おれの給料も下がらないし
-まあ よかったな˳",,
+まあ よかったな。",,
 5D282,5CF2C,[DEF]That inventor lied.[N]He's no great scientist![FIN]I thought there was[N]something phony[N]about him![END],[DEF]あの ペッパーとかいう男[N]天才科学者なんて[N]大ウソだったんだよ[N]どうりで 変だと思った![END],"That inventor lied.
 He's no great scientist!
 
@@ -84,7 +84,7 @@ about him!","あの ペッパーとかいう男
 天才科学者なんて
 大ウソだったんだよ
 どうりで 変だと思った!",,
-5D2DB,5CF8A,"[DEF]Because of the explosion,[N][PAL:2]a large hole over[N]the cave entrance[N][PAL:0]was there.[FIN]We're talking about[N]trying to get into[N]the cave.[END]",[DEF]爆発のショックで[N][PAL:2]どうくつの入口の 上の方に[N]大きな穴が あいていた[PAL:0]んだ[FIN]今 そこから どうくつの中に[N]入ってみようかと[N]話しあっている所なんだ˳[END],"Because of the explosion,
+5D2DB,5CF8A,"[DEF]Because of the explosion,[N][PAL:2]a large hole over[N]the cave entrance[N][PAL:0]was there.[FIN]We're talking about[N]trying to get into[N]the cave.[END]",[DEF]爆発のショックで[N][PAL:2]どうくつの入口の 上の方に[N]大きな穴が あいていた[PAL:0]んだ[FIN]今 そこから どうくつの中に[N]入ってみようかと[N]話しあっている所なんだ。[END],"Because of the explosion,
 a large hole over
 the cave entrance
 was there.
@@ -97,8 +97,8 @@ the cave.","爆発のショックで
 
 今 そこから どうくつの中に
 入ってみようかと
-話しあっている所なんだ˳",,
-5D35C,5D009,"[DEF]Hmmm...[N]Oh, it's you![FIN]We're hatching a plan[N]to rescue those kids by[N]the riverside. Don't[N]get in the way![END]",[DEF]むむっ[N]なんだ お前か![FIN]今は 例の河原の[N]子供たちを 救出するための[N]会誄中なんだ[N]用がないのなら 帰れ![END],"Hmmm...
+話しあっている所なんだ。",,
+5D35C,5D009,"[DEF]Hmmm...[N]Oh, it's you![FIN]We're hatching a plan[N]to rescue those kids by[N]the riverside. Don't[N]get in the way![END]",[DEF]むむっ[N]なんだ お前か![FIN]今は 例の河原の[N]子供たちを 救出するための[N]会議中なんだ[N]用がないのなら 帰れ![END],"Hmmm...
 Oh, it's you!
 
 We're hatching a plan
@@ -109,9 +109,9 @@ get in the way!","むむっ
 
 今は 例の河原の
 子供たちを 救出するための
-会誄中なんだ
+会議中なんだ
 用がないのなら 帰れ!",,
-5D3D4,5D06C,[DEF] There's something[N] written on the wall.[FIN][PAL:2] If I was a mouse[N] I could run when[N] the police come...[N] It's tough to be human.[PAL:0][END],[DEF] よく見ると かべになにか[N] らくがきがしてある[FIN][PAL:2] せめて ネズミにでもなれたら[N] おまわりが きたすきに[N] にげちまうのになあ···[N] 人間って せつないなあ···˳[PAL:0][END]," There's something
+5D3D4,5D06C,[DEF] There's something[N] written on the wall.[FIN][PAL:2] If I was a mouse[N] I could run when[N] the police come...[N] It's tough to be human.[PAL:0][END],[DEF] よく見ると かべになにか[N] らくがきがしてある[FIN][PAL:2] せめて ネズミにでもなれたら[N] おまわりが きたすきに[N] にげちまうのになあ・・・[N] 人間って せつないなあ・・・。[PAL:0][END]," There's something
  written on the wall.
 
  If I was a mouse
@@ -122,5 +122,5 @@ get in the way!","むむっ
 
  せめて ネズミにでもなれたら
  おまわりが きたすきに
- にげちまうのになあ···
- 人間って せつないなあ···˳",,
+ にげちまうのになあ・・・
+ 人間って せつないなあ・・・。",,

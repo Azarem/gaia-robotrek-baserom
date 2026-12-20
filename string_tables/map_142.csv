@@ -6,11 +6,11 @@ I'm happy. Can't you tell?","こんにちは おにいちゃん!
 ボクひっこしてきてから
 やっと 自分のお部屋をもらったんだ
 うれしいなあ この気持ちわかる?",,
-AB3E1,AB2EF,[DEF]My mother is out. She [N]said our neighbor would[N]show her a big jewel.[END],[DEF]おかあさんは 出かけてるよ[N]となりのおじさんに 大きな宝石を[N]見せてもらうんだって言ってたよ˳[END],"My mother is out. She 
+AB3E1,AB2EF,[DEF]My mother is out. She [N]said our neighbor would[N]show her a big jewel.[END],[DEF]おかあさんは 出かけてるよ[N]となりのおじさんに 大きな宝石を[N]見せてもらうんだって言ってたよ。[END],"My mother is out. She 
 said our neighbor would
 show her a big jewel.","おかあさんは 出かけてるよ
 となりのおじさんに 大きな宝石を
-見せてもらうんだって言ってたよ˳",,
+見せてもらうんだって言ってたよ。",,
 AB41A,AB326,[DEF]My mother is[N]not a thief![N][PAU:1E]She always says she hates[N]liars and thieves![END],[DEF]うちの おかあさんは[N]人のものを 取ったりしないよ![N][PAU:1E]いつも うそつきとどろぼうは[N]きらいだって言ってるもん![END],"My mother is
 not a thief!
 She always says she hates
@@ -24,8 +24,8 @@ I believe my mother!","ね?ボクのおかあさんは
 どろぼうなんかじゃなかったでしょ?
 ボク おかあさんのことを
 信じてるもん!",,
-AB48E,AB39D,[DEF]What? The girl next door[N]wants to be my friend?[N][PAU:14]...[PAU:14]I'm bashful.[END],[DEF]え?となりの女の子が[N]ボクと 仲よくなりたいって?[N][PAU:14]···[PAU:14]なんか てれちゃうなあ˳[END],"What? The girl next door
+AB48E,AB39D,[DEF]What? The girl next door[N]wants to be my friend?[N][PAU:14]...[PAU:14]I'm bashful.[END],[DEF]え?となりの女の子が[N]ボクと 仲よくなりたいって?[N][PAU:14]・・・[PAU:14]なんか てれちゃうなあ。[END],"What? The girl next door
 wants to be my friend?
 ...I'm bashful.","え?となりの女の子が
 ボクと 仲よくなりたいって?
-···なんか てれちゃうなあ˳",,
+・・・なんか てれちゃうなあ。",,

@@ -9,7 +9,7 @@ It's too much!","ブラックモア:
 なんで こんな所に
 ネズミがいやがるんだ?!
 じゃまくせえやっ!",,
-AE118,8C028,[DEF][TPL:A]... What?[N]Return the [TPL:0]?[N]Are you crazy?[FIN]Ha ha ha.[N]That's so ridiculous![N]The joke of the century![NXT],[DEF][TPL:A]···なんだ この子供は[N]え?なに?[TPL:0]を[N]返せだと?[FIN]はっはっはっはっはっ[N]ちゃんちゃら おかしくて[N]ヘソで茶を わかしちまうぜ˳[NXT],"Blackmore:
+AE118,8C028,[DEF][TPL:A]... What?[N]Return the [TPL:0]?[N]Are you crazy?[FIN]Ha ha ha.[N]That's so ridiculous![N]The joke of the century![NXT],[DEF][TPL:A]・・・なんだ この子供は[N]え?なに?[TPL:0]を[N]返せだと?[FIN]はっはっはっはっはっ[N]ちゃんちゃら おかしくて[N]ヘソで茶を わかしちまうぜ。[NXT],"Blackmore:
 ... What?
 Return the Tetron?
 Are you crazy?
@@ -17,14 +17,14 @@ Are you crazy?
 Ha ha ha.
 That's so ridiculous!
 The joke of the century!","ブラックモア:
-···なんだ この子供は
+・・・なんだ この子供は
 え?なに?ティアトロンを
 返せだと?
 
 はっはっはっはっはっ
 ちゃんちゃら おかしくて
-ヘソで茶を わかしちまうぜ˳",,
-AE16D,8C074,"[DEF][TPL:B]He's gathered 3 [TPL:0][N]by himself...[FIN][TPL:A]... What?[FIN]Why would you treat[N]my cute little helper[N]so harshly!?[FIN]I won't forget what you[N]said. Rose, get back.[N]I will take care of this.[NXT]",[DEF][TPL:B]ブラックモア でもその子よ[N][TPL:0]を 3つ[N]自力で集めたのは···˳[FIN][TPL:A]···なにぃ?[N]するってえと おめえが[N]オレのかわいい 子分どもを[N]いためつけてくれたのか!?[FIN]そう聞いちゃ だまってられねえな[N]おい ローズちょっと下がってな[N]はでに おっぱじめるからよ[NXT],"Rose:
+ヘソで茶を わかしちまうぜ。",,
+AE16D,8C074,"[DEF][TPL:B]He's gathered 3 [TPL:0][N]by himself...[FIN][TPL:A]... What?[FIN]Why would you treat[N]my cute little helper[N]so harshly!?[FIN]I won't forget what you[N]said. Rose, get back.[N]I will take care of this.[NXT]",[DEF][TPL:B]ブラックモア でもその子よ[N][TPL:0]を 3つ[N]自力で集めたのは・・・。[FIN][TPL:A]・・・なにぃ?[N]するってえと おめえが[N]オレのかわいい 子分どもを[N]いためつけてくれたのか!?[FIN]そう聞いちゃ だまってられねえな[N]おい ローズちょっと下がってな[N]はでに おっぱじめるからよ[NXT],"Rose:
 He's gathered 3 Tetron
 by himself...
 
@@ -40,10 +40,10 @@ said. Rose, get back.
 I will take care of this.","ローズ:
 ブラックモア でもその子よ
 ティアトロンを 3つ
-自力で集めたのは···˳
+自力で集めたのは・・・。
 
 ブラックモア:
-···なにぃ?
+・・・なにぃ?
 するってえと おめえが
 オレのかわいい 子分どもを
 いためつけてくれたのか!?
@@ -51,14 +51,14 @@ I will take care of this.","ローズ:
 そう聞いちゃ だまってられねえな
 おい ローズちょっと下がってな
 はでに おっぱじめるからよ",,
-AE1F8,8C108,"[DEF][TPL:A]Are you OK, kid?[N]I will help you get[N]revenge on Blackmore.[FIN]Prepare yourself![END]",[DEF][TPL:A]いいかい ぼうや[N]この ブラックモア樣じきじきに[N]今までの 礼をしてやるぜ[N][PAU:1E]ゆっくり ねんぶつでもとなえな![END],"Blackmore:
+AE1F8,8C108,"[DEF][TPL:A]Are you OK, kid?[N]I will help you get[N]revenge on Blackmore.[FIN]Prepare yourself![END]",[DEF][TPL:A]いいかい ぼうや[N]この ブラックモア様じきじきに[N]今までの 礼をしてやるぜ[N][PAU:1E]ゆっくり ねんぶつでもとなえな![END],"Blackmore:
 Are you OK, kid?
 I will help you get
 revenge on Blackmore.
 
 Prepare yourself!","ブラックモア:
 いいかい ぼうや
-この ブラックモア樣じきじきに
+この ブラックモア様じきじきに
 今までの 礼をしてやるぜ
 ゆっくり ねんぶつでもとなえな!",,
 AE23A,8C149,[DEF][TPL:A]You don't give up easily.[N]This is the end of you![END],[DEF][TPL:A]まだこりないらしいな[N]今度こそ おだぶつだぜ![END],"Blackmore:
@@ -66,7 +66,7 @@ You don't give up easily.
 This is the end of you!","ブラックモア:
 まだこりないらしいな
 今度こそ おだぶつだぜ!",,
-AE322,8C227,"[DF2][TPL:A]...I don't get it![N]Why do the Hackers[N]care about this stone?[FIN]Akihabara thinks it's[N]connected to time...[N]No matter how I check it,[N]it's just a stone...[NXT]",[DF2][TPL:A]···わっからねえなあ[N]なんだって ハッカー本星のやつら[N]こんな石に こだわるんだ?[FIN]アキハバラは 時にかかわりのある[N]石だとか ぬかしていたが···[N]どう調べても ただの石にしか[N]思えんなあ···˳[NXT],"Blackmore:
+AE322,8C227,"[DF2][TPL:A]...I don't get it![N]Why do the Hackers[N]care about this stone?[FIN]Akihabara thinks it's[N]connected to time...[N]No matter how I check it,[N]it's just a stone...[NXT]",[DF2][TPL:A]・・・わっからねえなあ[N]なんだって ハッカー本星のやつら[N]こんな石に こだわるんだ?[FIN]アキハバラは 時にかかわりのある[N]石だとか ぬかしていたが・・・[N]どう調べても ただの石にしか[N]思えんなあ・・・。[NXT],"Blackmore:
 ...I don't get it!
 Why do the Hackers
 care about this stone?
@@ -75,14 +75,14 @@ Akihabara thinks it's
 connected to time...
 No matter how I check it,
 it's just a stone...","ブラックモア:
-···わっからねえなあ
+・・・わっからねえなあ
 なんだって ハッカー本星のやつら
 こんな石に こだわるんだ?
 
 アキハバラは 時にかかわりのある
-石だとか ぬかしていたが···
+石だとか ぬかしていたが・・・
 どう調べても ただの石にしか
-思えんなあ···˳",,
+思えんなあ・・・。",,
 AE391,8C29B,[DF2][TPL:B]Giving up already?[N]Should Dr.Akihabara[N]analyze it again?[NXT],[DF2][TPL:B]あら もう弱音?[N]もう一度 アキハバラ博士に[N]ぶんせきを たのんだら?[NXT],"Rose:
 Giving up already?
 Should Dr.Akihabara
@@ -90,10 +90,10 @@ analyze it again?","ローズ:
 あら もう弱音?
 もう一度 アキハバラ博士に
 ぶんせきを たのんだら?",,
-AE3CD,8C2CA,"[DF2][TPL:A]Hmmm...[N][PAU:1E]No, [PAU:1E]that's[N]against my principles![END]",[DF2][TPL:A]···そうだなあ[N][PAU:1E]あ·いやいや [PAU:1E]そんなことは[N]オレ樣の 美学に反するぜ![END],"Blackmore:
+AE3CD,8C2CA,"[DF2][TPL:A]Hmmm...[N][PAU:1E]No, [PAU:1E]that's[N]against my principles![END]",[DF2][TPL:A]・・・そうだなあ[N][PAU:1E]あ・いやいや [PAU:1E]そんなことは[N]オレ様の 美学に反するぜ![END],"Blackmore:
 Hmmm...
 No, that's
 against my principles!","ブラックモア:
-···そうだなあ
-あ·いやいや そんなことは
-オレ樣の 美学に反するぜ!",,
+・・・そうだなあ
+あ・いやいや そんなことは
+オレ様の 美学に反するぜ!",,

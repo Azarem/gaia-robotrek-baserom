@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-CBDC4,ACC57,[DEF][TPL:4]Look! [NAM:0]![N][PAU:1E]The elevator's moving![N][PAU:1E]Get in![FIN]I can't stand a place with[N]mice. Sorry![END],[DEF][TPL:4]見てっ![NAM:0]![N][PAU:1E]エレベーターが 動きだしたのよ![N][PAU:1E]早く 乘るのよ![FIN]あたしは こんなネズミだらけの所[N]まっぴら ごめんだわ![END],"Mint:
+CBDC4,ACC57,[DEF][TPL:4]Look! [NAM:0]![N][PAU:1E]The elevator's moving![N][PAU:1E]Get in![FIN]I can't stand a place with[N]mice. Sorry![END],[DEF][TPL:4]見てっ![NAM:0]![N][PAU:1E]エレベーターが 動きだしたのよ![N][PAU:1E]早く 乗るのよ![FIN]あたしは こんなネズミだらけの所[N]まっぴら ごめんだわ![END],"Mint:
 Look! HERONAM!
 The elevator's moving!
 Get in!
@@ -8,7 +8,7 @@ I can't stand a place with
 mice. Sorry!","ミント:
 見てっ!HERONAM!
 エレベーターが 動きだしたのよ!
-早く 乘るのよ!
+早く 乗るのよ!
 
 あたしは こんなネズミだらけの所
 まっぴら ごめんだわ!",,

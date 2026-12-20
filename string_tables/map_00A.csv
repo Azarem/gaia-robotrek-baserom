@@ -1,47 +1,47 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-5806C,5806C,[DEF][PAL:2][DLY:7] .........[N][DLY:0] No one is home.[END],[DEF][PAL:2][DLY:7] ·········[N][DLY:0] あいにく 留守のようだ˳[END]," .........
- No one is home."," ·········
- あいにく 留守のようだ˳",,
-5829B,5828C,[DEF][PAL:2]   Crispy Shop[N][N] A tool shop to make[N] life easier.[PAL:0][END],[DEF][PAL:2]   クリスピーの店[N][N] あなたの くらしをおたすけする[N] べんりな 道具屋です˳[PAL:0][END],"   Crispy Shop
+5806C,5806C,[DEF][PAL:2][DLY:7] .........[N][DLY:0] No one is home.[END],[DEF][PAL:2][DLY:7] ・・・・・・・・・[N][DLY:0] あいにく 留守のようだ。[END]," .........
+ No one is home."," ・・・・・・・・・
+ あいにく 留守のようだ。",,
+5829B,5828C,[DEF][PAL:2]   Crispy Shop[N][N] A tool shop to make[N] life easier.[PAL:0][END],[DEF][PAL:2]   クリスピーの店[N][N] あなたの くらしをおたすけする[N] べんりな 道具屋です。[PAL:0][END],"   Crispy Shop
 
  A tool shop to make
  life easier.","   クリスピーの店
 
  あなたの くらしをおたすけする
- べんりな 道具屋です˳",,
-582D3,582C1,"[DEF]""Recently [PAL:2]Hackers[PAL:0][N] have been seen near[N] here.[FIN] Report any suspicious[N] persons! [N][N]            Rococo Policeˮ[END]",[DEF]┌町の近辺に[PAL:2]ハッカー[PAL:0]となのる[N] あやしい人々が 現れています[N] ふしんな人物を見かけましたら[N] 通報を!    ロココ町警察┘[END],"""Recently Hackers
+ べんりな 道具屋です。",,
+582D3,582C1,[DEF]“Recently [PAL:2]Hackers[PAL:0][N] have been seen near[N] here.[FIN] Report any suspicious[N] persons! [N][N]            Rococo Police”[END],[DEF]「町の近辺に[PAL:2]ハッカー[PAL:0]となのる[N] あやしい人々が 現れています[N] ふしんな人物を見かけましたら[N] 通報を!    ロココ町警察」[END],"“Recently Hackers
  have been seen near
  here.
 
  Report any suspicious
  persons! 
 
-            Rococo Policeˮ","┌町の近辺にハッカーとなのる
+            Rococo Police”","「町の近辺にハッカーとなのる
  あやしい人々が 現れています
  ふしんな人物を見かけましたら
- 通報を!    ロココ町警察┘",,
-58337,58318,"[DEF][PAL:2] ""Town Office Update:[N] Because of the earthquake,[N] there may be landslides[N] near the river. Beware!ˮ[END]",[DEF][PAL:2] ┌町役場からのおしらせ┘[N] 先日の地しんで 河の近くは[N] 土砂くずれの危険があります[N] 立入りをひかえてください˳[END]," ""Town Office Update:
+ 通報を!    ロココ町警察」",,
+58337,58318,"[DEF][PAL:2] “Town Office Update:[N] Because of the earthquake,[N] there may be landslides[N] near the river. Beware!”[END]",[DEF][PAL:2] 「町役場からのおしらせ」[N] 先日の地しんで 河の近くは[N] 土砂くずれの危険があります[N] 立入りをひかえてください。[END]," “Town Office Update:
  Because of the earthquake,
  there may be landslides
- near the river. Beware!ˮ"," ┌町役場からのおしらせ┘
+ near the river. Beware!”"," 「町役場からのおしらせ」
  先日の地しんで 河の近くは
  土砂くずれの危険があります
- 立入りをひかえてください˳",,
-5838C,58364,"[DEF][PAL:2] ""Town Office Update:[N] The inventor, Einst, to[N] meet with Mayor to talk[N] about Hacker problem.ˮ[END]",[DEF][PAL:2] ┌町役場からのおしらせ┘[N] 天才発明家 ペッパーさんが[N] ハッカー対策のため 来訪![N] 町長と 会談なさる予定です˳[END]," ""Town Office Update:
+ 立入りをひかえてください。",,
+5838C,58364,"[DEF][PAL:2] “Town Office Update:[N] The inventor, Einst, to[N] meet with Mayor to talk[N] about Hacker problem.”[END]",[DEF][PAL:2] 「町役場からのおしらせ」[N] 天才発明家 ペッパーさんが[N] ハッカー対策のため 来訪![N] 町長と 会談なさる予定です。[END]," “Town Office Update:
  The inventor, Einst, to
  meet with Mayor to talk
- about Hacker problem.ˮ"," ┌町役場からのおしらせ┘
+ about Hacker problem.”"," 「町役場からのおしらせ」
  天才発明家 ペッパーさんが
  ハッカー対策のため 来訪!
- 町長と 会談なさる予定です˳",,
-583CD,583B9,"[DEF][PAL:2] ""ATTENTIONˮ[N] Some children playing by[N] the river have gotten[N] lost. Please help.[END]",[DEF][PAL:2] ┌町役場からのおねがい┘[N] 河原のどうくつに 遊びに行った[N] 子供たちが行方不明になってます[N] そうさくに ご協力ください˳[END]," ""ATTENTIONˮ
+ 町長と 会談なさる予定です。",,
+583CD,583B9,[DEF][PAL:2] “ATTENTION”[N] Some children playing by[N] the river have gotten[N] lost. Please help.[END],[DEF][PAL:2] 「町役場からのおねがい」[N] 河原のどうくつに 遊びに行った[N] 子供たちが行方不明になってます[N] そうさくに ご協力ください。[END]," “ATTENTION”
  Some children playing by
  the river have gotten
- lost. Please help."," ┌町役場からのおねがい┘
+ lost. Please help."," 「町役場からのおねがい」
  河原のどうくつに 遊びに行った
  子供たちが行方不明になってます
- そうさくに ご協力ください˳",,
-58411,5840B,"[DEF][PAL:2] ""Town Office Updateˮ[FIN] The lost children were[N] returned safely thanks[N] to [NAM:0],[N] the inventor from Rococo.[FIN] Now [NAM:0] will receive[N] a reward from[N] the Mayor.[END]",[DEF][PAL:2] ┌町役場からのおしらせ┘[N] 先日 行方不明になっていた[N] 子供たちは ロココ町にすむ[N] 発明家[NAM:0]さんの手で[FIN] ぶじ 助けられました[N] なお [NAM:0]さんには[N] 町長から ほうしょう金が[N] 手わたされる 予定です˳[END]," ""Town Office Updateˮ
+ そうさくに ご協力ください。",,
+58411,5840B,"[DEF][PAL:2] “Town Office Update”[FIN] The lost children were[N] returned safely thanks[N] to [NAM:0],[N] the inventor from Rococo.[FIN] Now [NAM:0] will receive[N] a reward from[N] the Mayor.[END]",[DEF][PAL:2] 「町役場からのおしらせ」[N] 先日 行方不明になっていた[N] 子供たちは ロココ町にすむ[N] 発明家[NAM:0]さんの手で[FIN] ぶじ 助けられました[N] なお [NAM:0]さんには[N] 町長から ほうしょう金が[N] 手わたされる 予定です。[END]," “Town Office Update”
 
  The lost children were
  returned safely thanks
@@ -50,7 +50,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 
  Now HERONAM will receive
  a reward from
- the Mayor."," ┌町役場からのおしらせ┘
+ the Mayor."," 「町役場からのおしらせ」
  先日 行方不明になっていた
  子供たちは ロココ町にすむ
  発明家HERONAMさんの手で
@@ -58,8 +58,8 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  ぶじ 助けられました
  なお HERONAMさんには
  町長から ほうしょう金が
- 手わたされる 予定です˳",,
-58489,58492,"[DEF]""Hello. I'm Mint.[N] Rumor has it the Mayor[N] spends all his time with[N] the new secretary.[FIN] He's always trying to[N] impress her.[N] Even though he's old[N] enough to be her father![FIN] The Mayor has a[N] reputation as a ham.[N] I wonder if he knows?[FIN] Cheer up, Mr.Mayor!ˮ[N][N][N]      Mint, Rococo Reporter[END]",[DEF]┌こんにちは ミントです[N] 今週の 話題っていったら[N] 新しい秘書がきてから[N] 町長が仕事をしないって話ね[FIN] いつも自分のとなりに[N] 秘書を べったりはべらせて[N] いい年してこまったもんね[FIN] ただでさえ 町長は[N] ハデ好きの評判があるのに[N] わかってるのかしら?[FIN] しっかりしてよ!町長!![N][N][N][JMP:&string_0588EE],"""Hello. I'm Mint.
+ 手わたされる 予定です。",,
+58489,58492,"[DEF]“Hello. I'm Mint.[N] Rumor has it the Mayor[N] spends all his time with[N] the new secretary.[FIN] He's always trying to[N] impress her.[N] Even though he's old[N] enough to be her father![FIN] The Mayor has a[N] reputation as a ham.[N] I wonder if he knows?[FIN] Cheer up, Mr.Mayor!”[N][N][N]      Mint, Rococo Reporter[END]",[DEF]「こんにちは ミントです[N] 今週の 話題っていったら[N] 新しい秘書がきてから[N] 町長が仕事をしないって話ね[FIN] いつも自分のとなりに[N] 秘書を べったりはべらせて[N] いい年してこまったもんね[FIN] ただでさえ 町長は[N] ハデ好きの評判があるのに[N] わかってるのかしら?[FIN] しっかりしてよ!町長!![N][N][N][JMP:&string_0588EE],"“Hello. I'm Mint.
  Rumor has it the Mayor
  spends all his time with
  the new secretary.
@@ -73,10 +73,10 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  reputation as a ham.
  I wonder if he knows?
 
- Cheer up, Mr.Mayor!ˮ
+ Cheer up, Mr.Mayor!”
 
 
-      Mint, Rococo Reporter","┌こんにちは ミントです
+      Mint, Rococo Reporter","「こんにちは ミントです
  今週の 話題っていったら
  新しい秘書がきてから
  町長が仕事をしないって話ね
@@ -93,7 +93,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 
 
 ",,
-58580,58546,"[DEF]""Hello. I'm Mint.[N] It's terrible,[N] this business about[N] the lost children![FIN] Rumor has it the Mayor[N] asked an [PAL:2]itinerant[N] inventor[PAL:0] for help.[FIN] Why would he ask an[N] unknown inventor to help[N] with something that's[N] so important?[FIN] Makes me nervous.[N][N][N][JMP:&string_058981]",[DEF]┌こんにちは ミントです[N] 大変なことになったわね[N] もちろん 行方不明の[N] 子供たちのことよ![FIN] 町長は うわさの[N][PAL:2] さすらいの発明家[PAL:0]とかに[N] 協力をたのんだらしいけど[FIN] 発明家なんて[N] えたいの知れないものに[N] こんな 大切なことを[N] まかせていいのかしら?[FIN] はっきり言って不安だわ˳[N][N][N][JMP:&string_0588EE],"""Hello. I'm Mint.
+58580,58546,"[DEF]“Hello. I'm Mint.[N] It's terrible,[N] this business about[N] the lost children![FIN] Rumor has it the Mayor[N] asked an [PAL:2]itinerant[N] inventor[PAL:0] for help.[FIN] Why would he ask an[N] unknown inventor to help[N] with something that's[N] so important?[FIN] Makes me nervous.[N][N][N][JMP:&string_058981]",[DEF]「こんにちは ミントです[N] 大変なことになったわね[N] もちろん 行方不明の[N] 子供たちのことよ![FIN] 町長は うわさの[N][PAL:2] さすらいの発明家[PAL:0]とかに[N] 協力をたのんだらしいけど[FIN] 発明家なんて[N] えたいの知れないものに[N] こんな 大切なことを[N] まかせていいのかしら?[FIN] はっきり言って不安だわ。[N][N][N][JMP:&string_0588EE],"“Hello. I'm Mint.
  It's terrible,
  this business about
  the lost children!
@@ -110,7 +110,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  Makes me nervous.
 
 
-","┌こんにちは ミントです
+","「こんにちは ミントです
  大変なことになったわね
  もちろん 行方不明の
  子供たちのことよ!
@@ -124,11 +124,11 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  こんな 大切なことを
  まかせていいのかしら?
 
- はっきり言って不安だわ˳
+ はっきり言って不安だわ。
 
 
 ",,
-58652,585FC,"[DEF] ""Hello. I'm Mint.[N] It seems the children[N] have been found.[FIN] He's invented some good[N] things, but he's had[N] just as many failures.[FIN] I found out by chance.[N] Usually the police or[N] townspeople take care of[N] this, not inventors.[FIN] We must do something.[N] What a bother.[N][N][JMP:&string_058981]",[DEF]┌こんにちは ミントです[N] 行方不明の子供たちが[N] みつかったみたいね[FIN] 発明家の おてがらって[N] 話だけど 失敗したのも[N] 同じように 発明家よね[FIN] まあ ぐうぜんみつかった[N] とは言え よかったわ[N] 本当は 発明家なんかより[N] 警察や 町が[FIN] なんとかするべきなのに[N] こまったもんよね˳[N][N][JMP:&string_0588EE]," ""Hello. I'm Mint.
+58652,585FC,"[DEF] “Hello. I'm Mint.[N] It seems the children[N] have been found.[FIN] He's invented some good[N] things, but he's had[N] just as many failures.[FIN] I found out by chance.[N] Usually the police or[N] townspeople take care of[N] this, not inventors.[FIN] We must do something.[N] What a bother.[N][N][JMP:&string_058981]",[DEF]「こんにちは ミントです[N] 行方不明の子供たちが[N] みつかったみたいね[FIN] 発明家の おてがらって[N] 話だけど 失敗したのも[N] 同じように 発明家よね[FIN] まあ ぐうぜんみつかった[N] とは言え よかったわ[N] 本当は 発明家なんかより[N] 警察や 町が[FIN] なんとかするべきなのに[N] こまったもんよね。[N][N][JMP:&string_0588EE]," “Hello. I'm Mint.
  It seems the children
  have been found.
 
@@ -144,7 +144,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  We must do something.
  What a bother.
 
-","┌こんにちは ミントです
+","「こんにちは ミントです
  行方不明の子供たちが
  みつかったみたいね
 
@@ -158,10 +158,10 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  警察や 町が
 
  なんとかするべきなのに
- こまったもんよね˳
+ こまったもんよね。
 
 ",,
-5871B,586AF,"[DEF]""Hello. I'm Mint.[N] I have some bad news.[N] This section is closed[N] for an investigation![FIN] When the[N] investigation is over,[N] there'll be a huge scoop[N] for everyone! I promise!ˮ[FIN][::] Everyone,[N] watch this space![N][N][JMP:&string_058981]",[DEF]┌こんにちは ミントです[N] 残念(?)なお知らせです[N] 取材のため このコーナーは[N] しばらく お休みします![FIN] でも 取材のあかつきには[N] みんなに すごい特ダネを[N] お伝えできると 思うわ[N] ぜったいよ!![FIN][::] みんな[N] 楽しみに 待っててね![N][N][JMP:&string_0588EE],"""Hello. I'm Mint.
+5871B,586AF,"[DEF]“Hello. I'm Mint.[N] I have some bad news.[N] This section is closed[N] for an investigation![FIN] When the[N] investigation is over,[N] there'll be a huge scoop[N] for everyone! I promise!”[FIN][::] Everyone,[N] watch this space![N][N][JMP:&string_058981]",[DEF]「こんにちは ミントです[N] 残念(?)なお知らせです[N] 取材のため このコーナーは[N] しばらく お休みします![FIN] でも 取材のあかつきには[N] みんなに すごい特ダネを[N] お伝えできると 思うわ[N] ぜったいよ!![FIN][::] みんな[N] 楽しみに 待っててね![N][N][JMP:&string_0588EE],"“Hello. I'm Mint.
  I have some bad news.
  This section is closed
  for an investigation!
@@ -169,12 +169,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  When the
  investigation is over,
  there'll be a huge scoop
- for everyone! I promise!ˮ
+ for everyone! I promise!”
 
  Everyone,
  watch this space!
 
-","┌こんにちは ミントです
+","「こんにちは ミントです
  残念(?)なお知らせです
  取材のため このコーナーは
  しばらく お休みします!
@@ -188,7 +188,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  楽しみに 待っててね!
 
 ",,
-587D8,58743,"[DEF]""Hello. I'm Mint.[FIN] Why exactly have so many[N] Hackers been here[N] lately? One reason[N] is clear.[FIN] The [PAL:2]Tetron[PAL:0] Stone[N] is what they want.[N] But no one knows what it[N] actually looks like.[FIN][::] Not much is known about[N] the Hackers,[FIN] but I intend[N] to continue gathering[N] information about them.[FIN][JMP:&string_05871B+M]",[DEF]┌こんにちは ミントです[N] 最近この町にとつぜんあらわれた[N] ハッカーの 真の目的とは?![N] その一部が あきらかになったわ[FIN] 彼らは [PAL:2]ティアトロン[PAL:0]という石を[N] さがしているらしいのよ[N] でも その石の正体はまだ[N] はっきりとは わからないわ[FIN][::] まだ ハッカーについては[N] 不明なことが 多いけど[N] ひきつづき この取材は[N] やっていくつもりよ[FIN][JMP:&string_0586AF+M],"""Hello. I'm Mint.
+587D8,58743,"[DEF]“Hello. I'm Mint.[FIN] Why exactly have so many[N] Hackers been here[N] lately? One reason[N] is clear.[FIN] The [PAL:2]Tetron[PAL:0] Stone[N] is what they want.[N] But no one knows what it[N] actually looks like.[FIN][::] Not much is known about[N] the Hackers,[FIN] but I intend[N] to continue gathering[N] information about them.[FIN][JMP:&string_05871B+M]",[DEF]「こんにちは ミントです[N] 最近この町にとつぜんあらわれた[N] ハッカーの 真の目的とは?![N] その一部が あきらかになったわ[FIN] 彼らは [PAL:2]ティアトロン[PAL:0]という石を[N] さがしているらしいのよ[N] でも その石の正体はまだ[N] はっきりとは わからないわ[FIN][::] まだ ハッカーについては[N] 不明なことが 多いけど[N] ひきつづき この取材は[N] やっていくつもりよ[FIN][JMP:&string_0586AF+M],"“Hello. I'm Mint.
 
  Why exactly have so many
  Hackers been here
@@ -207,7 +207,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  to continue gathering
  information about them.
 
-","┌こんにちは ミントです
+","「こんにちは ミントです
  最近この町にとつぜんあらわれた
  ハッカーの 真の目的とは?!
  その一部が あきらかになったわ
@@ -223,7 +223,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  やっていくつもりよ
 
 ",,
-588CA,58812,"[DEF]""Hello. I'm Mint.[N] It's clear the new[N] secretary, Rose, is[N] one of the Hackers![FIN] The Hackers have[N] kidnapped the real Mayor[N] and replaced him with[N] a fake Mayor.[FIN] The one who saved Rococo[N] from the Hackers is[N] [NAM:0]! The Mayor[N] was saved, too.[FIN][JMP:&string_0587D8+M]",[DEF]┌こんにちは ミントです[N] なんと 町長秘書のローズさんは[N] あのハッカーの一員だったことが[N] あきらかになったわ![FIN] それにハッカーの手によって[N] 本物の町長は かんきんされ[N] にせものが 町長のかわりに[N] 町長の仕事を行っていたのよ[FIN] ロココ町をハッカーの手から[N] 救ったのは ロココ町在住の[N] [NAM:0]くん![N] 彼の手で 町長も救出されたわ[FIN][JMP:&string_058743+M],"""Hello. I'm Mint.
+588CA,58812,"[DEF]“Hello. I'm Mint.[N] It's clear the new[N] secretary, Rose, is[N] one of the Hackers![FIN] The Hackers have[N] kidnapped the real Mayor[N] and replaced him with[N] a fake Mayor.[FIN] The one who saved Rococo[N] from the Hackers is[N] [NAM:0]! The Mayor[N] was saved, too.[FIN][JMP:&string_0587D8+M]",[DEF]「こんにちは ミントです[N] なんと 町長秘書のローズさんは[N] あのハッカーの一員だったことが[N] あきらかになったわ![FIN] それにハッカーの手によって[N] 本物の町長は かんきんされ[N] にせものが 町長のかわりに[N] 町長の仕事を行っていたのよ[FIN] ロココ町をハッカーの手から[N] 救ったのは ロココ町在住の[N] [NAM:0]くん![N] 彼の手で 町長も救出されたわ[FIN][JMP:&string_058743+M],"“Hello. I'm Mint.
  It's clear the new
  secretary, Rose, is
  one of the Hackers!
@@ -238,7 +238,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  HERONAM! The Mayor
  was saved, too.
 
-","┌こんにちは ミントです
+","「こんにちは ミントです
  なんと 町長秘書のローズさんは
  あのハッカーの一員だったことが
  あきらかになったわ!
@@ -254,9 +254,9 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  彼の手で 町長も救出されたわ
 
 ",,
-58981,588EE,"[PAL:3]    Mint, Rococo Reporter[PAL:0]ˮ[END]",[PAL:3] ロココ町事件記者 ミント[PAL:0]┘[END],"    Mint, Rococo Reporterˮ", ロココ町事件記者 ミント┘,,
-5A1C2,59FFE,[DEF] ...Dog's footprints![END],[DEF] ···犬のフンをみつけた![END], ...Dog's footprints!, ···犬のフンをみつけた!,,
-5A1D9,5A011,[DEF] ...Bird's footprints![END],[DEF] ···鳥のフンをみつけた![END], ...Bird's footprints!, ···鳥のフンをみつけた!,,
+58981,588EE,"[PAL:3]    Mint, Rococo Reporter[PAL:0]”[END]",[PAL:3] ロココ町事件記者 ミント[PAL:0]」[END],"    Mint, Rococo Reporter”", ロココ町事件記者 ミント」,,
+5A1C2,59FFE,[DEF] ...Dog's footprints![END],[DEF] ・・・犬のフンをみつけた![END], ...Dog's footprints!, ・・・犬のフンをみつけた!,,
+5A1D9,5A011,[DEF] ...Bird's footprints![END],[DEF] ・・・鳥のフンをみつけた![END], ...Bird's footprints!, ・・・鳥のフンをみつけた!,,
 5A448,5A245,[DEF]When the earthquake came[N]I was trying to get away[N]when I saw some kind of[N]light in the forest![END],[DEF]急に 地しんがおきたんで[N]あわてて 外に出たんだがな[N]その時 何かが森の方角で[N]光ったのが見えたんだ![END],"When the earthquake came
 I was trying to get away
 when I saw some kind of
@@ -271,8 +271,8 @@ light in the forest!","急に 地しんがおきたんで
  でかけています
 
       ステラおばさん",,
-5F63E,5F195,"[DEF][PAL:2]""Beware! The tunnel is[N] dangerous! Do not enter![N][PAL:0][PAU:1E]      The Managementˮ[END]",[DEF][PAL:2] この先 下水路[N] あぶないから 入っちゃだめ![N][PAL:0][PAU:1E] ···と 書いてある[END],"""Beware! The tunnel is
+5F63E,5F195,[DEF][PAL:2]“Beware! The tunnel is[N] dangerous! Do not enter![N][PAL:0][PAU:1E]      The Management”[END],[DEF][PAL:2] この先 下水路[N] あぶないから 入っちゃだめ![N][PAL:0][PAU:1E] ・・・と 書いてある[END],"“Beware! The tunnel is
  dangerous! Do not enter!
-      The Managementˮ"," この先 下水路
+      The Management”"," この先 下水路
  あぶないから 入っちゃだめ!
- ···と 書いてある",,
+ ・・・と 書いてある",,

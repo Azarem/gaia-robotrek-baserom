@@ -6,7 +6,7 @@ But where are we?","ミント:
 HERONAM
 あいつら 行ったみたいよ
 だけど ここは一体どこなの?",,
-989F5,9898E,"[DFT]Welcome, little girl.[N]Don't be afraid. I'm[N]very gentle.[FIN]After all,[N]I'm the Deity....[FIN][N][DLY:9].............[N][DLY:0][PAU:A]It's [PAU:A]...[N]It's you...Mint![FIN][TPL:4]And... and you![N][PAU:1E]Your evil continues!?[N]I'm embarrassed!![END]",[DFT]よぉーこそ かわいこちゃん[N]こわがらなくてもいいんだよぉ[N]私は やさしーやさしー[N]神樣だからねえーっ[FIN][N][DLY:9]···············[N][DLY:0][PAU:A]お[PAU:A]·おまえは···ミントッ![FIN][TPL:4]あっ····あんたはっ![N][PAU:1E]まだ こんな悪さを続けてるの!?[N]いい年して はずかしい!![END],"Welcome, little girl.
+989F5,9898E,"[DFT]Welcome, little girl.[N]Don't be afraid. I'm[N]very gentle.[FIN]After all,[N]I'm the Deity....[FIN][N][DLY:9].............[N][DLY:0][PAU:A]It's [PAU:A]...[N]It's you...Mint![FIN][TPL:4]And... and you![N][PAU:1E]Your evil continues!?[N]I'm embarrassed!![END]",[DFT]よぉーこそ かわいこちゃん[N]こわがらなくてもいいんだよぉ[N]私は やさしーやさしー[N]神様だからねえーっ[FIN][N][DLY:9]・・・・・・・・・・・・・・・[N][DLY:0][PAU:A]お[PAU:A]・おまえは・・・ミントッ![FIN][TPL:4]あっ・・・・あんたはっ![N][PAU:1E]まだ こんな悪さを続けてるの!?[N]いい年して はずかしい!![END],"Welcome, little girl.
 Don't be afraid. I'm
 very gentle.
 
@@ -24,14 +24,14 @@ Your evil continues!?
 I'm embarrassed!!","よぉーこそ かわいこちゃん
 こわがらなくてもいいんだよぉ
 私は やさしーやさしー
-神樣だからねえーっ
+神様だからねえーっ
 
 
-···············
-お·おまえは···ミントッ!
+・・・・・・・・・・・・・・・
+お・おまえは・・・ミントッ!
 
 ミント:
-あっ····あんたはっ!
+あっ・・・・あんたはっ!
 まだ こんな悪さを続けてるの!?
 いい年して はずかしい!!",,
 98A9B,98A2A,[DFT][TPL:4]Are you trying to escape?![N]You coward![END],[DFT][TPL:4]あっ!にげる気ねっ!![N]この ひきょう者っ![END],"Mint:

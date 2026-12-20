@@ -24,4 +24,4 @@ code_0CA94C {
     BRA loc_0CA93B
 }
 
-string_0CA967 `[DEF]No,[N]not really[N][PAU:1E][PAL:2]"Buckyˮ [PAL:0]means a[N][PAL:2]Crank Caller[PAL:0].[FIN]Long ago a[N]bucktoothed guy[N][PAL:2]Mr.Bucky[PAL:0],would[N]crank call people.[FIN][PAU:1E]So, [DLY:9][PAL:2]Debugme[DLY:0][PAL:0] is the name.[NXT]`
+string_0CA967 `[DEF]No,[N]not really[N][PAU:1E][PAL:2]“Bucky” [PAL:0]means a[N][PAL:2]Crank Caller[PAL:0].[FIN]Long ago a[N]bucktoothed guy[N][PAL:2]Mr.Bucky[PAL:0],would[N]crank call people.[FIN][PAU:1E]So, [DLY:9][PAL:2]Debugme[DLY:0][PAL:0] is the name.[NXT]`

@@ -32,14 +32,14 @@ forever!","ガトー:
 私は 時の支配者となれる
 これ以上の じゃまだては
 できないようにしてやる!",,
-CDBB7,AE9E6,[DEF][TPL:D]Still fighting? You're[N]just a loser![N][PAU:14]You're no match for me![END],[DEF][TPL:D]まだ むかってくるというのか?[N]きさまなど しょせん負け犬[N][PAU:14]私に かなうわけなかろう˳[END],"Gateau:
+CDBB7,AE9E6,[DEF][TPL:D]Still fighting? You're[N]just a loser![N][PAU:14]You're no match for me![END],[DEF][TPL:D]まだ むかってくるというのか?[N]きさまなど しょせん負け犬[N][PAU:14]私に かなうわけなかろう。[END],"Gateau:
 Still fighting? You're
 just a loser!
 You're no match for me!","ガトー:
 まだ むかってくるというのか?
 きさまなど しょせん負け犬
-私に かなうわけなかろう˳",,
-CDBEF,AEA1A,"[DEF]Pretty good. [PAU:14]Interesting.[FIN]If you still have any[N]bravado left,[N]follow me![FIN]Go into the[N]machine![N][PAU:14]I'll show you something.[END]",[DEF]なかなかやるな[PAU:14] おもしろい[FIN]お前に まだその[N]安っぽい男気とやらが残っているなら[N]後を ついてくるがいい[FIN]目の前の マシンの中に[N]入るがいい[N][PAU:14]いいものを見せてやろう˳[END],"Pretty good. Interesting.
+私に かなうわけなかろう。",,
+CDBEF,AEA1A,"[DEF]Pretty good. [PAU:14]Interesting.[FIN]If you still have any[N]bravado left,[N]follow me![FIN]Go into the[N]machine![N][PAU:14]I'll show you something.[END]",[DEF]なかなかやるな[PAU:14] おもしろい[FIN]お前に まだその[N]安っぽい勇気とやらが残っているなら[N]後を ついてくるがいい[FIN]目の前の マシンの中に[N]入るがいい[N][PAU:14]いいものを見せてやろう。[END],"Pretty good. Interesting.
 
 If you still have any
 bravado left,
@@ -50,12 +50,12 @@ machine!
 I'll show you something.","なかなかやるな おもしろい
 
 お前に まだその
-安っぽい男気とやらが残っているなら
+安っぽい勇気とやらが残っているなら
 後を ついてくるがいい
 
 目の前の マシンの中に
 入るがいい
-いいものを見せてやろう˳",,
+いいものを見せてやろう。",,
 CDCEF,AEB15,"[DEF][TPL:1][NAM:0].[N][PAU:1E]I was listening. You plan[N]to follow Gateau?[FIN]It's useless to stop you.[N][PAU:28]Going out on your own[N]unsettled you, but now[N]you've found your way.[FIN]You don't know what's[N]ahead, want to save?[N] Yes, I do.[N] No need.",[DEF][TPL:1][NAM:0][N][PAU:1E]話はきいてたわ ガトーの後を[N]追うつもりなんでしょ?[FIN]いまさら 止めてもムダね[N][PAU:28]ひとりだちしたばかりのころは[N]まだ たよりなかったけど[N]少しの間で りっぱになったわね[FIN]この先 何があるかわからないわ[N]セーブしておいたらどう?[N] セーブしておく[N] ううん いいや,"Nagisa:
 HERONAM.
 I was listening. You plan
@@ -83,7 +83,7 @@ HERONAM
 セーブしておいたらどう?
  セーブしておく
  ううん いいや",,
-CDD9F,AEBB2,"[CLR][PAU:30]Saved.[N][::][PAU:3C]Well, [NAM:0],[PAU:1E][N]Your father and I[N]like you a lot.[FIN]I'm sure you're important[N]to your friends.[N][PAU:28]So, [PAU:14]be careful.[N][PAU:28]Go for broke.[END]",[CLR][PAU:30]はいっ セーブしたわ[N][::][PAU:3C]ねえ [NAM:0][PAU:1E][N]おとうさまも 私も[N]あなたのことが 大好きよ[FIN]きっと あなたのお友達も[N]あなたを 大切に思ってるわ[N][PAU:28]だから [PAU:14]気をつけて[N][PAU:28]がんばってらっしゃい˳[END],"Saved.
+CDD9F,AEBB2,"[CLR][PAU:30]Saved.[N][::][PAU:3C]Well, [NAM:0],[PAU:1E][N]Your father and I[N]like you a lot.[FIN]I'm sure you're important[N]to your friends.[N][PAU:28]So, [PAU:14]be careful.[N][PAU:28]Go for broke.[END]",[CLR][PAU:30]はいっ セーブしたわ[N][::][PAU:3C]ねえ [NAM:0][PAU:1E][N]おとうさまも 私も[N]あなたのことが 大好きよ[FIN]きっと あなたのお友達も[N]あなたを 大切に思ってるわ[N][PAU:28]だから [PAU:14]気をつけて[N][PAU:28]がんばってらっしゃい。[END],"Saved.
 Well, HERONAM,
 Your father and I
 like you a lot.
@@ -99,7 +99,7 @@ Go for broke.","はいっ セーブしたわ
 きっと あなたのお友達も
 あなたを 大切に思ってるわ
 だから 気をつけて
-がんばってらっしゃい˳",,
-CDE06,AEC23,[CLR]...I understand.[N][JMP:&string_0CDD9F+M],[CLR]···はいっ わかったわ[N][JMP:&string_0AEBB2+M],"...I understand.
-","···はいっ わかったわ
+がんばってらっしゃい。",,
+CDE06,AEC23,[CLR]...I understand.[N][JMP:&string_0CDD9F+M],[CLR]・・・はいっ わかったわ[N][JMP:&string_0AEBB2+M],"...I understand.
+","・・・はいっ わかったわ
 ",,

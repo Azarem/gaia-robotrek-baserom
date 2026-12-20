@@ -15,7 +15,7 @@ and took care of you.","おやっ あんたポロンちゃんに
 自分の家まで つれてきてね
 それは 熱心にかんびょうしていたよ",,
 A984B,A975A,[DLY:0],[DLY:0],,,,
-A984D,A975C,"[DEF][DLY:1]And she went to get you[N]medicine from the [N][PAL:2]Cave[PAL:0].[FIN]That's where the [N][PAL:2]theft ring[PAL:0] is, I hear.[N]When you're better you[N]can go there![DLY:0][END]",[DEF][DLY:1]そういえば ポロンちゃん[N]あんたのために藥草を取りに行くって[N][PAL:2]河原のどうくつ[PAL:0]に 行ったはずだよ[FIN]あのあたりは [PAL:2]とうぞく団[PAL:0]が[N]いるって話だし[N]あんたも 元気になったんなら[N]むかえに行っておあげ![DLY:0][END],"And she went to get you
+A984D,A975C,"[DEF][DLY:1]And she went to get you[N]medicine from the [N][PAL:2]Cave[PAL:0].[FIN]That's where the [N][PAL:2]theft ring[PAL:0] is, I hear.[N]When you're better you[N]can go there![DLY:0][END]",[DEF][DLY:1]そういえば ポロンちゃん[N]あんたのために薬草を取りに行くって[N][PAL:2]河原のどうくつ[PAL:0]に 行ったはずだよ[FIN]あのあたりは [PAL:2]とうぞく団[PAL:0]が[N]いるって話だし[N]あんたも 元気になったんなら[N]むかえに行っておあげ![DLY:0][END],"And she went to get you
 medicine from the 
 Cave.
 
@@ -23,32 +23,32 @@ That's where the
 theft ring is, I hear.
 When you're better you
 can go there!","そういえば ポロンちゃん
-あんたのために藥草を取りに行くって
+あんたのために薬草を取りに行くって
 河原のどうくつに 行ったはずだよ
 
 あのあたりは とうぞく団が
 いるって話だし
 あんたも 元気になったんなら
 むかえに行っておあげ!",,
-A98BA,A97D8,[DEF]Polon told me about you.[N]Three people in the world[N]who look just alike.[N][PAU:1E]Medicine! Medicine!![END],[DEF]ポロンちゃんから 聞いたよ[N]世の中には 同じ顔の人が[N]3人はいるって言うからねえ[N][PAU:1E]ともかく 今は 藥!藥![END],"Polon told me about you.
+A98BA,A97D8,[DEF]Polon told me about you.[N]Three people in the world[N]who look just alike.[N][PAU:1E]Medicine! Medicine!![END],[DEF]ポロンちゃんから 聞いたよ[N]世の中には 同じ顔の人が[N]3人はいるって言うからねえ[N][PAU:1E]ともかく 今は 薬!薬![END],"Polon told me about you.
 Three people in the world
 who look just alike.
 Medicine! Medicine!!","ポロンちゃんから 聞いたよ
 世の中には 同じ顔の人が
 3人はいるって言うからねえ
-ともかく 今は 藥!藥!",,
-A9904,A981E,[DEF][DLY:1]You startled me![N][PAU:1E]If you have so much[N]strength all of the sudden[N]you must be fine.[DLY:0][END],[DEF][DLY:1]ああっ びっくりした![N][PAU:1E]なんだい やぶからぼうに![N]まあ そんだけ元気があるなら[N]もう 安心ってことだね˳[DLY:0][END],"You startled me!
+ともかく 今は 薬!薬!",,
+A9904,A981E,[DEF][DLY:1]You startled me![N][PAU:1E]If you have so much[N]strength all of the sudden[N]you must be fine.[DLY:0][END],[DEF][DLY:1]ああっ びっくりした![N][PAU:1E]なんだい やぶからぼうに![N]まあ そんだけ元気があるなら[N]もう 安心ってことだね。[DLY:0][END],"You startled me!
 If you have so much
 strength all of the sudden
 you must be fine.","ああっ びっくりした!
 なんだい やぶからぼうに!
 まあ そんだけ元気があるなら
-もう 安心ってことだね˳",,
+もう 安心ってことだね。",,
 A994D,A985F,"[DEF]Oh,[N]a friendly little mouse.[N]Are you hungry?[END]",[DEF]おや 人なつっこいネズミだね[N]おなかでもすいてるのかい?[END],"Oh,
 a friendly little mouse.
 Are you hungry?","おや 人なつっこいネズミだね
 おなかでもすいてるのかい?",,
-A99AE,A98BB,[DEF][TPL:10]My aunt is good at making[N]medicine.[N]I can't do it...[FIN]You two are[N]different people...[N][PAU:1E]I still can't believe it.[END],[DEF][TPL:10]おばさんは 藥をせんじるのが[N]じょうずなんです[N]私じゃ 手におえなくて···[FIN]でも あなたがあの人と[N]別人だったなんて···[N][PAU:1E]今でも まだ信じられないわ˳[END],"Polon:
+A99AE,A98BB,[DEF][TPL:10]My aunt is good at making[N]medicine.[N]I can't do it...[FIN]You two are[N]different people...[N][PAU:1E]I still can't believe it.[END],[DEF][TPL:10]おばさんは 薬をせんじるのが[N]じょうずなんです[N]私じゃ 手におえなくて・・・[FIN]でも あなたがあの人と[N]別人だったなんて・・・[N][PAU:1E]今でも まだ信じられないわ。[END],"Polon:
 My aunt is good at making
 medicine.
 I can't do it...
@@ -56,13 +56,13 @@ I can't do it...
 You two are
 different people...
 I still can't believe it.","ポロン:
-おばさんは 藥をせんじるのが
+おばさんは 薬をせんじるのが
 じょうずなんです
-私じゃ 手におえなくて···
+私じゃ 手におえなくて・・・
 
 でも あなたがあの人と
-別人だったなんて···
-今でも まだ信じられないわ˳",,
+別人だったなんて・・・
+今でも まだ信じられないわ。",,
 A9A09,A9916,[DEF][TPL:10][DLY:1]Waaah![N][PAU:1E][DLY:0]Hey! Don't scare me![END],[DEF][TPL:10][DLY:1]きゃあっ![N][PAU:1E][DLY:0]もうっ!おどかさないでください![END],"Polon:
 Waaah!
 Hey! Don't scare me!","ポロン:

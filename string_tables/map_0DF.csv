@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-88578,88532,"[DEF][TPL:9][NAM:0]!![N]Get me out of here![N]The new Mayor is a fake![FIN]Rose... She's such a[N]fake! She stole 3 stones[N]from me, then locked[N]me in here![FIN]There's one good thing.[N][PAL:2]She took two of them, but[N]I hid one in a place[N]she'll never find[PAL:0].[FIN]If you get me out of here[N]I will give you the stone![N]Please! I must expose that[N]Mayor for what he is![END]",[DEF][TPL:9][NAM:0]くんじゃないかっ![N]すぐに ここから出してくれっ![N]今いる 町長はにせものだっ![FIN]ローズ···あの女は[N]とんだくわせものだった![N]私から あの三つの石をうばった後[N]私を ここにとじこめおった![FIN]だが 安心したまえ あの石は[N][PAL:2]ふたつはうばわれたが ひとつだけ[N]あの女に 見つからない場所に[N]こっそりかくしてある[PAL:0]のだ[FIN]私をここから出してくれたら[N]君に あの石はかならず返す![N]たのむ!あのにせ町長の正体を[N]みんなにあばいてやってくれ![END],"Mayor:
+88578,88532,"[DEF][TPL:9][NAM:0]!![N]Get me out of here![N]The new Mayor is a fake![FIN]Rose... She's such a[N]fake! She stole 3 stones[N]from me, then locked[N]me in here![FIN]There's one good thing.[N][PAL:2]She took two of them, but[N]I hid one in a place[N]she'll never find[PAL:0].[FIN]If you get me out of here[N]I will give you the stone![N]Please! I must expose that[N]Mayor for what he is![END]",[DEF][TPL:9][NAM:0]くんじゃないかっ![N]すぐに ここから出してくれっ![N]今いる 町長はにせものだっ![FIN]ローズ・・・あの女は[N]とんだくわせものだった![N]私から あの三つの石をうばった後[N]私を ここにとじこめおった![FIN]だが 安心したまえ あの石は[N][PAL:2]ふたつはうばわれたが ひとつだけ[N]あの女に 見つからない場所に[N]こっそりかくしてある[PAL:0]のだ[FIN]私をここから出してくれたら[N]君に あの石はかならず返す![N]たのむ!あのにせ町長の正体を[N]みんなにあばいてやってくれ![END],"Mayor:
 HERONAM!!
 Get me out of here!
 The new Mayor is a fake!
@@ -22,7 +22,7 @@ HERONAMくんじゃないかっ!
 すぐに ここから出してくれっ!
 今いる 町長はにせものだっ!
 
-ローズ···あの女は
+ローズ・・・あの女は
 とんだくわせものだった!
 私から あの三つの石をうばった後
 私を ここにとじこめおった!
@@ -36,7 +36,7 @@ HERONAMくんじゃないかっ!
 君に あの石はかならず返す!
 たのむ!あのにせ町長の正体を
 みんなにあばいてやってくれ!",,
-88684,8862F,"[DEF][TPL:9]I did bad things to you,[N]but it was her idea.[FIN]I was suspicious[N]of her, too...[FIN]If you can get me out[N]I will give the stone back![N]Please expose the Mayor[N]for what he really is![END]",[DEF][TPL:9]君には ひどいことをしたが[N]あの女の 言い出したことなんだ[N]私も あの女はあやしいと[N]思っていたんだが···[FIN]私をここから出してくれたら[N]君に あの石はかならず返す![N]たのむ!あのにせ町長の正体を[N]みんなにあばいてやってくれ![END],"Mayor:
+88684,8862F,"[DEF][TPL:9]I did bad things to you,[N]but it was her idea.[FIN]I was suspicious[N]of her, too...[FIN]If you can get me out[N]I will give the stone back![N]Please expose the Mayor[N]for what he really is![END]",[DEF][TPL:9]君には ひどいことをしたが[N]あの女の 言い出したことなんだ[N]私も あの女はあやしいと[N]思っていたんだが・・・[FIN]私をここから出してくれたら[N]君に あの石はかならず返す![N]たのむ!あのにせ町長の正体を[N]みんなにあばいてやってくれ![END],"Mayor:
 I did bad things to you,
 but it was her idea.
 
@@ -50,13 +50,13 @@ for what he really is!","町長:
 君には ひどいことをしたが
 あの女の 言い出したことなんだ
 私も あの女はあやしいと
-思っていたんだが···
+思っていたんだが・・・
 
 私をここから出してくれたら
 君に あの石はかならず返す!
 たのむ!あのにせ町長の正体を
 みんなにあばいてやってくれ!",,
-88706,886B4,"[DEF][TPL:9][NAM:0]! You saved me![N]I owe you my life![FIN]Oh, yeah. The stone.[N]There's a [PAL:2]Fireplace[PAL:0][N]in the next room leading[N]to a hidden room.[FIN]Your stone is there.[N]But do it quickly! It's[N]been nothing but trouble.[N][PAU:1E]Something awful happened![END]",[DEF][TPL:9]おお [NAM:0]くん!助かったよ![N]君は 命の恩人だ![FIN]そうそう 石だったな[N]この先の部屋に [PAL:2]だんろ[PAL:0]があってな[N]そこから かくし部屋に[N]行くことができる[FIN]君の石は そこにしまってある[N]あんな いまいましい石など[N]はやく 片づけてしまってくれ[N][PAU:1E]やれやれ ひどい目にあったよ˳[END],"Mayor:
+88706,886B4,"[DEF][TPL:9][NAM:0]! You saved me![N]I owe you my life![FIN]Oh, yeah. The stone.[N]There's a [PAL:2]Fireplace[PAL:0][N]in the next room leading[N]to a hidden room.[FIN]Your stone is there.[N]But do it quickly! It's[N]been nothing but trouble.[N][PAU:1E]Something awful happened![END]",[DEF][TPL:9]おお [NAM:0]くん!助かったよ![N]君は 命の恩人だ![FIN]そうそう 石だったな[N]この先の部屋に [PAL:2]だんろ[PAL:0]があってな[N]そこから かくし部屋に[N]行くことができる[FIN]君の石は そこにしまってある[N]あんな いまいましい石など[N]はやく 片づけてしまってくれ[N][PAU:1E]やれやれ ひどい目にあったよ。[END],"Mayor:
 HERONAM! You saved me!
 I owe you my life!
 
@@ -80,7 +80,7 @@ Something awful happened!","町長:
 君の石は そこにしまってある
 あんな いまいましい石など
 はやく 片づけてしまってくれ
-やれやれ ひどい目にあったよ˳",,
+やれやれ ひどい目にあったよ。",,
 887C3,88754,"[DEF][TPL:9][NAM:0], isn't it?[N]Where did you come from?[N]Quick, open the door![END]",[DEF][TPL:9][NAM:0]くんじゃないか![N]一体 どこから入ってきたんだ?[N]早くこの部屋のカギを開けてくれ![END],"Mayor:
 HERONAM, isn't it?
 Where did you come from?
@@ -88,10 +88,10 @@ Quick, open the door!","町長:
 HERONAMくんじゃないか!
 一体 どこから入ってきたんだ?
 早くこの部屋のカギを開けてくれ!",,
-887F6,8878C,"[DEF][TPL:9]... A mouse? Man or[N]mouse, I don't care![N]Get me out of here!![END]",[DEF][TPL:9]···なんだ ネズミか[N]ネズミでも だれでもいい[N]私を ここから出してくれーっ!![END],"Mayor:
+887F6,8878C,"[DEF][TPL:9]... A mouse? Man or[N]mouse, I don't care![N]Get me out of here!![END]",[DEF][TPL:9]・・・なんだ ネズミか[N]ネズミでも だれでもいい[N]私を ここから出してくれーっ!![END],"Mayor:
 ... A mouse? Man or
 mouse, I don't care!
 Get me out of here!!","町長:
-···なんだ ネズミか
+・・・なんだ ネズミか
 ネズミでも だれでもいい
 私を ここから出してくれーっ!!",,

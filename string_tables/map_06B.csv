@@ -1,16 +1,16 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6B69D,6B400,"[DEF][PAL:3]You still haven't had[N]enough? If you want[N]to join us that much,[N]we'll let you.[END]",[DEF][PAL:3]あら まだこりてないの?[N]そんなに 仲間になりたいなら[N]おのぞみどおりにしてあげるわ˳[END],"You still haven't had
+6B69D,6B400,"[DEF][PAL:3]You still haven't had[N]enough? If you want[N]to join us that much,[N]we'll let you.[END]",[DEF][PAL:3]あら まだこりてないの?[N]そんなに 仲間になりたいなら[N]おのぞみどおりにしてあげるわ。[END],"You still haven't had
 enough? If you want
 to join us that much,
 we'll let you.","あら まだこりてないの?
 そんなに 仲間になりたいなら
-おのぞみどおりにしてあげるわ˳",,
+おのぞみどおりにしてあげるわ。",,
 6B6E4,6B431,[DEF][PAL:3]What?[PAU:1E] What?[PAU:1E] What?[PAU:1E] A mouse!?[N]Ugh! I can't beat mice![N][PAU:1E]Mamurana!!![PAL:0][END],[DEF][PAL:3]え?[PAU:1E]え?[PAU:1E]え?[PAU:1E]ネズミ!?[N]いやーん ネズミは苦手よぉっ![N][PAU:1E]マームラナさまぁっ!!![PAL:0][END],"What? What? What? A mouse!?
 Ugh! I can't beat mice!
 Mamurana!!!","え?え?え?ネズミ!?
 いやーん ネズミは苦手よぉっ!
 マームラナさまぁっ!!!",,
-6B75D,6B4A1,"[DEF][PAL:3]Tee hee hee.[N][PAU:1E]Welcome, sonny.[N]Mamurana turned you[N]into a doll, too?[FIN]But Mamurana is[N]very busy...[N]Get out.[END]",[DEF][PAL:3]くすくす[N][PAU:1E]ようこそ ぼうや[N]アナタも マームラナさまに[N]人形にされにきたの?[FIN]でもね マームラナさまは[N]今 とーってもおいそがしいの[N]おとなしくお帰り [PAU:28]ぼうや˳[END],"Tee hee hee.
+6B75D,6B4A1,"[DEF][PAL:3]Tee hee hee.[N][PAU:1E]Welcome, sonny.[N]Mamurana turned you[N]into a doll, too?[FIN]But Mamurana is[N]very busy...[N]Get out.[END]",[DEF][PAL:3]くすくす[N][PAU:1E]ようこそ ぼうや[N]アナタも マームラナさまに[N]人形にされにきたの?[FIN]でもね マームラナさまは[N]今 とーってもおいそがしいの[N]おとなしくお帰り [PAU:28]ぼうや。[END],"Tee hee hee.
 Welcome, sonny.
 Mamurana turned you
 into a doll, too?
@@ -24,18 +24,18 @@ Get out.","くすくす
 
 でもね マームラナさまは
 今 とーってもおいそがしいの
-おとなしくお帰り ぼうや˳",,
-6B7C4,6B505,[DEF][PAL:3]Back again? Fool![N][PAU:1E]Give up! You're no[N]match for me![N]No one is![PAL:0][END],[DEF][PAL:3]またきたの?聞きわけのない子ね[N][PAU:1E]でも あきらめた方がいいわよ[N]アナタなんか マームラナさまには[N]かなわないんだから˳[PAL:0][END],"Back again? Fool!
+おとなしくお帰り ぼうや。",,
+6B7C4,6B505,[DEF][PAL:3]Back again? Fool![N][PAU:1E]Give up! You're no[N]match for me![N]No one is![PAL:0][END],[DEF][PAL:3]またきたの?聞きわけのない子ね[N][PAU:1E]でも あきらめた方がいいわよ[N]アナタなんか マームラナさまには[N]かなわないんだから。[PAL:0][END],"Back again? Fool!
 Give up! You're no
 match for me!
 No one is!","またきたの?聞きわけのない子ね
 でも あきらめた方がいいわよ
 アナタなんか マームラナさまには
-かなわないんだから˳",,
+かなわないんだから。",,
 6B858,6B5A6,[DEF][N]Squeak! Squeak![END],[DEF][N]チュウチュウ[END],"
 Squeak! Squeak!","
 チュウチュウ",,
-6B86A,6B5B1,"[DEF]Just in time! Squeak![N]You saved my little one.[N]Thank you! Squeak![FIN]You can get below the[N]Tower from over there.[FIN]Squeak! There are[N]ghosts shaped like dolls,[N]be careful! Squeak![END]",[DEF]間にあってよかったチュウ[N]うちの子を助けてくれた[N]お礼でチュウ[FIN]この先から 時計塔の地下に[N]おりることができるチュウ[N]人形の姿をした 化物いるチュウ[N]気をつけた方がいいチュウ˳[END],"Just in time! Squeak!
+6B86A,6B5B1,"[DEF]Just in time! Squeak![N]You saved my little one.[N]Thank you! Squeak![FIN]You can get below the[N]Tower from over there.[FIN]Squeak! There are[N]ghosts shaped like dolls,[N]be careful! Squeak![END]",[DEF]間にあってよかったチュウ[N]うちの子を助けてくれた[N]お礼でチュウ[FIN]この先から 時計塔の地下に[N]おりることができるチュウ[N]人形の姿をした 化物いるチュウ[N]気をつけた方がいいチュウ。[END],"Just in time! Squeak!
 You saved my little one.
 Thank you! Squeak!
 
@@ -51,4 +51,4 @@ be careful! Squeak!","間にあってよかったチュウ
 この先から 時計塔の地下に
 おりることができるチュウ
 人形の姿をした 化物いるチュウ
-気をつけた方がいいチュウ˳",,
+気をつけた方がいいチュウ。",,

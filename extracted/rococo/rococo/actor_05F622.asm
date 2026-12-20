@@ -23,4 +23,4 @@ code_05F638 {
     BRA loc_05F62F
 }
 
-string_05F63E `[DEF][PAL:2]"Beware! The tunnel is[N] dangerous! Do not enter![N][PAL:0][PAU:1E]      The Managementˮ[END]`
+string_05F63E `[DEF][PAL:2]“Beware! The tunnel is[N] dangerous! Do not enter![N][PAL:0][PAU:1E]      The Management”[END]`

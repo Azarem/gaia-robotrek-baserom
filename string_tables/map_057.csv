@@ -35,7 +35,7 @@ What are you up to?","ミント:
 ちょっとぉ!
 こんな所にとじこめて どうする気?
 あんたたち 何が目的なの?",,
-6EF1A,6EA5B,"[DF2]Pipe down! When[N]we find what we're[N]looking for, we'll leave.[N]Just calm down.[FIN]It's hard to work with[N]kids like you about!![N]This mansion is[N]very strange...[NXT]",[DF2]うるさい おねえちゃんだねえ![N]さがしものが見つかったら[N]帰してあげるから[N]おとなしくしてなさい[FIN]君みたいのが うろうろしてたら[N]仕事が やりづらいのっ![N]ただでさえ このやしきは[N]樣子が変なのに···[NXT],"Pipe down! When
+6EF1A,6EA5B,"[DF2]Pipe down! When[N]we find what we're[N]looking for, we'll leave.[N]Just calm down.[FIN]It's hard to work with[N]kids like you about!![N]This mansion is[N]very strange...[NXT]",[DF2]うるさい おねえちゃんだねえ![N]さがしものが見つかったら[N]帰してあげるから[N]おとなしくしてなさい[FIN]君みたいのが うろうろしてたら[N]仕事が やりづらいのっ![N]ただでさえ このやしきは[N]様子が変なのに・・・[NXT],"Pipe down! When
 we find what we're
 looking for, we'll leave.
 Just calm down.
@@ -51,18 +51,18 @@ very strange...","うるさい おねえちゃんだねえ!
 君みたいのが うろうろしてたら
 仕事が やりづらいのっ!
 ただでさえ このやしきは
-樣子が変なのに···",,
-6EF95,6EACA,[DF2][TPL:4]...Hmmm..[N]Scared of ghosts?[N]What a wimp.[NXT],[DF2][TPL:4]···ふうん[N]おばけが こわいの?[N]いがいと 弱虫なのね[NXT],"Mint:
+様子が変なのに・・・",,
+6EF95,6EACA,[DF2][TPL:4]...Hmmm..[N]Scared of ghosts?[N]What a wimp.[NXT],[DF2][TPL:4]・・・ふうん[N]おばけが こわいの?[N]いがいと 弱虫なのね[NXT],"Mint:
 ...Hmmm..
 Scared of ghosts?
 What a wimp.","ミント:
-···ふうん
+・・・ふうん
 おばけが こわいの?
 いがいと 弱虫なのね",,
-6EFBE,6EAEC,"[DF2]...Uhmmm ... ah...[N][PAU:3C]Just be quiet![N]Oh,[PAU:1E] why do I have to[N]guard such a pest![END]",[DF2]···そ·それはぁ···[N][PAU:3C]いいから おとなしくしてなさい![N]ああ[PAU:1E] いやなタイプの娘の[N]見張りを させられちゃったなあ˳[END],"...Uhmmm ... ah...
+6EFBE,6EAEC,"[DF2]...Uhmmm ... ah...[N][PAU:3C]Just be quiet![N]Oh,[PAU:1E] why do I have to[N]guard such a pest![END]",[DF2]・・・そ・それはぁ・・・[N][PAU:3C]いいから おとなしくしてなさい![N]ああ[PAU:1E] いやなタイプの娘の[N]見張りを させられちゃったなあ。[END],"...Uhmmm ... ah...
 Just be quiet!
 Oh, why do I have to
-guard such a pest!","···そ·それはぁ···
+guard such a pest!","・・・そ・それはぁ・・・
 いいから おとなしくしてなさい!
 ああ いやなタイプの娘の
-見張りを させられちゃったなあ˳",,
+見張りを させられちゃったなあ。",,

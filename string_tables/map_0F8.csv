@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-AC6B5,8A6E0,"[DEF][TPL:A]Hey,[PAU:1E] Dr.Akihabara! The[N][PAU:1E][TPL:0] doesn't work. What's[N]wrong with it!?[FIN][TPL:2]It's obvious this isn't[N]just a normal stone.[FIN]It's not perfected yet.[N]It's still missing a part.[N][PAU:1E]It's missing a part?[N]Is there some technique...[FIN][TPL:A][DLY:9]He... [PAU:1E][DLY:0]He's useless![N]He doesn't understand.[N]I will let you see it.[FIN]My plan was to get the[N]jump on the home planet.[N]If I don't understand this[N]power it's all in vain.[FIN]Stop it.[N]I won't ask you again![N]Hey!! Is someone there?[END]",[DEF][TPL:A]···おいっ[PAU:1E] アキハバラ![N][PAU:1E][TPL:0]が 発動しないとは[N]どういったわけだ!?[FIN][TPL:2]さあな これがただの石では[N]ないことは あきらかだ[FIN]ただ これはまだ[N]不完全な状態に あるらしい[N][PAU:1E]一部が たりないのか[N]発動させるのに条件があるのか···[FIN][TPL:A][DLY:9]···こ·[PAU:1E][DLY:0]この やくたたずめ![N]それが わからねえから[N]おめえに 調べさせたんだろうが![FIN]この力が わからないことにゃあ[N]本星のやつらを 出しぬいて[N]こいつの力を 使おうっていう[N]オレの計画は 水のあわだぜ![FIN]もういいっ![N]おめえなんざにゃ たのまねえ![N]おいっ!!だれかいるか!![END],"Blackmore:
+AC6B5,8A6E0,"[DEF][TPL:A]Hey,[PAU:1E] Dr.Akihabara! The[N][PAU:1E][TPL:0] doesn't work. What's[N]wrong with it!?[FIN][TPL:2]It's obvious this isn't[N]just a normal stone.[FIN]It's not perfected yet.[N]It's still missing a part.[N][PAU:1E]It's missing a part?[N]Is there some technique...[FIN][TPL:A][DLY:9]He... [PAU:1E][DLY:0]He's useless![N]He doesn't understand.[N]I will let you see it.[FIN]My plan was to get the[N]jump on the home planet.[N]If I don't understand this[N]power it's all in vain.[FIN]Stop it.[N]I won't ask you again![N]Hey!! Is someone there?[END]",[DEF][TPL:A]・・・おいっ[PAU:1E] アキハバラ![N][PAU:1E][TPL:0]が 発動しないとは[N]どういったわけだ!?[FIN][TPL:2]さあな これがただの石では[N]ないことは あきらかだ[FIN]ただ これはまだ[N]不完全な状態に あるらしい[N][PAU:1E]一部が たりないのか[N]発動させるのに条件があるのか・・・[FIN][TPL:A][DLY:9]・・・こ・[PAU:1E][DLY:0]この やくたたずめ![N]それが わからねえから[N]おめえに 調べさせたんだろうが![FIN]この力が わからないことにゃあ[N]本星のやつらを 出しぬいて[N]こいつの力を 使おうっていう[N]オレの計画は 水のあわだぜ![FIN]もういいっ![N]おめえなんざにゃ たのまねえ![N]おいっ!!だれかいるか!![END],"Blackmore:
 Hey, Dr.Akihabara! The
 Tetron doesn't work. What's
 wrong with it!?
@@ -26,7 +26,7 @@ power it's all in vain.
 Stop it.
 I won't ask you again!
 Hey!! Is someone there?","ブラックモア:
-···おいっ アキハバラ!
+・・・おいっ アキハバラ!
 ティアトロンが 発動しないとは
 どういったわけだ!?
 
@@ -37,10 +37,10 @@ Hey!! Is someone there?","ブラックモア:
 ただ これはまだ
 不完全な状態に あるらしい
 一部が たりないのか
-発動させるのに条件があるのか···
+発動させるのに条件があるのか・・・
 
 ブラックモア:
-···こ·この やくたたずめ!
+・・・こ・この やくたたずめ!
 それが わからねえから
 おめえに 調べさせたんだろうが!
 
@@ -52,7 +52,7 @@ Hey!! Is someone there?","ブラックモア:
 もういいっ!
 おめえなんざにゃ たのまねえ!
 おいっ!!だれかいるか!!",,
-AC87F,8A867,[DEF][TPL:B]...OK?[N][PAU:1E]Is the [TPL:0] still[N]not clear?[FIN][TPL:A]I can't rely on him for[N]the [TPL:0].[N]It's too important![FIN][TPL:B]An impatient man.[N][PAU:1E]The [TPL:0] will be[N]investigated further.[END],[DEF][TPL:B]···いいの?[N][PAU:1E]これでは [TPL:0]のことは[N]わからずじまいじゃない?[FIN][TPL:A]ふんっ あんなやろうに[N]大切な [TPL:0]を[N]まかせておけるか![FIN][TPL:B]気の短い男ね[PAU:1E] まあいいわ[N][TPL:0]は 私たちで[N]もう少し 調べてみましょう˳[END],"Rose:
+AC87F,8A867,[DEF][TPL:B]...OK?[N][PAU:1E]Is the [TPL:0] still[N]not clear?[FIN][TPL:A]I can't rely on him for[N]the [TPL:0].[N]It's too important![FIN][TPL:B]An impatient man.[N][PAU:1E]The [TPL:0] will be[N]investigated further.[END],[DEF][TPL:B]・・・いいの?[N][PAU:1E]これでは [TPL:0]のことは[N]わからずじまいじゃない?[FIN][TPL:A]ふんっ あんなやろうに[N]大切な [TPL:0]を[N]まかせておけるか![FIN][TPL:B]気の短い男ね[PAU:1E] まあいいわ[N][TPL:0]は 私たちで[N]もう少し 調べてみましょう。[END],"Rose:
 ...OK?
 Is the Tetron still
 not clear?
@@ -66,7 +66,7 @@ Rose:
 An impatient man.
 The Tetron will be
 investigated further.","ローズ:
-···いいの?
+・・・いいの?
 これでは ティアトロンのことは
 わからずじまいじゃない?
 
@@ -78,8 +78,8 @@ investigated further.","ローズ:
 ローズ:
 気の短い男ね まあいいわ
 ティアトロンは 私たちで
-もう少し 調べてみましょう˳",,
-AC901,8A8DE,[DEF][TPL:B]An unusual [PAU:1E]mouse.[N][PAU:1E]His goofy face reminds[N]me of that boy.[FIN][TPL:A]What boy? That's[N]an unforgivable line.[FIN][TPL:B]...That's a secret.[FIN][PAU:3C]Let's go. I want to finish[N]this before the home[N]planet gets wind of it.[END],[DEF][TPL:B]あら めずらしい[PAU:1E] ネズミだわ[N][PAU:1E]あのまぬけ面 なんとなく[N]あの ぼうやを思い出すわ˳[FIN][TPL:A]なんだ そのぼうやってのは?[N]聞きずてならねえ セリフだな˳[FIN][TPL:B]···ふふふ ひみつよ[N][PAU:3C]さあ 行きましょう[N]本星に 知られる前に[N]ことを すませたいんでしょう?[END],"Rose:
+もう少し 調べてみましょう。",,
+AC901,8A8DE,[DEF][TPL:B]An unusual [PAU:1E]mouse.[N][PAU:1E]His goofy face reminds[N]me of that boy.[FIN][TPL:A]What boy? That's[N]an unforgivable line.[FIN][TPL:B]...That's a secret.[FIN][PAU:3C]Let's go. I want to finish[N]this before the home[N]planet gets wind of it.[END],[DEF][TPL:B]あら めずらしい[PAU:1E] ネズミだわ[N][PAU:1E]あのまぬけ面 なんとなく[N]あの ぼうやを思い出すわ。[FIN][TPL:A]なんだ そのぼうやってのは?[N]聞きずてならねえ セリフだな。[FIN][TPL:B]・・・ふふふ ひみつよ[N][PAU:3C]さあ 行きましょう[N]本星に 知られる前に[N]ことを すませたいんでしょう?[END],"Rose:
 An unusual mouse.
 His goofy face reminds
 me of that boy.
@@ -96,14 +96,14 @@ this before the home
 planet gets wind of it.","ローズ:
 あら めずらしい ネズミだわ
 あのまぬけ面 なんとなく
-あの ぼうやを思い出すわ˳
+あの ぼうやを思い出すわ。
 
 ブラックモア:
 なんだ そのぼうやってのは?
-聞きずてならねえ セリフだな˳
+聞きずてならねえ セリフだな。
 
 ローズ:
-···ふふふ ひみつよ
+・・・ふふふ ひみつよ
 さあ 行きましょう
 本星に 知られる前に
 ことを すませたいんでしょう?",,

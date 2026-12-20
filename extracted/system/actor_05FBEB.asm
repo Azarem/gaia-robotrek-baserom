@@ -48,7 +48,7 @@ code_05FC2D {
     RTL 
 }
 
-string_05FC3F `[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]Welcome to[N][PAL:2]"Quintet Networkˮ[PAL:0]![FIN][PAL:2] "Actraiser 2ˮ[N] "Illusion of Gaiaˮ[N][PAL:0]   Popular new[N]    releases![N]    Buy them![FIN][PAU:3C]*NO CARRIER*[END]`
+string_05FC3F `[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]Welcome to[N][PAL:2]“Quintet Network”[PAL:0]![FIN][PAL:2] “Actraiser 2”[N] “Illusion of Gaia”[N][PAL:0]   Popular new[N]    releases![N]    Buy them![FIN][PAU:3C]*NO CARRIER*[END]`
 
 code_05FCD2 {
     COP [show_dialog_bank8] ( &chunk_08D15C.string_08E52F )

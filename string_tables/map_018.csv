@@ -6,12 +6,12 @@ I'll guide you!","おれ 南の島のガイド!
 お前 とっても運がいい!
 南の島 とてもいい所!
 おれ 案内する!",,
-79D34,79C4F,[DEF]Take this boat![N]It goes to South Isle![N]Come on! Come on![END],[DEF]この船 お前を乘せる![N]この船 南の島へ行く![N]さあ 乘る乘る!![END],"Take this boat!
+79D34,79C4F,[DEF]Take this boat![N]It goes to South Isle![N]Come on! Come on![END],[DEF]この船 お前を乗せる![N]この船 南の島へ行く![N]さあ 乗る乗る!![END],"Take this boat!
 It goes to South Isle!
-Come on! Come on!","この船 お前を乘せる!
+Come on! Come on!","この船 お前を乗せる!
 この船 南の島へ行く!
-さあ 乘る乘る!!",,
-79DC0,79CDD,"[DEF]M..m..Master!![N]It's me!! I was[N]the Hackers' leader,[N]now I'm just a crab![FIN]I've come a long way to[N]tell you something,[N]but now these kids[N]have caught me.[END]",[DEF]だ·だんなじゃないですかっ![N]あっしですよ![N]むかし ハッカーの幹部をしていた[N]さわガニですよ![FIN]だんなにお教えしたいことがあって[N]はるばる やってきたんですが[N]この 子供たちに[N]つかまっちまいましてね トホホ˳[END],"M..m..Master!!
+さあ 乗る乗る!!",,
+79DC0,79CDD,"[DEF]M..m..Master!![N]It's me!! I was[N]the Hackers' leader,[N]now I'm just a crab![FIN]I've come a long way to[N]tell you something,[N]but now these kids[N]have caught me.[END]",[DEF]だ・だんなじゃないですかっ![N]あっしですよ![N]むかし ハッカーの幹部をしていた[N]さわガニですよ![FIN]だんなにお教えしたいことがあって[N]はるばる やってきたんですが[N]この 子供たちに[N]つかまっちまいましてね トホホ。[END],"M..m..Master!!
 It's me!! I was
 the Hackers' leader,
 now I'm just a crab!
@@ -19,7 +19,7 @@ now I'm just a crab!
 I've come a long way to
 tell you something,
 but now these kids
-have caught me.","だ·だんなじゃないですかっ!
+have caught me.","だ・だんなじゃないですかっ!
 あっしですよ!
 むかし ハッカーの幹部をしていた
 さわガニですよ!
@@ -27,15 +27,15 @@ have caught me.","だ·だんなじゃないですかっ!
 だんなにお教えしたいことがあって
 はるばる やってきたんですが
 この 子供たちに
-つかまっちまいましてね トホホ˳",,
-79E32,79D54,"[DEF]Please, do something.[N]I can't talk to[N]you this way![N]Ouch! Ouch![END]",[DEF]だんなぁ[N]なんとかしてくださいよ[N]これじゃだんなと[N]話もでき···イテテテ˳[END],"Please, do something.
+つかまっちまいましてね トホホ。",,
+79E32,79D54,"[DEF]Please, do something.[N]I can't talk to[N]you this way![N]Ouch! Ouch![END]",[DEF]だんなぁ[N]なんとかしてくださいよ[N]これじゃだんなと[N]話もでき・・・イテテテ。[END],"Please, do something.
 I can't talk to
 you this way!
 Ouch! Ouch!","だんなぁ
 なんとかしてくださいよ
 これじゃだんなと
-話もでき···イテテテ˳",,
-79E67,79D7F,"[DEF]Thank you![N]You're a very[N]kind person. [PAU:1E]Sniff![FIN]It's about your [PAL:2]Father[PAL:0].[N]I heard[N]from a Hacker friend.[FIN]He's being forced to work[N]at [PAL:2]Hacker HQ[PAL:0].[N]That's what I heard.[FIN]Just like them. I don't[N]know what will happen...[N][PAU:28]You'd better go rescue[N]him as soon as you can![FIN][PAL:2]Hacker HQ[PAL:0], I went there for[N]my training trip.[N]I'll tell you the place.[N]Go now![FIN]Visit the house in the[N]North.[FIN]The fisherman there[N]can get to the island.[N][PAL:2]The Ship[PAL:0] will soon sail, as[N]I requested.[FIN]Hey![N][PAU:14]Please! Go quickly![N]Be sure to talk[N]to the fisherman.[END]",[DEF]あ·ありがとうございやした![N]だんなは やっぱり[N]いい方ですねえ [PAU:1E]グスン[FIN]そうそう 話ってのはですね[N][PAL:2]だんなの 父上[PAL:0]のことなんですよ[N]あっしの ハッカー時代の[N]仲間から 聞いたんですけどね[FIN]なんでも だんなの父上は[N]今 [PAL:2]ハッカー本部[PAL:0]で[N]はたらかされてるって話ですよ[FIN]あいつらのことです お父上が[N]どんな目にあってるか···[N][PAU:28]だんなっ!すぐにでも[N]助けにいくべきじゃないですかい?[FIN][PAL:2]ハッカー本部[PAL:0]なら あっしも[N]研修旅行で 行ったことがありやす[N]だんなに 場所をお教えします[N]すぐにでも 行ってくださいっ![FIN]上の家の 漁師のおやじに[N]ハッカー本部のある島まで行ける[N][PAL:2]船[PAL:0]を出してくれるよう[N]話をつけてありやす[FIN]ささっ[PAU:14]だんなっ!急いで![N]とりあえずは 漁師のおやじに[N]声をかけてやってくだせえ˳[END],"Thank you!
+話もでき・・・イテテテ。",,
+79E67,79D7F,"[DEF]Thank you![N]You're a very[N]kind person. [PAU:1E]Sniff![FIN]It's about your [PAL:2]Father[PAL:0].[N]I heard[N]from a Hacker friend.[FIN]He's being forced to work[N]at [PAL:2]Hacker HQ[PAL:0].[N]That's what I heard.[FIN]Just like them. I don't[N]know what will happen...[N][PAU:28]You'd better go rescue[N]him as soon as you can![FIN][PAL:2]Hacker HQ[PAL:0], I went there for[N]my training trip.[N]I'll tell you the place.[N]Go now![FIN]Visit the house in the[N]North.[FIN]The fisherman there[N]can get to the island.[N][PAL:2]The Ship[PAL:0] will soon sail, as[N]I requested.[FIN]Hey![N][PAU:14]Please! Go quickly![N]Be sure to talk[N]to the fisherman.[END]",[DEF]あ・ありがとうございやした![N]だんなは やっぱり[N]いい方ですねえ [PAU:1E]グスン[FIN]そうそう 話ってのはですね[N][PAL:2]だんなの 父上[PAL:0]のことなんですよ[N]あっしの ハッカー時代の[N]仲間から 聞いたんですけどね[FIN]なんでも だんなの父上は[N]今 [PAL:2]ハッカー本部[PAL:0]で[N]はたらかされてるって話ですよ[FIN]あいつらのことです お父上が[N]どんな目にあってるか・・・[N][PAU:28]だんなっ!すぐにでも[N]助けにいくべきじゃないですかい?[FIN][PAL:2]ハッカー本部[PAL:0]なら あっしも[N]研修旅行で 行ったことがありやす[N]だんなに 場所をお教えします[N]すぐにでも 行ってくださいっ![FIN]上の家の 漁師のおやじに[N]ハッカー本部のある島まで行ける[N][PAL:2]船[PAL:0]を出してくれるよう[N]話をつけてありやす[FIN]ささっ[PAU:14]だんなっ!急いで![N]とりあえずは 漁師のおやじに[N]声をかけてやってくだせえ。[END],"Thank you!
 You're a very
 kind person. Sniff!
 
@@ -68,7 +68,7 @@ I requested.
 Hey!
 Please! Go quickly!
 Be sure to talk
-to the fisherman.","あ·ありがとうございやした!
+to the fisherman.","あ・ありがとうございやした!
 だんなは やっぱり
 いい方ですねえ グスン
 
@@ -82,7 +82,7 @@ to the fisherman.","あ·ありがとうございやした!
 はたらかされてるって話ですよ
 
 あいつらのことです お父上が
-どんな目にあってるか···
+どんな目にあってるか・・・
 だんなっ!すぐにでも
 助けにいくべきじゃないですかい?
 
@@ -98,27 +98,27 @@ to the fisherman.","あ·ありがとうございやした!
 
 ささっだんなっ!急いで!
 とりあえずは 漁師のおやじに
-声をかけてやってくだせえ˳",,
-7A00B,79F25,[DEF]Be sure to talk[N]to the fisherman.[N]It's cold there on the[N]mountain. Be careful![END],[DEF]まずは 漁師のおやじに[N]声をかけてやってくだせえ[N]ハッカー本部のある所は 雪山で[N]寒いですから気をつけてくだせえ˳[END],"Be sure to talk
+声をかけてやってくだせえ。",,
+7A00B,79F25,[DEF]Be sure to talk[N]to the fisherman.[N]It's cold there on the[N]mountain. Be careful![END],[DEF]まずは 漁師のおやじに[N]声をかけてやってくだせえ[N]ハッカー本部のある所は 雪山で[N]寒いですから気をつけてくだせえ。[END],"Be sure to talk
 to the fisherman.
 It's cold there on the
 mountain. Be careful!","まずは 漁師のおやじに
 声をかけてやってくだせえ
 ハッカー本部のある所は 雪山で
-寒いですから気をつけてくだせえ˳",,
-7A04F,79F6C,[DEF]A mouse can't understand[N]a crab's mind.[N][PAU:1E]Hmmm...[END],[DEF]ネズミなんかにゃあ[N]カニの気持ちは わかるまいよ[N][PAU:1E]ふっ···˳[END],"A mouse can't understand
+寒いですから気をつけてくだせえ。",,
+7A04F,79F6C,[DEF]A mouse can't understand[N]a crab's mind.[N][PAU:1E]Hmmm...[END],[DEF]ネズミなんかにゃあ[N]カニの気持ちは わかるまいよ[N][PAU:1E]ふっ・・・。[END],"A mouse can't understand
 a crab's mind.
 Hmmm...","ネズミなんかにゃあ
 カニの気持ちは わかるまいよ
-ふっ···˳",,
-7A123,7A03E,[DEF]What do you want?[N]We found this crab! We're[N]going to tease it for a[N]while. Go away![END],[DEF]なんだよぉ[N]ぼくたちが 見つけたカニだぞ![N]いじめて遊ぶんだから[N]じゃまするなよなあ˳[END],"What do you want?
+ふっ・・・。",,
+7A123,7A03E,[DEF]What do you want?[N]We found this crab! We're[N]going to tease it for a[N]while. Go away![END],[DEF]なんだよぉ[N]ぼくたちが 見つけたカニだぞ![N]いじめて遊ぶんだから[N]じゃまするなよなあ。[END],"What do you want?
 We found this crab! We're
 going to tease it for a
 while. Go away!","なんだよぉ
 ぼくたちが 見つけたカニだぞ!
 いじめて遊ぶんだから
-じゃまするなよなあ˳",,
-7A166,7A06F,"[DEF]What? Don't mistreat[N]the crab?? But it's fun![N][PAU:1E][DLY:9]...[DLY:0] OK, we'll stop.[N]But it's gonna cost you![FIN]You're an inventor? An[N][PAL:2]Invention[PAL:0] would do.[N]Give me some good[N][PAL:2]Equipment[PAL:0].[END]",[DEF]え?カニいじめをやめろ?[N]なんでだよ 面白いのに![N][PAU:1E][DLY:9]···[DLY:0]そうだな やめてもいいよ[N]でも タダってわけにはいかないぜ[FIN]にいちゃん 発明家だろ?[N][PAL:2]面白い発明品[PAL:0]を[N]何か ぼくたちにちょうだいよ[N]いいのを [PAL:2]裝備して[PAL:0]見せてね˳[END],"What? Don't mistreat
+じゃまするなよなあ。",,
+7A166,7A06F,"[DEF]What? Don't mistreat[N]the crab?? But it's fun![N][PAU:1E][DLY:9]...[DLY:0] OK, we'll stop.[N]But it's gonna cost you![FIN]You're an inventor? An[N][PAL:2]Invention[PAL:0] would do.[N]Give me some good[N][PAL:2]Equipment[PAL:0].[END]",[DEF]え?カニいじめをやめろ?[N]なんでだよ 面白いのに![N][PAU:1E][DLY:9]・・・[DLY:0]そうだな やめてもいいよ[N]でも タダってわけにはいかないぜ[FIN]にいちゃん 発明家だろ?[N][PAL:2]面白い発明品[PAL:0]を[N]何か ぼくたちにちょうだいよ[N]いいのを [PAL:2]装備して[PAL:0]見せてね。[END],"What? Don't mistreat
 the crab?? But it's fun!
 ... OK, we'll stop.
 But it's gonna cost you!
@@ -128,24 +128,24 @@ Invention would do.
 Give me some good
 Equipment.","え?カニいじめをやめろ?
 なんでだよ 面白いのに!
-···そうだな やめてもいいよ
+・・・そうだな やめてもいいよ
 でも タダってわけにはいかないぜ
 
 にいちゃん 発明家だろ?
 面白い発明品を
 何か ぼくたちにちょうだいよ
-いいのを 裝備して見せてね˳",,
-7A1F8,7A0FE,"[DEF]What's that?[N]No, not that![N]It's so much fun[N]to tease them.[END]",[DEF]なんだよ それ[N]そんな つまんないものじゃやだよ[N]そうだなあ 人にいたずらして[N]遊べるものなんて いいなあ˳[END],"What's that?
+いいのを 装備して見せてね。",,
+7A1F8,7A0FE,"[DEF]What's that?[N]No, not that![N]It's so much fun[N]to tease them.[END]",[DEF]なんだよ それ[N]そんな つまんないものじゃやだよ[N]そうだなあ 人にいたずらして[N]遊べるものなんて いいなあ。[END],"What's that?
 No, not that!
 It's so much fun
 to tease them.","なんだよ それ
 そんな つまんないものじゃやだよ
 そうだなあ 人にいたずらして
-遊べるものなんて いいなあ˳",,
-7A228,7A138,"[DEF]If you have something[N]good, give it to us.[END]",[DEF]面白そうなものがあったら[N]ちゃんと 裝備して[N]ぼくたちに 見せてよね˳[END],"If you have something
+遊べるものなんて いいなあ。",,
+7A228,7A138,"[DEF]If you have something[N]good, give it to us.[END]",[DEF]面白そうなものがあったら[N]ちゃんと 装備して[N]ぼくたちに 見せてよね。[END],"If you have something
 good, give it to us.","面白そうなものがあったら
-ちゃんと 裝備して
-ぼくたちに 見せてよね˳",,
+ちゃんと 装備して
+ぼくたちに 見せてよね。",,
 7A24C,7A162,[DEF][DLY:1]What's that!?[N][PAU:1E][DLY:0]What? It makes a loud[N]noise and scares people?[N][PAU:1E]Cool! Give us that![FIN] [NAM:0] has lost[N] the [PAL:2]Surprise Horn[PAL:0]![FIN][N]Wow!![N]Let's play with that![END],[DEF][DLY:1]わあっ それなに!?[N][PAU:1E][DLY:0]え?大きな音をだして[N]人をおどかせるもの?[N][PAU:1E]いいないいな それちょうだい![FIN] [NAM:0]は[N][PAL:2] びっくりホーン[PAL:0]を うばわれた![FIN][N]わーい わーい[N]これを使って 遊ぼうぜーっ![END],"What's that!?
 What? It makes a loud
 noise and scares people?

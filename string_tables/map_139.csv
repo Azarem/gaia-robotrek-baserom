@@ -1,7 +1,7 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-A8130,A8130,[DEF][DLY:6]............  [N]Ooo...[PAU:1E][DLY:1] Ooowaaaaaah![END],[DEF][DLY:6]··············[N]う·[PAU:1E][DLY:1]うわーーーーーーーーーーっ![END],"............  
-Ooo... Ooowaaaaaah!","··············
-う·うわーーーーーーーーーーっ!",,
+A8130,A8130,[DEF][DLY:6]............  [N]Ooo...[PAU:1E][DLY:1] Ooowaaaaaah![END],[DEF][DLY:6]・・・・・・・・・・・・・・[N]う・[PAU:1E][DLY:1]うわーーーーーーーーーーっ![END],"............  
+Ooo... Ooowaaaaaah!","・・・・・・・・・・・・・・
+う・うわーーーーーーーーーーっ!",,
 A815A,A8159,"[DEF]Hey, are you [PAL:2]Polon's [N]freeloader[PAL:0]?[N]Where did you come from?[N]Was it magic?[END]",[DEF]にいちゃん [PAL:2]ポロンねえちゃんの[N]所の いそうろう[PAL:0]だろ?[N]さっきさあ どこから出てきたの?[N]ひょっとして あれ 手品?[END],"Hey, are you Polon's 
 freeloader?
 Where did you come from?
@@ -9,7 +9,7 @@ Was it magic?","にいちゃん ポロンねえちゃんの
 所の いそうろうだろ?
 さっきさあ どこから出てきたの?
 ひょっとして あれ 手品?",,
-A8196,A819F,"[DEF]Ah! Magic boy![N][PAU:1E]By the way, there was a [N][PAL:2]Woman[PAL:0] asking for you.[FIN]What? [PAU:1E]The woman?[N][PAU:1E]She went into[N]the [PAL:2]Tool Shop.[FIN][PAL:0][PAU:1E]You get around![END]",[DEF]あ·手品にいちゃんだ![N][PAU:1E]そういえば [PAL:2]にいちゃんのことを[N]聞いていた 女[PAL:0]がいたぜ[FIN]え?[PAU:1E]その女?[N][PAU:1E][PAL:2]道具屋[PAL:0]に入ってくのを 見たけどさ[N][PAU:1E]お前 なかなかやるよなあ[N]ひゅーひゅーっ![END],"Ah! Magic boy!
+A8196,A819F,"[DEF]Ah! Magic boy![N][PAU:1E]By the way, there was a [N][PAL:2]Woman[PAL:0] asking for you.[FIN]What? [PAU:1E]The woman?[N][PAU:1E]She went into[N]the [PAL:2]Tool Shop.[FIN][PAL:0][PAU:1E]You get around![END]",[DEF]あ・手品にいちゃんだ![N][PAU:1E]そういえば [PAL:2]にいちゃんのことを[N]聞いていた 女[PAL:0]がいたぜ[FIN]え?[PAU:1E]その女?[N][PAU:1E][PAL:2]道具屋[PAL:0]に入ってくのを 見たけどさ[N][PAU:1E]お前 なかなかやるよなあ[N]ひゅーひゅーっ![END],"Ah! Magic boy!
 By the way, there was a 
 Woman asking for you.
 
@@ -17,7 +17,7 @@ What? The woman?
 She went into
 the Tool Shop.
 
-You get around!","あ·手品にいちゃんだ!
+You get around!","あ・手品にいちゃんだ!
 そういえば にいちゃんのことを
 聞いていた 女がいたぜ
 
@@ -25,34 +25,34 @@ You get around!","あ·手品にいちゃんだ!
 道具屋に入ってくのを 見たけどさ
 お前 なかなかやるよなあ
 ひゅーひゅーっ!",,
-A820A,A8215,[DEF]Polon is a very beautiful[N]young lady.[N][PAU:14]Be careful on the road.[END],[DEF]ポロンねえちゃんは けっこう[N]もてるんだぜ[N][PAU:14]くらい夜道には 注意しなよ˳[END],"Polon is a very beautiful
+A820A,A8215,[DEF]Polon is a very beautiful[N]young lady.[N][PAU:14]Be careful on the road.[END],[DEF]ポロンねえちゃんは けっこう[N]もてるんだぜ[N][PAU:14]くらい夜道には 注意しなよ。[END],"Polon is a very beautiful
 young lady.
 Be careful on the road.","ポロンねえちゃんは けっこう
 もてるんだぜ
-くらい夜道には 注意しなよ˳",,
-A8242,A8243,"[DEF]They should build a[N]cool building, like[N]the Enix building[N]in Kurokawa.[END]",[DEF]こんな建物より[N]もっと かっこいいのがよかったな[N]黒川の エニックスビルみたいな[N]やつがいいよなあ˳[END],"They should build a
+くらい夜道には 注意しなよ。",,
+A8242,A8243,"[DEF]They should build a[N]cool building, like[N]the Enix building[N]in Kurokawa.[END]",[DEF]こんな建物より[N]もっと かっこいいのがよかったな[N]黒川の エニックスビルみたいな[N]やつがいいよなあ。[END],"They should build a
 cool building, like
 the Enix building
 in Kurokawa.","こんな建物より
 もっと かっこいいのがよかったな
 黒川の エニックスビルみたいな
-やつがいいよなあ˳",,
-A8280,A827D,[DEF]I can't take a picture if[N]you look so tense.[N]Don't talk![END],[DEF]変な顔でうつらないように[N]キンチョーしてるんだから[N]話しかけないでよ˳[END],"I can't take a picture if
+やつがいいよなあ。",,
+A8280,A827D,[DEF]I can't take a picture if[N]you look so tense.[N]Don't talk![END],[DEF]変な顔でうつらないように[N]キンチョーしてるんだから[N]話しかけないでよ。[END],"I can't take a picture if
 you look so tense.
 Don't talk!","変な顔でうつらないように
 キンチョーしてるんだから
-話しかけないでよ˳",,
-A8370,A836D,"[DEF]The other day I[N]followed a suspicious man,[N]but he disappeared on the[N]way to the Cave...[END]",[DEF]ボクこの間 あやしい男の[N]後をつけていったんだ![N]でも どうくつのとちゅうで[N]消えちゃったんだ···˳[END],"The other day I
+話しかけないでよ。",,
+A8370,A836D,"[DEF]The other day I[N]followed a suspicious man,[N]but he disappeared on the[N]way to the Cave...[END]",[DEF]ボクこの間 あやしい男の[N]後をつけていったんだ![N]でも どうくつのとちゅうで[N]消えちゃったんだ・・・。[END],"The other day I
 followed a suspicious man,
 but he disappeared on the
 way to the Cave...","ボクこの間 あやしい男の
 後をつけていったんだ!
 でも どうくつのとちゅうで
-消えちゃったんだ···˳",,
-A83B6,A83A8,[DEF]I don't want a Mayor's[N]house. They should[N]build a game center![END],[DEF]町長會なんかより[N]ゲーセンを 作ってほしいよなあ˳[END],"I don't want a Mayor's
+消えちゃったんだ・・・。",,
+A83B6,A83A8,[DEF]I don't want a Mayor's[N]house. They should[N]build a game center![END],[DEF]町長舎なんかより[N]ゲーセンを 作ってほしいよなあ。[END],"I don't want a Mayor's
 house. They should
-build a game center!","町長會なんかより
-ゲーセンを 作ってほしいよなあ˳",,
+build a game center!","町長舎なんかより
+ゲーセンを 作ってほしいよなあ。",,
 A8493,A8475,[DEF]Waaah! Waaah![N][PAL:2]A strange looking guy[PAL:0][N]took my candy and[N]my pocket change![END],[DEF]ぐすんっ ぐすんっ[N][PAL:2]へんなかっこうのやつら[PAL:0]が[N]ボクのおかしと おこづかいを[N]持っていっちゃったんだよぉ![END],"Waaah! Waaah!
 A strange looking guy
 took my candy and
@@ -60,10 +60,10 @@ my pocket change!","ぐすんっ ぐすんっ
 へんなかっこうのやつらが
 ボクのおかしと おこづかいを
 持っていっちゃったんだよぉ!",,
-A84DA,A84B2,"[DEF]I donated some of[N]my money, too.[END]",[DEF]ぼくも おこづかいを少しだけ[N]ボ金したんだよ˳[END],"I donated some of
+A84DA,A84B2,"[DEF]I donated some of[N]my money, too.[END]",[DEF]ぼくも おこづかいを少しだけ[N]ボ金したんだよ。[END],"I donated some of
 my money, too.","ぼくも おこづかいを少しだけ
-ボ金したんだよ˳",,
-A8606,A85DC,"[DEF]I saw a huge light[N][PAU:14]fall down by the river!![FIN]I wanted to go see it, but[N]Mama said it's dangerous.[N]But the boys got to go!![N][PAU:14]They get to do everything![END]",[DEF]あたし このあいだ見たのよ[N][PAU:14]川の方に 大きな光が[N]落ちていったのを!![FIN]見に行きたかったんだけど[N]ママが 危ないからダメって言うの[N]女の子ってこういう時 損よね[N][PAU:14]あたし 男に生まれたかったわ˳[END],"I saw a huge light
+ボ金したんだよ。",,
+A8606,A85DC,"[DEF]I saw a huge light[N][PAU:14]fall down by the river!![FIN]I wanted to go see it, but[N]Mama said it's dangerous.[N]But the boys got to go!![N][PAU:14]They get to do everything![END]",[DEF]あたし このあいだ見たのよ[N][PAU:14]川の方に 大きな光が[N]落ちていったのを!![FIN]見に行きたかったんだけど[N]ママが 危ないからダメって言うの[N]女の子ってこういう時 損よね[N][PAU:14]あたし 男に生まれたかったわ。[END],"I saw a huge light
 fall down by the river!!
 
 I wanted to go see it, but
@@ -76,7 +76,7 @@ They get to do everything!","あたし このあいだ見たのよ
 見に行きたかったんだけど
 ママが 危ないからダメって言うの
 女の子ってこういう時 損よね
-あたし 男に生まれたかったわ˳",,
+あたし 男に生まれたかったわ。",,
 A8689,A8656,[DEF]I spread[PAU:A][N][PAL:2]Flower seeds[PAL:0][N]around the town.[N]I want flowers everywhere![FIN]But I wonder where[N]my seeds are?[END],[DEF]あたしはね [PAU:A]この町に[N][PAL:2]お花のたね[PAL:0]を いっぱいうえて[N]花いっぱいの 町にしたいの![FIN]でも お花のたねって[N]どこにあるのかしら?[END],"I spread
 Flower seeds
 around the town.
@@ -89,7 +89,7 @@ my seeds are?","あたしはね この町に
 
 でも お花のたねって
 どこにあるのかしら?",,
-A86E7,A86A1,"[DEF]...[PAU:14]Are those[N][PAL:2]Flower seeds[PAL:0]?[N]I want to plant lots of[N]flowers around town![FIN]Say, [N][PAU:14]could I have those?[N] Sure, take them.[N] Not a chance.",[DEF]···[PAU:14]あなたが 持ってるの[N][PAL:2]花のたね[PAL:0]じゃない?[N]あたしね この町にお花をたくさん[N]うえたいのよ![FIN]ねえねえ[N][PAU:14]それ あたしにくれない?[N] いいよ あげるよ[N] そうはいかないなあ,"...Are those
+A86E7,A86A1,"[DEF]...[PAU:14]Are those[N][PAL:2]Flower seeds[PAL:0]?[N]I want to plant lots of[N]flowers around town![FIN]Say, [N][PAU:14]could I have those?[N] Sure, take them.[N] Not a chance.",[DEF]・・・[PAU:14]あなたが 持ってるの[N][PAL:2]花のたね[PAL:0]じゃない?[N]あたしね この町にお花をたくさん[N]うえたいのよ![FIN]ねえねえ[N][PAU:14]それ あたしにくれない?[N] いいよ あげるよ[N] そうはいかないなあ,"...Are those
 Flower seeds?
 I want to plant lots of
 flowers around town!
@@ -97,7 +97,7 @@ flowers around town!
 Say, 
 could I have those?
  Sure, take them.
- Not a chance.","···あなたが 持ってるの
+ Not a chance.","・・・あなたが 持ってるの
 花のたねじゃない?
 あたしね この町にお花をたくさん
 うえたいのよ!
@@ -121,7 +121,7 @@ I love them!","さっきね 町のあちこちに
 A87C5,A8768,[CLR]What a stingy man![N][PAU:28]Hmph![END],[CLR]なによ ケチな男ね![N][PAU:28]ふんっ![END],"What a stingy man!
 Hmph!","なによ ケチな男ね!
 ふんっ!",,
-A87DE,A877E,[CLR]Really?![N]You're a good person![N]I'll plant them![FIN] [NAM:0][N] gave her the[PAL:2] Flower Seeds[PAL:0].[END],[CLR]ほんとに?![N]あんたって いい人ね![N]すぐに まいてみるわ![FIN] [NAM:0]は[N][PAL:2] 花のたね[PAL:0]を あげた˳[END],"Really?!
+A87DE,A877E,[CLR]Really?![N]You're a good person![N]I'll plant them![FIN] [NAM:0][N] gave her the[PAL:2] Flower Seeds[PAL:0].[END],[CLR]ほんとに?![N]あんたって いい人ね![N]すぐに まいてみるわ![FIN] [NAM:0]は[N][PAL:2] 花のたね[PAL:0]を あげた。[END],"Really?!
 You're a good person!
 I'll plant them!
 
@@ -131,7 +131,7 @@ I'll plant them!
 すぐに まいてみるわ!
 
  HERONAMは
- 花のたねを あげた˳",,
+ 花のたねを あげた。",,
 A8826,A87B5,[DEF]Wait![PAU:1E] Where are you[N]taking my dog![N][PAU:1E]Turbo!![N]Come here![END],[DEF]ちょっと![PAU:1E]あたしの犬を[N]どこにつれていくのよっ![N][PAU:1E]ターボ![N]こっちに きなさいっ![END],"Wait! Where are you
 taking my dog!
 Turbo!!
@@ -139,32 +139,32 @@ Come here!","ちょっと!あたしの犬を
 どこにつれていくのよっ!
 ターボ!
 こっちに きなさいっ!",,
-A8853,A87E7,"[DEF]Even if the Mayor's house[N]is beautiful, if the[N]person inside is not[N]great it means nothing.[END]",[DEF]町長會が いくらりっぱでも[N]中にいる人が りっぱじゃなきゃ[N]意味がないわよね˳[END],"Even if the Mayor's house
+A8853,A87E7,"[DEF]Even if the Mayor's house[N]is beautiful, if the[N]person inside is not[N]great it means nothing.[END]",[DEF]町長舎が いくらりっぱでも[N]中にいる人が りっぱじゃなきゃ[N]意味がないわよね。[END],"Even if the Mayor's house
 is beautiful, if the
 person inside is not
-great it means nothing.","町長會が いくらりっぱでも
+great it means nothing.","町長舎が いくらりっぱでも
 中にいる人が りっぱじゃなきゃ
-意味がないわよね˳",,
+意味がないわよね。",,
 A88A4,A8817,[DEF][STR:@actor_05A28E.string_05A401][END],[DEF][STR:@string_05A1F8][END],,,,
 A8995,A8908,[DEF][N]Bow wow![END],[DEF][N]くーん くーん[END],"
 Bow wow!","
 くーん くーん",,
-A89A0,A8916,"[DEF]My master is usually a[N]strong-willed tomboy, but[N]sometimes she's gentle.[END]",[DEF]うちの ご主人さまは[N]気が強くて おてんばだけど[N]女の子らしい所も あるんだワン˳[END],"My master is usually a
+A89A0,A8916,"[DEF]My master is usually a[N]strong-willed tomboy, but[N]sometimes she's gentle.[END]",[DEF]うちの ご主人さまは[N]気が強くて おてんばだけど[N]女の子らしい所も あるんだワン。[END],"My master is usually a
 strong-willed tomboy, but
 sometimes she's gentle.","うちの ご主人さまは
 気が強くて おてんばだけど
-女の子らしい所も あるんだワン˳",,
+女の子らしい所も あるんだワン。",,
 A89E1,A894A,[DEF][N]Bow wow![END],[DEF][N]わん わん わん![END],"
 Bow wow!","
 わん わん わん!",,
-A8A03,A896D,[DEF] I've gone to get[N] medicine. Be right back.[N][N][PAL:3][SKP:24]Polon[PAL:0][END],[DEF] 藥草を取りに 出かけています[N] 来ていただいた人 ごめんなさい[N][N][PAL:3][SKP:24]ポロン[PAL:0][END]," I've gone to get
+A8A03,A896D,[DEF] I've gone to get[N] medicine. Be right back.[N][N][PAL:3][SKP:24]Polon[PAL:0][END],[DEF] 薬草を取りに 出かけています[N] 来ていただいた人 ごめんなさい[N][N][PAL:3][SKP:24]ポロン[PAL:0][END]," I've gone to get
  medicine. Be right back.
 
-Polon"," 藥草を取りに 出かけています
+Polon"," 薬草を取りに 出かけています
  来ていただいた人 ごめんなさい
 
 ポロン",,
-A8D76,A8CD9,"[DEF]If we build a house for[N]the Mayor, the town will[N]really move forward.[FIN]Would you like to donate[N]to build a new town?[N] Sure, gladly.[N] Not me!",[DEF]この土地にも ようやく[N]町長會がつくられ[N]町として 動きだそうとしています[FIN]あなたも 新しい町づくりのため[N]ボ金をされませんか?[N] はい よろこんで[N] かんけいないね,"If we build a house for
+A8D76,A8CD9,"[DEF]If we build a house for[N]the Mayor, the town will[N]really move forward.[FIN]Would you like to donate[N]to build a new town?[N] Sure, gladly.[N] Not me!",[DEF]この土地にも ようやく[N]町長舎がつくられ[N]町として 動きだそうとしています[FIN]あなたも 新しい町づくりのため[N]ボ金をされませんか?[N] はい よろこんで[N] かんけいないね,"If we build a house for
 the Mayor, the town will
 really move forward.
 
@@ -172,7 +172,7 @@ Would you like to donate
 to build a new town?
  Sure, gladly.
  Not me!","この土地にも ようやく
-町長會がつくられ
+町長舎がつくられ
 町として 動きだそうとしています
 
 あなたも 新しい町づくりのため
@@ -196,54 +196,54 @@ How much will you give?
  100トロンも出しちゃうよ
  おもいきって1000トロン
  やっぱりやめた",,
-A8E6A,A8DC9,[CLR]...I see.[N]We'll accept money until[N]the Mayor's house[N]is finished.[END],[CLR]···わかりました[N]ボ金は 町長會が完成するまで[N]受けつけておりますので[N]また おねがいいたします˳[END],"...I see.
+A8E6A,A8DC9,[CLR]...I see.[N]We'll accept money until[N]the Mayor's house[N]is finished.[END],[CLR]・・・わかりました[N]ボ金は 町長舎が完成するまで[N]受けつけておりますので[N]また おねがいいたします。[END],"...I see.
 We'll accept money until
 the Mayor's house
-is finished.","···わかりました
-ボ金は 町長會が完成するまで
+is finished.","・・・わかりました
+ボ金は 町長舎が完成するまで
 受けつけておりますので
-また おねがいいたします˳",,
+また おねがいいたします。",,
 A8EA5,A8E06,"[CLR]OK, [PAL:2]10 GP[JMP:&string_0A8EB4+M]",[CLR]はい [PAL:2]10トロン[JMP:&string_0A8E16+M],"OK, 10 GP",はい 10トロン,,
-A8EB4,A8E16,"[CLR]OK, [PAL:2]100 GP[::][PAL:0].[N]Thanks for your support.[END]",[CLR]はい [PAL:2]100トロン[::][PAL:0]ですね[N]ご協力に 感謝いたします˳[END],"OK, 100 GP.
+A8EB4,A8E16,"[CLR]OK, [PAL:2]100 GP[::][PAL:0].[N]Thanks for your support.[END]",[CLR]はい [PAL:2]100トロン[::][PAL:0]ですね[N]ご協力に 感謝いたします。[END],"OK, 100 GP.
 Thanks for your support.","はい 100トロンですね
-ご協力に 感謝いたします˳",,
-A8ED4,A8E3C,[CLR]What? [PAU:1E][PAL:2]1000 GP[PAL:0]?[N][PAU:1E]Thank you for[N]your support![END],[CLR]え?[PAU:1E]1000トロンもですか?[N][PAU:1E]ありがとうございます![N]感謝いたします˳[END],"What? 1000 GP?
+ご協力に 感謝いたします。",,
+A8ED4,A8E3C,[CLR]What? [PAU:1E][PAL:2]1000 GP[PAL:0]?[N][PAU:1E]Thank you for[N]your support![END],[CLR]え?[PAU:1E]1000トロンもですか?[N][PAU:1E]ありがとうございます![N]感謝いたします。[END],"What? 1000 GP?
 Thank you for
 your support!","え?1000トロンもですか?
 ありがとうございます!
-感謝いたします˳",,
-A8EFB,A8E69,"[CLR]Uhmmm...[N][PAU:1E]Thanks, but you don't[N]look like you[N]have much money...[NXT]",[CLR]あのぉ···[N][PAU:1E]お気持ちは ありがたいのですが[N]そんなに お金を[N]お持ちでないようですね···˳[NXT],"Uhmmm...
+感謝いたします。",,
+A8EFB,A8E69,"[CLR]Uhmmm...[N][PAU:1E]Thanks, but you don't[N]look like you[N]have much money...[NXT]",[CLR]あのぉ・・・[N][PAU:1E]お気持ちは ありがたいのですが[N]そんなに お金を[N]お持ちでないようですね・・・。[NXT],"Uhmmm...
 Thanks, but you don't
 look like you
-have much money...","あのぉ···
+have much money...","あのぉ・・・
 お気持ちは ありがたいのですが
 そんなに お金を
-お持ちでないようですね···˳",,
-A8F31,A8EA0,"[DEF]Money? We've[N]collected a lot, but[N]we've reached our goal.[N]Thanks for your support.[END]",[DEF]ボ金ですか?[N]かなりの ボ金が集まりましてね[N]もう しめきったんですよ[N]ご協力 感謝します˳[END],"Money? We've
+お持ちでないようですね・・・。",,
+A8F31,A8EA0,"[DEF]Money? We've[N]collected a lot, but[N]we've reached our goal.[N]Thanks for your support.[END]",[DEF]ボ金ですか?[N]かなりの ボ金が集まりましてね[N]もう しめきったんですよ[N]ご協力 感謝します。[END],"Money? We've
 collected a lot, but
 we've reached our goal.
 Thanks for your support.","ボ金ですか?
 かなりの ボ金が集まりましてね
 もう しめきったんですよ
-ご協力 感謝します˳",,
-A8F7B,A8EDB,[DEF]There's going to be a[N]ribbon-cutting ceremony.[N]Wait on the other side[N]of the bridge.[END],[DEF]これから 町長會完成の[N]セレモニーを おこないますので[N]橋のむこう側で お待ちください˳[END],"There's going to be a
+ご協力 感謝します。",,
+A8F7B,A8EDB,[DEF]There's going to be a[N]ribbon-cutting ceremony.[N]Wait on the other side[N]of the bridge.[END],[DEF]これから 町長舎完成の[N]セレモニーを おこないますので[N]橋のむこう側で お待ちください。[END],"There's going to be a
 ribbon-cutting ceremony.
 Wait on the other side
-of the bridge.","これから 町長會完成の
+of the bridge.","これから 町長舎完成の
 セレモニーを おこないますので
-橋のむこう側で お待ちください˳",,
+橋のむこう側で お待ちください。",,
 A8FC1,A8F13,"[DEF]OK, all finished.[N]This is the beginning[N]of a real town![END]",[DEF]やれやれ これでひと仕事[N]終わりましたよ[N]でも町づくりは これからが[N]本当のはじまりですからね![END],"OK, all finished.
 This is the beginning
 of a real town!","やれやれ これでひと仕事
 終わりましたよ
 でも町づくりは これからが
 本当のはじまりですからね!",,
-A8FF0,A8F4B,[DF2]The Mayor's house is[N]finally finished! It will[N]be a symbol of the[N]progress of our town.[NXT],[DF2]みなさん!ついにこの町の[N]町長會が 完成いたしました![N]この町長會を シンボルとして[N]さらなる 町づくりが進むでしょう[NXT],"The Mayor's house is
+A8FF0,A8F4B,[DF2]The Mayor's house is[N]finally finished! It will[N]be a symbol of the[N]progress of our town.[NXT],[DF2]みなさん!ついにこの町の[N]町長舎が 完成いたしました![N]この町長舎を シンボルとして[N]さらなる 町づくりが進むでしょう[NXT],"The Mayor's house is
 finally finished! It will
 be a symbol of the
 progress of our town.","みなさん!ついにこの町の
-町長會が 完成いたしました!
-この町長會を シンボルとして
+町長舎が 完成いたしました!
+この町長舎を シンボルとして
 さらなる 町づくりが進むでしょう",,
 A903D,A8F95,[DF2]There's someone who[N]gave a lot of money[N]over there.[N][PAL:2][NAM:0][PAL:0].[END],[DF2]さて このたびのボ金で[N]特にご協力いただいた方がいます[N]そちらにいらっしゃいます[N][PAL:2][NAM:0][PAL:0]さんです[END],"There's someone who
 gave a lot of money
@@ -252,7 +252,7 @@ HERONAM.","さて このたびのボ金で
 特にご協力いただいた方がいます
 そちらにいらっしゃいます
 HERONAMさんです",,
-A906F,A8FD1,"[DF2][NAM:0] has given [N][NUM:4,B86] GP [N]all together.[FIN][NAM:0] gave so much,[FIN]The town committee has[N]decided to erect a [N][PAL:2]Statue of [NAM:0]   [PAL:0][N]in the square.[NXT]","[DF2][NAM:0]さんには 合計[N][NUM:4,B84]トロンもの[N]ボ金を していただきました[FIN][NAM:0]さんの ご協力を感謝し[N]町づくり委員会としましては[N]新しい町長會に [NAM:0]さんの[N][PAL:2]しょうぞう[PAL:0]を かざろうと思います[NXT]","HERONAM has given 
+A906F,A8FD1,"[DF2][NAM:0] has given [N][NUM:4,B86] GP [N]all together.[FIN][NAM:0] gave so much,[FIN]The town committee has[N]decided to erect a [N][PAL:2]Statue of [NAM:0]   [PAL:0][N]in the square.[NXT]","[DF2][NAM:0]さんには 合計[N][NUM:4,B84]トロンもの[N]ボ金を していただきました[FIN][NAM:0]さんの ご協力を感謝し[N]町づくり委員会としましては[N]新しい町長舎に [NAM:0]さんの[N][PAL:2]しょうぞう[PAL:0]を かざろうと思います[NXT]","HERONAM has given 
  GP 
 all together.
 
@@ -267,9 +267,9 @@ in the square.","HERONAMさんには 合計
 
 HERONAMさんの ご協力を感謝し
 町づくり委員会としましては
-新しい町長會に HERONAMさんの
+新しい町長舎に HERONAMさんの
 しょうぞうを かざろうと思います",,
-A90EC,A9047,[DF2]The Town Committee will[N]prepare for an election.[N]Then the Mayor's house[N]will be functional.[FIN]We ask for everyone's[N]cooperation. Now [N][PAU:1E]a [PAL:2]Memorial Photo[PAL:0][N]will be taken.[FIN]Gather in front of[N]the Mayor's house.[END],[DF2]町づくり委員会は これからは[N]町長せんきょの 準備をし[N]この 町長會の中身づくりを[N]はじめていくことになります[FIN]どうか 今後ともみなさまの[N]ご協力をおねがいします[N][PAU:1E]さて これから[PAL:2]記念さつえい[PAL:0]を[N]おこないたいと思います[FIN]みなさん 町長會の前に[N]お集まりください˳[END],"The Town Committee will
+A90EC,A9047,[DF2]The Town Committee will[N]prepare for an election.[N]Then the Mayor's house[N]will be functional.[FIN]We ask for everyone's[N]cooperation. Now [N][PAU:1E]a [PAL:2]Memorial Photo[PAL:0][N]will be taken.[FIN]Gather in front of[N]the Mayor's house.[END],[DF2]町づくり委員会は これからは[N]町長せんきょの 準備をし[N]この 町長舎の中身づくりを[N]はじめていくことになります[FIN]どうか 今後ともみなさまの[N]ご協力をおねがいします[N][PAU:1E]さて これから[PAL:2]記念さつえい[PAL:0]を[N]おこないたいと思います[FIN]みなさん 町長舎の前に[N]お集まりください。[END],"The Town Committee will
 prepare for an election.
 Then the Mayor's house
 will be functional.
@@ -282,7 +282,7 @@ will be taken.
 Gather in front of
 the Mayor's house.","町づくり委員会は これからは
 町長せんきょの 準備をし
-この 町長會の中身づくりを
+この 町長舎の中身づくりを
 はじめていくことになります
 
 どうか 今後ともみなさまの
@@ -290,69 +290,69 @@ the Mayor's house.","町づくり委員会は これからは
 さて これから記念さつえいを
 おこないたいと思います
 
-みなさん 町長會の前に
-お集まりください˳",,
-A926E,A91BD,"[DEF]You're aren't from the [N][PAL:2]theft ring[PAL:0], are you?[N][PAU:1E]No, a thief wouldn't look[N]so goofy.[END]",[DEF]おまえ 見かけない顔だなあ[N][PAL:2]とうぞく団[PAL:0]じゃないだろうな[N][PAU:1E]まあ こんなまぬけ面のとうぞく[N]いるわけないか˳[END],"You're aren't from the 
+みなさん 町長舎の前に
+お集まりください。",,
+A926E,A91BD,"[DEF]You're aren't from the [N][PAL:2]theft ring[PAL:0], are you?[N][PAU:1E]No, a thief wouldn't look[N]so goofy.[END]",[DEF]おまえ 見かけない顔だなあ[N][PAL:2]とうぞく団[PAL:0]じゃないだろうな[N][PAU:1E]まあ こんなまぬけ面のとうぞく[N]いるわけないか。[END],"You're aren't from the 
 theft ring, are you?
 No, a thief wouldn't look
 so goofy.","おまえ 見かけない顔だなあ
 とうぞく団じゃないだろうな
 まあ こんなまぬけ面のとうぞく
-いるわけないか˳",,
-A92B8,A91FD,[DEF]Now the area will be[N]gradually developed. I'm[N]looking forward to[N]the future.[END],[DEF]これから ここも[N]どんどん発展していくんだろうな[N]将来どうなるか 楽しみだね˳[END],"Now the area will be
+いるわけないか。",,
+A92B8,A91FD,[DEF]Now the area will be[N]gradually developed. I'm[N]looking forward to[N]the future.[END],[DEF]これから ここも[N]どんどん発展していくんだろうな[N]将来どうなるか 楽しみだね。[END],"Now the area will be
 gradually developed. I'm
 looking forward to
 the future.","これから ここも
 どんどん発展していくんだろうな
-将来どうなるか 楽しみだね˳",,
-A9454,A938E,"[DEF]Wait, kid. This is the[N][PAL:2]Mayor's Lot[PAL:0].[N]They're building there,[N]you can't go in.[END]",[DEF]だめだよ ぼうや[N]ここは [PAL:2]町長會建設予定地[PAL:0]だからね[N]今 建設のための作業中だから[N]入らないでおくれ˳[END],"Wait, kid. This is the
+将来どうなるか 楽しみだね。",,
+A9454,A938E,"[DEF]Wait, kid. This is the[N][PAL:2]Mayor's Lot[PAL:0].[N]They're building there,[N]you can't go in.[END]",[DEF]だめだよ ぼうや[N]ここは [PAL:2]町長舎建設予定地[PAL:0]だからね[N]今 建設のための作業中だから[N]入らないでおくれ。[END],"Wait, kid. This is the
 Mayor's Lot.
 They're building there,
 you can't go in.","だめだよ ぼうや
-ここは 町長會建設予定地だからね
+ここは 町長舎建設予定地だからね
 今 建設のための作業中だから
-入らないでおくれ˳",,
-A9497,A93D5,[DEF]What do you think? It's[N]almost finished. We want[N]everyone to love[N]this house forever.[END],[DEF]どうだい?[N]ずいぶんと できあがったろう[N]後々まで愛される いいものを[N]作りたいから がんばっているんだ˳[END],"What do you think? It's
+入らないでおくれ。",,
+A9497,A93D5,[DEF]What do you think? It's[N]almost finished. We want[N]everyone to love[N]this house forever.[END],[DEF]どうだい?[N]ずいぶんと できあがったろう[N]後々まで愛される いいものを[N]作りたいから がんばっているんだ。[END],"What do you think? It's
 almost finished. We want
 everyone to love
 this house forever.","どうだい?
 ずいぶんと できあがったろう
 後々まで愛される いいものを
-作りたいから がんばっているんだ˳",,
-A94E0,A9410,"[DEF]Due to lack of donations,[N]building will not begin[N]as soon as expected...[N]Please help.[END]",[DEF]最近 ボ金の集まりが悪くて[N]工事もなかなか 思いどおりに[N]いかなくってねえ···[N]君も 協力をたのむよ˳[END],"Due to lack of donations,
+作りたいから がんばっているんだ。",,
+A94E0,A9410,"[DEF]Due to lack of donations,[N]building will not begin[N]as soon as expected...[N]Please help.[END]",[DEF]最近 ボ金の集まりが悪くて[N]工事もなかなか 思いどおりに[N]いかなくってねえ・・・[N]君も 協力をたのむよ。[END],"Due to lack of donations,
 building will not begin
 as soon as expected...
 Please help.","最近 ボ金の集まりが悪くて
 工事もなかなか 思いどおりに
-いかなくってねえ···
-君も 協力をたのむよ˳",,
-A952D,A9453,"[DEF]Finally the construction[N]is finished. But it wasn't[N]just me, everybody helped[N]in the building.[END]",[DEF]ようやく 工事が終わったよ[N]でも 本当に町長會を作ったのは[N]ぼくじゃなくて おうえんしてくれた[N]この町の ひとりひとりさ˳[END],"Finally the construction
+いかなくってねえ・・・
+君も 協力をたのむよ。",,
+A952D,A9453,"[DEF]Finally the construction[N]is finished. But it wasn't[N]just me, everybody helped[N]in the building.[END]",[DEF]ようやく 工事が終わったよ[N]でも 本当に町長舎を作ったのは[N]ぼくじゃなくて おうえんしてくれた[N]この町の ひとりひとりさ。[END],"Finally the construction
 is finished. But it wasn't
 just me, everybody helped
 in the building.","ようやく 工事が終わったよ
-でも 本当に町長會を作ったのは
+でも 本当に町長舎を作ったのは
 ぼくじゃなくて おうえんしてくれた
-この町の ひとりひとりさ˳",,
-A9584,A949C,[DEF]I'm taking the picture.[N]Find a place to stand.[END],[DEF]さあ [PAU:14]ぼくが写真をとるから[N]君も 空いてる所に行っておいで˳[END],"I'm taking the picture.
+この町の ひとりひとりさ。",,
+A9584,A949C,[DEF]I'm taking the picture.[N]Find a place to stand.[END],[DEF]さあ [PAU:14]ぼくが写真をとるから[N]君も 空いてる所に行っておいで。[END],"I'm taking the picture.
 Find a place to stand.","さあ ぼくが写真をとるから
-君も 空いてる所に行っておいで˳",,
+君も 空いてる所に行っておいで。",,
 A95A7,A94C4,"[DEF]I'm going to take the[N]picture now, don't move.[N][JMP:&string_0A95EE+M]",[DEF]では 写真をとりますよ[N]はい そこ動かないでね[N][JMP:&string_0A9500+M],"I'm going to take the
 picture now, don't move.
 ","では 写真をとりますよ
 はい そこ動かないでね
 ",,
-A95CD,A94E3,"[DEF]OK, it's done.[N][PAU:A]Thanks, everyone.[END]",[DEF]はい おしまいです[N][PAU:A]みなさん おつかれさまでした˳[END],"OK, it's done.
+A95CD,A94E3,"[DEF]OK, it's done.[N][PAU:A]Thanks, everyone.[END]",[DEF]はい おしまいです[N][PAU:A]みなさん おつかれさまでした。[END],"OK, it's done.
 Thanks, everyone.","はい おしまいです
-みなさん おつかれさまでした˳",,
+みなさん おつかれさまでした。",,
 A95EE,A9500,"[DEF]OK, one more.[N][::][PAU:A]OK, ready?[N]Che-e-e-e-[PAU:1E]se![END]",[DEF]はい もう一枚とりますよ[N][::][PAU:A]さあ いいですか?[N]ちーーーーーーーーーー[PAU:1E]ずっ![END],"OK, one more.
 OK, ready?
 Che-e-e-e-se!","はい もう一枚とりますよ
 さあ いいですか?
 ちーーーーーーーーーーずっ!",,
-A9618,A952F,"[DEF]Building the Mayor's house[N]was hard, but now that[N]it's done you forget how[N]tough it was.[END]",[DEF]町長會を作るのは 大変だったけど[N]完成した時には[N]それまでの苦労って[N]忘れてしまえるものなんだよね˳[END],"Building the Mayor's house
+A9618,A952F,"[DEF]Building the Mayor's house[N]was hard, but now that[N]it's done you forget how[N]tough it was.[END]",[DEF]町長舎を作るのは 大変だったけど[N]完成した時には[N]それまでの苦労って[N]忘れてしまえるものなんだよね。[END],"Building the Mayor's house
 was hard, but now that
 it's done you forget how
-tough it was.","町長會を作るのは 大変だったけど
+tough it was.","町長舎を作るのは 大変だったけど
 完成した時には
 それまでの苦労って
-忘れてしまえるものなんだよね˳",,
+忘れてしまえるものなんだよね。",,

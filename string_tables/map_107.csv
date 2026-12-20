@@ -1,11 +1,11 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-ADAB6,8BA02,[DEF]What do you want?[N]This isn't the trash room.[N]The prisoners are in here.[N]I can't let you in.[END],[DEF]なに 君は?[N]ここには 生ゴミ···じゃなくて[N]罪人がいるんだから[N]入れてあげられないよ˳[END],"What do you want?
+ADAB6,8BA02,[DEF]What do you want?[N]This isn't the trash room.[N]The prisoners are in here.[N]I can't let you in.[END],[DEF]なに 君は?[N]ここには 生ゴミ・・・じゃなくて[N]罪人がいるんだから[N]入れてあげられないよ。[END],"What do you want?
 This isn't the trash room.
 The prisoners are in here.
 I can't let you in.","なに 君は?
-ここには 生ゴミ···じゃなくて
+ここには 生ゴミ・・・じゃなくて
 罪人がいるんだから
-入れてあげられないよ˳",,
+入れてあげられないよ。",,
 ADAFF,8BA38,[DEF]What? Your real[N]father is in here?[N]You've been separated?[N][PAU:1E]And his memory's gone?[END],[DEF]なに?ここにいるのは[N]実は 君のおとうさんで[N]生き別れに なっていたって?[N][PAU:1E]おまけに きおくをなくしてる?[END],"What? Your real
 father is in here?
 You've been separated?
@@ -13,22 +13,22 @@ And his memory's gone?","なに?ここにいるのは
 実は 君のおとうさんで
 生き別れに なっていたって?
 おまけに きおくをなくしてる?",,
-ADB3D,8BA75,"[DEF]Oh... too bad.[N][PAU:1E]I get emotional when I[N]hear a story like that...[FIN]I'm somebody's child, too![N]I will take you to your[N]father. I won't say[N]anything to Blackmore![END]",[DEF]ううう···かわいそうにぃ[N][PAU:1E]おれ そういう安っぽい話に[N]弱いんだよなあ···[FIN]よし おいらも人の子だ![N]ブラックモアさまにないしょで[N]おとうさんに 会わせてあげよう![END],"Oh... too bad.
+ADB3D,8BA75,"[DEF]Oh... too bad.[N][PAU:1E]I get emotional when I[N]hear a story like that...[FIN]I'm somebody's child, too![N]I will take you to your[N]father. I won't say[N]anything to Blackmore![END]",[DEF]ううう・・・かわいそうにぃ[N][PAU:1E]おれ そういう安っぽい話に[N]弱いんだよなあ・・・[FIN]よし おいらも人の子だ![N]ブラックモアさまにないしょで[N]おとうさんに 会わせてあげよう![END],"Oh... too bad.
 I get emotional when I
 hear a story like that...
 
 I'm somebody's child, too!
 I will take you to your
 father. I won't say
-anything to Blackmore!","ううう···かわいそうにぃ
+anything to Blackmore!","ううう・・・かわいそうにぃ
 おれ そういう安っぽい話に
-弱いんだよなあ···
+弱いんだよなあ・・・
 
 よし おいらも人の子だ!
 ブラックモアさまにないしょで
 おとうさんに 会わせてあげよう!",,
-ADBBF,8BAD4,"[DEF]Be strong! Go for it![N]""Carpe diemˮ![N]Seize the day![END]",[DEF]がんばれよ 強く生きろよ![N]まけるなよっ!泣くなよ![N]明日を 信じぬくんだぞ![END],"Be strong! Go for it!
-""Carpe diemˮ!
+ADBBF,8BAD4,[DEF]Be strong! Go for it![N]“Carpe diem”![N]Seize the day![END],[DEF]がんばれよ 強く生きろよ![N]まけるなよっ!泣くなよ![N]明日を 信じぬくんだぞ![END],"Be strong! Go for it!
+“Carpe diem”!
 Seize the day!","がんばれよ 強く生きろよ!
 まけるなよっ!泣くなよ!
 明日を 信じぬくんだぞ!",,

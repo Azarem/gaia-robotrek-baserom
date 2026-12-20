@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-AE7CE,8C6DD,"[DEF]How did you get[N]here!?[N]Well, that doesn't matter![N]I am [PAL:2]Dr.G[PAL:0].[FIN]As a test we came[N]into the computer.[N]But my stupid Assistant[N]can't find the exit![FIN]Can you lead me to[N]my laboratory?[N][STR:@string_0AE981]",[DEF]き·きみは どうやって[N]ここにきたんだ!?[N]まあそれは どうでもいい![N]わたしの名前は [PAL:2]ドクターG[FIN][PAL:0]実驗で このコンピューターの[N]中に入りこんだのだが[N]助手が むのうで[N]出口を 見失ってしまったのだ[FIN]すまないが 私の研究室まで[N]ゆうどうしてもらえないか?[N][STR:@string_08C886],"How did you get
+AE7CE,8C6DD,"[DEF]How did you get[N]here!?[N]Well, that doesn't matter![N]I am [PAL:2]Dr.G[PAL:0].[FIN]As a test we came[N]into the computer.[N]But my stupid Assistant[N]can't find the exit![FIN]Can you lead me to[N]my laboratory?[N][STR:@string_0AE981]",[DEF]き・きみは どうやって[N]ここにきたんだ!?[N]まあそれは どうでもいい![N]わたしの名前は [PAL:2]ドクターG[FIN][PAL:0]実験で このコンピューターの[N]中に入りこんだのだが[N]助手が むのうで[N]出口を 見失ってしまったのだ[FIN]すまないが 私の研究室まで[N]ゆうどうしてもらえないか?[N][STR:@string_08C886],"How did you get
 here!?
 Well, that doesn't matter!
 I am Dr.G.
@@ -11,12 +11,12 @@ can't find the exit!
 
 Can you lead me to
 my laboratory?
-","き·きみは どうやって
+","き・きみは どうやって
 ここにきたんだ!?
 まあそれは どうでもいい!
 わたしの名前は ドクターG
 
-実驗で このコンピューターの
+実験で このコンピューターの
 中に入りこんだのだが
 助手が むのうで
 出口を 見失ってしまったのだ
@@ -24,34 +24,34 @@ my laboratory?
 すまないが 私の研究室まで
 ゆうどうしてもらえないか?
 ",,
-AE86F,8C77B,[DEF][TPL:16]Where are you[N]going! Please[N]lead me.[END],[DEF][TPL:16]いったい どこに行っていたんだ![N]しっかり ゆうどう[N]してくれたまえよ˳[END],"Dr.G:
+AE86F,8C77B,[DEF][TPL:16]Where are you[N]going! Please[N]lead me.[END],[DEF][TPL:16]いったい どこに行っていたんだ![N]しっかり ゆうどう[N]してくれたまえよ。[END],"Dr.G:
 Where are you
 going! Please
 lead me.","ドクターG:
 いったい どこに行っていたんだ!
 しっかり ゆうどう
-してくれたまえよ˳",,
-AE891,8C7A4,[CLR]What do you want? I'll[N]decide when I get out![N] Information.[N] I want money.,[CLR]な·なにが ほしいんだ?[N]無事に出たら 考えるぞ![N] きおくを失った男のこと[N] お金がほしい,"What do you want? I'll
+してくれたまえよ。",,
+AE891,8C7A4,[CLR]What do you want? I'll[N]decide when I get out![N] Information.[N] I want money.,[CLR]な・なにが ほしいんだ?[N]無事に出たら 考えるぞ![N] きおくを失った男のこと[N] お金がほしい,"What do you want? I'll
 decide when I get out!
  Information.
- I want money.","な·なにが ほしいんだ?
+ I want money.","な・なにが ほしいんだ?
 無事に出たら 考えるぞ!
  きおくを失った男のこと
  お金がほしい",,
-AE8D0,8C7DB,[CLR]Don't say that![N]Is there some way...[N][STR:@string_0AE981],[CLR]そう言わず![N]そこを なんとか···[N][STR:@string_08C886],"Don't say that!
+AE8D0,8C7DB,[CLR]Don't say that![N]Is there some way...[N][STR:@string_0AE981],[CLR]そう言わず![N]そこを なんとか・・・[N][STR:@string_08C886],"Don't say that!
 Is there some way...
 ","そう言わず!
-そこを なんとか···
+そこを なんとか・・・
 ",,
 AE8F0,8C7F5,[CLR]About [PAL:2]Dr.Akihabara[PAL:0]?[N]OK! I will tell you![N]I'm counting on you![END],[CLR]あの [PAL:2]アキハバラ[PAL:0]のことか?[N]わかった!教えてやる![N]では 早速たのむぞ![END],"About Dr.Akihabara?
 OK! I will tell you!
 I'm counting on you!","あの アキハバラのことか?
 わかった!教えてやる!
 では 早速たのむぞ!",,
-AE929,8C824,"[CLR]What!? [PAU:1E]Money!?[N][PAU:1E]I... I will pay you![N]Now, let's go![END]",[CLR]な·なにっ!?[PAU:1E]金かっ!?[N][PAU:1E]わ·わかった!金ならくれてやる![N]では 早速たのむぞ![END],"What!? Money!?
+AE929,8C824,"[CLR]What!? [PAU:1E]Money!?[N][PAU:1E]I... I will pay you![N]Now, let's go![END]",[CLR]な・なにっ!?[PAU:1E]金かっ!?[N][PAU:1E]わ・わかった!金ならくれてやる![N]では 早速たのむぞ![END],"What!? Money!?
 I... I will pay you!
-Now, let's go!","な·なにっ!?金かっ!?
-わ·わかった!金ならくれてやる!
+Now, let's go!","な・なにっ!?金かっ!?
+わ・わかった!金ならくれてやる!
 では 早速たのむぞ!",,
 AE95A,8C856,[DEF]Hey you! On the road![N]Are you ignoring me!?[END],[DEF]あっ!そこの 道行く少年よ![N]このドクターGを[N]無視して行くというのか!?[END],"Hey you! On the road!
 Are you ignoring me!?","あっ!そこの 道行く少年よ!
@@ -60,10 +60,10 @@ Are you ignoring me!?","あっ!そこの 道行く少年よ!
 AE981,8C886, I will think about it.[N] No way., 考えてやらんでもない[N] とにかく やなこったい," I will think about it.
  No way."," 考えてやらんでもない
  とにかく やなこったい",,
-AE9D7,8C8DC,[DEF]Oh...[PAU:1E] Listen.[N]Dr.G blamed me for[N]his getting lost![N][PAU:1E]Sniff![PAU:1E] Poor me![END],[DEF]ううう···[PAU:1E]聞いてくださいよぉ[N]ドクターGは まいごになったのを[N]私のせいに するんですよぉっ![N][PAU:1E]シクシク [PAU:1E]かわいそうな私っ![END],"Oh... Listen.
+AE9D7,8C8DC,[DEF]Oh...[PAU:1E] Listen.[N]Dr.G blamed me for[N]his getting lost![N][PAU:1E]Sniff![PAU:1E] Poor me![END],[DEF]ううう・・・[PAU:1E]聞いてくださいよぉ[N]ドクターGは まいごになったのを[N]私のせいに するんですよぉっ![N][PAU:1E]シクシク [PAU:1E]かわいそうな私っ![END],"Oh... Listen.
 Dr.G blamed me for
 his getting lost!
-Sniff! Poor me!","ううう···聞いてくださいよぉ
+Sniff! Poor me!","ううう・・・聞いてくださいよぉ
 ドクターGは まいごになったのを
 私のせいに するんですよぉっ!
 シクシク かわいそうな私っ!",,

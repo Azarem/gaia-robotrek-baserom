@@ -19,7 +19,7 @@ Gyaaaaaaaaah!","ぎゃああああああん
 聞かなきゃよかったよぉ
 
 うぎゃあああああああんっ!",,
-68CB0,68C3D,"[DEF]You were swept here[N]by the current?[N]Sorry, but this is[N]a dead end.[FIN].........[DLY:1]...Kuuuu![DLY:0][END]",[DEF]にいちゃんも[N]川に 流されてきたの?[N]あいにくだけど ここは[N]行き止まりなんだよ˳[FIN]·········[N][DLY:1]···くうぅっ![DLY:0][END],"You were swept here
+68CB0,68C3D,"[DEF]You were swept here[N]by the current?[N]Sorry, but this is[N]a dead end.[FIN].........[DLY:1]...Kuuuu![DLY:0][END]",[DEF]にいちゃんも[N]川に 流されてきたの?[N]あいにくだけど ここは[N]行き止まりなんだよ。[FIN]・・・・・・・・・[N][DLY:1]・・・くうぅっ![DLY:0][END],"You were swept here
 by the current?
 Sorry, but this is
 a dead end.
@@ -27,11 +27,11 @@ a dead end.
 ............Kuuuu!","にいちゃんも
 川に 流されてきたの?
 あいにくだけど ここは
-行き止まりなんだよ˳
+行き止まりなんだよ。
 
-·········
-···くうぅっ!",,
-68D6B,68CEF,[DEF][DLY:7].........[DLY:0][END],[DEF][DLY:7]·········[DLY:0][END],.........,·········,,
+・・・・・・・・・
+・・・くうぅっ!",,
+68D6B,68CEF,[DEF][DLY:7].........[DLY:0][END],[DEF][DLY:7]・・・・・・・・・[DLY:0][END],.........,・・・・・・・・・,,
 68D7A,68CFE,"[DEF]Waaah! I thought that[N]help had come, but it[N]hasn't![END]",[DEF]うわーん せっかく[N]助けがきたと思ったのに[N]やっぱり ダメだあっ![END],"Waaah! I thought that
 help had come, but it
 hasn't!","うわーん せっかく
@@ -49,8 +49,8 @@ A failure in planning!","カール:
 こんな奴ら
 連れてくるんじゃなかったよ
 あーあ 計画失敗だよ!",,
-68E43,68DB3,[DEF][TPL:7]Don't worry about me.[N]I can get home by myself.[END],[DEF][TPL:7]おれのことは 気にするなよ[N]ひとりで 帰れるからさ˳[END],"Carl:
+68E43,68DB3,[DEF][TPL:7]Don't worry about me.[N]I can get home by myself.[END],[DEF][TPL:7]おれのことは 気にするなよ[N]ひとりで 帰れるからさ。[END],"Carl:
 Don't worry about me.
 I can get home by myself.","カール:
 おれのことは 気にするなよ
-ひとりで 帰れるからさ˳",,
+ひとりで 帰れるからさ。",,

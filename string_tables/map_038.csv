@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-CA148,159FEB,"[DEF]We eloped. Everything was[N]fine until we came to[N]live on this island. Now[N]she has a terrible fever.[FIN]On some island a[N][PAL:2]Fever Flower[PAL:0][N]grows, I've heard...[FIN]I can't leave her[N]side to go out and[N]look for it...[END]",[DEF]かけおちして この島で[N]彼女と くらしはじめたまでは[N]よかったんだが···彼女が[N]熱病に かかってしまったんだよ[FIN]どこかの島に せんじてのむと[N][PAL:2]熱病にきくという花[PAL:0]が[N]あるというんだけど···[FIN]こんな彼女の そばをはなれて[N]さがしにいくわけにも[N]いかないし···˳[END],"We eloped. Everything was
+CA148,159FEB,"[DEF]We eloped. Everything was[N]fine until we came to[N]live on this island. Now[N]she has a terrible fever.[FIN]On some island a[N][PAL:2]Fever Flower[PAL:0][N]grows, I've heard...[FIN]I can't leave her[N]side to go out and[N]look for it...[END]",[DEF]かけおちして この島で[N]彼女と くらしはじめたまでは[N]よかったんだが・・・彼女が[N]熱病に かかってしまったんだよ[FIN]どこかの島に せんじてのむと[N][PAL:2]熱病にきくという花[PAL:0]が[N]あるというんだけど・・・[FIN]こんな彼女の そばをはなれて[N]さがしにいくわけにも[N]いかないし・・・。[END],"We eloped. Everything was
 fine until we came to
 live on this island. Now
 she has a terrible fever.
@@ -12,17 +12,17 @@ I can't leave her
 side to go out and
 look for it...","かけおちして この島で
 彼女と くらしはじめたまでは
-よかったんだが···彼女が
+よかったんだが・・・彼女が
 熱病に かかってしまったんだよ
 
 どこかの島に せんじてのむと
 熱病にきくという花が
-あるというんだけど···
+あるというんだけど・・・
 
 こんな彼女の そばをはなれて
 さがしにいくわけにも
-いかないし···˳",,
-CA1EC,15A081,"[DEF][DLY:6]Oh... [DLY:0]Could that be the[N]Fever Flower?![N]Thank you. I'll have[N]her drink it![FIN] [NAM:0] handed over the[N][PAL:2] Red Flower[PAL:0]![FIN]We don't have very much[N]money, but I'll always[N]be grateful to you...[FIN] [NAM:0] received[PAL:2] 3000 GP[PAL:0]!",[DEF][DLY:6]え···[DLY:0]まさかそれが[N]熱病にきく花?![N]あ·ありがとう!さっそく彼女に[N]のませてみるよ![FIN] [NAM:0]は[N][PAL:2] 赤い花[PAL:0]を わたした![FIN]あの これお礼に···[N]と言っても あまりお金がないんで[N]本当に 気持ちだけど···[FIN] [NAM:0]は[N][PAL:2] 3000トロン[PAL:0]を いただいた!,"Oh... Could that be the
+いかないし・・・。",,
+CA1EC,15A081,"[DEF][DLY:6]Oh... [DLY:0]Could that be the[N]Fever Flower?![N]Thank you. I'll have[N]her drink it![FIN] [NAM:0] handed over the[N][PAL:2] Red Flower[PAL:0]![FIN]We don't have very much[N]money, but I'll always[N]be grateful to you...[FIN] [NAM:0] received[PAL:2] 3000 GP[PAL:0]!",[DEF][DLY:6]え・・・[DLY:0]まさかそれが[N]熱病にきく花?![N]あ・ありがとう!さっそく彼女に[N]のませてみるよ![FIN] [NAM:0]は[N][PAL:2] 赤い花[PAL:0]を わたした![FIN]あの これお礼に・・・[N]と言っても あまりお金がないんで[N]本当に 気持ちだけど・・・[FIN] [NAM:0]は[N][PAL:2] 3000トロン[PAL:0]を いただいた!,"Oh... Could that be the
 Fever Flower?!
 Thank you. I'll have
 her drink it!
@@ -34,17 +34,17 @@ We don't have very much
 money, but I'll always
 be grateful to you...
 
- HERONAM received 3000 GP!","え···まさかそれが
+ HERONAM received 3000 GP!","え・・・まさかそれが
 熱病にきく花?!
-あ·ありがとう!さっそく彼女に
+あ・ありがとう!さっそく彼女に
 のませてみるよ!
 
  HERONAMは
  赤い花を わたした!
 
-あの これお礼に···
+あの これお礼に・・・
 と言っても あまりお金がないんで
-本当に 気持ちだけど···
+本当に 気持ちだけど・・・
 
  HERONAMは
  3000トロンを いただいた!",,
@@ -53,15 +53,15 @@ from this flower!
 Thank you!!","さっそく この花をせんじて
 のませてみることにするよ!
 本当に ありがとう!!",,
-CA2BA,15A149,[DEF]Thanks to you she's[N]recovered completely.[N]It's payment for being[N]bad to her parents...[END],[DEF]おかげで 彼女も[N]すっかり よくなったよ[N]これはきっと 親ふこうの[N]バチがあたったんだろうね···˳[END],"Thanks to you she's
+CA2BA,15A149,[DEF]Thanks to you she's[N]recovered completely.[N]It's payment for being[N]bad to her parents...[END],[DEF]おかげで 彼女も[N]すっかり よくなったよ[N]これはきっと 親ふこうの[N]バチがあたったんだろうね・・・。[END],"Thanks to you she's
 recovered completely.
 It's payment for being
 bad to her parents...","おかげで 彼女も
 すっかり よくなったよ
 これはきっと 親ふこうの
-バチがあたったんだろうね···˳",,
-CA2FC,15A182,[DEF]A mouse... Here!?[END],[DEF]こんな所にも ネズミがいるのか˳[END],A mouse... Here!?,こんな所にも ネズミがいるのか˳,,
-CA356,15A1DE,[DEF]Thanks to you I've[N]recovered completely.[N]In my fever I dreamed[N]about my childhood days.[FIN]I dreamed about my father[N]taking care of me when[N]I was sick...[FIN]Father worried about me.[N]But I had such a dream...[N][PAU:14]Strange.[END],[DEF]おかげで すっかり[N]よくなったわ ありがとう[N]熱を 出している間[N]子供のころの夢を 見ていたわ[FIN]私が 病気にかかった時に[N]おとうさんが[N]かんびょうしてくれる夢···[FIN]おとうさんに心配かけているのに[N]そんな夢を見るなんて···[N][PAU:14]変よね˳[END],"Thanks to you I've
+バチがあたったんだろうね・・・。",,
+CA2FC,15A182,[DEF]A mouse... Here!?[END],[DEF]こんな所にも ネズミがいるのか。[END],A mouse... Here!?,こんな所にも ネズミがいるのか。,,
+CA356,15A1DE,[DEF]Thanks to you I've[N]recovered completely.[N]In my fever I dreamed[N]about my childhood days.[FIN]I dreamed about my father[N]taking care of me when[N]I was sick...[FIN]Father worried about me.[N]But I had such a dream...[N][PAU:14]Strange.[END],[DEF]おかげで すっかり[N]よくなったわ ありがとう[N]熱を 出している間[N]子供のころの夢を 見ていたわ[FIN]私が 病気にかかった時に[N]おとうさんが[N]かんびょうしてくれる夢・・・[FIN]おとうさんに心配かけているのに[N]そんな夢を見るなんて・・・[N][PAU:14]変よね。[END],"Thanks to you I've
 recovered completely.
 In my fever I dreamed
 about my childhood days.
@@ -79,12 +79,12 @@ Strange.","おかげで すっかり
 
 私が 病気にかかった時に
 おとうさんが
-かんびょうしてくれる夢···
+かんびょうしてくれる夢・・・
 
 おとうさんに心配かけているのに
-そんな夢を見るなんて···
-変よね˳",,
-CA3FA,15A268,"[DEF]Ah, a mouse.[END]",[DEF]あら ねずみだわ˳[END],"Ah, a mouse.",あら ねずみだわ˳,,
-CA408,15A273,[DEF][DLY:4]...Uhhnn...[PAU:14]Father...[N]... I'm sorry...[DLY:0][END],[DEF][DLY:4]···うーん···[PAU:14]おとうさん···[N]···ごめんなさい˳[DLY:0][END],"...Uhhnn...Father...
-... I'm sorry...","···うーん···おとうさん···
-···ごめんなさい˳",,
+そんな夢を見るなんて・・・
+変よね。",,
+CA3FA,15A268,"[DEF]Ah, a mouse.[END]",[DEF]あら ねずみだわ。[END],"Ah, a mouse.",あら ねずみだわ。,,
+CA408,15A273,[DEF][DLY:4]...Uhhnn...[PAU:14]Father...[N]... I'm sorry...[DLY:0][END],[DEF][DLY:4]・・・うーん・・・[PAU:14]おとうさん・・・[N]・・・ごめんなさい。[DLY:0][END],"...Uhhnn...Father...
+... I'm sorry...","・・・うーん・・・おとうさん・・・
+・・・ごめんなさい。",,

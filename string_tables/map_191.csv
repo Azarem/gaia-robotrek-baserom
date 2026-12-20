@@ -6,10 +6,10 @@ in this!!","コテツ:
 じょーだんじゃねえよ
 なんで おれまでが
 まきぞえくうんだよ!!",,
-CCE72,ADD1A,"[DEF]You're [NAM:0], right?[N]Why are you so relaxed?[END]",[DEF]お前[NAM:0]だろ?[N]のんきだねえ そんなかっこして˳[END],"You're HERONAM, right?
+CCE72,ADD1A,"[DEF]You're [NAM:0], right?[N]Why are you so relaxed?[END]",[DEF]お前[NAM:0]だろ?[N]のんきだねえ そんなかっこして。[END],"You're HERONAM, right?
 Why are you so relaxed?","お前HERONAMだろ?
-のんきだねえ そんなかっこして˳",,
-CCF64,ADE07,"[DEF][TPL:4][NAM:0]![N][PAU:14]You came to save me?[FIN][PAU:14]You're reliable, not[N]like some people we know![END]",[DEF][TPL:4][NAM:0]![PAU:14]助けに来てくれたの?[N][PAU:14]君って たよりになるじゃない[N]どこかのだれかと 大ちがいよ˳[END],"Mint:
+のんきだねえ そんなかっこして。",,
+CCF64,ADE07,"[DEF][TPL:4][NAM:0]![N][PAU:14]You came to save me?[FIN][PAU:14]You're reliable, not[N]like some people we know![END]",[DEF][TPL:4][NAM:0]![PAU:14]助けに来てくれたの?[N][PAU:14]君って たよりになるじゃない[N]どこかのだれかと 大ちがいよ。[END],"Mint:
 HERONAM!
 You came to save me?
 
@@ -17,7 +17,7 @@ You're reliable, not
 like some people we know!","ミント:
 HERONAM!助けに来てくれたの?
 君って たよりになるじゃない
-どこかのだれかと 大ちがいよ˳",,
+どこかのだれかと 大ちがいよ。",,
 CCF9E,ADE3F,"[DF2][TPL:3]Who are you talking to![N][PAU:1E]Soldiers were all around,[N]but the rescue worked![END]",[DF2][TPL:3]だれのこと言ってるんだよっ!?[N][PAU:1E]戦闘員に かこまれていたのを[N]助けてやったのによっ!![END],"Kotetsu:
 Who are you talking to!
 Soldiers were all around,
@@ -47,7 +47,7 @@ Do it! Take those two!","ブラックモア:
 お前を片づけたら 今までの
 不始末は ゆるしてくれるそうだ
 やろうども!その二人は連れていけ!",,
-CD10D,ADF9C,"[DEF][TPL:A]Don't worry. [PAU:14]They're being[N]taken to his spaceship,[N][PAU:14]so they can escape.[FIN]It's strange??[PAU:1E] Listen.[N][PAU:1E]I've had it with[N]this disgusting job.[FIN]I thought I'd take over[N]the world, but I failed.[N][PAU:14]In the end I wanted to[N]get the ruler in trouble.[FIN]I'll tell you the[N][PAL:2]Blue Password[PAL:0].[N][PAU:14]You need it to go to the[N]back of the Fortress.[FIN][N] [NAM:0] learned the [PAL:2][N] Blue Password![PAL:0]![FIN][TPL:A]I'm going.[N][PAU:1E]...Going where?[FIN][PAU:1E]The wind has[N]no destination.[END]",[DEF][TPL:A]心配すんな [PAU:14]あのふたりは[N]あの 男の宇宙船に連れていった[N][PAU:14]ここから にげ出せるようにな[FIN]なんだ不思誄か?[PAU:1E]まあ 聞けや[N][PAU:1E]おれはなあ つくづくこの仕事が[N]いやに なっちまったのさ[FIN]一時は 天下を取ろうと思ったが[N]あっさり 失敗しちまったしな[N][PAU:14]最後ぐらいはひとつ 総統のやつを[N]困らせてやろうと思ってな[FIN]お前に 最後のパスワード[N][PAL:2]ブルーパスワード[PAL:0]を 教えてやろう[N][PAU:14]要塞の おくへ進もうとするなら[N]必要に なるはずだ˳[FIN][N] [NAM:0]は[N][PAL:2] ブルーパスワード[PAL:0]を 教わった![FIN][TPL:A]おれは 行くぞ[N][PAU:1E]···どこに行くかだと?[N][PAU:1E]風に 行き先などあるもんか˳[END],"Blackmore:
+CD10D,ADF9C,"[DEF][TPL:A]Don't worry. [PAU:14]They're being[N]taken to his spaceship,[N][PAU:14]so they can escape.[FIN]It's strange??[PAU:1E] Listen.[N][PAU:1E]I've had it with[N]this disgusting job.[FIN]I thought I'd take over[N]the world, but I failed.[N][PAU:14]In the end I wanted to[N]get the ruler in trouble.[FIN]I'll tell you the[N][PAL:2]Blue Password[PAL:0].[N][PAU:14]You need it to go to the[N]back of the Fortress.[FIN][N] [NAM:0] learned the [PAL:2][N] Blue Password![PAL:0]![FIN][TPL:A]I'm going.[N][PAU:1E]...Going where?[FIN][PAU:1E]The wind has[N]no destination.[END]",[DEF][TPL:A]心配すんな [PAU:14]あのふたりは[N]あの 男の宇宙船に連れていった[N][PAU:14]ここから にげ出せるようにな[FIN]なんだ不思議か?[PAU:1E]まあ 聞けや[N][PAU:1E]おれはなあ つくづくこの仕事が[N]いやに なっちまったのさ[FIN]一時は 天下を取ろうと思ったが[N]あっさり 失敗しちまったしな[N][PAU:14]最後ぐらいはひとつ 総統のやつを[N]困らせてやろうと思ってな[FIN]お前に 最後のパスワード[N][PAL:2]ブルーパスワード[PAL:0]を 教えてやろう[N][PAU:14]要塞の おくへ進もうとするなら[N]必要に なるはずだ。[FIN][N] [NAM:0]は[N][PAL:2] ブルーパスワード[PAL:0]を 教わった![FIN][TPL:A]おれは 行くぞ[N][PAU:1E]・・・どこに行くかだと?[N][PAU:1E]風に 行き先などあるもんか。[END],"Blackmore:
 Don't worry. They're being
 taken to his spaceship,
 so they can escape.
@@ -80,7 +80,7 @@ no destination.","ブラックモア:
 あの 男の宇宙船に連れていった
 ここから にげ出せるようにな
 
-なんだ不思誄か?まあ 聞けや
+なんだ不思議か?まあ 聞けや
 おれはなあ つくづくこの仕事が
 いやに なっちまったのさ
 
@@ -92,7 +92,7 @@ no destination.","ブラックモア:
 お前に 最後のパスワード
 ブルーパスワードを 教えてやろう
 要塞の おくへ進もうとするなら
-必要に なるはずだ˳
+必要に なるはずだ。
 
 
  HERONAMは
@@ -100,8 +100,8 @@ no destination.","ブラックモア:
 
 ブラックモア:
 おれは 行くぞ
-···どこに行くかだと?
-風に 行き先などあるもんか˳",,
+・・・どこに行くかだと?
+風に 行き先などあるもんか。",,
 CD2DF,AE156,"[DEF][TPL:4]What are you doing?[N]Stop that![N][PAU:1E]Ah, [PAU:1E]I'm just unlucky![END]",[DEF][TPL:4]ちょっと どこさわってるのよっ[N]やらしいわねっ![N][PAU:1E]あーあ [PAU:1E]まったくついてないわ![END],"Mint:
 What are you doing?
 Stop that!

@@ -61,7 +61,7 @@ code_0AC42B {
     RTL 
 }
 
-string_0AC430 `[DEF][DLY:9]...[DLY:1]What?[PAU:1E] "Fatherˮ!?[N][DLY:0]I'm footloose and[N]fancy-free! I don't know[N]guys like you![END]`
+string_0AC430 `[DEF][DLY:9]...[DLY:1]What?[PAU:1E] “Father”!?[N][DLY:0]I'm footloose and[N]fancy-free! I don't know[N]guys like you![END]`
 
 string_0AC47E `[DEF]Go away, kid, ya bother[N]me. I'm one of the[N]Hacker scientists, [N][PAL:2]Dr.Akihabara[PAL:0]![FIN]If I say I don't know[N]you, I don't know you![END]`
 

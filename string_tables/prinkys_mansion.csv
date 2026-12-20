@@ -1,11 +1,11 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6CFA9,6CC7C,[CA][DEF] The door is closed tight.[END],[CA][DEF] とびらは かたくとざされている˳[END], The door is closed tight., とびらは かたくとざされている˳,,
-6D4B6,6D134,"[DEF][PAL:2] My Wonderful Life[N] Volume 1[N][N] by Count Prinky[FIN]""The house is finished.[N] So I've decided to start[N] writing my memoirs.[FIN] I had a different site[N] chosen, but something in[N] that spot seems to[N] keep people away.[FIN] The boy I met, went[N] there with no problem.[N] Actually, there are many[N] mysterious things here.ˮ[PAL:0][END]",[DEF][PAL:2] すばらしき我が日常[N]     第一卷[N][N] ポリンキーはくしゃく·著[FIN]┌ついに 我が館が完成した[N] この記念にこれから 我が日常を[N] 書物に したためることにした[FIN] さて この館は 他の土地に[N] 建てる予定であったのだが[N] 何もないはずの その土地には[N] 何かがあり 人をこばむのだ[FIN] しかし 私があった少年は[N] こともなげに そこへと入ったのだ[N] 実に この世には[N] 不可解なことが 多いものだ˳┘[PAL:0][END]," My Wonderful Life
+6CFA9,6CC7C,[CA][DEF] The door is closed tight.[END],[CA][DEF] とびらは かたくとざされている。[END], The door is closed tight., とびらは かたくとざされている。,,
+6D4B6,6D134,"[DEF][PAL:2] My Wonderful Life[N] Volume 1[N][N] by Count Prinky[FIN]“The house is finished.[N] So I've decided to start[N] writing my memoirs.[FIN] I had a different site[N] chosen, but something in[N] that spot seems to[N] keep people away.[FIN] The boy I met, went[N] there with no problem.[N] Actually, there are many[N] mysterious things here.”[PAL:0][END]",[DEF][PAL:2] すばらしき我が日常[N]     第一巻[N][N] ポリンキーはくしゃく・著[FIN]「ついに 我が館が完成した[N] この記念にこれから 我が日常を[N] 書物に したためることにした[FIN] さて この館は 他の土地に[N] 建てる予定であったのだが[N] 何もないはずの その土地には[N] 何かがあり 人をこばむのだ[FIN] しかし 私があった少年は[N] こともなげに そこへと入ったのだ[N] 実に この世には[N] 不可解なことが 多いものだ。」[PAL:0][END]," My Wonderful Life
  Volume 1
 
  by Count Prinky
 
-""The house is finished.
+“The house is finished.
  So I've decided to start
  writing my memoirs.
 
@@ -17,12 +17,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  The boy I met, went
  there with no problem.
  Actually, there are many
- mysterious things here.ˮ"," すばらしき我が日常
-     第一卷
+ mysterious things here.”"," すばらしき我が日常
+     第一巻
 
- ポリンキーはくしゃく·著
+ ポリンキーはくしゃく・著
 
-┌ついに 我が館が完成した
+「ついに 我が館が完成した
  この記念にこれから 我が日常を
  書物に したためることにした
 
@@ -34,13 +34,13 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  しかし 私があった少年は
  こともなげに そこへと入ったのだ
  実に この世には
- 不可解なことが 多いものだ˳┘",,
-6D5AD,6D22C,"[DEF][PAL:2] My Wonderful Life[N] Volume 2[N][N] by Count Prinky[FIN]""Today a guest came to[N] visit. I met him in the[N] woods.[FIN] A blond-haired[N] kid who looked[N] a lot like me.[FIN] I've commissioned him to[N] build me a [PAL:3]Clock Tower[PAL:2].[N] He's good at making[N] trick devices.ˮ[PAL:0][END]",[DEF][PAL:2] すばらしき我が日常[N]     第二卷[N][N] ポリンキーはくしゃく·著[FIN]┌今日 客人がおとずれてきた[N] いつぞや 森で出会った[N] あの ふしぎな少年によく似た[N] 金色のかみの 青年である[FIN] からくり造りが得意というので[N] これから建てる [PAL:3]時計塔[PAL:2]の[N] 設計を 彼にたのむことにした[N] 完成が 楽しみである˳┘[PAL:0][END]," My Wonderful Life
+ 不可解なことが 多いものだ。」",,
+6D5AD,6D22C,[DEF][PAL:2] My Wonderful Life[N] Volume 2[N][N] by Count Prinky[FIN]“Today a guest came to[N] visit. I met him in the[N] woods.[FIN] A blond-haired[N] kid who looked[N] a lot like me.[FIN] I've commissioned him to[N] build me a [PAL:3]Clock Tower[PAL:2].[N] He's good at making[N] trick devices.”[PAL:0][END],[DEF][PAL:2] すばらしき我が日常[N]     第二巻[N][N] ポリンキーはくしゃく・著[FIN]「今日 客人がおとずれてきた[N] いつぞや 森で出会った[N] あの ふしぎな少年によく似た[N] 金色のかみの 青年である[FIN] からくり造りが得意というので[N] これから建てる [PAL:3]時計塔[PAL:2]の[N] 設計を 彼にたのむことにした[N] 完成が 楽しみである。」[PAL:0][END]," My Wonderful Life
  Volume 2
 
  by Count Prinky
 
-""Today a guest came to
+“Today a guest came to
  visit. I met him in the
  woods.
 
@@ -51,12 +51,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  I've commissioned him to
  build me a Clock Tower.
  He's good at making
- trick devices.ˮ"," すばらしき我が日常
-     第二卷
+ trick devices.”"," すばらしき我が日常
+     第二巻
 
- ポリンキーはくしゃく·著
+ ポリンキーはくしゃく・著
 
-┌今日 客人がおとずれてきた
+「今日 客人がおとずれてきた
  いつぞや 森で出会った
  あの ふしぎな少年によく似た
  金色のかみの 青年である
@@ -64,13 +64,13 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  からくり造りが得意というので
  これから建てる 時計塔の
  設計を 彼にたのむことにした
- 完成が 楽しみである˳┘",,
-6D691,6D2F2,"[DEF][PAL:2] My Wonderful Life[N]   Volume 3[N][N] by Count Prinky[FIN]""Rask is finished[N] building the[N] Clock Tower.[N] He did a great job.[FIN] On the top floor he[N] put a blond-haired[N] doll that's coordinated[FIN] with the movement[N] of the clock.[FIN] I gave the name[N][PAL:3] Mamurana[PAL:2] to the doll.[N][PAU:14] Igor just scowled.[N][PAU:14] That was rude![FIN] Rask wants me to hide a[N] stone in the mansion.[N] I...[PAU:3C]Oh, well,[N][PAU:1E] no sense writing it..ˮ[PAL:0][END]",[DEF][PAL:2] すばらしき我が日常[N]     第三卷[N][N] ポリンキーはくしゃく·著[FIN]┌ラスク君の作った 時計塔が[N] ついに 完成した[N] おおいに 満足できるできだ[FIN] 時計塔の 最上階には[N] 時計が回ると 動き出す[N] しかけ人形を 置いてくれた[N] 金色のかみをしたかわいい人形だ[FIN] 私は この人形に[N][PAL:3] マームラナ[PAL:2]と 名をつけた[N][PAU:14] イゴールは 変な顔をしていた[N][PAU:14] しっけいな![FIN] ところでラスク君は 美しい石を[N] 我がやしきに かくしたいという[N] そこで 私は···[PAU:3C]おっと[N][PAU:1E] ここで書いては 意味がない˳┘[PAL:0][END]," My Wonderful Life
+ 完成が 楽しみである。」",,
+6D691,6D2F2,"[DEF][PAL:2] My Wonderful Life[N]   Volume 3[N][N] by Count Prinky[FIN]“Rask is finished[N] building the[N] Clock Tower.[N] He did a great job.[FIN] On the top floor he[N] put a blond-haired[N] doll that's coordinated[FIN] with the movement[N] of the clock.[FIN] I gave the name[N][PAL:3] Mamurana[PAL:2] to the doll.[N][PAU:14] Igor just scowled.[N][PAU:14] That was rude![FIN] Rask wants me to hide a[N] stone in the mansion.[N] I...[PAU:3C]Oh, well,[N][PAU:1E] no sense writing it..”[PAL:0][END]",[DEF][PAL:2] すばらしき我が日常[N]     第三巻[N][N] ポリンキーはくしゃく・著[FIN]「ラスク君の作った 時計塔が[N] ついに 完成した[N] おおいに 満足できるできだ[FIN] 時計塔の 最上階には[N] 時計が回ると 動き出す[N] しかけ人形を 置いてくれた[N] 金色のかみをしたかわいい人形だ[FIN] 私は この人形に[N][PAL:3] マームラナ[PAL:2]と 名をつけた[N][PAU:14] イゴールは 変な顔をしていた[N][PAU:14] しっけいな![FIN] ところでラスク君は 美しい石を[N] 我がやしきに かくしたいという[N] そこで 私は・・・[PAU:3C]おっと[N][PAU:1E] ここで書いては 意味がない。」[PAL:0][END]," My Wonderful Life
    Volume 3
 
  by Count Prinky
 
-""Rask is finished
+“Rask is finished
  building the
  Clock Tower.
  He did a great job.
@@ -90,12 +90,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  Rask wants me to hide a
  stone in the mansion.
  I...Oh, well,
- no sense writing it..ˮ"," すばらしき我が日常
-     第三卷
+ no sense writing it..”"," すばらしき我が日常
+     第三巻
 
- ポリンキーはくしゃく·著
+ ポリンキーはくしゃく・著
 
-┌ラスク君の作った 時計塔が
+「ラスク君の作った 時計塔が
  ついに 完成した
  おおいに 満足できるできだ
 
@@ -111,14 +111,14 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 
  ところでラスク君は 美しい石を
  我がやしきに かくしたいという
- そこで 私は···おっと
- ここで書いては 意味がない˳┘",,
-6D7F7,6D432,"[DEF][PAL:2] My Wonderful Life[N]   Volume 4[N][N] by Count Prinky[FIN]""There are many[N] mysterious things in[N] this land. With[N] my body gone,[FIN] I'm just kept writing.[FIN] I couldn't hide Rask's[N] stone in there.[N] I can't rest thinking[N] about that evil thing.[FIN] Rask said the boy[N] would come to pick up[N] the stone.[FIN] I wonder[N] if he will be able[N] to defeat it.ˮ[END]",[DEF][PAL:2] すばらしき我が日常[N]     第四卷[N][N] ポリンキーはくしゃく·著[FIN]┌実に この世には[N] 不可解なことが 多いものだ[N] 肉体がはてた 今も[N] 私は こうして書を記している[FIN] 私は ラスク君の石を[N] あの中に かくすべきではなかった[N] 化け物と化したあれのことを思うと[N] 安らかに ねむることもできぬ[FIN] たしかラスク君は あの石を[N] 少年が 取りにくると言っていた[N] その少年とやらは あの化け物を[N] 退治できるのであろうか˳┘[END]," My Wonderful Life
+ そこで 私は・・・おっと
+ ここで書いては 意味がない。」",,
+6D7F7,6D432,"[DEF][PAL:2] My Wonderful Life[N]   Volume 4[N][N] by Count Prinky[FIN]“There are many[N] mysterious things in[N] this land. With[N] my body gone,[FIN] I'm just kept writing.[FIN] I couldn't hide Rask's[N] stone in there.[N] I can't rest thinking[N] about that evil thing.[FIN] Rask said the boy[N] would come to pick up[N] the stone.[FIN] I wonder[N] if he will be able[N] to defeat it.”[END]",[DEF][PAL:2] すばらしき我が日常[N]     第四巻[N][N] ポリンキーはくしゃく・著[FIN]「実に この世には[N] 不可解なことが 多いものだ[N] 肉体がはてた 今も[N] 私は こうして書を記している[FIN] 私は ラスク君の石を[N] あの中に かくすべきではなかった[N] 化け物と化したあれのことを思うと[N] 安らかに ねむることもできぬ[FIN] たしかラスク君は あの石を[N] 少年が 取りにくると言っていた[N] その少年とやらは あの化け物を[N] 退治できるのであろうか。」[END]," My Wonderful Life
    Volume 4
 
  by Count Prinky
 
-""There are many
+“There are many
  mysterious things in
  this land. With
  my body gone,
@@ -136,12 +136,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 
  I wonder
  if he will be able
- to defeat it.ˮ"," すばらしき我が日常
-     第四卷
+ to defeat it.”"," すばらしき我が日常
+     第四巻
 
- ポリンキーはくしゃく·著
+ ポリンキーはくしゃく・著
 
-┌実に この世には
+「実に この世には
  不可解なことが 多いものだ
  肉体がはてた 今も
  私は こうして書を記している
@@ -154,7 +154,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
  たしかラスク君は あの石を
  少年が 取りにくると言っていた
  その少年とやらは あの化け物を
- 退治できるのであろうか˳┘",,
+ 退治できるのであろうか。」",,
 6D95C,6D582,[DEF][N] Clock Tower[N][END],[DEF][N] 時を忘れた 時計塔[N][END],"
  Clock Tower
 ","

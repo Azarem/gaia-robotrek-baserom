@@ -1,12 +1,12 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-C976A,15961F,[DEF]I'm sorry![N]I won't escape again![N][PAU:78]...What?[N]Are you a Hacker?[END],[DEF]ご·ごめんなさいっ![N]もう にげだしたりしませんっ![N][PAU:78]···なんだ[N]ハッカーの人じゃないのか˳[END],"I'm sorry!
+C976A,15961F,[DEF]I'm sorry![N]I won't escape again![N][PAU:78]...What?[N]Are you a Hacker?[END],[DEF]ご・ごめんなさいっ![N]もう にげだしたりしませんっ![N][PAU:78]・・・なんだ[N]ハッカーの人じゃないのか。[END],"I'm sorry!
 I won't escape again!
 ...What?
-Are you a Hacker?","ご·ごめんなさいっ!
+Are you a Hacker?","ご・ごめんなさいっ!
 もう にげだしたりしませんっ!
-···なんだ
-ハッカーの人じゃないのか˳",,
-C979F,159655,"[DEF]I was a Hacker[N]Soldier, but I[N]heard something awful.[N]I got scared and ran.[FIN]The Hackers have built[N]a terrible Laser weapon[N]in order to take over[N]this planet...[FIN]I had no idea they[N]had such a terrible[N]plan in mind...[N][PAU:1E]It makes me shudder.[FIN][::]You should have[N]the Jewel Box that's in[N]this cave. Open it up.[N]I don't want it anymore.[END]",[DEF]ボクは ハッカーの[N]戦闘員をしてたんだけど[N]大変なことを きいて[N]こわくなって にげてきたんだ[FIN]ハッカーは この星を[N]自分の手におさめるために[N]おそろしい レーザー兵器を[N]作ってるんだよ···[FIN]ボク しらなかったんだよ[N]ハッカーが そんな[N]おそろしいことを[N]かんがえてるなんて···[PAU:1E]ぶるぶる[FIN][::]このどうくつの中の宝箱は[N]君が 持っていっていいよ[N]宝箱を あけてみてごらん[N]ボクにはもう いらないものだしね˳[END],"I was a Hacker
+・・・なんだ
+ハッカーの人じゃないのか。",,
+C979F,159655,"[DEF]I was a Hacker[N]Soldier, but I[N]heard something awful.[N]I got scared and ran.[FIN]The Hackers have built[N]a terrible Laser weapon[N]in order to take over[N]this planet...[FIN]I had no idea they[N]had such a terrible[N]plan in mind...[N][PAU:1E]It makes me shudder.[FIN][::]You should have[N]the Jewel Box that's in[N]this cave. Open it up.[N]I don't want it anymore.[END]",[DEF]ボクは ハッカーの[N]戦闘員をしてたんだけど[N]大変なことを きいて[N]こわくなって にげてきたんだ[FIN]ハッカーは この星を[N]自分の手におさめるために[N]おそろしい レーザー兵器を[N]作ってるんだよ・・・[FIN]ボク しらなかったんだよ[N]ハッカーが そんな[N]おそろしいことを[N]かんがえてるなんて・・・[PAU:1E]ぶるぶる[FIN][::]このどうくつの中の宝箱は[N]君が 持っていっていいよ[N]宝箱を あけてみてごらん[N]ボクにはもう いらないものだしね。[END],"I was a Hacker
 Soldier, but I
 heard something awful.
 I got scared and ran.
@@ -32,20 +32,20 @@ I don't want it anymore.","ボクは ハッカーの
 ハッカーは この星を
 自分の手におさめるために
 おそろしい レーザー兵器を
-作ってるんだよ···
+作ってるんだよ・・・
 
 ボク しらなかったんだよ
 ハッカーが そんな
 おそろしいことを
-かんがえてるなんて···ぶるぶる
+かんがえてるなんて・・・ぶるぶる
 
 このどうくつの中の宝箱は
 君が 持っていっていいよ
 宝箱を あけてみてごらん
-ボクにはもう いらないものだしね˳",,
+ボクにはもう いらないものだしね。",,
 C98A5,159744,[DEF][JMP:&string_0C979F+M],[DEF][JMP:&string_159655+M],,,,
 C98A9,159748,[END],[END],,,,
-C992A,1597C9,"[DEF]You've found me...[N]I'm Robot K. I'm a[N]programmer.[N]It's not important.[FIN]As a reward, I will[N]give you a hint.[FIN][PAL:2]Scrap 9[PAL:0] and [PAL:2]Scrap 10[PAL:0][N]are the strong parts.[N]They make up the core.[FIN]When you find them[N]don't be in a hurry to[N]combine them find[N]the best combination.[END]",[DEF]よく みつけたな···[N]おれは ロボットK[N]職業は プログラマーだ[N]まあ そんなことはどうでもいい[FIN]わざわざ みつけたんだ[N]合成のヒントでも[N]教えておいてやろう[FIN][PAL:2]スクラップ9[PAL:0]と[PAL:2]スクラップ10[PAL:0]は[N]けっこう 強力な裝備品が[N]合成できる 元になるんだ[FIN]ひろったら すぐに合成を[N]してしまわないで[N]合成できる 組み合わせを見て[N]一番いいものを作るといいぞ˳[END],"You've found me...
+C992A,1597C9,"[DEF]You've found me...[N]I'm Robot K. I'm a[N]programmer.[N]It's not important.[FIN]As a reward, I will[N]give you a hint.[FIN][PAL:2]Scrap 9[PAL:0] and [PAL:2]Scrap 10[PAL:0][N]are the strong parts.[N]They make up the core.[FIN]When you find them[N]don't be in a hurry to[N]combine them find[N]the best combination.[END]",[DEF]よく みつけたな・・・[N]おれは ロボットK[N]職業は プログラマーだ[N]まあ そんなことはどうでもいい[FIN]わざわざ みつけたんだ[N]合成のヒントでも[N]教えておいてやろう[FIN][PAL:2]スクラップ9[PAL:0]と[PAL:2]スクラップ10[PAL:0]は[N]けっこう 強力な装備品が[N]合成できる 元になるんだ[FIN]ひろったら すぐに合成を[N]してしまわないで[N]合成できる 組み合わせを見て[N]一番いいものを作るといいぞ。[END],"You've found me...
 I'm Robot K. I'm a
 programmer.
 It's not important.
@@ -60,7 +60,7 @@ They make up the core.
 When you find them
 don't be in a hurry to
 combine them find
-the best combination.","よく みつけたな···
+the best combination.","よく みつけたな・・・
 おれは ロボットK
 職業は プログラマーだ
 まあ そんなことはどうでもいい
@@ -70,13 +70,13 @@ the best combination.","よく みつけたな···
 教えておいてやろう
 
 スクラップ9とスクラップ10は
-けっこう 強力な裝備品が
+けっこう 強力な装備品が
 合成できる 元になるんだ
 
 ひろったら すぐに合成を
 してしまわないで
 合成できる 組み合わせを見て
-一番いいものを作るといいぞ˳",,
+一番いいものを作るといいぞ。",,
 C99E5,1598A2,"[DEF]You're here again?[N]You have lots of free[N]time. Well, I'll tell[N]you something.[NXT]",[DEF]また来たのか?[N]お前も ひまなやつだな[N]じゃあ ひとつだけ[N]いいことを 教えておいてやろう[NXT],"You're here again?
 You have lots of free
 time. Well, I'll tell
@@ -100,9 +100,9 @@ is the result.","レーザーブレイドと
 *****を合成すると
 伝説の あの ブレイドを
 作ることができるんだ",,
-C9AC8,159972,"[DEF]What, a [PAL:2]*****[PAL:0]?[N]You don't have one.[END]",[DEF]なんだ [PAL:2]*****[PAL:0]は[N]持っていないみたいだな˳[END],"What, a *****?
+C9AC8,159972,"[DEF]What, a [PAL:2]*****[PAL:0]?[N]You don't have one.[END]",[DEF]なんだ [PAL:2]*****[PAL:0]は[N]持っていないみたいだな。[END],"What, a *****?
 You don't have one.","なんだ *****は
-持っていないみたいだな˳",,
-C9AE7,159992,[DEF]You must have it.[N]That one.[END],[DEF]お前も 持っているだろ?[N]あれだよ あれ˳[END],"You must have it.
+持っていないみたいだな。",,
+C9AE7,159992,[DEF]You must have it.[N]That one.[END],[DEF]お前も 持っているだろ?[N]あれだよ あれ。[END],"You must have it.
 That one.","お前も 持っているだろ?
-あれだよ あれ˳",,
+あれだよ あれ。",,

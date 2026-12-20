@@ -13,13 +13,13 @@ HERONAMじゃないっ!
 もう にげだしたわよっ!
 ここにいたら あぶないわよ!
 ほらっ!早くにげるのよっ!",,
-9805A,9805A,[DF2]Here it is.[N]The tribute.[N]Take it to the[N]Director's room.[END],[DF2]あった あった[N]これだな みつぎものは[N][N]よし研究所長の部屋まで運ぶぞ˳[END],"Here it is.
+9805A,9805A,[DF2]Here it is.[N]The tribute.[N]Take it to the[N]Director's room.[END],[DF2]あった あった[N]これだな みつぎものは[N][N]よし研究所長の部屋まで運ぶぞ。[END],"Here it is.
 The tribute.
 Take it to the
 Director's room.","あった あった
 これだな みつぎものは
 
-よし研究所長の部屋まで運ぶぞ˳",,
+よし研究所長の部屋まで運ぶぞ。",,
 982A3,9829B,"[DEF]Hey, hey.[N]You can't leave your post.[N]Anyway, I can't let you[N]go in there![END]",[DEF]こらこら[N]勝手に 持ち場を動いちゃだめだよ[N]どっちにしても この先には[N]通してあげられないからね![END],"Hey, hey.
 You can't leave your post.
 Anyway, I can't let you
@@ -27,24 +27,24 @@ go in there!","こらこら
 勝手に 持ち場を動いちゃだめだよ
 どっちにしても この先には
 通してあげられないからね!",,
-982DE,982D5,"[DEF]Oh, [PAU:1E]you're the new[N]sacrifice guy? Good. I'm [N]short-handed around here.[N]I'll show you the shop.[END]",[DEF]あ·[PAU:1E]君が新しいいけにえの人?[N]よかった 人手がたりなくて[N]困ってたんだよ[N]ささ 作業場に案内するよ˳[END],"Oh, you're the new
+982DE,982D5,"[DEF]Oh, [PAU:1E]you're the new[N]sacrifice guy? Good. I'm [N]short-handed around here.[N]I'll show you the shop.[END]",[DEF]あ・[PAU:1E]君が新しいいけにえの人?[N]よかった 人手がたりなくて[N]困ってたんだよ[N]ささ 作業場に案内するよ。[END],"Oh, you're the new
 sacrifice guy? Good. I'm 
 short-handed around here.
-I'll show you the shop.","あ·君が新しいいけにえの人?
+I'll show you the shop.","あ・君が新しいいけにえの人?
 よかった 人手がたりなくて
 困ってたんだよ
-ささ 作業場に案内するよ˳",,
-98326,98316,"[DEF]This is your shop. If you[N]try to run, you'll be [N]thrown into the Volcano.[N]Just so you know.[END]",[DEF]ここが 君の作業場だよ[N]言っておくけど[N]にげようなんてしたら[N]火山にほうりこんじゃうからね˳[END],"This is your shop. If you
+ささ 作業場に案内するよ。",,
+98326,98316,"[DEF]This is your shop. If you[N]try to run, you'll be [N]thrown into the Volcano.[N]Just so you know.[END]",[DEF]ここが 君の作業場だよ[N]言っておくけど[N]にげようなんてしたら[N]火山にほうりこんじゃうからね。[END],"This is your shop. If you
 try to run, you'll be 
 thrown into the Volcano.
 Just so you know.","ここが 君の作業場だよ
 言っておくけど
 にげようなんてしたら
-火山にほうりこんじゃうからね˳",,
+火山にほうりこんじゃうからね。",,
 988D4,9886A,[DEF][N]Squeak! Squeak![END],[DEF][N]チュウ チュウ[END],"
 Squeak! Squeak!","
 チュウ チュウ",,
-9B5AF,9B324,"[DEF]He turned you into a[N]mouse too? Someday[N]this factory will be[N]full of mice! Squeak![FIN]The manager of the[N][PAL:2]Earthquake Device[PAL:0] must be [N]a mouse, too.[N]Where'd he go? Squeak![END]",[DEF]お前も 工場長にネズミに[N]されたチュウ?[N]そのうち この工場は[N]ネズミだらけになるチュウ[FIN]そういえば この上の方にある[N][PAL:2]地震発生裝置[PAL:0]の管理人も[N]ネズミにされたらしいチュウ[N]あいつは どこに行ったかチュウ˳[END],"He turned you into a
+9B5AF,9B324,"[DEF]He turned you into a[N]mouse too? Someday[N]this factory will be[N]full of mice! Squeak![FIN]The manager of the[N][PAL:2]Earthquake Device[PAL:0] must be [N]a mouse, too.[N]Where'd he go? Squeak![END]",[DEF]お前も 工場長にネズミに[N]されたチュウ?[N]そのうち この工場は[N]ネズミだらけになるチュウ[FIN]そういえば この上の方にある[N][PAL:2]地震発生装置[PAL:0]の管理人も[N]ネズミにされたらしいチュウ[N]あいつは どこに行ったかチュウ。[END],"He turned you into a
 mouse too? Someday
 this factory will be
 full of mice! Squeak!
@@ -58,37 +58,37 @@ Where'd he go? Squeak!","お前も 工場長にネズミに
 ネズミだらけになるチュウ
 
 そういえば この上の方にある
-地震発生裝置の管理人も
+地震発生装置の管理人も
 ネズミにされたらしいチュウ
-あいつは どこに行ったかチュウ˳",,
-9B649,9B3B0,"[DEF]A woman was rummaging[N]around in that room. When[N]I peeked in, she screamed[N]and scared me! Squeak![END]",[DEF]さっき この先の部屋に[N]女の子が ウロウロしてたチュウ[N]ちょっとのぞいたら すごい声で[N]さけばれて びっくりしたチュウ˳[END],"A woman was rummaging
+あいつは どこに行ったかチュウ。",,
+9B649,9B3B0,"[DEF]A woman was rummaging[N]around in that room. When[N]I peeked in, she screamed[N]and scared me! Squeak![END]",[DEF]さっき この先の部屋に[N]女の子が ウロウロしてたチュウ[N]ちょっとのぞいたら すごい声で[N]さけばれて びっくりしたチュウ。[END],"A woman was rummaging
 around in that room. When
 I peeked in, she screamed
 and scared me! Squeak!","さっき この先の部屋に
 女の子が ウロウロしてたチュウ
 ちょっとのぞいたら すごい声で
-さけばれて びっくりしたチュウ˳",,
-9BCE5,9B9E1,"[DEF][PAL:3] Chief Exec.Toilet[N][N][PAL:2] Penalty for use, [N] 10 years toilet cleaning![PAL:0][END]",[DEF][PAL:3] 所長專用トイレ[N][N][PAL:2] かってに使ったら[N] むこう10年間トイレそうじだ![PAL:0][END]," Chief Exec.Toilet
+さけばれて びっくりしたチュウ。",,
+9BCE5,9B9E1,"[DEF][PAL:3] Chief Exec.Toilet[N][N][PAL:2] Penalty for use, [N] 10 years toilet cleaning![PAL:0][END]",[DEF][PAL:3] 所長専用トイレ[N][N][PAL:2] かってに使ったら[N] むこう10年間トイレそうじだ![PAL:0][END]," Chief Exec.Toilet
 
  Penalty for use, 
- 10 years toilet cleaning!"," 所長專用トイレ
+ 10 years toilet cleaning!"," 所長専用トイレ
 
  かってに使ったら
  むこう10年間トイレそうじだ!",,
-9BD2C,9BA18,[DEF][PAL:2]   Hacker Public Toilet[N][PAL:3] Chief Exec.Toilet[N][PAL:2] Do not use![N][PAU:1E] Don't forget to flush![PAL:0][END],[DEF][PAL:2] ハッカー公設トイレ[N][N][PAL:3] 所長專用トイレ[PAL:2]は使わないこと![N][PAU:1E] 流し忘れには 注意しましょう[PAL:0][END],"   Hacker Public Toilet
+9BD2C,9BA18,[DEF][PAL:2]   Hacker Public Toilet[N][PAL:3] Chief Exec.Toilet[N][PAL:2] Do not use![N][PAU:1E] Don't forget to flush![PAL:0][END],[DEF][PAL:2] ハッカー公設トイレ[N][N][PAL:3] 所長専用トイレ[PAL:2]は使わないこと![N][PAU:1E] 流し忘れには 注意しましょう[PAL:0][END],"   Hacker Public Toilet
  Chief Exec.Toilet
  Do not use!
  Don't forget to flush!"," ハッカー公設トイレ
 
- 所長專用トイレは使わないこと!
+ 所長専用トイレは使わないこと!
  流し忘れには 注意しましょう",,
-9BD7A,9BA5F,"[DEF] Left [PAL:2]R & D[N][PAL:0] No Unauthorized Personnel.[N][N] Quiet, please![END]",[DEF] 左 [PAL:2]研究開発室[N][PAL:0] 部外者の立入り おことわり[N][N] ろうかは 静かに步きましょう[END]," Left R & D
+9BD7A,9BA5F,"[DEF] Left [PAL:2]R & D[N][PAL:0] No Unauthorized Personnel.[N][N] Quiet, please![END]",[DEF] 左 [PAL:2]研究開発室[N][PAL:0] 部外者の立入り おことわり[N][N] ろうかは 静かに歩きましょう[END]," Left R & D
  No Unauthorized Personnel.
 
  Quiet, please!"," 左 研究開発室
  部外者の立入り おことわり
 
- ろうかは 静かに步きましょう",,
+ ろうかは 静かに歩きましょう",,
 9BDB8,9BA9A,[DEF][PAL:2] Hacker Lunchroom[N][N] This Week - [N][PAL:3] Giblet Stew.[PAL:0][END],[DEF][PAL:2] ハッカー公営食堂[N][N] 今週の定食は[N][PAL:3] モツにこみ定食[PAL:2]です[PAL:0][END]," Hacker Lunchroom
 
  This Week - 
@@ -96,10 +96,10 @@ and scared me! Squeak!","さっき この先の部屋に
 
  今週の定食は
  モツにこみ定食です",,
-9BDE6,9BACF,[DEF][PAL:3]   Earthquake Device Room[N][PAL:2] Authorized Personnel[N] Only!![N]               Dr.Einst[PAL:0][END],[DEF][PAL:3] 地震発生裝置室[N][PAL:2] かってに入ったら おしおきだ![N][N][SKP:12]天才発明家ペッパー[PAL:0][END],"   Earthquake Device Room
+9BDE6,9BACF,[DEF][PAL:3]   Earthquake Device Room[N][PAL:2] Authorized Personnel[N] Only!![N]               Dr.Einst[PAL:0][END],[DEF][PAL:3] 地震発生装置室[N][PAL:2] かってに入ったら おしおきだ![N][N][SKP:12]天才発明家ペッパー[PAL:0][END],"   Earthquake Device Room
  Authorized Personnel
  Only!!
-               Dr.Einst"," 地震発生裝置室
+               Dr.Einst"," 地震発生装置室
  かってに入ったら おしおきだ!
 
 天才発明家ペッパー",,

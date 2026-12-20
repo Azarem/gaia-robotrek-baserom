@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-AB02D,AAF3B,"[DEF]You're a newcomer.[N][PAU:14]You must have just[N]moved into town.[N]Me, too.[FIN]Moving to a new town[N]is like sleeping on a[N]new mattress.[N][PAU:1E]Kind of exciting.[END]",[DEF]こんにちは 初めて見る方ね[N][PAU:14]あなたも この町に[N]ひっこしてきたばかりかしら?[N]実は 私もそうなのよ[FIN]でも 新しい町で[N]くらしはじめるのって[N]新しいおふとんに ねる時みたいで[N][PAU:1E]ドキドキするわ˳[END],"You're a newcomer.
+AB02D,AAF3B,"[DEF]You're a newcomer.[N][PAU:14]You must have just[N]moved into town.[N]Me, too.[FIN]Moving to a new town[N]is like sleeping on a[N]new mattress.[N][PAU:1E]Kind of exciting.[END]",[DEF]こんにちは 初めて見る方ね[N][PAU:14]あなたも この町に[N]ひっこしてきたばかりかしら?[N]実は 私もそうなのよ[FIN]でも 新しい町で[N]くらしはじめるのって[N]新しいおふとんに ねる時みたいで[N][PAU:1E]ドキドキするわ。[END],"You're a newcomer.
 You must have just
 moved into town.
 Me, too.
@@ -15,19 +15,19 @@ Kind of exciting.","こんにちは 初めて見る方ね
 でも 新しい町で
 くらしはじめるのって
 新しいおふとんに ねる時みたいで
-ドキドキするわ˳",,
-AB0A9,AAFAC,"[DEF]It must be fate,[N]us moving to[N]the same town.[END]",[DEF]こうして 同じ町に[N]住みはじめるのも 何かのえんね[N]これからも よろしくね˳[END],"It must be fate,
+ドキドキするわ。",,
+AB0A9,AAFAC,"[DEF]It must be fate,[N]us moving to[N]the same town.[END]",[DEF]こうして 同じ町に[N]住みはじめるのも 何かのえんね[N]これからも よろしくね。[END],"It must be fate,
 us moving to
 the same town.","こうして 同じ町に
 住みはじめるのも 何かのえんね
-これからも よろしくね˳",,
-AB0D2,AAFD8,[DEF]What should I do? It seems[N]no one else was in Pops's[N]house that day...[N][PAU:1E]But it wasn't me...[END],[DEF]一体 どうしたらいいんでしょう[N]あの日 他にペプシさんの家に[N]入った人は いないらしいんです[N][PAU:1E]でも 本当に私じゃないのに···˳[END],"What should I do? It seems
+これからも よろしくね。",,
+AB0D2,AAFD8,[DEF]What should I do? It seems[N]no one else was in Pops's[N]house that day...[N][PAU:1E]But it wasn't me...[END],[DEF]一体 どうしたらいいんでしょう[N]あの日 他にペプシさんの家に[N]入った人は いないらしいんです[N][PAU:1E]でも 本当に私じゃないのに・・・。[END],"What should I do? It seems
 no one else was in Pops's
 house that day...
 But it wasn't me...","一体 どうしたらいいんでしょう
 あの日 他にペプシさんの家に
 入った人は いないらしいんです
-でも 本当に私じゃないのに···˳",,
+でも 本当に私じゃないのに・・・。",,
 AB11B,AB028,[DEF]Just now Pops came[N]to apologize.[N]He found the jewels.[N]That was good![NXT],[DEF]ついさっき ペプシさんが[N]あやまりに見えたんですよ[N]宝石が見つかったんですって[N]本当に よかったわ![NXT],"Just now Pops came
 to apologize.
 He found the jewels.
@@ -35,27 +35,27 @@ That was good!","ついさっき ペプシさんが
 あやまりに見えたんですよ
 宝石が見つかったんですって
 本当に よかったわ!",,
-AB151,AB064,[DEF]We're going to be[N]neighbors. We can't start[N]off on the wrong foot.[END],[DEF]これから ご近所になるんですもの[N]いやな思い出が あったら[N]この先ずっと つらいですものね˳[END],"We're going to be
+AB151,AB064,[DEF]We're going to be[N]neighbors. We can't start[N]off on the wrong foot.[END],[DEF]これから ご近所になるんですもの[N]いやな思い出が あったら[N]この先ずっと つらいですものね。[END],"We're going to be
 neighbors. We can't start
 off on the wrong foot.","これから ご近所になるんですもの
 いやな思い出が あったら
-この先ずっと つらいですものね˳",,
-AB187,AB099,"[DEF]Hey, mouse[N]You'd better go before[N]the cat chases you.[END]",[DEF]あら ネズミさん[N]ネコにおいかけられないうちに[N]にげた方がいいわよ˳[END],"Hey, mouse
+この先ずっと つらいですものね。",,
+AB187,AB099,"[DEF]Hey, mouse[N]You'd better go before[N]the cat chases you.[END]",[DEF]あら ネズミさん[N]ネコにおいかけられないうちに[N]にげた方がいいわよ。[END],"Hey, mouse
 You'd better go before
 the cat chases you.","あら ネズミさん
 ネコにおいかけられないうちに
-にげた方がいいわよ˳",,
+にげた方がいいわよ。",,
 AB22B,AB134,[DEF][N]Meow![END],[DEF][N]にゃあん[END],"
 Meow!","
 にゃあん",,
 AB233,AB13B,[DEF]Hmmm![END],[DEF]ふーっ![END],Hmmm!,ふーっ!,,
-AB23A,AB143,"[DEF]You speak Cat? Meow!?[N]I'm surprised. If my[N]master spoke cat, I could[N]ask for food. Meow![END]",[DEF]ネコのことばが 話せるニャン?[N]おどろいた ニャン[N]ご主人さまも ことばがわかれば[N]ごはんのおねだりが しやすいのに˳[END],"You speak Cat? Meow!?
+AB23A,AB143,"[DEF]You speak Cat? Meow!?[N]I'm surprised. If my[N]master spoke cat, I could[N]ask for food. Meow![END]",[DEF]ネコのことばが 話せるニャン?[N]おどろいた ニャン[N]ご主人さまも ことばがわかれば[N]ごはんのおねだりが しやすいのに。[END],"You speak Cat? Meow!?
 I'm surprised. If my
 master spoke cat, I could
 ask for food. Meow!","ネコのことばが 話せるニャン?
 おどろいた ニャン
 ご主人さまも ことばがわかれば
-ごはんのおねだりが しやすいのに˳",,
+ごはんのおねだりが しやすいのに。",,
 AB289,AB189,[DEF]I'm sorry for my master.[N]It seems the [PAL:2]Mouse[PAL:0][N]did it. Meow![N]I'll get him! Meow![NXT],[DEF]ご主人さまが かわいそうニャン[N]きっと あの家の[PAL:2]ネズミ[PAL:0]どもの[N]しわざだニャン![N]ひどい目にあわせてやるニャン![NXT],"I'm sorry for my master.
 It seems the Mouse
 did it. Meow!
@@ -63,13 +63,13 @@ I'll get him! Meow!","ご主人さまが かわいそうニャン
 きっと あの家のネズミどもの
 しわざだニャン!
 ひどい目にあわせてやるニャン!",,
-AB2CB,AB1D2,[DEF]There's a [PAL:2]mouse hole[N]between drawers [PAL:0]Meow.[N]The mice come out when[N]no one's there. Meow![END],[DEF]あの家の[PAL:2]タンスとタンスの間に[N]ネズミの穴がある[PAL:0]ニャ[N]ネズミたちは 人のいない時に[N]そこから出入りしてるみたいニャン˳[END],"There's a mouse hole
+AB2CB,AB1D2,[DEF]There's a [PAL:2]mouse hole[N]between drawers [PAL:0]Meow.[N]The mice come out when[N]no one's there. Meow![END],[DEF]あの家の[PAL:2]タンスとタンスの間に[N]ネズミの穴がある[PAL:0]ニャ[N]ネズミたちは 人のいない時に[N]そこから出入りしてるみたいニャン。[END],"There's a mouse hole
 between drawers Meow.
 The mice come out when
 no one's there. Meow!","あの家のタンスとタンスの間に
 ネズミの穴があるニャ
 ネズミたちは 人のいない時に
-そこから出入りしてるみたいニャン˳",,
-AB317,AB225,[DEF]I glad my master is well.[N]I was worried. Meow.[END],[DEF]ご主人さまが 元気になって[N]安心したニャン よかったニャン˳[END],"I glad my master is well.
+そこから出入りしてるみたいニャン。",,
+AB317,AB225,[DEF]I glad my master is well.[N]I was worried. Meow.[END],[DEF]ご主人さまが 元気になって[N]安心したニャン よかったニャン。[END],"I glad my master is well.
 I was worried. Meow.","ご主人さまが 元気になって
-安心したニャン よかったニャン˳",,
+安心したニャン よかったニャン。",,

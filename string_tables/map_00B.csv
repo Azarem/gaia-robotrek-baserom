@@ -2,12 +2,12 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 5A5B2,5A3A8,[DF2][SFX:0][NAM:0]! [PAU:3C][NAM:0]![PAU:3C][N]Please wake up![NXT],[DF2][SFX:0][NAM:0] [PAU:3C][NAM:0][N][PAU:3C]いいかげんに 起きたらどうだ?[NXT],"HERONAM! HERONAM!
 Please wake up!","HERONAM HERONAM
 いいかげんに 起きたらどうだ?",,
-5A5CC,5A3C6,"[DF2][SFX:0]...[PAU:1E]So,[N]you don't want to...[N]In that case...[END]",[DF2][SFX:0]···[PAU:1E]そうか[N]起きる気がないんだな···[N]それなら···[END],"...So,
+5A5CC,5A3C6,"[DF2][SFX:0]...[PAU:1E]So,[N]you don't want to...[N]In that case...[END]",[DF2][SFX:0]・・・[PAU:1E]そうか[N]起きる気がないんだな・・・[N]それなら・・・[END],"...So,
 you don't want to...
-In that case...","···そうか
-起きる気がないんだな···
-それなら···",,
-5A5F1,5A3EA,[DF4][TPL:2]Ha ha ha. You're[N]finally awake. You slept[N]for a long time.[FIN]While you were sleeping[N]I finished unpacking your[N]room.[FIN]Please get up.[N][PAL:2]Nagisa[PAL:0] wants to meet you.[N]She just finished[N]unpacking.[END],[DF4][TPL:2]はっはっはっ[N]さすがに 目がさめただろう[N]しかし よくねむっていたなあ[FIN]おまえが ねている間に[N]ひっこしの片づけは[N]全部 終わってしまったぞ[FIN]さあ はやく起きて[N][PAL:2]ナギサ[PAL:0]くんに あいさつしておいで[N]彼女は おまえの分まで[N]片づけをしてくれたんだぞ˳[END],"Akihabara:
+In that case...","・・・そうか
+起きる気がないんだな・・・
+それなら・・・",,
+5A5F1,5A3EA,[DF4][TPL:2]Ha ha ha. You're[N]finally awake. You slept[N]for a long time.[FIN]While you were sleeping[N]I finished unpacking your[N]room.[FIN]Please get up.[N][PAL:2]Nagisa[PAL:0] wants to meet you.[N]She just finished[N]unpacking.[END],[DF4][TPL:2]はっはっはっ[N]さすがに 目がさめただろう[N]しかし よくねむっていたなあ[FIN]おまえが ねている間に[N]ひっこしの片づけは[N]全部 終わってしまったぞ[FIN]さあ はやく起きて[N][PAL:2]ナギサ[PAL:0]くんに あいさつしておいで[N]彼女は おまえの分まで[N]片づけをしてくれたんだぞ。[END],"Akihabara:
 Ha ha ha. You're
 finally awake. You slept
 for a long time.
@@ -31,11 +31,11 @@ unpacking.","アキハバラ:
 さあ はやく起きて
 ナギサくんに あいさつしておいで
 彼女は おまえの分まで
-片づけをしてくれたんだぞ˳",,
-5A6E1,5A4C3,"[POS:4,16][BOX:C,1,0][SFX:0][DLY:6].........[NAM:0]![DLY:0][END]","[POS:4,16][BOX:C,1,0][SFX:0][DLY:6]··········[NAM:0][DLY:0][END]",.........HERONAM!,··········HERONAM,,
-5A6FB,5A4DD,[DEF][SFX:0]Please...! [NAM:0]![N][PAU:32]Get up and put on a[N]happy face![END],[DEF][SFX:0]たのむ···![NAM:0]![N][PAU:32]はやく 目をさまして[N]元気な姿を 見せてくれ![END],"Please...! HERONAM!
+片づけをしてくれたんだぞ。",,
+5A6E1,5A4C3,"[POS:4,16][BOX:C,1,0][SFX:0][DLY:6].........[NAM:0]![DLY:0][END]","[POS:4,16][BOX:C,1,0][SFX:0][DLY:6]・・・・・・・・・・[NAM:0][DLY:0][END]",.........HERONAM!,・・・・・・・・・・HERONAM,,
+5A6FB,5A4DD,[DEF][SFX:0]Please...! [NAM:0]![N][PAU:32]Get up and put on a[N]happy face![END],[DEF][SFX:0]たのむ・・・![NAM:0]![N][PAU:32]はやく 目をさまして[N]元気な姿を 見せてくれ![END],"Please...! HERONAM!
 Get up and put on a
-happy face!","たのむ···!HERONAM!
+happy face!","たのむ・・・!HERONAM!
 はやく 目をさまして
 元気な姿を 見せてくれ!",,
 5A794,5A573,[DEF][PAL:2]Policeman:[N][NAM:0]![FIN][PAL:0]You're back![FIN][JMP:&string_05A7B3+M],[DEF][PAL:2]おまわりさん:[N][PAL:0]帰ってきたな![NAM:0]![FIN][JMP:&string_05A58F+M],"Policeman:
@@ -47,7 +47,7 @@ You're back!
 帰ってきたな!HERONAM!
 
 ",,
-5A7B3,5A58F,"[DF5][PAL:3]Nagisa:[N][PAL:0]Ah, good.[N][NAM:0], listen...[FIN][PAL:2]Policeman:[N][::][PAL:0]What are you going to do![N][NAM:0]![FIN]No matter what, blood[N]is thicker than water![FIN]There were [PAL:2]3 Jewels [PAL:0]stolen,[N]and the Mayor says[N]you did it! You're[N]under arrest![END]",[DF5][PAL:3]ナギサ:[N][PAL:0]ああ よかった[N][NAM:0] あのね···[FIN][PAL:2]おまわりさん:[N][PAL:0][::]もんどうむよーっ![NAM:0]![N]問題をおこすなと言ったのに[N]やはり 血はあらそえんなっ![FIN]お前に[PAL:2]宝石3つ[PAL:0]をぬすまれたと[N]町長から とどけが出ているぞ![N]しんみょうに おなわを[N]ちょうだいしろっ!![END],"Nagisa:
+5A7B3,5A58F,"[DF5][PAL:3]Nagisa:[N][PAL:0]Ah, good.[N][NAM:0], listen...[FIN][PAL:2]Policeman:[N][::][PAL:0]What are you going to do![N][NAM:0]![FIN]No matter what, blood[N]is thicker than water![FIN]There were [PAL:2]3 Jewels [PAL:0]stolen,[N]and the Mayor says[N]you did it! You're[N]under arrest![END]",[DF5][PAL:3]ナギサ:[N][PAL:0]ああ よかった[N][NAM:0] あのね・・・[FIN][PAL:2]おまわりさん:[N][PAL:0][::]もんどうむよーっ![NAM:0]![N]問題をおこすなと言ったのに[N]やはり 血はあらそえんなっ![FIN]お前に[PAL:2]宝石3つ[PAL:0]をぬすまれたと[N]町長から とどけが出ているぞ![N]しんみょうに おなわを[N]ちょうだいしろっ!![END],"Nagisa:
 Ah, good.
 HERONAM, listen...
 
@@ -63,7 +63,7 @@ and the Mayor says
 you did it! You're
 under arrest!","ナギサ:
 ああ よかった
-HERONAM あのね···
+HERONAM あのね・・・
 
 おまわりさん:
 もんどうむよーっ!HERONAM!
@@ -79,17 +79,17 @@ Meow ... meow...
 ","クロガネ:
 ニャーニャー
 ",,
-5A999,5A75A,[DEF][TPL:6]Meow ... meow...[END],[DEF][TPL:6]うぅ···にゃああん[END],"Kurogane:
+5A999,5A75A,[DEF][TPL:6]Meow ... meow...[END],[DEF][TPL:6]うぅ・・・にゃああん[END],"Kurogane:
 Meow ... meow...","クロガネ:
-うぅ···にゃああん",,
-5A9AD,5A768,[DEF][TPL:6]My master is only[N]Akihabara. Meow.[N]You're not my master![END],[DEF][TPL:6]おいらの ご主人樣は[N]アキハバラ博士だけだニャ[N]お前は別に ご主人じゃないニャ˳[END],"Kurogane:
+うぅ・・・にゃああん",,
+5A9AD,5A768,[DEF][TPL:6]My master is only[N]Akihabara. Meow.[N]You're not my master![END],[DEF][TPL:6]おいらの ご主人様は[N]アキハバラ博士だけだニャ[N]お前は別に ご主人じゃないニャ。[END],"Kurogane:
 My master is only
 Akihabara. Meow.
 You're not my master!","クロガネ:
-おいらの ご主人樣は
+おいらの ご主人様は
 アキハバラ博士だけだニャ
-お前は別に ご主人じゃないニャ˳",,
-5B877,5B668,"[DEF][TPL:7]You're late.[N][PAU:1E]Did you go there?[N]How about your mother?[FIN]She's young and kind[N]Sigh...[N]My mother....[DLY:6]...[N][DLY:0][PAU:1E]Never mind.[FIN]It's just a Scrap.[N]I felt sorry for you,[N]so I brought this.[N][PAU:1E]I'll give it to you.[NXT]",[DEF][TPL:7]おそかったな[N][PAU:1E]むこうにいたの[N]お前の かあちゃんか?[FIN]若くて やさしそうで[N]いいよなあ[N]うちのかあちゃんなんか[DLY:6]···[N][DLY:0][PAU:1E]まあ いいや[FIN]スクラップだけじゃ[N]かわいそうだから これを[N]持ってきてやったんだ[N][PAU:1E]お前に やるよ[NXT],"Carl:
+お前は別に ご主人じゃないニャ。",,
+5B877,5B668,"[DEF][TPL:7]You're late.[N][PAU:1E]Did you go there?[N]How about your mother?[FIN]She's young and kind[N]Sigh...[N]My mother....[DLY:6]...[N][DLY:0][PAU:1E]Never mind.[FIN]It's just a Scrap.[N]I felt sorry for you,[N]so I brought this.[N][PAU:1E]I'll give it to you.[NXT]",[DEF][TPL:7]おそかったな[N][PAU:1E]むこうにいたの[N]お前の かあちゃんか?[FIN]若くて やさしそうで[N]いいよなあ[N]うちのかあちゃんなんか[DLY:6]・・・[N][DLY:0][PAU:1E]まあ いいや[FIN]スクラップだけじゃ[N]かわいそうだから これを[N]持ってきてやったんだ[N][PAU:1E]お前に やるよ[NXT],"Carl:
 You're late.
 Did you go there?
 How about your mother?
@@ -109,7 +109,7 @@ I'll give it to you.","カール:
 
 若くて やさしそうで
 いいよなあ
-うちのかあちゃんなんか···
+うちのかあちゃんなんか・・・
 まあ いいや
 
 スクラップだけじゃ
@@ -119,24 +119,24 @@ I'll give it to you.","カール:
 5B91E,5B6E7,[DEF] [NAM:0] has gotten[N][PAL:2] Stone 1[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 石1[PAL:0]を 手に入れた!," HERONAM has gotten
  Stone 1!"," HERONAMは
  石1を 手に入れた!",,
-5B936,5B700,"[DEF]I found it in the Cave.[N]Doesn't it sparkle?[N]This will change your[N]mood. Well,[PAU:1E]I'm going.[END]",[DEF]どうくつで 見つけたんだ[N]キラキラして きれいだろ?[N]これで きげんなおせよな[N]じゃ[PAU:1E] おいらは帰るからな˳[END],"I found it in the Cave.
+5B936,5B700,"[DEF]I found it in the Cave.[N]Doesn't it sparkle?[N]This will change your[N]mood. Well,[PAU:1E]I'm going.[END]",[DEF]どうくつで 見つけたんだ[N]キラキラして きれいだろ?[N]これで きげんなおせよな[N]じゃ[PAU:1E] おいらは帰るからな。[END],"I found it in the Cave.
 Doesn't it sparkle?
 This will change your
 mood. Well,I'm going.","どうくつで 見つけたんだ
 キラキラして きれいだろ?
 これで きげんなおせよな
-じゃ おいらは帰るからな˳",,
-5B97E,5B73D,"[DEF]...I'd like to stay, but[N]your inventory's full.[N]I'll wait. Please[N]rearrange it.[END]",[DEF]···と言いたいけど[N]お前 持ち物がいっぱいだな[N]待っててやるから 片づけろよ[N]だらしないやつだな˳[END],"...I'd like to stay, but
+じゃ おいらは帰るからな。",,
+5B97E,5B73D,"[DEF]...I'd like to stay, but[N]your inventory's full.[N]I'll wait. Please[N]rearrange it.[END]",[DEF]・・・と言いたいけど[N]お前 持ち物がいっぱいだな[N]待っててやるから 片づけろよ[N]だらしないやつだな。[END],"...I'd like to stay, but
 your inventory's full.
 I'll wait. Please
-rearrange it.","···と言いたいけど
+rearrange it.","・・・と言いたいけど
 お前 持ち物がいっぱいだな
 待っててやるから 片づけろよ
-だらしないやつだな˳",,
+だらしないやつだな。",,
 5B9B4,5B777,[DFT][TPL:7]Let's play again![END],[DFT][TPL:7]また 遊ぼうなっ![END],"Carl:
 Let's play again!","カール:
 また 遊ぼうなっ!",,
-5B9C5,5B785,"[DEF][TPL:7]Oh, you've come back. My[N]mother told me something[N]awful happened to you.[FIN]She said the Mayor[N]took something from you.[N][PAU:1E]Aren't you angry?[N]Just go get it![FIN]I know a secret way to[N]the Mayor's house.[N][PAU:1E][PAL:2]A Room ↓ the Police.[N][PAL:0][PAU:1E]It leads there.[FIN]It's not just for you.[N][PAU:1E]The Mayor causes my[N]mother a lot of trouble.[N]I'm going to get him![FIN]I'll wait for you in[N]the room. Come![N][PAL:2]The room is ↓ of the[N]Police station.[FIN][PAL:0][PAU:20]See ya![END]",[DEF][TPL:7]なんだ お前帰ってきたのか[N]かあちゃんから きいたぜ[N]たいへんだったな[FIN]お前 町長に 大切なものを[N]とられたんだってな[N][PAU:1E]くやしくないのかよ?[N]だまってないで 取り返せよ![FIN]おれ 町長會に入れる[N]秘密の場所を 知ってるんだ[N][PAU:1E][PAL:2]警察の↓の方に 小屋[PAL:0]があるだろ[N][PAU:1E]そこから 町長會に入れるんだ[FIN]べつに お前のためじゃないぞ[N][PAU:1E]あの町長には いつもかあちゃんが[N]苦労させられてるから ひとつ[N]ぎゃふんと 言わせてやりたいんだ[FIN]おれ 小屋で待ってるから[N]とにかく 来てみろよ[N][PAL:2]警察の↓にある小屋[PAL:0]だぞ[N][PAU:20]じゃあ あとでなっ![END],"Carl:
+5B9C5,5B785,"[DEF][TPL:7]Oh, you've come back. My[N]mother told me something[N]awful happened to you.[FIN]She said the Mayor[N]took something from you.[N][PAU:1E]Aren't you angry?[N]Just go get it![FIN]I know a secret way to[N]the Mayor's house.[N][PAU:1E][PAL:2]A Room ↓ the Police.[N][PAL:0][PAU:1E]It leads there.[FIN]It's not just for you.[N][PAU:1E]The Mayor causes my[N]mother a lot of trouble.[N]I'm going to get him![FIN]I'll wait for you in[N]the room. Come![N][PAL:2]The room is ↓ of the[N]Police station.[FIN][PAL:0][PAU:20]See ya![END]",[DEF][TPL:7]なんだ お前帰ってきたのか[N]かあちゃんから きいたぜ[N]たいへんだったな[FIN]お前 町長に 大切なものを[N]とられたんだってな[N][PAU:1E]くやしくないのかよ?[N]だまってないで 取り返せよ![FIN]おれ 町長舎に入れる[N]秘密の場所を 知ってるんだ[N][PAU:1E][PAL:2]警察の↓の方に 小屋[PAL:0]があるだろ[N][PAU:1E]そこから 町長舎に入れるんだ[FIN]べつに お前のためじゃないぞ[N][PAU:1E]あの町長には いつもかあちゃんが[N]苦労させられてるから ひとつ[N]ぎゃふんと 言わせてやりたいんだ[FIN]おれ 小屋で待ってるから[N]とにかく 来てみろよ[N][PAL:2]警察の↓にある小屋[PAL:0]だぞ[N][PAU:20]じゃあ あとでなっ![END],"Carl:
 Oh, you've come back. My
 mother told me something
 awful happened to you.
@@ -171,10 +171,10 @@ See ya!","カール:
 くやしくないのかよ?
 だまってないで 取り返せよ!
 
-おれ 町長會に入れる
+おれ 町長舎に入れる
 秘密の場所を 知ってるんだ
 警察の↓の方に 小屋があるだろ
-そこから 町長會に入れるんだ
+そこから 町長舎に入れるんだ
 
 べつに お前のためじゃないぞ
 あの町長には いつもかあちゃんが
@@ -185,8 +185,8 @@ See ya!","カール:
 とにかく 来てみろよ
 警察の↓にある小屋だぞ
 じゃあ あとでなっ!",,
-5BB05,5B8C4,"[DEF][TPL:7]Hey, mouse.[N]What a goofy face.[END]",[DEF][TPL:7]なんだ このネズミ[N]まぬけな顔してるなあ˳[END],"Carl:
+5BB05,5B8C4,"[DEF][TPL:7]Hey, mouse.[N]What a goofy face.[END]",[DEF][TPL:7]なんだ このネズミ[N]まぬけな顔してるなあ。[END],"Carl:
 Hey, mouse.
 What a goofy face.","カール:
 なんだ このネズミ
-まぬけな顔してるなあ˳",,
+まぬけな顔してるなあ。",,

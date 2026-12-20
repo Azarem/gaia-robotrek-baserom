@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6F0A0,6EBCE,"[DEF][TPL:F]Ah, I'm saved. We can[N]talk later, right now[N]just look for Parsley.[FIN]He seems to have taken[N]the [PAL:2]Clock Tower Key[PAL:0][N]from them.[FIN]Maybe there's a[N]connection between the[N][TPL:0] and those guys.[FIN][JMP:&string_06F138+M]",[DEF][TPL:F]やれやれ 助かったよ[N]くわしい話は後だ[N]パセリをさがしてくれ[FIN]あいつはどうやら[N]さっきの奴らから[N][PAL:2]時計塔のカギ[PAL:0]を うばったらしい[FIN]あいつらが あわてている所を見るとひょっとすると[N][TPL:0]と[N]關係しているかもしれん[FIN][JMP:&string_06EC51+M],"Flavon:
+6F0A0,6EBCE,"[DEF][TPL:F]Ah, I'm saved. We can[N]talk later, right now[N]just look for Parsley.[FIN]He seems to have taken[N]the [PAL:2]Clock Tower Key[PAL:0][N]from them.[FIN]Maybe there's a[N]connection between the[N][TPL:0] and those guys.[FIN][JMP:&string_06F138+M]",[DEF][TPL:F]やれやれ 助かったよ[N]くわしい話は後だ[N]パセリをさがしてくれ[FIN]あいつはどうやら[N]さっきの奴らから[N][PAL:2]時計塔のカギ[PAL:0]を うばったらしい[FIN]あいつらが あわてている所を見るとひょっとすると[N][TPL:0]と[N]関係しているかもしれん[FIN][JMP:&string_06EC51+M],"Flavon:
 Ah, I'm saved. We can
 talk later, right now
 just look for Parsley.
@@ -23,10 +23,10 @@ Tetron and those guys.
 
 あいつらが あわてている所を見るとひょっとすると
 ティアトロンと
-關係しているかもしれん
+関係しているかもしれん
 
 ",,
-6F138,6EC51,[DEF][TPL:F][::]Parsley hides what he[N]finds. If I could talk to[N]him he could tell me[FIN]where he put it...[END],[DEF][TPL:F][::]パセリはひろったものをかくすのが[N]好きでな あいつと話でもできれば[N]場所がわかるのに···˳[END],"Flavon:
+6F138,6EC51,[DEF][TPL:F][::]Parsley hides what he[N]finds. If I could talk to[N]him he could tell me[FIN]where he put it...[END],[DEF][TPL:F][::]パセリはひろったものをかくすのが[N]好きでな あいつと話でもできれば[N]場所がわかるのに・・・。[END],"Flavon:
 Parsley hides what he
 finds. If I could talk to
 him he could tell me
@@ -34,8 +34,8 @@ him he could tell me
 where he put it...","フラボノ:
 パセリはひろったものをかくすのが
 好きでな あいつと話でもできれば
-場所がわかるのに···˳",,
-6F17C,6EC89,"[DEF][TPL:F]You found the Key?[N]Good![N]By the way,[FIN]that journalist came. She[N]saw a doll disappear[N]in the Clock Tower.[N][PAU:14]...What is it?[END]",[DEF][TPL:F]なに?カギが見つかった?[N]それは よかった![N]そういえば さっき[FIN]記者の おじょうさんが来てな[N]みょうな人形が 時計塔の中に[N]消えたのを見たと言っていたが[N][PAU:14]···一体 なんのことだか˳[END],"Flavon:
+場所がわかるのに・・・。",,
+6F17C,6EC89,"[DEF][TPL:F]You found the Key?[N]Good![N]By the way,[FIN]that journalist came. She[N]saw a doll disappear[N]in the Clock Tower.[N][PAU:14]...What is it?[END]",[DEF][TPL:F]なに?カギが見つかった?[N]それは よかった![N]そういえば さっき[FIN]記者の おじょうさんが来てな[N]みょうな人形が 時計塔の中に[N]消えたのを見たと言っていたが[N][PAU:14]・・・一体 なんのことだか。[END],"Flavon:
 You found the Key?
 Good!
 By the way,
@@ -51,8 +51,8 @@ in the Clock Tower.
 記者の おじょうさんが来てな
 みょうな人形が 時計塔の中に
 消えたのを見たと言っていたが
-···一体 なんのことだか˳",,
-6F2AE,6EDC4,"[DEF][TPL:8]Ok, Gramps. Where did[N]the [PAL:2]Dog[PAL:0] go?[FIN][PAU:1E]Tell me right now[N]or you'll be sorry![FIN][TPL:8]You'll get in trouble...[N][PAU:3C][DLY:7]...............[N][PAU:1E].....[PAU:1E][DLY:0]That's crazy![NXT]",[DEF][TPL:8]やいやい じいさん[N]あの[PAL:2]犬[PAL:0]は どこに行った?[N][PAU:1E]すなおに 教えないと[N]痛い目見ちゃうぞ![FIN][TPL:F]ほお···[PAU:32]痛い目と言うのは[N]うおの目の しんせきかな?[FIN][TPL:8]い·痛い目って言うのは···[N][PAU:3C][DLY:7]················[N][PAU:1E]···ば·[PAU:1E][DLY:0]ばかにしてるだろうっ![NXT],"Soldier:
+・・・一体 なんのことだか。",,
+6F2AE,6EDC4,"[DEF][TPL:8]Ok, Gramps. Where did[N]the [PAL:2]Dog[PAL:0] go?[FIN][PAU:1E]Tell me right now[N]or you'll be sorry![FIN][TPL:8]You'll get in trouble...[N][PAU:3C][DLY:7]...............[N][PAU:1E].....[PAU:1E][DLY:0]That's crazy![NXT]",[DEF][TPL:8]やいやい じいさん[N]あの[PAL:2]犬[PAL:0]は どこに行った?[N][PAU:1E]すなおに 教えないと[N]痛い目見ちゃうぞ![FIN][TPL:F]ほお・・・[PAU:32]痛い目と言うのは[N]うおの目の しんせきかな?[FIN][TPL:8]い・痛い目って言うのは・・・[N][PAU:3C][DLY:7]・・・・・・・・・・・・・・・・[N][PAU:1E]・・・ば・[PAU:1E][DLY:0]ばかにしてるだろうっ![NXT],"Soldier:
 Ok, Gramps. Where did
 the Dog go?
 
@@ -69,13 +69,13 @@ You'll get in trouble...
 痛い目見ちゃうぞ!
 
 フラボノ:
-ほお···痛い目と言うのは
+ほお・・・痛い目と言うのは
 うおの目の しんせきかな?
 
 戦闘員:
-い·痛い目って言うのは···
-················
-···ば·ばかにしてるだろうっ!",,
+い・痛い目って言うのは・・・
+・・・・・・・・・・・・・・・・
+・・・ば・ばかにしてるだろうっ!",,
 6F335,6EE63,"[DEF][N]Huh?[PAU:1E] Hey, you![END]",[DEF][N]んっ?[PAU:1E]なんだ お前はっ![END],"
 Huh? Hey, you!","
 んっ?なんだ お前はっ!",,
@@ -116,17 +116,17 @@ what happens after that!","わーんっ おいらは
 ティアトロンって石を
 さがしにきただけなんですぅ
 後のことは 何も知りませーん!",,
-6F44D,6EF7E,"[CLR][TPL:8]Is that right!?[N]W...well,[N]please step over there.[END]",[CLR][TPL:8]ほ·ほんとうですか!?[N]じ···じゃあ[N][::]そこを どいてくれませんか?[END],"Soldier:
+6F44D,6EF7E,"[CLR][TPL:8]Is that right!?[N]W...well,[N]please step over there.[END]",[CLR][TPL:8]ほ・ほんとうですか!?[N]じ・・・じゃあ[N][::]そこを どいてくれませんか?[END],"Soldier:
 Is that right!?
 W...well,
 please step over there.","戦闘員:
-ほ·ほんとうですか!?
-じ···じゃあ
+ほ・ほんとうですか!?
+じ・・・じゃあ
 そこを どいてくれませんか?",,
-6F47C,6EFA4,[DEF][TPL:8]Ah..ah.....[N]Don't go.[N]Please step over there.[END],[DEF][TPL:8]あ·あのぉ···[N]帰りますんで[N][JMP:&string_06EF7E+M],"Soldier:
+6F47C,6EFA4,[DEF][TPL:8]Ah..ah.....[N]Don't go.[N]Please step over there.[END],[DEF][TPL:8]あ・あのぉ・・・[N]帰りますんで[N][JMP:&string_06EF7E+M],"Soldier:
 Ah..ah.....
 Don't go.
 Please step over there.","戦闘員:
-あ·あのぉ···
+あ・あのぉ・・・
 帰りますんで
 ",,

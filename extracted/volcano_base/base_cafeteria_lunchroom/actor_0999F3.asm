@@ -38,4 +38,4 @@ string_099A2D `[DEF]Hey. Just[N]wait your turn.[END]`
 
 string_099A45 `[DEF]There's no [PAL:2]Delivery Man,[PAL:0][N]so the cook is[N]crabby with everyone...[N][PAU:14]Help is short everywhere.[END]`
 
-string_099A98 `[DEF]An "A lunchˮ, and hurry![N]I have to go on Mouse[N]hunting duty. There are[N]lots of mice lately.[END]`
+string_099A98 `[DEF]An “A lunch”, and hurry![N]I have to go on Mouse[N]hunting duty. There are[N]lots of mice lately.[END]`

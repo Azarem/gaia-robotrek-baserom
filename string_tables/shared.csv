@@ -1,9 +1,9 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-58119,5811A,[DEF] [NAM:0] looks[N] in the mailbox.[N] Nothing is there.[END],[DEF] [NAM:0]は[N] ポストの中を のぞいた[N] だが何も入っていなかった˳[END]," HERONAM looks
+58119,5811A,[DEF] [NAM:0] looks[N] in the mailbox.[N] Nothing is there.[END],[DEF] [NAM:0]は[N] ポストの中を のぞいた[N] だが何も入っていなかった。[END]," HERONAM looks
  in the mailbox.
  Nothing is there."," HERONAMは
  ポストの中を のぞいた
- だが何も入っていなかった˳",,
+ だが何も入っていなかった。",,
 58146,58141,"[DEF] [NAM:0][N] looks in the mailbox.[N][PAU:A] A [PAL:3]Love Letter[PAL:0]![FIN][PAL:2] Polon, you are the[N] sunshine of my life.[N] I want to see you always.[N][SKP:F]Your Secret Admirer[END]",[DEF] [NAM:0]は[N] ポストの中を のぞいた[N][PAU:A] ポストの中には[N][PAL:3] ラブレター[PAL:0]が 入っていた![FIN][PAL:2] ポロンさん あなたは私の太陽だ[N] 私は その太陽を[N] いつでも みつめていたいと思う[N][SKP:12]あなたのファンより[END]," HERONAM
  looks in the mailbox.
  A Love Letter!
@@ -20,7 +20,7 @@ Your Secret Admirer"," HERONAMは
  私は その太陽を
  いつでも みつめていたいと思う
 あなたのファンより",,
-581C1,581C0,"[DEF][TPL:1][NAM:0], hear that?[N][PAU:14]Your father is on his[N]way here...[FIN]In any case, please[N]return to your[N]house at once.[END]",[DEF][TPL:1][NAM:0] きこえる?[N][PAU:14]今 おとうさまが ここに[N]来ているんだけど···[FIN]とにかく 一度おうちに[N]帰ってきてちょうだい[N]おねがいよ˳[END],"Nagisa:
+581C1,581C0,"[DEF][TPL:1][NAM:0], hear that?[N][PAU:14]Your father is on his[N]way here...[FIN]In any case, please[N]return to your[N]house at once.[END]",[DEF][TPL:1][NAM:0] きこえる?[N][PAU:14]今 おとうさまが ここに[N]来ているんだけど・・・[FIN]とにかく 一度おうちに[N]帰ってきてちょうだい[N]おねがいよ。[END],"Nagisa:
 HERONAM, hear that?
 Your father is on his
 way here...
@@ -30,12 +30,12 @@ return to your
 house at once.","ナギサ:
 HERONAM きこえる?
 今 おとうさまが ここに
-来ているんだけど···
+来ているんだけど・・・
 
 とにかく 一度おうちに
 帰ってきてちょうだい
-おねがいよ˳",,
-58B34,58AA3,[DEF]You must have just moved[N]into that house. I[N]better tell you a little[N]about this town.[FIN]Always ring the doorbell[N][PAL:2]before entering a house. [N]You could get in trouble.[N]Let's go exploring later![PAL:0][END],[DEF]にいちゃん その家に[N]ひっこしてきたんだろ?[N]じゃあ この町を步く幽本を[N]ボクが特別に 教えといてやるよ[FIN]人の家に入る時は[PAL:2][E2:80]ボタンで[N]チャイムをならす[PAL:0]んだぜ[N][N]礼なら ひっこしそばでいいからな˳[END],"You must have just moved
+おねがいよ。",,
+58B34,58AA3,[DEF]You must have just moved[N]into that house. I[N]better tell you a little[N]about this town.[FIN]Always ring the doorbell[N][PAL:2]before entering a house. [N]You could get in trouble.[N]Let's go exploring later![PAL:0][END],[DEF]にいちゃん その家に[N]ひっこしてきたんだろ?[N]じゃあ この町を歩く基本を[N]ボクが特別に 教えといてやるよ[FIN]人の家に入る時は[PAL:2][E2:80]ボタンで[N]チャイムをならす[PAL:0]んだぜ[N][N]礼なら ひっこしそばでいいからな。[END],"You must have just moved
 into that house. I
 better tell you a little
 about this town.
@@ -45,16 +45,16 @@ before entering a house.
 You could get in trouble.
 Let's go exploring later!","にいちゃん その家に
 ひっこしてきたんだろ?
-じゃあ この町を步く幽本を
+じゃあ この町を歩く基本を
 ボクが特別に 教えといてやるよ
 
 人の家に入る時はボタンで
 チャイムをならすんだぜ
 
-礼なら ひっこしそばでいいからな˳",,
-58BBF,58B1F,[DEF]We're talking about going[N]out to have fun. Go away![END],[DEF]今 遊びに行く相談してるの[N]あっち行っててよ˳[END],"We're talking about going
+礼なら ひっこしそばでいいからな。",,
+58BBF,58B1F,[DEF]We're talking about going[N]out to have fun. Go away![END],[DEF]今 遊びに行く相談してるの[N]あっち行っててよ。[END],"We're talking about going
 out to have fun. Go away!","今 遊びに行く相談してるの
-あっち行っててよ˳",,
+あっち行っててよ。",,
 58BE1,58B3E,"[DEF]Thanks for all you've[N]done. At first I thought[N]you were strange, but[N]you're dependable!![END]",[DEF]このあいだは ありがとう[N]変な奴だと思ってたんだけど[N]にいちゃんって[N]けっこうたよりになるじゃん![END],"Thanks for all you've
 done. At first I thought
 you were strange, but
@@ -62,29 +62,29 @@ you're dependable!!","このあいだは ありがとう
 変な奴だと思ってたんだけど
 にいちゃんって
 けっこうたよりになるじゃん!",,
-58C28,58B74,[DEF]What? Give back the[N]invention? I don't think[N]so. Very interesting.[END],[DEF]え?この間の発明品を返せ?[N]やーだよ[N]だって 面白いんだもん˳[END],"What? Give back the
+58C28,58B74,[DEF]What? Give back the[N]invention? I don't think[N]so. Very interesting.[END],[DEF]え?この間の発明品を返せ?[N]やーだよ[N]だって 面白いんだもん。[END],"What? Give back the
 invention? I don't think
 so. Very interesting.","え?この間の発明品を返せ?
 やーだよ
-だって 面白いんだもん˳",,
-58C61,58B9E,[DEF]...Who.. who is it??[END],[DEF]···だ·だれ?[END],...Who.. who is it??,···だ·だれ?,,
-58C75,58BA8,[DEF]Waaah! [PAU:1E]I... I'm sorry![N]I won't do anything bad![N]I'll give it back!![FIN][NAM:0] has taken back[N]the [PAL:2]Horn[PAL:0]!,[DEF]う·[PAU:1E]うわーん ごめんなさい![N]もう わるさしないよぉっ![N]これも 返しますぅっ!![FIN] [NAM:0]は [PAL:2]びっくりホーン[PAL:0]を[N] とりかえした!,"Waaah! I... I'm sorry!
+だって 面白いんだもん。",,
+58C61,58B9E,[DEF]...Who.. who is it??[END],[DEF]・・・だ・だれ?[END],...Who.. who is it??,・・・だ・だれ?,,
+58C75,58BA8,[DEF]Waaah! [PAU:1E]I... I'm sorry![N]I won't do anything bad![N]I'll give it back!![FIN][NAM:0] has taken back[N]the [PAL:2]Horn[PAL:0]!,[DEF]う・[PAU:1E]うわーん ごめんなさい![N]もう わるさしないよぉっ![N]これも 返しますぅっ!![FIN] [NAM:0]は [PAL:2]びっくりホーン[PAL:0]を[N] とりかえした!,"Waaah! I... I'm sorry!
 I won't do anything bad!
 I'll give it back!!
 
 HERONAM has taken back
-the Horn!","う·うわーん ごめんなさい!
+the Horn!","う・うわーん ごめんなさい!
 もう わるさしないよぉっ!
 これも 返しますぅっ!!
 
  HERONAMは びっくりホーンを
  とりかえした!",,
-58CC5,58BF5,[DEF]I... I've decided not[N]to misbehave anymore![N]Honest![END],[DEF]ぼ·ぼく もういたずらは[N]あまりしないことにしたんだ[N]ほんとだよ![END],"I... I've decided not
+58CC5,58BF5,[DEF]I... I've decided not[N]to misbehave anymore![N]Honest![END],[DEF]ぼ・ぼく もういたずらは[N]あまりしないことにしたんだ[N]ほんとだよ![END],"I... I've decided not
 to misbehave anymore!
-Honest!","ぼ·ぼく もういたずらは
+Honest!","ぼ・ぼく もういたずらは
 あまりしないことにしたんだ
 ほんとだよ!",,
-58CF4,58C18,"[DFT][N]That [PAL:2]Crab[PAL:0] can[N]speak like a human.[FIN][PAL:2]Very interesting. Let's[N]go take a look. The [PAL:3]Harbor[PAL:0],[N][PAL:2]you said?[FIN][PAL:0]Good! Let's go![END]",[DFT]······でね[N]その[PAL:2]カニ[PAL:0]がね[N]人間の ことばを話すんだよ[FIN][PAL:2]おもしろそうだなあ[N]ちょっと 見に行ってみようぜ[N][PAL:3]港の さんばし[PAL:2]にいるんだな?[FIN][PAL:0]よしっ![N]みんなで行ってみようぜ![END],"
+58CF4,58C18,"[DFT][N]That [PAL:2]Crab[PAL:0] can[N]speak like a human.[FIN][PAL:2]Very interesting. Let's[N]go take a look. The [PAL:3]Harbor[PAL:0],[N][PAL:2]you said?[FIN][PAL:0]Good! Let's go![END]",[DFT]・・・・・・でね[N]その[PAL:2]カニ[PAL:0]がね[N]人間の ことばを話すんだよ[FIN][PAL:2]おもしろそうだなあ[N]ちょっと 見に行ってみようぜ[N][PAL:3]港の さんばし[PAL:2]にいるんだな?[FIN][PAL:0]よしっ![N]みんなで行ってみようぜ![END],"
 That Crab can
 speak like a human.
 
@@ -92,7 +92,7 @@ Very interesting. Let's
 go take a look. The Harbor,
 you said?
 
-Good! Let's go!","······でね
+Good! Let's go!","・・・・・・でね
 そのカニがね
 人間の ことばを話すんだよ
 
@@ -111,26 +111,26 @@ Snore!","すげえ 大きな光が
 河原の方におちたんだぜっ!!
 きっとあれ UFOだよ!
 見に行きたいなあ くーっ!",,
-58E9B,58DB6,[DEF]That guy snoozing[N]under the tree tells some[N]interesting old stories.[N]Have you talked to him?[END],[DEF]木の下で いねむりしてる[N]じいちゃんの話って 面白いんだぜ[N]きいたことある?[N]いろんな 昔話をしてくれるんだ˳[END],"That guy snoozing
+58E9B,58DB6,[DEF]That guy snoozing[N]under the tree tells some[N]interesting old stories.[N]Have you talked to him?[END],[DEF]木の下で いねむりしてる[N]じいちゃんの話って 面白いんだぜ[N]きいたことある?[N]いろんな 昔話をしてくれるんだ。[END],"That guy snoozing
 under the tree tells some
 interesting old stories.
 Have you talked to him?","木の下で いねむりしてる
 じいちゃんの話って 面白いんだぜ
 きいたことある?
-いろんな 昔話をしてくれるんだ˳",,
-58EE8,58DF6,[DEF]We're planning to go on[N]an adventure. But[N]I'm not going to give[N]you the details.[PAU:1E] Ha![END],[DEF]ぼくたち[N]冒険の計画を練っているんだ[N]でも くわしいことは[N]教えてあげないよ [PAU:1E]ふふん˳[END],"We're planning to go on
+いろんな 昔話をしてくれるんだ。",,
+58EE8,58DF6,[DEF]We're planning to go on[N]an adventure. But[N]I'm not going to give[N]you the details.[PAU:1E] Ha![END],[DEF]ぼくたち[N]冒険の計画を練っているんだ[N]でも くわしいことは[N]教えてあげないよ [PAU:1E]ふふん。[END],"We're planning to go on
 an adventure. But
 I'm not going to give
 you the details. Ha!","ぼくたち
 冒険の計画を練っているんだ
 でも くわしいことは
-教えてあげないよ ふふん˳",,
+教えてあげないよ ふふん。",,
 58F30,58E2B,[DEF]It was Carl's idea to[N]look for the Hacker's[N]hideout. It's his fault![END],[DEF]カールが ハッカーのアジトを[N]さがしに行こうって言いだしたんだ[N]悪いのは ボクじゃないよ![END],"It was Carl's idea to
 look for the Hacker's
 hideout. It's his fault!","カールが ハッカーのアジトを
 さがしに行こうって言いだしたんだ
 悪いのは ボクじゃないよ!",,
-58F68,58E65,[DEF]What? Carl? I don't know.[N]Maybe he's still working[N]alone in the cave.[FIN]He said he was sure to find[N]the Hacker's hideout.[END],[DEF]え?カール?知らないよ[N]まだ どうくつで[N]ひとりで[N]がんばっているかもしれないぜ[FIN]あいつ ぜったいに[N]ハッカーのアジトを さがすって[N]はりきってたもんなあ˳[END],"What? Carl? I don't know.
+58F68,58E65,[DEF]What? Carl? I don't know.[N]Maybe he's still working[N]alone in the cave.[FIN]He said he was sure to find[N]the Hacker's hideout.[END],[DEF]え?カール?知らないよ[N]まだ どうくつで[N]ひとりで[N]がんばっているかもしれないぜ[FIN]あいつ ぜったいに[N]ハッカーのアジトを さがすって[N]はりきってたもんなあ。[END],"What? Carl? I don't know.
 Maybe he's still working
 alone in the cave.
 
@@ -142,15 +142,15 @@ the Hacker's hideout.","え?カール?知らないよ
 
 あいつ ぜったいに
 ハッカーのアジトを さがすって
-はりきってたもんなあ˳",,
-58FC0,58EBC,[DEF]We are thinking of[N]going to explore the[N][PAL:2]Haunted House[PAL:0] in the Forest[N]of Illusion.[END],[DEF]今度は ボクたち[N]迷いの森の先にあるっていう[N][PAL:2]幽霊やしき[PAL:0]に たんけんに[N]行こうかと思ってるんだ˳[END],"We are thinking of
+はりきってたもんなあ。",,
+58FC0,58EBC,[DEF]We are thinking of[N]going to explore the[N][PAL:2]Haunted House[PAL:0] in the Forest[N]of Illusion.[END],[DEF]今度は ボクたち[N]迷いの森の先にあるっていう[N][PAL:2]幽霊やしき[PAL:0]に たんけんに[N]行こうかと思ってるんだ。[END],"We are thinking of
 going to explore the
 Haunted House in the Forest
 of Illusion.","今度は ボクたち
 迷いの森の先にあるっていう
 幽霊やしきに たんけんに
-行こうかと思ってるんだ˳",,
-5900E,58EFD,[DEF]What? The invention I[N]got? I lost it to a kid[N]at the entrance to the[N]village.[FIN]He took it with him.[END],[DEF]え?この間もらった 発明品?[N]じゃんけんに負けて[N]町の入口にいる子に[N]とられちゃったんだ···˳[END],"What? The invention I
+行こうかと思ってるんだ。",,
+5900E,58EFD,[DEF]What? The invention I[N]got? I lost it to a kid[N]at the entrance to the[N]village.[FIN]He took it with him.[END],[DEF]え?この間もらった 発明品?[N]じゃんけんに負けて[N]町の入口にいる子に[N]とられちゃったんだ・・・。[END],"What? The invention I
 got? I lost it to a kid
 at the entrance to the
 village.
@@ -158,39 +158,39 @@ village.
 He took it with him.","え?この間もらった 発明品?
 じゃんけんに負けて
 町の入口にいる子に
-とられちゃったんだ···˳",,
-591B5,59091,"[DEF]To walk faster, press[N]one of the buttons on[N]the Control Pad.[END]",[DEF]お前 知ってるか?[N][E2:8000]ボタンを おしながら步くと[N]早く 步けるんだぞ![END],"To walk faster, press
+とられちゃったんだ・・・。",,
+591B5,59091,"[DEF]To walk faster, press[N]one of the buttons on[N]the Control Pad.[END]",[DEF]お前 知ってるか?[N][E2:8000]ボタンを おしながら歩くと[N]早く 歩けるんだぞ![END],"To walk faster, press
 one of the buttons on
 the Control Pad.","お前 知ってるか?
-ボタンを おしながら步くと
-早く 步けるんだぞ!",,
-591ED,590BF,[DEF]Are you going to see the[N]Mayor? You might want to[N]take a dog with you.[N]He really likes dogs.[END],[DEF]町長に 会いに行くんだろ?[N]だったら 犬をつれて行くと[N]よろこぶと思うよ[N]町長は 犬が大好きなんだ˳[END],"Are you going to see the
+ボタンを おしながら歩くと
+早く 歩けるんだぞ!",,
+591ED,590BF,[DEF]Are you going to see the[N]Mayor? You might want to[N]take a dog with you.[N]He really likes dogs.[END],[DEF]町長に 会いに行くんだろ?[N]だったら 犬をつれて行くと[N]よろこぶと思うよ[N]町長は 犬が大好きなんだ。[END],"Are you going to see the
 Mayor? You might want to
 take a dog with you.
 He really likes dogs.","町長に 会いに行くんだろ?
 だったら 犬をつれて行くと
 よろこぶと思うよ
-町長は 犬が大好きなんだ˳",,
-5922B,590FF,[DEF]You took a dog with[N]you to meet the Mayor?[N]It's so easy to[N]fool you.[PAU:1E] Hmmm...[END],[DEF]本当に 町長に会うのに[N]犬を つれて行ったの?[N]にいちゃんって[N]だまされやすいんだね [PAU:1E]ふふんっ˳[END],"You took a dog with
+町長は 犬が大好きなんだ。",,
+5922B,590FF,[DEF]You took a dog with[N]you to meet the Mayor?[N]It's so easy to[N]fool you.[PAU:1E] Hmmm...[END],[DEF]本当に 町長に会うのに[N]犬を つれて行ったの?[N]にいちゃんって[N]だまされやすいんだね [PAU:1E]ふふんっ。[END],"You took a dog with
 you to meet the Mayor?
 It's so easy to
 fool you. Hmmm...","本当に 町長に会うのに
 犬を つれて行ったの?
 にいちゃんって
-だまされやすいんだね ふふんっ˳",,
-5926D,5913A,[DEF]What do you want? I have[N]an important meeting.[N]Talk to me later.[END],[DEF]なんだよお[N]今 重大会誄中なんだよ[N]話だったら 後にしてくれよ˳[END],"What do you want? I have
+だまされやすいんだね ふふんっ。",,
+5926D,5913A,[DEF]What do you want? I have[N]an important meeting.[N]Talk to me later.[END],[DEF]なんだよお[N]今 重大会議中なんだよ[N]話だったら 後にしてくれよ。[END],"What do you want? I have
 an important meeting.
 Talk to me later.","なんだよお
-今 重大会誄中なんだよ
-話だったら 後にしてくれよ˳",,
-592A2,59164,"[DEF]Oh, you're the inventor!![N]Amazing, an inventor![N]I really admire you![N]Wow...[END]",[DEF]あ!発明家のにいちゃんだ![N]発明家って すごいんだねえ![N]あこがれちゃうなー[N]ドキドキ˳[END],"Oh, you're the inventor!!
+今 重大会議中なんだよ
+話だったら 後にしてくれよ。",,
+592A2,59164,"[DEF]Oh, you're the inventor!![N]Amazing, an inventor![N]I really admire you![N]Wow...[END]",[DEF]あ!発明家のにいちゃんだ![N]発明家って すごいんだねえ![N]あこがれちゃうなー[N]ドキドキ。[END],"Oh, you're the inventor!!
 Amazing, an inventor!
 I really admire you!
 Wow...","あ!発明家のにいちゃんだ!
 発明家って すごいんだねえ!
 あこがれちゃうなー
-ドキドキ˳",,
-59364,59216,"[DEF]Hey, [PAU:1E]are you[N]Dr.Akihabara's son?[N]Dr.Akihabara used to[N]live in this town.[FIN]When his invention failed[N]it really caused a stir.[N][PAU:1E]Then he moved to[N]a place outside of town.[END]",[DEF]ほお [PAU:1E]ぼうやが アキハバラさんの[N]息子さんかね?[N]アキハバラさんも 以前は[N]この町に 住んでおったんだよ[FIN]なんでも 発明とかに失敗して[N]大さわぎになったことがあってな[N][PAU:1E]それから 町からはなれた所に[N]うつりなさったようだがな˳[END],"Hey, are you
+ドキドキ。",,
+59364,59216,"[DEF]Hey, [PAU:1E]are you[N]Dr.Akihabara's son?[N]Dr.Akihabara used to[N]live in this town.[FIN]When his invention failed[N]it really caused a stir.[N][PAU:1E]Then he moved to[N]a place outside of town.[END]",[DEF]ほお [PAU:1E]ぼうやが アキハバラさんの[N]息子さんかね?[N]アキハバラさんも 以前は[N]この町に 住んでおったんだよ[FIN]なんでも 発明とかに失敗して[N]大さわぎになったことがあってな[N][PAU:1E]それから 町からはなれた所に[N]うつりなさったようだがな。[END],"Hey, are you
 Dr.Akihabara's son?
 Dr.Akihabara used to
 live in this town.
@@ -206,13 +206,13 @@ a place outside of town.","ほお ぼうやが アキハバラさんの
 なんでも 発明とかに失敗して
 大さわぎになったことがあってな
 それから 町からはなれた所に
-うつりなさったようだがな˳",,
-593D6,5929D,"[DEF]When you're young [N]try everything,[N]and don't worry[N]about failure.[END]",[DEF]まあ 若いうちは[N]失敗をおそれずに いろいろと[N]やってみることじゃよ˳[END],"When you're young 
+うつりなさったようだがな。",,
+593D6,5929D,"[DEF]When you're young [N]try everything,[N]and don't worry[N]about failure.[END]",[DEF]まあ 若いうちは[N]失敗をおそれずに いろいろと[N]やってみることじゃよ。[END],"When you're young 
 try everything,
 and don't worry
 about failure.","まあ 若いうちは
 失敗をおそれずに いろいろと
-やってみることじゃよ˳",,
+やってみることじゃよ。",,
 59403,592C5,"[DEF]Nice weather today.[N]Want to talk a while?[N] Sure.[N] No, thanks.",[DEF]いい天気じゃのお ぼうや[N]話でもしていかんかね?[N] うん 話そう[N] 今は いいよ,"Nice weather today.
 Want to talk a while?
  Sure.
@@ -220,14 +220,14 @@ Want to talk a while?
 話でもしていかんかね?
  うん 話そう
  今は いいよ",,
-5943B,592F4,[DEF]What? Why am I all wet?[N]Legend says water only[N]falls on the handsome.[N]Ha ha ha.[END],[DEF]え?なんで雨にぬれてるかって?[N]ほれ よくいうじゃろ[N]水もしたたる いい男とな[N]ほっほっほっほっ˳[END],"What? Why am I all wet?
+5943B,592F4,[DEF]What? Why am I all wet?[N]Legend says water only[N]falls on the handsome.[N]Ha ha ha.[END],[DEF]え?なんで雨にぬれてるかって?[N]ほれ よくいうじゃろ[N]水もしたたる いい男とな[N]ほっほっほっほっ。[END],"What? Why am I all wet?
 Legend says water only
 falls on the handsome.
 Ha ha ha.","え?なんで雨にぬれてるかって?
 ほれ よくいうじゃろ
 水もしたたる いい男とな
-ほっほっほっほっ˳",,
-59482,5932A,"[CLR]Hey, kid, I'll tell you[N]something good. When you[N]load saved data your[N]body flashes off and on.[FIN]At that time [PAL:2]no enemies[N][PAL:0]are around.[FIN]When surrounded by enemies[N]you should run away[N]if there's a chance.[END]",[CLR]ぼうやに いいことを[N]教えておいてやろう[N]セーブデータを ロードした時[N]からだが 点めつするじゃろ?[FIN]あの時は [PAL:2]無敵状態[PAL:0]なんじゃよ[N]敵に かこまれたりしたら[N]そのすきに すばやく[N]にげだすことじゃな˳[END],"Hey, kid, I'll tell you
+ほっほっほっほっ。",,
+59482,5932A,"[CLR]Hey, kid, I'll tell you[N]something good. When you[N]load saved data your[N]body flashes off and on.[FIN]At that time [PAL:2]no enemies[N][PAL:0]are around.[FIN]When surrounded by enemies[N]you should run away[N]if there's a chance.[END]",[CLR]ぼうやに いいことを[N]教えておいてやろう[N]セーブデータを ロードした時[N]からだが 点めつするじゃろ?[FIN]あの時は [PAL:2]無敵状態[PAL:0]なんじゃよ[N]敵に かこまれたりしたら[N]そのすきに すばやく[N]にげだすことじゃな。[END],"Hey, kid, I'll tell you
 something good. When you
 load saved data your
 body flashes off and on.
@@ -245,15 +245,15 @@ if there's a chance.","ぼうやに いいことを
 あの時は 無敵状態なんじゃよ
 敵に かこまれたりしたら
 そのすきに すばやく
-にげだすことじゃな˳",,
-5951C,593A1,[CLR]Hmmm...[N]Lonely...[END],[CLR]そうか···[N]さびしいのお···˳[END],"Hmmm...
-Lonely...","そうか···
-さびしいのお···˳",,
-5952F,593B4,[DEF][DLY:9]......[DLY:0]Huh?[N]Somebody call me?[END],[DEF][DLY:9]······[DLY:0]はて?[N]だれか よんだかのう?[END],"......Huh?
-Somebody call me?","······はて?
+にげだすことじゃな。",,
+5951C,593A1,[CLR]Hmmm...[N]Lonely...[END],[CLR]そうか・・・[N]さびしいのお・・・。[END],"Hmmm...
+Lonely...","そうか・・・
+さびしいのお・・・。",,
+5952F,593B4,[DEF][DLY:9]......[DLY:0]Huh?[N]Somebody call me?[END],[DEF][DLY:9]・・・・・・[DLY:0]はて?[N]だれか よんだかのう?[END],"......Huh?
+Somebody call me?","・・・・・・はて?
 だれか よんだかのう?",,
-5954F,593CF,"[DEF]Hey, mice are cute.[END]",[DEF]ほお ねずみか[N]かわいいもんじゃのお˳[END],"Hey, mice are cute.","ほお ねずみか
-かわいいもんじゃのお˳",,
+5954F,593CF,"[DEF]Hey, mice are cute.[END]",[DEF]ほお ねずみか[N]かわいいもんじゃのお。[END],"Hey, mice are cute.","ほお ねずみか
+かわいいもんじゃのお。",,
 596DE,59562,"[DEF]Are you Dr.Akihabara's[N]son? They say[N]you just moved to[N]this town.[FIN]Your father's inventions[N]certainly caused me[N]a lot of trouble.[FIN]You might cause a lot[N]of trouble too.[N]I don't care how old[FIN]you are. If you mess up,[N]I'll get you.[N]Watch it![END]",[DEF]むむっ お前が[N]アキハバラの息子か?[N]今度[N]この町にこしてきたそうだな[FIN]お前の おやじには[N]発明品とかいう[N]とんでもないもののおかげで[N]迷惑を かけられたよ[FIN]お前まで 町の人たちに[N]めいわくをかけたら[N]子供でも ようしゃしないぞ[N]くれぐれも 気をつけろよ![END],"Are you Dr.Akihabara's
 son? They say
 you just moved to
@@ -283,21 +283,21 @@ Watch it!","むむっ お前が
 めいわくをかけたら
 子供でも ようしゃしないぞ
 くれぐれも 気をつけろよ!",,
-59792,595F8,"[DEF]You've got nothing to[N]say? But your father[N]caused a lot of problems.[N]You're a sly one, too.[END]",[DEF]おとなしくしているか?[N]なにしろ お前のおやじは[N]いろいろ 問題をおこしたからな[N]お前も ゆだんできやしない˳[END],"You've got nothing to
+59792,595F8,"[DEF]You've got nothing to[N]say? But your father[N]caused a lot of problems.[N]You're a sly one, too.[END]",[DEF]おとなしくしているか?[N]なにしろ お前のおやじは[N]いろいろ 問題をおこしたからな[N]お前も ゆだんできやしない。[END],"You've got nothing to
 say? But your father
 caused a lot of problems.
 You're a sly one, too.","おとなしくしているか?
 なにしろ お前のおやじは
 いろいろ 問題をおこしたからな
-お前も ゆだんできやしない˳",,
-597D3,59635,[DEF]Hmmph...[N]You'll probably be a[N]little more useful[N]than your father.[END],[DEF]むっ···[N]どうやら お前は[N]おやじよりは 多少[N]役にたつようじゃないか˳[END],"Hmmph...
+お前も ゆだんできやしない。",,
+597D3,59635,[DEF]Hmmph...[N]You'll probably be a[N]little more useful[N]than your father.[END],[DEF]むっ・・・[N]どうやら お前は[N]おやじよりは 多少[N]役にたつようじゃないか。[END],"Hmmph...
 You'll probably be a
 little more useful
-than your father.","むっ···
+than your father.","むっ・・・
 どうやら お前は
 おやじよりは 多少
-役にたつようじゃないか˳",,
-597FD,59660,"[DF2]...Anyway, it will be[N]lots of trouble,[N]but for the sake of[N]the children's lives...[FIN]Please help.[N]But be careful, it's very[N]dangerous by the river.[N][PAU:1E]Well, let's go.[END]",[DF2]···ということで[N]ご迷惑を おかけしますが[N]子供たちの 生命に[N]かかわることですので[FIN]よろしく ご協力ください[N]なお 河原は危険ですので[N]みなさんも お気をつけて[N][PAU:1E]では まいりましょう˳[END],"...Anyway, it will be
+役にたつようじゃないか。",,
+597FD,59660,"[DF2]...Anyway, it will be[N]lots of trouble,[N]but for the sake of[N]the children's lives...[FIN]Please help.[N]But be careful, it's very[N]dangerous by the river.[N][PAU:1E]Well, let's go.[END]",[DF2]・・・ということで[N]ご迷惑を おかけしますが[N]子供たちの 生命に[N]かかわることですので[FIN]よろしく ご協力ください[N]なお 河原は危険ですので[N]みなさんも お気をつけて[N][PAU:1E]では まいりましょう。[END],"...Anyway, it will be
 lots of trouble,
 but for the sake of
 the children's lives...
@@ -305,7 +305,7 @@ the children's lives...
 Please help.
 But be careful, it's very
 dangerous by the river.
-Well, let's go.","···ということで
+Well, let's go.","・・・ということで
 ご迷惑を おかけしますが
 子供たちの 生命に
 かかわることですので
@@ -313,8 +313,8 @@ Well, let's go.","···ということで
 よろしく ご協力ください
 なお 河原は危険ですので
 みなさんも お気をつけて
-では まいりましょう˳",,
-59878,596CF,"[DFT]What?[N][PAU:14]What happened?[N][PAU:1E]The children ran off[N]toward the riverside.[FIN]There are landslides, and[N]Hackers are afoot, I'm[N]going out to get them.[N][PAU:1E]Ah, finally![END]",[DFT]え?[PAU:14]何があったのかだと?[N][PAU:1E]子供たちが 町をぬけだして[N]河原の方へ 行ったらしいんだ[FIN]河原のあたりは 地割れがひどいし[N]ハッカーのこともあるしな[N]これから つれもどしに行くんだ[N][PAU:1E]やれやれ まったく˳[END],"What?
+では まいりましょう。",,
+59878,596CF,"[DFT]What?[N][PAU:14]What happened?[N][PAU:1E]The children ran off[N]toward the riverside.[FIN]There are landslides, and[N]Hackers are afoot, I'm[N]going out to get them.[N][PAU:1E]Ah, finally![END]",[DFT]え?[PAU:14]何があったのかだと?[N][PAU:1E]子供たちが 町をぬけだして[N]河原の方へ 行ったらしいんだ[FIN]河原のあたりは 地割れがひどいし[N]ハッカーのこともあるしな[N]これから つれもどしに行くんだ[N][PAU:1E]やれやれ まったく。[END],"What?
 What happened?
 The children ran off
 toward the riverside.
@@ -329,7 +329,7 @@ Ah, finally!","え?何があったのかだと?
 河原のあたりは 地割れがひどいし
 ハッカーのこともあるしな
 これから つれもどしに行くんだ
-やれやれ まったく˳",,
+やれやれ まったく。",,
 598F0,59748,[DEF]Hey! Why are you[N]hanging around a[N]place like this!?[N][PAU:1E]Go back to jail!![END],[DEF]むむっ![N]なんでおまえ こんな所を[N]ふらふらしているんだっ!?[N][PAU:1E]さっさと ろうやにもどれっ!![END],"Hey! Why are you
 hanging around a
 place like this!?
@@ -344,15 +344,15 @@ HERONAM?
 HERONAMじゃないかっ!
 
 ",,
-59946,59798,[DEF]I heard about you.[FIN]I'm embarrassed about[N]ignoring[N]the facts and arresting[N]an innocent man...[END],[DEF]···話は きいたよ[N]事情はどうあれ 無実の人を[N]まちがえて たいほしたなんて[N]おれは 情けないよ···˳[END],"I heard about you.
+59946,59798,[DEF]I heard about you.[FIN]I'm embarrassed about[N]ignoring[N]the facts and arresting[N]an innocent man...[END],[DEF]・・・話は きいたよ[N]事情はどうあれ 無実の人を[N]まちがえて たいほしたなんて[N]おれは 情けないよ・・・。[END],"I heard about you.
 
 I'm embarrassed about
 ignoring
 the facts and arresting
-an innocent man...","···話は きいたよ
+an innocent man...","・・・話は きいたよ
 事情はどうあれ 無実の人を
 まちがえて たいほしたなんて
-おれは 情けないよ···˳",,
+おれは 情けないよ・・・。",,
 59996,597D6,[DEF]The kids have been[N]terrozing folks[N]with a strange horn.[FIN]Somehow I'm going to[N]have to catch them![END],[DEF]最近なあ 町の子供が[N]変なラッパで 町の人に[N]いたずらしているみたいなんだ[N]つかまえて とっちめないとな![END],"The kids have been
 terrozing folks
 with a strange horn.
@@ -362,24 +362,24 @@ have to catch them!","最近なあ 町の子供が
 変なラッパで 町の人に
 いたずらしているみたいなんだ
 つかまえて とっちめないとな!",,
-599E7,59817,"[DEF]Those kids have[N]mended their ways.[N]If everyone would do that,[N]they wouldn't need police.[END]",[DEF]ラッパでいたずらしていた子供も[N]いたずらを やめたようだ[N]みんなが 自分の悪い所を正せば[N]警察なんて いらないよな˳[END],"Those kids have
+599E7,59817,"[DEF]Those kids have[N]mended their ways.[N]If everyone would do that,[N]they wouldn't need police.[END]",[DEF]ラッパでいたずらしていた子供も[N]いたずらを やめたようだ[N]みんなが 自分の悪い所を正せば[N]警察なんて いらないよな。[END],"Those kids have
 mended their ways.
 If everyone would do that,
 they wouldn't need police.","ラッパでいたずらしていた子供も
 いたずらを やめたようだ
 みんなが 自分の悪い所を正せば
-警察なんて いらないよな˳",,
-59A31,5985E,"[DEF]Hey, you! You're[N]mocking the police![END]",[DEF]な·なんだ おまえはっ![N]警察を なめているのかっ![END],"Hey, you! You're
-mocking the police!","な·なんだ おまえはっ!
+警察なんて いらないよな。",,
+59A31,5985E,"[DEF]Hey, you! You're[N]mocking the police![END]",[DEF]な・なんだ おまえはっ![N]警察を なめているのかっ![END],"Hey, you! You're
+mocking the police!","な・なんだ おまえはっ!
 警察を なめているのかっ!",,
-59A52,5987C,"[DEF]Hey, a mouse...[N]Even a mouse gets[N]the same punishment[N]if you're bad![END]",[DEF]なんだ ネズミか···[N]ネズミといえども[N]悪さをしたら[N]ようしゃは しないからなっ![END],"Hey, a mouse...
+59A52,5987C,"[DEF]Hey, a mouse...[N]Even a mouse gets[N]the same punishment[N]if you're bad![END]",[DEF]なんだ ネズミか・・・[N]ネズミといえども[N]悪さをしたら[N]ようしゃは しないからなっ![END],"Hey, a mouse...
 Even a mouse gets
 the same punishment
-if you're bad!","なんだ ネズミか···
+if you're bad!","なんだ ネズミか・・・
 ネズミといえども
 悪さをしたら
 ようしゃは しないからなっ!",,
-59A8A,598AD,"[DEF][TPL:18]...I'm asking you about[N]the light![FIN][PAL:2]Boy:[N][PAL:0]Why can't I go to[N]the river? I want to[N]see what fell![FIN][PAL:2]Policeman:[N][PAL:0]Everyone, calm down![N][PAU:1E]A [PAL:2]Light[PAL:0] fell by the [PAL:2]Cave[PAL:0].[FIN]We don't know what[N]it was. It's dangerous to[N]go there! Everyone wait[N]here, I'll check it out.[END]",[DEF][TPL:18]···だから 今の光が[N]なんだったかと 聞いているんだ![FIN][PAL:2]男の子:[N][PAL:0]なんでだよ なんでだよ[N]何で 河原に行っちゃいけないんだよ[N]何がおちたか 見に行きたいよーっ![FIN][PAL:2]おまわりさん:[N][PAL:0]おちついてください みなさん![N][PAU:1E]たしかに今 [PAL:2]あやしい光[PAL:0]が[N][PAL:2]どうくつの方[PAL:0]へ 落ちました[FIN]しかし 正体がわからないまま[N]河原へ行くのは 危険きわまりない![N]ここは 私が見てまいりますので[N]みなさんは 待っていてください![END],"Old Man:
+59A8A,598AD,"[DEF][TPL:18]...I'm asking you about[N]the light![FIN][PAL:2]Boy:[N][PAL:0]Why can't I go to[N]the river? I want to[N]see what fell![FIN][PAL:2]Policeman:[N][PAL:0]Everyone, calm down![N][PAU:1E]A [PAL:2]Light[PAL:0] fell by the [PAL:2]Cave[PAL:0].[FIN]We don't know what[N]it was. It's dangerous to[N]go there! Everyone wait[N]here, I'll check it out.[END]",[DEF][TPL:18]・・・だから 今の光が[N]なんだったかと 聞いているんだ![FIN][PAL:2]男の子:[N][PAL:0]なんでだよ なんでだよ[N]何で 河原に行っちゃいけないんだよ[N]何がおちたか 見に行きたいよーっ![FIN][PAL:2]おまわりさん:[N][PAL:0]おちついてください みなさん![N][PAU:1E]たしかに今 [PAL:2]あやしい光[PAL:0]が[N][PAL:2]どうくつの方[PAL:0]へ 落ちました[FIN]しかし 正体がわからないまま[N]河原へ行くのは 危険きわまりない![N]ここは 私が見てまいりますので[N]みなさんは 待っていてください![END],"Old Man:
 ...I'm asking you about
 the light!
 
@@ -396,7 +396,7 @@ We don't know what
 it was. It's dangerous to
 go there! Everyone wait
 here, I'll check it out.","おじさん:
-···だから 今の光が
+・・・だから 今の光が
 なんだったかと 聞いているんだ!
 
 男の子:
@@ -413,7 +413,7 @@ here, I'll check it out.","おじさん:
 河原へ行くのは 危険きわまりない!
 ここは 私が見てまいりますので
 みなさんは 待っていてください!",,
-59BEE,59A36,[DEF]Town newspapers are[N]on the bulletin board.[FIN]I like to read [PAL:3]Mint's[N][PAL:0]articles. She's a great[N]reporter.[END],[DEF]けいじ板には 町のお知らせや[N]新聞が はられるんだ[N]特にこの [PAL:3]ミント[PAL:0]って娘が[N]書いた記事が面白いんだよ˳[END],"Town newspapers are
+59BEE,59A36,[DEF]Town newspapers are[N]on the bulletin board.[FIN]I like to read [PAL:3]Mint's[N][PAL:0]articles. She's a great[N]reporter.[END],[DEF]けいじ板には 町のお知らせや[N]新聞が はられるんだ[N]特にこの [PAL:3]ミント[PAL:0]って娘が[N]書いた記事が面白いんだよ。[END],"Town newspapers are
 on the bulletin board.
 
 I like to read Mint's
@@ -421,47 +421,47 @@ articles. She's a great
 reporter.","けいじ板には 町のお知らせや
 新聞が はられるんだ
 特にこの ミントって娘が
-書いた記事が面白いんだよ˳",,
-59C4B,59A7E,[DEF]Mint?...[N]Information gathering...[N]She's my joy...[N]She makes me happy![END],[DEF]ミントさんが···[N]取材旅行だって···[N]オレの 楽しみがあ···[N]オレの 心の支えがあっ![END],"Mint?...
+書いた記事が面白いんだよ。",,
+59C4B,59A7E,[DEF]Mint?...[N]Information gathering...[N]She's my joy...[N]She makes me happy![END],[DEF]ミントさんが・・・[N]取材旅行だって・・・[N]オレの 楽しみがあ・・・[N]オレの 心の支えがあっ![END],"Mint?...
 Information gathering...
 She's my joy...
-She makes me happy!","ミントさんが···
-取材旅行だって···
-オレの 楽しみがあ···
+She makes me happy!","ミントさんが・・・
+取材旅行だって・・・
+オレの 楽しみがあ・・・
 オレの 心の支えがあっ!",,
-59C8F,59ABB,[DEF]Isn't Mint great?![N]I hope nothing bad[N]happens to her.[END],[DEF]ミントさんって すごいだろ?![N]でも ミントさんが[N]危険な目に あわなければ[N]いいんだけどなあ˳[END],"Isn't Mint great?!
+59C8F,59ABB,[DEF]Isn't Mint great?![N]I hope nothing bad[N]happens to her.[END],[DEF]ミントさんって すごいだろ?![N]でも ミントさんが[N]危険な目に あわなければ[N]いいんだけどなあ。[END],"Isn't Mint great?!
 I hope nothing bad
 happens to her.","ミントさんって すごいだろ?!
 でも ミントさんが
 危険な目に あわなければ
-いいんだけどなあ˳",,
-59CC0,59AF4,"[DEF]The real Mayor was[N]switched with a fake one,[N]but Mint found out[N]about it. She's amazing![END]",[DEF]町長が にせものと[N]すりかわっていたなんてなあ···[N]でも それをつきとめるなんて[N]ミントさんって すごいや![END],"The real Mayor was
+いいんだけどなあ。",,
+59CC0,59AF4,"[DEF]The real Mayor was[N]switched with a fake one,[N]but Mint found out[N]about it. She's amazing![END]",[DEF]町長が にせものと[N]すりかわっていたなんてなあ・・・[N]でも それをつきとめるなんて[N]ミントさんって すごいや![END],"The real Mayor was
 switched with a fake one,
 but Mint found out
 about it. She's amazing!","町長が にせものと
-すりかわっていたなんてなあ···
+すりかわっていたなんてなあ・・・
 でも それをつきとめるなんて
 ミントさんって すごいや!",,
-59D01,59B31,"[DEF]Even if it's raining, if[N]I can read Mint's[N]articles I'm happy.[END]",[DEF]雨がふってても[N]ミントさんの 記事が読めれば[N]しあわせなのさ˳[END],"Even if it's raining, if
+59D01,59B31,"[DEF]Even if it's raining, if[N]I can read Mint's[N]articles I'm happy.[END]",[DEF]雨がふってても[N]ミントさんの 記事が読めれば[N]しあわせなのさ。[END],"Even if it's raining, if
 I can read Mint's
 articles I'm happy.","雨がふってても
 ミントさんの 記事が読めれば
-しあわせなのさ˳",,
-59E16,59C34,[DEF]This was a peaceful town[N]until the Hackers came[N]Now it's dangerous. Be[N]sure to lock your doors.[END],[DEF]ここも 平和な町だったんだけどねえ[N]ハッカーとかいう 奴らが来てから[N]ぶっそうになったんだよ 君も[N]とじまりには気をつけた方がいいよ˳[END],"This was a peaceful town
+しあわせなのさ。",,
+59E16,59C34,[DEF]This was a peaceful town[N]until the Hackers came[N]Now it's dangerous. Be[N]sure to lock your doors.[END],[DEF]ここも 平和な町だったんだけどねえ[N]ハッカーとかいう 奴らが来てから[N]ぶっそうになったんだよ 君も[N]とじまりには気をつけた方がいいよ。[END],"This was a peaceful town
 until the Hackers came
 Now it's dangerous. Be
 sure to lock your doors.","ここも 平和な町だったんだけどねえ
 ハッカーとかいう 奴らが来てから
 ぶっそうになったんだよ 君も
-とじまりには気をつけた方がいいよ˳",,
-59E5F,59C83,"[DEF]You know [PAL:2]Einst[PAL:0]?[N]He's coming here. I[N]guess he's famous, but[N]I've never heard of him.[END]",[DEF]お前 [PAL:2]ペッパー[PAL:0]って知ってる?[N]有名な 発明家らしいけど[N]今 この町に来ているんだって[N]でも···聞いたことないなあ˳[END],"You know Einst?
+とじまりには気をつけた方がいいよ。",,
+59E5F,59C83,"[DEF]You know [PAL:2]Einst[PAL:0]?[N]He's coming here. I[N]guess he's famous, but[N]I've never heard of him.[END]",[DEF]お前 [PAL:2]ペッパー[PAL:0]って知ってる?[N]有名な 発明家らしいけど[N]今 この町に来ているんだって[N]でも・・・聞いたことないなあ。[END],"You know Einst?
 He's coming here. I
 guess he's famous, but
 I've never heard of him.","お前 ペッパーって知ってる?
 有名な 発明家らしいけど
 今 この町に来ているんだって
-でも···聞いたことないなあ˳",,
-59EA6,59CD0,"[DEF]Are you the one who found[N]the lost children?[FIN]Had I known there[N]was a reward, I[N]would have looked harder.[END]",[DEF]お前 行方不明の子供を[N]助けたんだって?[N]ほうしょう金が出るって知ってりゃ[N]まじめに さがすんだったよ˳[END],"Are you the one who found
+でも・・・聞いたことないなあ。",,
+59EA6,59CD0,"[DEF]Are you the one who found[N]the lost children?[FIN]Had I known there[N]was a reward, I[N]would have looked harder.[END]",[DEF]お前 行方不明の子供を[N]助けたんだって?[N]ほうしょう金が出るって知ってりゃ[N]まじめに さがすんだったよ。[END],"Are you the one who found
 the lost children?
 
 Had I known there
@@ -469,7 +469,7 @@ was a reward, I
 would have looked harder.","お前 行方不明の子供を
 助けたんだって?
 ほうしょう金が出るって知ってりゃ
-まじめに さがすんだったよ˳",,
+まじめに さがすんだったよ。",,
 59EF3,59D11,"[DEF]Don't you know?[N]People have gotten[N][PAL:2]Free South Isle Vacation[PAL:0][N]letters in the mail.[FIN]Well, I didn't get one.[N]Why don't these things[N]ever come to me?[END]",[DEF]お前 知ってる?[N]なんでも最近 ロココ町の住人に[N][PAL:2]南の島に無料ご招待[PAL:0]とかいう[N]手紙が とどいているんだってさ[FIN]おれの所には きてないんだけどさ[N]なーんで そういう話はいつも[N]おれを 無視するんだろう?[END],"Don't you know?
 People have gotten
 Free South Isle Vacation
@@ -485,23 +485,23 @@ ever come to me?","お前 知ってる?
 おれの所には きてないんだけどさ
 なーんで そういう話はいつも
 おれを 無視するんだろう?",,
-59F5D,59D92,[DEF]The Mayor has changed.[N]He's started working[N]hard. You never know what[N]might change your life.[END],[DEF]最近町長が 人が変わったように[N]仕事をするようになったってさ[N]人間 何がきっかけで変わるか[N]わからないもんだね˳[END],"The Mayor has changed.
+59F5D,59D92,[DEF]The Mayor has changed.[N]He's started working[N]hard. You never know what[N]might change your life.[END],[DEF]最近町長が 人が変わったように[N]仕事をするようになったってさ[N]人間 何がきっかけで変わるか[N]わからないもんだね。[END],"The Mayor has changed.
 He's started working
 hard. You never know what
 might change your life.","最近町長が 人が変わったように
 仕事をするようになったってさ
 人間 何がきっかけで変わるか
-わからないもんだね˳",,
-59FA0,59DD8,[DEF]That great Mayor was[N]a fake. People don't[N]change that easily.[END],[DEF]あの まじめな町長は[N]にせものだったんだってね[N]やっぱ 人間ってそうかんたんに[N]変われるもんじゃないよね˳[END],"That great Mayor was
+わからないもんだね。",,
+59FA0,59DD8,[DEF]That great Mayor was[N]a fake. People don't[N]change that easily.[END],[DEF]あの まじめな町長は[N]にせものだったんだってね[N]やっぱ 人間ってそうかんたんに[N]変われるもんじゃないよね。[END],"That great Mayor was
 a fake. People don't
 change that easily.","あの まじめな町長は
 にせものだったんだってね
 やっぱ 人間ってそうかんたんに
-変われるもんじゃないよね˳",,
-59FC7,59E14,[DEF]While I was walking[N]some kids scared me by[N]blowing on a horn.[N]Was I surprised![END],[DEF]さっき 步いてたらさあ[N]いきなり子供に[N]ラッパでおどかされて[N]いやー びっくりしたのなんの![END],"While I was walking
+変われるもんじゃないよね。",,
+59FC7,59E14,[DEF]While I was walking[N]some kids scared me by[N]blowing on a horn.[N]Was I surprised![END],[DEF]さっき 歩いてたらさあ[N]いきなり子供に[N]ラッパでおどかされて[N]いやー びっくりしたのなんの![END],"While I was walking
 some kids scared me by
 blowing on a horn.
-Was I surprised!","さっき 步いてたらさあ
+Was I surprised!","さっき 歩いてたらさあ
 いきなり子供に
 ラッパでおどかされて
 いやー びっくりしたのなんの!",,
@@ -513,17 +513,17 @@ the river bank.
 I was startled!","さっき 河原の方にさあ
 大きな光が 飛んでいったんだよ
 もう びっくりしたのなんの!",,
-5A093,59ECC,[DEF].........[N][PAU:3C]......Sigh..[N][END],[DEF]···········[N][PAU:3C]········ふぅ˳[N][END],".........
+5A093,59ECC,[DEF].........[N][PAU:3C]......Sigh..[N][END],[DEF]・・・・・・・・・・・[N][PAU:3C]・・・・・・・・ふぅ。[N][END],".........
 ......Sigh..
-","···········
-········ふぅ˳
+","・・・・・・・・・・・
+・・・・・・・・ふぅ。
 ",,
-5A0AE,59EE8,[DEF]What? [PAU:A]If I have a problem.[N]Ha ha. I know it's hard[N]for you. Thanks.[END],[DEF]え?[PAU:A]困ったことがあるなら[N]話してみろって?[N]ははは 君にはむずかしい話だよ[N]気持ちだけで じゅうぶんさ˳[END],"What? If I have a problem.
+5A0AE,59EE8,[DEF]What? [PAU:A]If I have a problem.[N]Ha ha. I know it's hard[N]for you. Thanks.[END],[DEF]え?[PAU:A]困ったことがあるなら[N]話してみろって?[N]ははは 君にはむずかしい話だよ[N]気持ちだけで じゅうぶんさ。[END],"What? If I have a problem.
 Ha ha. I know it's hard
 for you. Thanks.","え?困ったことがあるなら
 話してみろって?
 ははは 君にはむずかしい話だよ
-気持ちだけで じゅうぶんさ˳",,
+気持ちだけで じゅうぶんさ。",,
 5A16E,59FB1,[DEF][N]Woof![N][END],[DEF][N]わんっ![N][END],"
 Woof!
 ","
@@ -537,13 +537,13 @@ Bow wow.
 ","
 きゃいん きゃいん
 ",,
-5A249,5A07D,[DEF]My master's[N]strong-willed. If I don't[N]obey I get my ear pulled![N]Woof![END],[DEF]うちの ご主人さまは[N]気が強くて 言うことをきかないと[N]耳をひっぱるんだワン···˳[END],"My master's
+5A249,5A07D,[DEF]My master's[N]strong-willed. If I don't[N]obey I get my ear pulled![N]Woof![END],[DEF]うちの ご主人さまは[N]気が強くて 言うことをきかないと[N]耳をひっぱるんだワン・・・。[END],"My master's
 strong-willed. If I don't
 obey I get my ear pulled!
 Woof!","うちの ご主人さまは
 気が強くて 言うことをきかないと
-耳をひっぱるんだワン···˳",,
-5A2F5,5A118,[DEF]This dog is cute.[N]His name? Turbo[N][PAU:1E]is what he's called.[FIN]I named him after my[N]grandmother's dog.[END],[DEF]この犬 かわいいでしょ[N]名前はねえ ターボ[PAU:1E]って言うの[N]おばあちゃまが 昔かっていた犬と[N]おなじ名前をつけたの˳[END],"This dog is cute.
+耳をひっぱるんだワン・・・。",,
+5A2F5,5A118,[DEF]This dog is cute.[N]His name? Turbo[N][PAU:1E]is what he's called.[FIN]I named him after my[N]grandmother's dog.[END],[DEF]この犬 かわいいでしょ[N]名前はねえ ターボ[PAU:1E]って言うの[N]おばあちゃまが 昔かっていた犬と[N]おなじ名前をつけたの。[END],"This dog is cute.
 His name? Turbo
 is what he's called.
 
@@ -551,8 +551,8 @@ I named him after my
 grandmother's dog.","この犬 かわいいでしょ
 名前はねえ ターボって言うの
 おばあちゃまが 昔かっていた犬と
-おなじ名前をつけたの˳",,
-5A34A,5A15D,[DEF]The boys? [FIN][PAL:2]They're looking for[N]the Hackers' hideout[N]in the cave by the river.[N][PAL:0]That's what they say.[FIN]People are always[N]chasing their dreams.[N][PAU:1E]It's not too cool[N]to get lost.[END],[DEF]男の子たちね [PAU:1E][PAL:2]河原のどうくつに[N]ハッカーのアジトを[N]さがしに行くって[PAL:0]言ってたわ[FIN]ああ 男って[N]夢を追う 生き物よねえ[N][PAU:1E]でも そうなんするのは[N]チョットかっこわるいわね˳[END],"The boys? 
+おなじ名前をつけたの。",,
+5A34A,5A15D,[DEF]The boys? [FIN][PAL:2]They're looking for[N]the Hackers' hideout[N]in the cave by the river.[N][PAL:0]That's what they say.[FIN]People are always[N]chasing their dreams.[N][PAU:1E]It's not too cool[N]to get lost.[END],[DEF]男の子たちね [PAU:1E][PAL:2]河原のどうくつに[N]ハッカーのアジトを[N]さがしに行くって[PAL:0]言ってたわ[FIN]ああ 男って[N]夢を追う 生き物よねえ[N][PAU:1E]でも そうなんするのは[N]チョットかっこわるいわね。[END],"The boys? 
 
 They're looking for
 the Hackers' hideout
@@ -569,10 +569,10 @@ to get lost.","男の子たちね 河原のどうくつに
 ああ 男って
 夢を追う 生き物よねえ
 でも そうなんするのは
-チョットかっこわるいわね˳",,
-5A3CF,5A1CC,[DEF][DLY:6]......[N][DLY:0]My dog's cuter than yours![N][PAU:1E]Woof![END],[DEF][DLY:6]······[N][DLY:0]あたしの 犬の方が[N]かわいいわよ[N][PAU:1E]ふんっ![END],"......
+チョットかっこわるいわね。",,
+5A3CF,5A1CC,[DEF][DLY:6]......[N][DLY:0]My dog's cuter than yours![N][PAU:1E]Woof![END],[DEF][DLY:6]・・・・・・[N][DLY:0]あたしの 犬の方が[N]かわいいわよ[N][PAU:1E]ふんっ![END],"......
 My dog's cuter than yours!
-Woof!","······
+Woof!","・・・・・・
 あたしの 犬の方が
 かわいいわよ
 ふんっ!",,
@@ -582,14 +582,14 @@ Do you want to
 fight with me?!","なによ このネズミ
 あたしに ケンカでも
 売ろうって言うの?!",,
-5ABF8,5A9BE,"[DEF][TPL:2]Are you going to talk to[N]the Mayor today? Hurry,[N]before it gets dark.[END]",[DEF][TPL:2]ほら 今日は 町長さんの所に[N]あいさつにも 行くんだろ?[N]早くしないと 日がくれるぞ˳[END],"Akihabara:
+5ABF8,5A9BE,"[DEF][TPL:2]Are you going to talk to[N]the Mayor today? Hurry,[N]before it gets dark.[END]",[DEF][TPL:2]ほら 今日は 町長さんの所に[N]あいさつにも 行くんだろ?[N]早くしないと 日がくれるぞ。[END],"Akihabara:
 Are you going to talk to
 the Mayor today? Hurry,
 before it gets dark.","アキハバラ:
 ほら 今日は 町長さんの所に
 あいさつにも 行くんだろ?
-早くしないと 日がくれるぞ˳",,
-5AC2B,5A9F5,"[DEF][TPL:2]Oh, [NAM:0].[N]Finished your visit?[FIN]This book? It's been in[N]our family for ages.[N][PAL:2]The [TPL:1C] Book[PAL:0].[N]I'll leave it for you.[FIN]Now, Making a [TPL:1C] will[N]be your first job.[N]Read this, and build one.[FIN]Well...[PAU:28]I'm going out to our[N]house in the suburbs.[N]If you have problems,[N]come and talk to me.[FIN]From now on Nagisa will[N]be your assistant.[N]Try not to bother her.[N]Do the best you can.[END]",[DEF][TPL:2]おお [NAM:0]か[N]あいさつは 終わったか?[FIN]ん?この本か?これはな[N]アキハバラ家に 先祖代々伝わる[N][PAL:2][TPL:1A]の本[PAL:0]だよ[N]おまえに やろうと思ってな[FIN]まずは [TPL:1A]を作ることが[N]おまえの 最初の仕事だぞ[N]がんばって読んで 作ってごらん[FIN]さて···[PAU:28]とうさんは[N]郊外の家に もどるからな[N]困ったことがあったら[N]相談にきなさい[FIN]今日から ナギサくんは[N]お前の 助手になってくれるそうだ[N]助手を こまらせないよう[N]しっかり がんばるんだぞ˳[END],"Akihabara:
+早くしないと 日がくれるぞ。",,
+5AC2B,5A9F5,"[DEF][TPL:2]Oh, [NAM:0].[N]Finished your visit?[FIN]This book? It's been in[N]our family for ages.[N][PAL:2]The [TPL:1C] Book[PAL:0].[N]I'll leave it for you.[FIN]Now, Making a [TPL:1C] will[N]be your first job.[N]Read this, and build one.[FIN]Well...[PAU:28]I'm going out to our[N]house in the suburbs.[N]If you have problems,[N]come and talk to me.[FIN]From now on Nagisa will[N]be your assistant.[N]Try not to bother her.[N]Do the best you can.[END]",[DEF][TPL:2]おお [NAM:0]か[N]あいさつは 終わったか?[FIN]ん?この本か?これはな[N]アキハバラ家に 先祖代々伝わる[N][PAL:2][TPL:1A]の本[PAL:0]だよ[N]おまえに やろうと思ってな[FIN]まずは [TPL:1A]を作ることが[N]おまえの 最初の仕事だぞ[N]がんばって読んで 作ってごらん[FIN]さて・・・[PAU:28]とうさんは[N]郊外の家に もどるからな[N]困ったことがあったら[N]相談にきなさい[FIN]今日から ナギサくんは[N]お前の 助手になってくれるそうだ[N]助手を こまらせないよう[N]しっかり がんばるんだぞ。[END],"Akihabara:
 Oh, HERONAM.
 Finished your visit?
 
@@ -623,7 +623,7 @@ Do the best you can.","アキハバラ:
 おまえの 最初の仕事だぞ
 がんばって読んで 作ってごらん
 
-さて···とうさんは
+さて・・・とうさんは
 郊外の家に もどるからな
 困ったことがあったら
 相談にきなさい
@@ -631,11 +631,11 @@ Do the best you can.","アキハバラ:
 今日から ナギサくんは
 お前の 助手になってくれるそうだ
 助手を こまらせないよう
-しっかり がんばるんだぞ˳",,
-5AD50,5AAF2,"[DFT][TPL:2]Kurogane[PAU:14], let's go.[END]",[DFT][TPL:2]クロガネ[PAU:14] 帰るぞ˳[END],"Akihabara:
+しっかり がんばるんだぞ。",,
+5AD50,5AAF2,"[DFT][TPL:2]Kurogane[PAU:14], let's go.[END]",[DFT][TPL:2]クロガネ[PAU:14] 帰るぞ。[END],"Akihabara:
 Kurogane, let's go.","アキハバラ:
-クロガネ 帰るぞ˳",,
-5AD65,5AB04,"[DEF][TPL:2][NAM:0]?[N][PAU:14]The one who saved the[N]children? Well done.[FIN]Anyway, [PAU:1E][PAL:2]Flavon[PAL:0] and I[N]are going on a trip.[N]I don't know when[N]we will be back.[FIN]You will have to take care[N]of yourself. I'll leave[N]Kurogane with you.[N]Take care of him.[FIN]Well, [NAM:0],[N][PAU:1E]do your best.[END]",[DEF][TPL:2][NAM:0]か[N][PAU:14]子供たちを 助けたそうじゃないか[N]よくやったな えらいぞ[FIN]ところでな [PAU:1E]とうさんは しばらく[N]友人の [PAL:2]フラボノ[PAL:0]さんと[N]旅に出ることにした[N]帰りは いつになるかわからん[FIN]とうさんがいなくても[N]お前は うまくやってけるだろう[N]クロガネは あずけていくからな[N]めんどう見てやってくれ[FIN]じゃあな [PAU:1E][NAM:0][PAU:1E][N]がんばるんだぞ˳[END],"Akihabara:
+クロガネ 帰るぞ。",,
+5AD65,5AB04,"[DEF][TPL:2][NAM:0]?[N][PAU:14]The one who saved the[N]children? Well done.[FIN]Anyway, [PAU:1E][PAL:2]Flavon[PAL:0] and I[N]are going on a trip.[N]I don't know when[N]we will be back.[FIN]You will have to take care[N]of yourself. I'll leave[N]Kurogane with you.[N]Take care of him.[FIN]Well, [NAM:0],[N][PAU:1E]do your best.[END]",[DEF][TPL:2][NAM:0]か[N][PAU:14]子供たちを 助けたそうじゃないか[N]よくやったな えらいぞ[FIN]ところでな [PAU:1E]とうさんは しばらく[N]友人の [PAL:2]フラボノ[PAL:0]さんと[N]旅に出ることにした[N]帰りは いつになるかわからん[FIN]とうさんがいなくても[N]お前は うまくやってけるだろう[N]クロガネは あずけていくからな[N]めんどう見てやってくれ[FIN]じゃあな [PAU:1E][NAM:0][PAU:1E][N]がんばるんだぞ。[END],"Akihabara:
 HERONAM?
 The one who saved the
 children? Well done.
@@ -667,8 +667,8 @@ HERONAMか
 めんどう見てやってくれ
 
 じゃあな HERONAM
-がんばるんだぞ˳",,
-5AE24,5ABC0,[DEF][TPL:2][PAU:3C][DLY:1]You've come to![N][DLY:0][PAU:3C]Where does it hurt!?[FIN]What?[PAU:1E] Old Rococo?[N][PAU:32]Ha ha ha.[N]You were dreaming![N][PAU:1E]This is your house.[FIN]Do you remember?[N][PAU:28]I installed a switch to[N]blow up the Fortress[N]with a Laser.[FIN]The Fortress exploded...[N][PAU:28]You were lying in the[N]wreckage of the Fortress.[N][PAU:28]I'm glad you're safe.[FIN]What? [PAU:3C][TPL:0]?[N][PAU:1E]I picked it up from the[N]wreckage of the fortress.[N][PAU:1E]We'll talk about it later.[END],[DEF][TPL:2]よ·[PAU:3C][DLY:1]よかった!気がついたか![N][DLY:0][PAU:3C]どうした?[PAU:1E]どこか いたむのか!?[FIN]え?[PAU:1E]過去のロココ町だって?[N][PAU:32]はっはっはっ[N]そうか 夢を見ていたんだな[N][PAU:1E]ここは おまえの家だよ[FIN]おぼえてるか?[N][PAU:28]とうさんは スイッチがおされたら[N]要塞が 自爆するように[N]レーザー裝置を 改造したんだ[FIN]それで要塞が 爆発して···[N][PAU:28]おまえは 要塞のガレキの中で[N]たおれていたんだよ[N][PAU:28]無事で 本当によかった[FIN]え?[PAU:3C][TPL:0]?[N][PAU:1E]安心しなさい ガレキの中から[N]ちゃんと ひろっておいたよ[N][PAU:1E]そのことは 今度ゆっくり話そうな˳[END],"Akihabara:
+がんばるんだぞ。",,
+5AE24,5ABC0,[DEF][TPL:2][PAU:3C][DLY:1]You've come to![N][DLY:0][PAU:3C]Where does it hurt!?[FIN]What?[PAU:1E] Old Rococo?[N][PAU:32]Ha ha ha.[N]You were dreaming![N][PAU:1E]This is your house.[FIN]Do you remember?[N][PAU:28]I installed a switch to[N]blow up the Fortress[N]with a Laser.[FIN]The Fortress exploded...[N][PAU:28]You were lying in the[N]wreckage of the Fortress.[N][PAU:28]I'm glad you're safe.[FIN]What? [PAU:3C][TPL:0]?[N][PAU:1E]I picked it up from the[N]wreckage of the fortress.[N][PAU:1E]We'll talk about it later.[END],[DEF][TPL:2]よ・[PAU:3C][DLY:1]よかった!気がついたか![N][DLY:0][PAU:3C]どうした?[PAU:1E]どこか いたむのか!?[FIN]え?[PAU:1E]過去のロココ町だって?[N][PAU:32]はっはっはっ[N]そうか 夢を見ていたんだな[N][PAU:1E]ここは おまえの家だよ[FIN]おぼえてるか?[N][PAU:28]とうさんは スイッチがおされたら[N]要塞が 自爆するように[N]レーザー装置を 改造したんだ[FIN]それで要塞が 爆発して・・・[N][PAU:28]おまえは 要塞のガレキの中で[N]たおれていたんだよ[N][PAU:28]無事で 本当によかった[FIN]え?[PAU:3C][TPL:0]?[N][PAU:1E]安心しなさい ガレキの中から[N]ちゃんと ひろっておいたよ[N][PAU:1E]そのことは 今度ゆっくり話そうな。[END],"Akihabara:
 You've come to!
 Where does it hurt!?
 
@@ -691,7 +691,7 @@ What? Tetron?
 I picked it up from the
 wreckage of the fortress.
 We'll talk about it later.","アキハバラ:
-よ·よかった!気がついたか!
+よ・よかった!気がついたか!
 どうした?どこか いたむのか!?
 
 え?過去のロココ町だって?
@@ -702,9 +702,9 @@ We'll talk about it later.","アキハバラ:
 おぼえてるか?
 とうさんは スイッチがおされたら
 要塞が 自爆するように
-レーザー裝置を 改造したんだ
+レーザー装置を 改造したんだ
 
-それで要塞が 爆発して···
+それで要塞が 爆発して・・・
 おまえは 要塞のガレキの中で
 たおれていたんだよ
 無事で 本当によかった
@@ -712,7 +712,7 @@ We'll talk about it later.","アキハバラ:
 え?ティアトロン?
 安心しなさい ガレキの中から
 ちゃんと ひろっておいたよ
-そのことは 今度ゆっくり話そうな˳",,
+そのことは 今度ゆっくり話そうな。",,
 5AF6D,5ACF5,[DEF] [NAM:0] has gotten[N][PAL:2] Stone 1[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 石1[PAL:0]を 手に入れた!," HERONAM has gotten
  Stone 1!"," HERONAMは
  石1を 手に入れた!",,
@@ -721,20 +721,20 @@ full? I'll keep this.
 Rearrange your inventory.","なんだ 持ち物がいっぱいなのか?
 じゃあ これはあずかっておくぞ
 少し持ち物を 片づけたらどうだ?",,
-5AFC0,5AD49,[DEF][TPL:2]You can get up now.[N]Are you sure you're OK?[N][PAU:1E]Don't push yourself.[END],[DEF][TPL:2]おいおい 起きたりして[N]本当に もう平気なのか?[N][PAU:1E]まだ 無理しちゃいかんぞ˳[END],"Akihabara:
+5AFC0,5AD49,[DEF][TPL:2]You can get up now.[N]Are you sure you're OK?[N][PAU:1E]Don't push yourself.[END],[DEF][TPL:2]おいおい 起きたりして[N]本当に もう平気なのか?[N][PAU:1E]まだ 無理しちゃいかんぞ。[END],"Akihabara:
 You can get up now.
 Are you sure you're OK?
 Don't push yourself.","アキハバラ:
 おいおい 起きたりして
 本当に もう平気なのか?
-まだ 無理しちゃいかんぞ˳",,
-5AFF0,5AD7C,"[DEF][TPL:2][NAM:0],[PAU:1E] are you OK?[N][PAU:28]Do whatever you want.[N]Don't push yourself.[END]",[DEF][TPL:2][NAM:0][PAU:1E] 本当に平気なのか?[N][PAU:28]それなら 自由にしていいが[N]あまり 無理はするんじゃないぞ˳[END],"Akihabara:
+まだ 無理しちゃいかんぞ。",,
+5AFF0,5AD7C,"[DEF][TPL:2][NAM:0],[PAU:1E] are you OK?[N][PAU:28]Do whatever you want.[N]Don't push yourself.[END]",[DEF][TPL:2][NAM:0][PAU:1E] 本当に平気なのか?[N][PAU:28]それなら 自由にしていいが[N]あまり 無理はするんじゃないぞ。[END],"Akihabara:
 HERONAM, are you OK?
 Do whatever you want.
 Don't push yourself.","アキハバラ:
 HERONAM 本当に平気なのか?
 それなら 自由にしていいが
-あまり 無理はするんじゃないぞ˳",,
+あまり 無理はするんじゃないぞ。",,
 5B028,5ADB7,[DEF][TPL:2]What do you think?[N] I believe it.[N] Kind of suspicious.,[DEF][TPL:2]おまえ あの人たちの話をどう思う?[N] 信じて いいと思う[N] なんか あやしいと思う,"Akihabara:
 What do you think?
  I believe it.
@@ -742,26 +742,26 @@ What do you think?
 おまえ あの人たちの話をどう思う?
  信じて いいと思う
  なんか あやしいと思う",,
-5B05D,5ADEA,[CLR]Really?[N][PAU:1E]I don't think they're[N]so bad...[NXT],[CLR]そ·そうか?[N][PAU:1E]とうさんは あの人たちは[N]悪い人たちじゃないように[N]思えてな···[NXT],"Really?
+5B05D,5ADEA,[CLR]Really?[N][PAU:1E]I don't think they're[N]so bad...[NXT],[CLR]そ・そうか?[N][PAU:1E]とうさんは あの人たちは[N]悪い人たちじゃないように[N]思えてな・・・[NXT],"Really?
 I don't think they're
-so bad...","そ·そうか?
+so bad...","そ・そうか?
 とうさんは あの人たちは
 悪い人たちじゃないように
-思えてな···",,
-5B084,5AE1A,[CLR]... You too?[N][PAU:1E]I don't think they're[N]so bad...[NXT],[CLR]···そうか おまえもか[N][PAU:1E]とうさんも あの人たちは[N]悪い人たちじゃないように[N]思えてな···[NXT],"... You too?
+思えてな・・・",,
+5B084,5AE1A,[CLR]... You too?[N][PAU:1E]I don't think they're[N]so bad...[NXT],[CLR]・・・そうか おまえもか[N][PAU:1E]とうさんも あの人たちは[N]悪い人たちじゃないように[N]思えてな・・・[NXT],"... You too?
 I don't think they're
-so bad...","···そうか おまえもか
+so bad...","・・・そうか おまえもか
 とうさんも あの人たちは
 悪い人たちじゃないように
-思えてな···",,
-5B0AE,5AE50,"[DEF]Well, [PAU:1E]these 3 [TPL:0] -[N]I've decided to give[N][PAU:1E]them to you.[N]Use them well.[NXT]",[DEF]それでだ [PAU:1E]この3つの[TPL:0]を[N]おまえにたくすことにした[N][PAU:1E]おまえも もうりっぱな大人だ[N]これを 正しく使ってくれるだろう˳[NXT],"Well, these 3 Tetron -
+思えてな・・・",,
+5B0AE,5AE50,"[DEF]Well, [PAU:1E]these 3 [TPL:0] -[N]I've decided to give[N][PAU:1E]them to you.[N]Use them well.[NXT]",[DEF]それでだ [PAU:1E]この3つの[TPL:0]を[N]おまえにたくすことにした[N][PAU:1E]おまえも もうりっぱな大人だ[N]これを 正しく使ってくれるだろう。[NXT],"Well, these 3 Tetron -
 I've decided to give
 them to you.
 Use them well.","それでだ この3つのティアトロンを
 おまえにたくすことにした
 おまえも もうりっぱな大人だ
-これを 正しく使ってくれるだろう˳",,
-5B0E6,5AE95,"[DEF][TPL:2]It's a father talking,[N]but you [PAU:1E]seem to have[N]grown up quickly.[FIN]Well[PAU:1E], not your height...[N][PAU:3C]The [PAU:1E][TPL:0] are yours.[N]If you want to help them[N]I won't stop you.[END]",[DEF][TPL:2]とうさんが言うのも なんだけどな[N]おまえ [PAU:1E]ここしばらくで[N]ずいぶん大きくなったんじゃないか?[FIN]いやその [PAU:1E]背の高さじゃないぞ···[N][PAU:3C]とにかく [PAU:1E][TPL:0]はまかせた[N]あの人たちのために役立てたいなら[N]そうしてあげなさい˳[END],"Akihabara:
+これを 正しく使ってくれるだろう。",,
+5B0E6,5AE95,"[DEF][TPL:2]It's a father talking,[N]but you [PAU:1E]seem to have[N]grown up quickly.[FIN]Well[PAU:1E], not your height...[N][PAU:3C]The [PAU:1E][TPL:0] are yours.[N]If you want to help them[N]I won't stop you.[END]",[DEF][TPL:2]とうさんが言うのも なんだけどな[N]おまえ [PAU:1E]ここしばらくで[N]ずいぶん大きくなったんじゃないか?[FIN]いやその [PAU:1E]背の高さじゃないぞ・・・[N][PAU:3C]とにかく [PAU:1E][TPL:0]はまかせた[N]あの人たちのために役立てたいなら[N]そうしてあげなさい。[END],"Akihabara:
 It's a father talking,
 but you seem to have
 grown up quickly.
@@ -774,10 +774,10 @@ I won't stop you.","アキハバラ:
 おまえ ここしばらくで
 ずいぶん大きくなったんじゃないか?
 
-いやその 背の高さじゃないぞ···
+いやその 背の高さじゃないぞ・・・
 とにかく ティアトロンはまかせた
 あの人たちのために役立てたいなら
-そうしてあげなさい˳",,
+そうしてあげなさい。",,
 5B164,5AF11,"[DEF][TPL:2]Your inventory's full??[N]Well, rearrange[N]some of it.[END]",[DEF][TPL:2]持ち物が いっぱいなんだろう?[N]ほら まあ とにかく[N]片づけたら どうだ?[END],"Akihabara:
 Your inventory's full??
 Well, rearrange
@@ -807,21 +807,21 @@ important.","アキハバラ:
 じゃあ これは返しておくぞ
 たいせつなものだと
 いけないからな",,
-5B1FB,5AFAA,[DEF][TPL:2]You haven't straightened[N]up your inventory?[N][PAU:1E]I'll take this![END],[DEF][TPL:2]なんだ まだ持ち物を[N]片づけてないのか···[N]これ [PAU:1E]とうさんがもらっちゃうぞ?[END],"Akihabara:
+5B1FB,5AFAA,[DEF][TPL:2]You haven't straightened[N]up your inventory?[N][PAU:1E]I'll take this![END],[DEF][TPL:2]なんだ まだ持ち物を[N]片づけてないのか・・・[N]これ [PAU:1E]とうさんがもらっちゃうぞ?[END],"Akihabara:
 You haven't straightened
 up your inventory?
 I'll take this!","アキハバラ:
 なんだ まだ持ち物を
-片づけてないのか···
+片づけてないのか・・・
 これ とうさんがもらっちゃうぞ?",,
-5B231,5AFDA,"[DEF][TPL:2]You're [NAM:0] right?[N]Ha ha. You can't fool me,[N]I see what you're up to![END]",[DEF][TPL:2]···おまえ [NAM:0]だろう?[N]はっはっはっ とうさんの目は[N]ごまかされないからなっ![END],"Akihabara:
+5B231,5AFDA,"[DEF][TPL:2]You're [NAM:0] right?[N]Ha ha. You can't fool me,[N]I see what you're up to![END]",[DEF][TPL:2]・・・おまえ [NAM:0]だろう?[N]はっはっはっ とうさんの目は[N]ごまかされないからなっ![END],"Akihabara:
 You're HERONAM right?
 Ha ha. You can't fool me,
 I see what you're up to!","アキハバラ:
-···おまえ HERONAMだろう?
+・・・おまえ HERONAMだろう?
 はっはっはっ とうさんの目は
 ごまかされないからなっ!",,
-5F35B,5EEC3,"[DEF]Dr.Akihabara's son?[N]You're alone...[N]Your father was very[N]independent, too.[FIN]If you want anything[N]I'll give you a discount.[N]Your father's[N]always been good to me.[END]",[DEF]おお アキハバラの息子か[N]ひとりだち したんだって?[N]お前のおやじも ずいぶん[N]思いきったこと するもんだ[FIN]まあ 欲しいものがあれば[N]勉強させてもらうよ[N]お前の おやじには[N]いつも 世話になってるしな˳[END],"Dr.Akihabara's son?
+5F35B,5EEC3,"[DEF]Dr.Akihabara's son?[N]You're alone...[N]Your father was very[N]independent, too.[FIN]If you want anything[N]I'll give you a discount.[N]Your father's[N]always been good to me.[END]",[DEF]おお アキハバラの息子か[N]ひとりだち したんだって?[N]お前のおやじも ずいぶん[N]思いきったこと するもんだ[FIN]まあ 欲しいものがあれば[N]勉強させてもらうよ[N]お前の おやじには[N]いつも 世話になってるしな。[END],"Dr.Akihabara's son?
 You're alone...
 Your father was very
 independent, too.
@@ -837,8 +837,8 @@ always been good to me.","おお アキハバラの息子か
 まあ 欲しいものがあれば
 勉強させてもらうよ
 お前の おやじには
-いつも 世話になってるしな˳",,
-5F3CD,5EF36,"[DEF]Dr.Akihabara's son?[N]What?[FIN][PAU:1E]Want to invent things??[N][PAU:1E]Well, it's not that[N]simple.[FIN]Your father read[N]books, thought a lot,[N]and invented things.[FIN]He'd talk about[N][PAL:2]Combination[PAL:0],[N]then collect a bunch of[N]stuff and make something.[FIN]There's some junk in[N]the back. Do you want it?[N] Sure, I'll take it!![N] No thanks!",[DEF]アキハバラの息子じゃねえか[N]なに?[PAU:1E]発明がしたいだと?[N][PAU:1E]そりゃあお前 かんたんには[N]できねえぞ[FIN]お前の おやじだって[N]本を読んだり 考えこんだりして[N]発明品を作っていたもんさ[FIN]そういやあ [PAL:2]合成[PAL:0]とか言って[N]うちの ガラクタを持っていって[N]何か 作っていたこともあったなあ[FIN]ガラクタなら 與にころがってるよ[N]持って行くかい?[N] うん!持っていく![N] 今日の所は やめておく,"Dr.Akihabara's son?
+いつも 世話になってるしな。",,
+5F3CD,5EF36,"[DEF]Dr.Akihabara's son?[N]What?[FIN][PAU:1E]Want to invent things??[N][PAU:1E]Well, it's not that[N]simple.[FIN]Your father read[N]books, thought a lot,[N]and invented things.[FIN]He'd talk about[N][PAL:2]Combination[PAL:0],[N]then collect a bunch of[N]stuff and make something.[FIN]There's some junk in[N]the back. Do you want it?[N] Sure, I'll take it!![N] No thanks!",[DEF]アキハバラの息子じゃねえか[N]なに?[PAU:1E]発明がしたいだと?[N][PAU:1E]そりゃあお前 かんたんには[N]できねえぞ[FIN]お前の おやじだって[N]本を読んだり 考えこんだりして[N]発明品を作っていたもんさ[FIN]そういやあ [PAL:2]合成[PAL:0]とか言って[N]うちの ガラクタを持っていって[N]何か 作っていたこともあったなあ[FIN]ガラクタなら 奥にころがってるよ[N]持って行くかい?[N] うん!持っていく![N] 今日の所は やめておく,"Dr.Akihabara's son?
 What?
 
 Want to invent things??
@@ -870,20 +870,20 @@ the back. Do you want it?
 うちの ガラクタを持っていって
 何か 作っていたこともあったなあ
 
-ガラクタなら 與にころがってるよ
+ガラクタなら 奥にころがってるよ
 持って行くかい?
  うん!持っていく!
  今日の所は やめておく",,
-5F4B3,5F017,[CLR]Go in the back. There's[N]two capsules there.[N]Take them both.[END],[CLR]それじゃあ 店の與に入りな[N]與に 2つカプセルがあるから[N]両方 持っていっていいぞ˳[END],"Go in the back. There's
+5F4B3,5F017,[CLR]Go in the back. There's[N]two capsules there.[N]Take them both.[END],[CLR]それじゃあ 店の奥に入りな[N]奥に 2つカプセルがあるから[N]両方 持っていっていいぞ。[END],"Go in the back. There's
 two capsules there.
-Take them both.","それじゃあ 店の與に入りな
-與に 2つカプセルがあるから
-両方 持っていっていいぞ˳",,
-5F4E8,5F04C,"[CLR]OK. If you change[N]your mind, come back[N]and talk to me.[END]",[CLR]そうかい そうかい[N]まあ 気がむいたら[N]いつでも 言ってくれ˳[END],"OK. If you change
+Take them both.","それじゃあ 店の奥に入りな
+奥に 2つカプセルがあるから
+両方 持っていっていいぞ。",,
+5F4E8,5F04C,"[CLR]OK. If you change[N]your mind, come back[N]and talk to me.[END]",[CLR]そうかい そうかい[N]まあ 気がむいたら[N]いつでも 言ってくれ。[END],"OK. If you change
 your mind, come back
 and talk to me.","そうかい そうかい
 まあ 気がむいたら
-いつでも 言ってくれ˳",,
+いつでも 言ってくれ。",,
 5F513,5F06F,[DEF]Dr.Akihabara's son?[N]What would you like?[N] I came to buy.[N] Just looking.,[DEF]アキハバラの息子じゃねえか[N]何か用か?[N] 品物を買いに来た[N] 寄っただけ,"Dr.Akihabara's son?
 What would you like?
  I came to buy.
@@ -892,26 +892,26 @@ What would you like?
  品物を買いに来た
  寄っただけ",,
 5F543,5F0A0,[CLR][STR:@string_05F5A9][END],[CLR][STR:@string_05F0FF][END],,,,
-5F549,5F0A6,"[DEF]Hey, don't come in the[N]back without permission.[END]",[DEF]おいおい 勝手に[N]店の與まで 入らないでくれよ˳[END],"Hey, don't come in the
+5F549,5F0A6,"[DEF]Hey, don't come in the[N]back without permission.[END]",[DEF]おいおい 勝手に[N]店の奥まで 入らないでくれよ。[END],"Hey, don't come in the
 back without permission.","おいおい 勝手に
-店の與まで 入らないでくれよ˳",,
+店の奥まで 入らないでくれよ。",,
 5F567,5F0C5,[DEF][STR:@string_05F5F1],[DEF][STR:@string_05F14B],,,,
-5F56D,5F0CB,"[DEF]I'm taking the day off,[N]it's too hot today.[N]Sorry to waste your time.[END]",[DEF]今日は あついからさあ[N]店を 休みにしたんだよ[N]せっかく来たのに すまないね˳[END],"I'm taking the day off,
+5F56D,5F0CB,"[DEF]I'm taking the day off,[N]it's too hot today.[N]Sorry to waste your time.[END]",[DEF]今日は あついからさあ[N]店を 休みにしたんだよ[N]せっかく来たのに すまないね。[END],"I'm taking the day off,
 it's too hot today.
 Sorry to waste your time.","今日は あついからさあ
 店を 休みにしたんだよ
-せっかく来たのに すまないね˳",,
+せっかく来たのに すまないね。",,
 5F5A3,5F0F9,[DEF][STR:@string_05F5C5][END],[DEF][STR:@string_05F11C][END],,,,
-5F5A9,5F0FF,OK.[N]Stay as long[N]as you want.,そうかい そうかい[N]気がすむまで[N]ゆっくりしていきな˳,"OK.
+5F5A9,5F0FF,OK.[N]Stay as long[N]as you want.,そうかい そうかい[N]気がすむまで[N]ゆっくりしていきな。,"OK.
 Stay as long
 as you want.","そうかい そうかい
 気がすむまで
-ゆっくりしていきな˳",,
-5F5C5,5F11C,"Oh, a mouse.[N]Sorry, I only do business[N]with humans.",なんだ ネズミか[N]わりいな おれは人間樣としか[N]商売しない 主義なんだよ˳,"Oh, a mouse.
+ゆっくりしていきな。",,
+5F5C5,5F11C,"Oh, a mouse.[N]Sorry, I only do business[N]with humans.",なんだ ネズミか[N]わりいな おれは人間様としか[N]商売しない 主義なんだよ。,"Oh, a mouse.
 Sorry, I only do business
 with humans.","なんだ ネズミか
-わりいな おれは人間樣としか
-商売しない 主義なんだよ˳",,
+わりいな おれは人間様としか
+商売しない 主義なんだよ。",,
 5F5F1,5F14B,What kid?[N]Do you need anything?[N] I came to buy.[N] Just looking.,なんだい ぼうや[N]ほしいものでも あるのかい?[N] 品物を買いに来た[N] 寄っただけ,"What kid?
 Do you need anything?
  I came to buy.
@@ -919,14 +919,14 @@ Do you need anything?
 ほしいものでも あるのかい?
  品物を買いに来た
  寄っただけ",,
-5FC3F,5F71E,"[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]Welcome to[N][PAL:2]""Quintet Networkˮ[PAL:0]![FIN][PAL:2] ""Actraiser 2ˮ[N] ""Illusion of Gaiaˮ[N][PAL:0]   Popular new[N]    releases![N]    Buy them![FIN][PAU:3C]*NO CARRIER*[END]","[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]ようこそ[N][PAL:2]┌クインテットネット┘[PAL:0]へ![FIN][PAL:2] ┌アクトレイザー2┘[N] ┌ガイアげんそう紀┘[N][PAL:0]   好評発売中![N][N]   買ってね!![FIN][PAU:3C]*NO CARRIER*[END]","!!CONNECT!!
+5FC3F,5F71E,"[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]Welcome to[N][PAL:2]“Quintet Network”[PAL:0]![FIN][PAL:2] “Actraiser 2”[N] “Illusion of Gaia”[N][PAL:0]   Popular new[N]    releases![N]    Buy them![FIN][PAU:3C]*NO CARRIER*[END]","[POS:6,6][BOX:A,6,0][SFX:0]!!CONNECT!![FIN][N]ようこそ[N][PAL:2]「クインテットネット」[PAL:0]へ![FIN][PAL:2] 「アクトレイザー2」[N] 「ガイアげんそう紀」[N][PAL:0]   好評発売中![N][N]   買ってね!![FIN][PAU:3C]*NO CARRIER*[END]","!!CONNECT!!
 
 
 Welcome to
-""Quintet Networkˮ!
+“Quintet Network”!
 
- ""Actraiser 2ˮ
- ""Illusion of Gaiaˮ
+ “Actraiser 2”
+ “Illusion of Gaia”
    Popular new
     releases!
     Buy them!
@@ -935,22 +935,22 @@ Welcome to
 
 
 ようこそ
-┌クインテットネット┘へ!
+「クインテットネット」へ!
 
- ┌アクトレイザー2┘
- ┌ガイアげんそう紀┘
+ 「アクトレイザー2」
+ 「ガイアげんそう紀」
    好評発売中!
 
    買ってね!!
 
 *NO CARRIER*",,
-79984,798CE,"[DEF] Hacker monsters are[N] lurking about. Unless you[N] have to, Keep out![N]      Rococo Police[END]",[DEF]┌この先には ハッカーの[N] かい人たちが うろついています[N] 用のない方は立ち入らないように[N] してください   ロココ町警察┘[END]," Hacker monsters are
+79984,798CE,"[DEF] Hacker monsters are[N] lurking about. Unless you[N] have to, Keep out![N]      Rococo Police[END]",[DEF]「この先には ハッカーの[N] かい人たちが うろついています[N] 用のない方は立ち入らないように[N] してください   ロココ町警察」[END]," Hacker monsters are
  lurking about. Unless you
  have to, Keep out!
-      Rococo Police","┌この先には ハッカーの
+      Rococo Police","「この先には ハッカーの
  かい人たちが うろついています
  用のない方は立ち入らないように
- してください   ロココ町警察┘",,
+ してください   ロココ町警察」",,
 799D0,7991D,[DEF][N][PAL:2] There's no one here![PAL:0][END],[DEF][N][PAL:2]    だれも いないよ![PAL:0][END],"
  There's no one here!","
     だれも いないよ!",,
@@ -972,53 +972,53 @@ Welcome to
 79A5C,7998D,[DEF][N] Danger! Do Not Enter!![END],[DEF][N] きけん!立入り禁止!![END],"
  Danger! Do Not Enter!!","
  きけん!立入り禁止!!",,
-79A76,799A0,[DEF] Welcome to[N]          Hacker Island.[N][PAL:2] Air Base[PAL:0] is[N] over the mountain.[END],[DEF] おいでませ ハッカー島へ[N][PAL:2] ハッカー航空幽地[PAL:0]は[N] 雪山をこえた 先です[END]," Welcome to
+79A76,799A0,[DEF] Welcome to[N]          Hacker Island.[N][PAL:2] Air Base[PAL:0] is[N] over the mountain.[END],[DEF] おいでませ ハッカー島へ[N][PAL:2] ハッカー航空基地[PAL:0]は[N] 雪山をこえた 先です[END]," Welcome to
           Hacker Island.
  Air Base is
  over the mountain."," おいでませ ハッカー島へ
- ハッカー航空幽地は
+ ハッカー航空基地は
  雪山をこえた 先です",,
-7B22F,7B111,"[DEF] [NAM:0]  reads[N][PAL:2]""Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[FIN] But it's hard[N] to understand.[END]","[DEF] [NAM:0]は[N][PAL:2] ┌発明の友 レベル[NUM:2,5F0]┘[PAL:0]の[N] 本を 読んでみた[FIN] だが むずかしくて[N] よく わからなかった˳[END]"," HERONAM  reads
-""Inventor's Friend
- Level ˮ.
+7B22F,7B111,"[DEF] [NAM:0]  reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[FIN] But it's hard[N] to understand.[END]","[DEF] [NAM:0]は[N][PAL:2] 「発明の友 レベル[NUM:2,5F0]」[PAL:0]の[N] 本を 読んでみた[FIN] だが むずかしくて[N] よく わからなかった。[END]"," HERONAM  reads
+“Inventor's Friend
+ Level ”.
 
  But it's hard
  to understand."," HERONAMは
- ┌発明の友 レベル┘の
+ 「発明の友 レベル」の
  本を 読んでみた
 
  だが むずかしくて
- よく わからなかった˳",,
-7B27A,7B155,"[DEF] [NAM:0] reads[N][PAL:2]""Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[END]","[DEF] [NAM:0]は[N][PAL:2] ┌発明の友 レベル[NUM:2,5F0]┘[PAL:0]の[N] 本を 読んでみた[END]"," HERONAM reads
-""Inventor's Friend
- Level ˮ."," HERONAMは
- ┌発明の友 レベル┘の
+ よく わからなかった。",,
+7B27A,7B155,"[DEF] [NAM:0] reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[END]","[DEF] [NAM:0]は[N][PAL:2] 「発明の友 レベル[NUM:2,5F0]」[PAL:0]の[N] 本を 読んでみた[END]"," HERONAM reads
+“Inventor's Friend
+ Level ”."," HERONAMは
+ 「発明の友 レベル」の
  本を 読んでみた",,
-7B2AA,7B181,"[DEF] [NAM:0] reads[N][PAL:2]""Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[FIN][STR:@chunk_018000.string_01DA28][END]","[DEF] [NAM:0]は[N][PAL:2] ┌発明の友 レベル[NUM:2,5F0]┘[PAL:0]の[N] 本を 読みかえした[FIN][STR:@string_01DADA][END]"," HERONAM reads
-""Inventor's Friend
- Level ˮ.
+7B2AA,7B181,"[DEF] [NAM:0] reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[FIN][STR:@chunk_018000.string_01DA28][END]","[DEF] [NAM:0]は[N][PAL:2] 「発明の友 レベル[NUM:2,5F0]」[PAL:0]の[N] 本を 読みかえした[FIN][STR:@string_01DADA][END]"," HERONAM reads
+“Inventor's Friend
+ Level ”.
 
 "," HERONAMは
- ┌発明の友 レベル┘の
+ 「発明の友 レベル」の
  本を 読みかえした
 
 ",,
-7D944,7D310,"[DEF]This is Dr.Einst, the[N]great inventor.[N]I'm not in right now.[FIN]Leave a message [N]after the beep.[N][PAU:3C][N][PAL:3]Beeeeeep![PAL:0][END]",[DEF]こちら 神樣こと[N]天才発明家 ペッパーです[N]ただいま留守にしております[FIN]ご用の方は 発信音の後[N]メッセージを入れてください˳[N][PAU:3C][N][PAL:3]ぴーーーーーーーーーーーーっ[PAL:0][END],"This is Dr.Einst, the
+7D944,7D310,"[DEF]This is Dr.Einst, the[N]great inventor.[N]I'm not in right now.[FIN]Leave a message [N]after the beep.[N][PAU:3C][N][PAL:3]Beeeeeep![PAL:0][END]",[DEF]こちら 神様こと[N]天才発明家 ペッパーです[N]ただいま留守にしております[FIN]ご用の方は 発信音の後[N]メッセージを入れてください。[N][PAU:3C][N][PAL:3]ぴーーーーーーーーーーーーっ[PAL:0][END],"This is Dr.Einst, the
 great inventor.
 I'm not in right now.
 
 Leave a message 
 after the beep.
 
-Beeeeeep!","こちら 神樣こと
+Beeeeeep!","こちら 神様こと
 天才発明家 ペッパーです
 ただいま留守にしております
 
 ご用の方は 発信音の後
-メッセージを入れてください˳
+メッセージを入れてください。
 
 ぴーーーーーーーーーーーーっ",,
-7D9A6,7D37C,[DEF]So this is the way the[N]Shaman hears the[N]words of the Deity![FIN][PAL:2]...Hmmm?[FIN][PAL:2]The Deity's voice sounds[N]so young today! Must[N]be because of the[N]sacrifice.[END],[DEF]はいはい こちら[N]村一番えらい きとう師![N]神樣の言うこと 何でもきく![FIN]···あれ?[N][PAU:14]神樣 今日とても声若い![N]きっと いけにえのせい![N]とても いいこと![END],"So this is the way the
+7D9A6,7D37C,[DEF]So this is the way the[N]Shaman hears the[N]words of the Deity![FIN][PAL:2]...Hmmm?[FIN][PAL:2]The Deity's voice sounds[N]so young today! Must[N]be because of the[N]sacrifice.[END],[DEF]はいはい こちら[N]村一番えらい きとう師![N]神様の言うこと 何でもきく![FIN]・・・あれ?[N][PAU:14]神様 今日とても声若い![N]きっと いけにえのせい![N]とても いいこと![END],"So this is the way the
 Shaman hears the
 words of the Deity!
 
@@ -1029,15 +1029,15 @@ so young today! Must
 be because of the
 sacrifice.","はいはい こちら
 村一番えらい きとう師!
-神樣の言うこと 何でもきく!
+神様の言うこと 何でもきく!
 
-···あれ?
-神樣 今日とても声若い!
+・・・あれ?
+神様 今日とても声若い!
 きっと いけにえのせい!
 とても いいこと!",,
-7DA2A,7D3DD,[DEF] ...........[N] .....No response.[END],[DEF] ···········[N] ·····応答がない˳[END]," ...........
- .....No response."," ···········
- ·····応答がない˳",,
+7DA2A,7D3DD,[DEF] ...........[N] .....No response.[END],[DEF] ・・・・・・・・・・・[N] ・・・・・応答がない。[END]," ...........
+ .....No response."," ・・・・・・・・・・・
+ ・・・・・応答がない。",,
 7DE19,7D7A4,[DEF][N]Squeak! Squeak![END],[DEF][N]チュウ チュウ[END],"
 Squeak! Squeak!","
 チュウ チュウ",,
@@ -1163,7 +1163,7 @@ Squeak! Squeak!","
 8DFB7,6F9D4,     River      ,   河原,     River      ,   河原,,
 8DFC8,6F9DC,   Cave Mouth   ,  どうくつ入口,   Cave Mouth   ,  どうくつ入口,,
 8DFD9,6F9E7,      Cave      ,   どうくつ,      Cave      ,   どうくつ,,
-8DFEA,6F9EF,    Base Ent.   , ハッカー幽地入口,    Base Ent.   , ハッカー幽地入口,,
+8DFEA,6F9EF,    Base Ent.   , ハッカー基地入口,    Base Ent.   , ハッカー基地入口,,
 8DFFB,6F9FF,      Mine      ,  さいくつ所,      Mine      ,  さいくつ所,,
 8E00C,6FA08,   Rail Stop    , トロッコ停車場,   Rail Stop    , トロッコ停車場,,
 8E01D,6FA16,       HQ       ,   司令室,       HQ       ,   司令室,,
@@ -1178,7 +1178,7 @@ Squeak! Squeak!","
 8E0B6,6FA73,   Lower Room   ,    地下室,   Lower Room   ,    地下室,,
 8E0C7,6FA7E,  Clock Tower   ,    時計塔,  Clock Tower   ,    時計塔,,
 8E0D8,6FA89,    Tower Ent.  ,  時計塔入口,    Tower Ent.  ,  時計塔入口,,
-8E0E9,6FA96,   Tombstone    , ご先祖樣のお墓,   Tombstone    , ご先祖樣のお墓,,
+8E0E9,6FA96,   Tombstone    , ご先祖様のお墓,   Tombstone    , ご先祖様のお墓,,
 8E0FA,6FAA3,  Chicken Farm  ,  にわとり農場,  Chicken Farm  ,  にわとり農場,,
 8E10B,6FAAE,      Pier      ,   船着場,      Pier      ,   船着場,,
 8E11C,6FAB8,    Village     ,   密林の村,    Village     ,   密林の村,,
@@ -1198,23 +1198,23 @@ Squeak! Squeak!","
 8E20A,6FB5C,  Volcano Cave  ,  火山どうくつ,  Volcano Cave  ,  火山どうくつ,,
 8E21B,6FB67,     Inlet      ,  秘密のいりえ,     Inlet      ,  秘密のいりえ,,
 8E22C,6FB72,     Shrine     ,   しんでん,     Shrine     ,   しんでん,,
-8E23D,6FB7A,  Quake Device  ,  地震発生裝置,  Quake Device  ,  地震発生裝置,,
+8E23D,6FB7A,  Quake Device  ,  地震発生装置,  Quake Device  ,  地震発生装置,,
 8E24E,6FB89,   Isle Shop    ,南の島のなんでも屋,   Isle Shop    ,南の島のなんでも屋,,
 8E25F,6FB96,     Tunnel     ,   下水路,     Tunnel     ,   下水路,,
-8E270,6FBA0,   Reception    ,  町長會受付,   Reception    ,  町長會受付,,
+8E270,6FBA0,   Reception    ,  町長舎受付,   Reception    ,  町長舎受付,,
 8E281,6FBAD,  Mayor's Room  ,   町長室,  Mayor's Room  ,   町長室,,
-8E292,6FBB7, Mayor's House  ,   町長會, Mayor's House  ,   町長會,,
+8E292,6FBB7, Mayor's House  ,   町長舎, Mayor's House  ,   町長舎,,
 8E2A3,6FBC1,  Snow Harbor   ,   雪山港,  Snow Harbor   ,   雪山港,,
 8E2B4,6FBCB,    Snow Mt.    ,    雪山,    Snow Mt.    ,    雪山,,
-8E2C5,6FBD4,    Base Ent.   ,ハッカー航空幽地入口,    Base Ent.   ,ハッカー航空幽地入口,,
-8E2D6,6FBE7,    Air Base    , ハッカー航空幽地,    Air Base    , ハッカー航空幽地,,
+8E2C5,6FBD4,    Base Ent.   ,ハッカー航空基地入口,    Base Ent.   ,ハッカー航空基地入口,,
+8E2D6,6FBE7,    Air Base    , ハッカー航空基地,    Air Base    , ハッカー航空基地,,
 8E2E7,6FBF7,  Design Room   ,   設計室,  Design Room   ,   設計室,,
 8E2F8,6FC01,  Fortress Ent. , ハッカー要塞入口,  Fortress Ent. , ハッカー要塞入口,,
 8E309,6FC11,    Fortress    ,  ハッカー要塞,    Fortress    ,  ハッカー要塞,,
 8E31A,6FC1E,    War Room    ,   作戦室,    War Room    ,   作戦室,,
-8E32B,6FC28,   Dr.G's Lab   , ドクターG実驗室,   Dr.G's Lab   , ドクターG実驗室,,
+8E32B,6FC28,   Dr.G's Lab   , ドクターG実験室,   Dr.G's Lab   , ドクターG実験室,,
 8E33C,6FC37,   Waterworks   ,  水路操作室,   Waterworks   ,  水路操作室,,
-8E34D,6FC44,  Meeting Room  ,   会誄室,  Meeting Room  ,   会誄室,,
+8E34D,6FC44,  Meeting Room  ,   会議室,  Meeting Room  ,   会議室,,
 8E35E,6FC4E,  Prison Cell   ,  かんきん部屋,  Prison Cell   ,  かんきん部屋,,
 8E36F,6FC59,       HQ       ,   司令室,       HQ       ,   司令室,,
 8E380,6FC63,   Laser Room   ,  レーザー室,   Laser Room   ,  レーザー室,,
@@ -1241,20 +1241,20 @@ Squeak! Squeak!","
 8E4E5,6FD71,  Trash Chute   ,  ゴミ処理場,  Trash Chute   ,  ゴミ処理場,,
 8E4F6,6FD7E,  Engine Room   , エンジンルーム,  Engine Room   , エンジンルーム,,
 8E507,6FD89,   Fort. Room   , 宇宙要塞中心部,   Fort. Room   , 宇宙要塞中心部,,
-8E518,6FD99,[DEF]...Ah! A mouse![N]Wait![END],[DEF]···あっ!ねずみだっ![N]こいつぅ まてーっ![END],"...Ah! A mouse!
-Wait!","···あっ!ねずみだっ!
+8E518,6FD99,[DEF]...Ah! A mouse![N]Wait![END],[DEF]・・・あっ!ねずみだっ![N]こいつぅ まてーっ![END],"...Ah! A mouse!
+Wait!","・・・あっ!ねずみだっ!
 こいつぅ まてーっ!",,
-8E52F,6FDB4,[DEF]Mice are cute.[END],[DEF]ネズミかぁ かわいいなあ˳[END],Mice are cute.,ネズミかぁ かわいいなあ˳,,
-8E55F,6FDE0,[DEF] The way is blocked by[N] fallen rocks...[WAI][DES],[DEF] くずれた岩で[N] 道が ふさがれている···˳[WAI][DES]," The way is blocked by
+8E52F,6FDB4,[DEF]Mice are cute.[END],[DEF]ネズミかぁ かわいいなあ。[END],Mice are cute.,ネズミかぁ かわいいなあ。,,
+8E55F,6FDE0,[DEF] The way is blocked by[N] fallen rocks...[WAI][DES],[DEF] くずれた岩で[N] 道が ふさがれている・・・。[WAI][DES]," The way is blocked by
  fallen rocks..."," くずれた岩で
- 道が ふさがれている···˳",,
-8E58A,6FDFD,[DEF] It's locked...[WAI][DES],[DEF] カギが かけられている···˳[WAI][DES], It's locked..., カギが かけられている···˳,,
-984F4,9847B,[DEF]Of course nothing is[N]certain in life. I learned[N]a lot. Ha ha.[END],ががそががぐ2[B0]技こぐB[95][84]ぐる[8A][84]ぐ▐ぐ[97]報ぐぽ[9A][84]ぅ[DEF]やっぱり 世の中には[N]おいしい話はないってことだね[N]勉強になったよ とほほ˳[END],"Of course nothing is
+ 道が ふさがれている・・・。",,
+8E58A,6FDFD,[DEF] It's locked...[WAI][DES],[DEF] カギが かけられている・・・。[WAI][DES], It's locked..., カギが かけられている・・・。,,
+984F4,9847B,[DEF]Of course nothing is[N]certain in life. I learned[N]a lot. Ha ha.[END],ががそががぐ2[B0]技こぐB[95][84]ぐる[8A][84]ぐ▐ぐ[97]報ぐぽ[9A][84]ぅ[DEF]やっぱり 世の中には[N]おいしい話はないってことだね[N]勉強になったよ とほほ。[END],"Of course nothing is
 certain in life. I learned
 a lot. Ha ha.","ががそががぐ2技こぐBぐるぐ▐ぐ報ぐぽぅやっぱり 世の中には
 おいしい話はないってことだね
-勉強になったよ とほほ˳",,
-9F113,9ED1E,[DEF] The door is closed tight.[END],[DEF] とびらは かたくとざされている˳[END], The door is closed tight., とびらは かたくとざされている˳,,
+勉強になったよ とほほ。",,
+9F113,9ED1E,[DEF] The door is closed tight.[END],[DEF] とびらは かたくとざされている。[END], The door is closed tight., とびらは かたくとざされている。,,
 9F25C,9EE60,[DEF][N] The hatch is closed![END],[DEF][N] ハッチが しまっている![END],"
  The hatch is closed!","
  ハッチが しまっている!",,
@@ -1271,29 +1271,29 @@ A8A99,A8A03,[DEF][PAL:2] Tool Shop.[N][PAL:0] Opening soon![END],[DEF][PAL:2] �
 A8AB9,A8A24,[DEF][PAL:2] Tool Shop.[N][PAL:0] Open today!![END],[DEF][PAL:2] 町の道具屋[N][PAL:0] 本日オープン!![END]," Tool Shop.
  Open today!!"," 町の道具屋
  本日オープン!!",,
-A8AD8,A8A42,[DEF][PAL:2] Mayor's House Fund Drive![N][PAL:0] Your loyalty will[N] build a new town.[N][PAU:1E]        Building Committee[END],[DEF][PAL:2] 町長會建設ボ金 受付中![N][PAL:0] あなたの まごころが[N] 新しい町を 作りあげます[N][PAU:1E]   ┌たのしい町づくり委員会┘[END]," Mayor's House Fund Drive!
+A8AD8,A8A42,[DEF][PAL:2] Mayor's House Fund Drive![N][PAL:0] Your loyalty will[N] build a new town.[N][PAU:1E]        Building Committee[END],[DEF][PAL:2] 町長舎建設ボ金 受付中![N][PAL:0] あなたの まごころが[N] 新しい町を 作りあげます[N][PAU:1E]   「たのしい町づくり委員会」[END]," Mayor's House Fund Drive!
  Your loyalty will
  build a new town.
-        Building Committee"," 町長會建設ボ金 受付中!
+        Building Committee"," 町長舎建設ボ金 受付中!
  あなたの まごころが
  新しい町を 作りあげます
-   ┌たのしい町づくり委員会┘",,
-A8B30,A8A94,[DEF][PAL:2] Mayor's House Fund Drive![N][PAL:0][N] Details at Building Site[N] To Building Committee[END],[DEF][PAL:2] 町長會建設ボ金 受付中![N][PAL:0][N] くわしいことは町長會建設現場前[N] ┌たのしい町づくり委員会┘まで[END]," Mayor's House Fund Drive!
+   「たのしい町づくり委員会」",,
+A8B30,A8A94,[DEF][PAL:2] Mayor's House Fund Drive![N][PAL:0][N] Details at Building Site[N] To Building Committee[END],[DEF][PAL:2] 町長舎建設ボ金 受付中![N][PAL:0][N] くわしいことは町長舎建設現場前[N] 「たのしい町づくり委員会」まで[END]," Mayor's House Fund Drive!
 
  Details at Building Site
- To Building Committee"," 町長會建設ボ金 受付中!
+ To Building Committee"," 町長舎建設ボ金 受付中!
 
- くわしいことは町長會建設現場前
- ┌たのしい町づくり委員会┘まで",,
-A8B7A,A8AE1,[DEF] Mayor's House is finished.[N][::] Fund drive over.[N] Thanks for your help.[PAU:1E]        Building Committee[END],[DEF] 町長會の 完成にともない[N][::] ボ金の受付は しめきりました[N] ご協力ありがとうございました[PAU:1E]   ┌たのしい町づくり委員会┘[END]," Mayor's House is finished.
+ くわしいことは町長舎建設現場前
+ 「たのしい町づくり委員会」まで",,
+A8B7A,A8AE1,[DEF] Mayor's House is finished.[N][::] Fund drive over.[N] Thanks for your help.[PAU:1E]        Building Committee[END],[DEF] 町長舎の 完成にともない[N][::] ボ金の受付は しめきりました[N] ご協力ありがとうございました[PAU:1E]   「たのしい町づくり委員会」[END]," Mayor's House is finished.
  Fund drive over.
- Thanks for your help.        Building Committee"," 町長會の 完成にともない
+ Thanks for your help.        Building Committee"," 町長舎の 完成にともない
  ボ金の受付は しめきりました
- ご協力ありがとうございました   ┌たのしい町づくり委員会┘",,
-A8BCA,A8B32,[DEF][PAL:2] Mayor's Building Fund[N] Goal Achieved![FIN][PAL:0][JMP:&string_0A8B7A+M],[DEF][PAL:2] 町長會建設ボ金 目標達成![N][PAL:0][JMP:&string_0A8AE1+M]," Mayor's Building Fund
+ ご協力ありがとうございました   「たのしい町づくり委員会」",,
+A8BCA,A8B32,[DEF][PAL:2] Mayor's Building Fund[N] Goal Achieved![FIN][PAL:0][JMP:&string_0A8B7A+M],[DEF][PAL:2] 町長舎建設ボ金 目標達成![N][PAL:0][JMP:&string_0A8AE1+M]," Mayor's Building Fund
  Goal Achieved!
 
-"," 町長會建設ボ金 目標達成!
+"," 町長舎建設ボ金 目標達成!
 ",,
 A8BF3,A8B55,[DEF] An unknown [PAL:2]theft ring[PAL:0][N] has been active here.[N][PAU:1E] Lock your doors[N] when you go out.[END],[DEF] 近辺で 正体不明の[PAL:2]とうぞく団[PAL:0]の[N] 動きが 活発になっています[N][PAU:1E] おでかけのさいは[N] ひと声かけて カギかけて[END]," An unknown theft ring
  has been active here.
@@ -1302,14 +1302,14 @@ A8BF3,A8B55,[DEF] An unknown [PAL:2]theft ring[PAL:0][N] has been active here.[N
  動きが 活発になっています
  おでかけのさいは
  ひと声かけて カギかけて",,
-AA15D,AA049,"[DEF]...........[N][PAU:1E]...Hmmm, no good.[N]I can't give you[N]this......[PAU:1E]Hmmm...[END]",[DEF]·············[N][PAU:1E]···うーん だめだぁ[N]お前にこれを わたすわけには[N]いかない······[PAU:1E]うーん˳[END],"...........
+AA15D,AA049,"[DEF]...........[N][PAU:1E]...Hmmm, no good.[N]I can't give you[N]this......[PAU:1E]Hmmm...[END]",[DEF]・・・・・・・・・・・・・[N][PAU:1E]・・・うーん だめだぁ[N]お前にこれを わたすわけには[N]いかない・・・・・・[PAU:1E]うーん。[END],"...........
 ...Hmmm, no good.
 I can't give you
-this......Hmmm...","·············
-···うーん だめだぁ
+this......Hmmm...","・・・・・・・・・・・・・
+・・・うーん だめだぁ
 お前にこれを わたすわけには
-いかない······うーん˳",,
-AA19C,AA08B,"[DEF][TPL:11]Huh!?[N][PAU:1E]The same face as me?[N][PAU:28]...Will[PAU:1E] you...[FIN]Do me a favor![N]That [TPL:1A],[N]please stop him.[FIN]This [PAL:2]Gateau[PAL:0], the [N][TPL:0] - [N]he must never know...[FIN]Listen, you're the only one[N]I can ask.[N][PAU:1E]If he gets the [TPL:0],[N]no telling what he'll do.[END]",[DEF][TPL:11]えっ!?[N][PAU:1E]ぼ·ボクと同じかお?[N][PAU:28]···そうか[PAU:1E] 君が···[FIN]き·きみっ たのみがあるんだ![N]あの [TPL:1A]を止めてほしいんだ[FIN]どうしても[PAL:2]ガトー[PAL:0]という男に[N][TPL:0]のことを[N]知らせたくないんだ···[FIN]いきなりで おどろくだろうけど[N]君しか たのめる人がいないんだ[N][PAU:1E]あの男が[TPL:0]を手にしたら[N]何をしでかすか わからない˳[END],"Rask:
+いかない・・・・・・うーん。",,
+AA19C,AA08B,"[DEF][TPL:11]Huh!?[N][PAU:1E]The same face as me?[N][PAU:28]...Will[PAU:1E] you...[FIN]Do me a favor![N]That [TPL:1A],[N]please stop him.[FIN]This [PAL:2]Gateau[PAL:0], the [N][TPL:0] - [N]he must never know...[FIN]Listen, you're the only one[N]I can ask.[N][PAU:1E]If he gets the [TPL:0],[N]no telling what he'll do.[END]",[DEF][TPL:11]えっ!?[N][PAU:1E]ぼ・ボクと同じかお?[N][PAU:28]・・・そうか[PAU:1E] 君が・・・[FIN]き・きみっ たのみがあるんだ![N]あの [TPL:1A]を止めてほしいんだ[FIN]どうしても[PAL:2]ガトー[PAL:0]という男に[N][TPL:0]のことを[N]知らせたくないんだ・・・[FIN]いきなりで おどろくだろうけど[N]君しか たのめる人がいないんだ[N][PAU:1E]あの男が[TPL:0]を手にしたら[N]何をしでかすか わからない。[END],"Rask:
 Huh!?
 The same face as me?
 ...Will you...
@@ -1327,21 +1327,21 @@ I can ask.
 If he gets the Tetron,
 no telling what he'll do.","ラスク:
 えっ!?
-ぼ·ボクと同じかお?
-···そうか 君が···
+ぼ・ボクと同じかお?
+・・・そうか 君が・・・
 
-き·きみっ たのみがあるんだ!
+き・きみっ たのみがあるんだ!
 あの ロボットを止めてほしいんだ
 
 どうしてもガトーという男に
 ティアトロンのことを
-知らせたくないんだ···
+知らせたくないんだ・・・
 
 いきなりで おどろくだろうけど
 君しか たのめる人がいないんだ
 あの男がティアトロンを手にしたら
-何をしでかすか わからない˳",,
-AA262,AA142,[DEF][TPL:11]I saw a woman and strange[N]people at the cave.[N][PAL:2][NAM:0]![PAL:0]...I heard.[FIN]Then they attacked.[N]They thought I was you.[N][PAU:1E]...But that woman[PAU:1E] and the[N][TPL:0]...[END],[DEF][TPL:11]河原のどうくつを步いてたら[N]女の人と 変なやつらがあらわれて[N][PAL:2][NAM:0]![PAL:0]···って言って[FIN]あとは もうボロボロさ[N]ボクを 君とまちがえたのかな[N][PAU:1E]···でも あの女[PAU:1E] なんで[N][TPL:0]のことを···˳[END],"Rask:
+何をしでかすか わからない。",,
+AA262,AA142,[DEF][TPL:11]I saw a woman and strange[N]people at the cave.[N][PAL:2][NAM:0]![PAL:0]...I heard.[FIN]Then they attacked.[N]They thought I was you.[N][PAU:1E]...But that woman[PAU:1E] and the[N][TPL:0]...[END],[DEF][TPL:11]河原のどうくつを歩いてたら[N]女の人と 変なやつらがあらわれて[N][PAL:2][NAM:0]![PAL:0]・・・って言って[FIN]あとは もうボロボロさ[N]ボクを 君とまちがえたのかな[N][PAU:1E]・・・でも あの女[PAU:1E] なんで[N][TPL:0]のことを・・・。[END],"Rask:
 I saw a woman and strange
 people at the cave.
 HERONAM!...I heard.
@@ -1350,22 +1350,22 @@ Then they attacked.
 They thought I was you.
 ...But that woman and the
 Tetron...","ラスク:
-河原のどうくつを步いてたら
+河原のどうくつを歩いてたら
 女の人と 変なやつらがあらわれて
-HERONAM!···って言って
+HERONAM!・・・って言って
 
 あとは もうボロボロさ
 ボクを 君とまちがえたのかな
-···でも あの女 なんで
-ティアトロンのことを···˳",,
-AA2D8,AA1B9,"[DEF][TPL:11]I worry about her, but[N]Gateau is more dangerous.[N]Please, stop him![END]",[DEF][TPL:11]あの女のことも 気になるけど[N]ガトーの方が もっと危険だ[N]たのむ!ガトーを 止めてくれ˳[END],"Rask:
+・・・でも あの女 なんで
+ティアトロンのことを・・・。",,
+AA2D8,AA1B9,"[DEF][TPL:11]I worry about her, but[N]Gateau is more dangerous.[N]Please, stop him![END]",[DEF][TPL:11]あの女のことも 気になるけど[N]ガトーの方が もっと危険だ[N]たのむ!ガトーを 止めてくれ。[END],"Rask:
 I worry about her, but
 Gateau is more dangerous.
 Please, stop him!","ラスク:
 あの女のことも 気になるけど
 ガトーの方が もっと危険だ
-たのむ!ガトーを 止めてくれ˳",,
-AA317,AA1F3,"[DEF][TPL:11]We meet again.[N][PAU:1E]I know, the [TPL:0][N]was stolen by Gateau.[FIN]I have a favor to ask.[N]Follow Cookie,[N]and stop Gateau.[FIN]You're the only one who[N]can stop Gateau...[N]If you don't, something[N]awful will happen.[END]",[DEF][TPL:11]やあ また会えたね[N][PAU:1E]知っているよ [TPL:0]は[N]ガトーに とられたんだろう?[FIN]もう一度 君にたのみがあるんだ[N]ミルフィの後を追って[N]ガトーを止めてほしいんだ[FIN]ガトーを 止められるのは[N]君しかいないんだ···[N]今のうちに ガトーを止めないと[N]大変なことになる···˳[END],"Rask:
+たのむ!ガトーを 止めてくれ。",,
+AA317,AA1F3,"[DEF][TPL:11]We meet again.[N][PAU:1E]I know, the [TPL:0][N]was stolen by Gateau.[FIN]I have a favor to ask.[N]Follow Cookie,[N]and stop Gateau.[FIN]You're the only one who[N]can stop Gateau...[N]If you don't, something[N]awful will happen.[END]",[DEF][TPL:11]やあ また会えたね[N][PAU:1E]知っているよ [TPL:0]は[N]ガトーに とられたんだろう?[FIN]もう一度 君にたのみがあるんだ[N]ミルフィの後を追って[N]ガトーを止めてほしいんだ[FIN]ガトーを 止められるのは[N]君しかいないんだ・・・[N]今のうちに ガトーを止めないと[N]大変なことになる・・・。[END],"Rask:
 We meet again.
 I know, the Tetron
 was stolen by Gateau.
@@ -1387,20 +1387,20 @@ awful will happen.","ラスク:
 ガトーを止めてほしいんだ
 
 ガトーを 止められるのは
-君しかいないんだ···
+君しかいないんだ・・・
 今のうちに ガトーを止めないと
-大変なことになる···˳",,
-AA3BE,AA292,"[DEF]We've only just met,[N]but I feel as if I [N]know you well.[END]",[DEF]会って 間もないのに[N]こんなことたのむなんて 変だよね[N]でも ボクは君のことを[N]とても知ってるような気がするんだ˳[END],"We've only just met,
+大変なことになる・・・。",,
+AA3BE,AA292,"[DEF]We've only just met,[N]but I feel as if I [N]know you well.[END]",[DEF]会って 間もないのに[N]こんなことたのむなんて 変だよね[N]でも ボクは君のことを[N]とても知ってるような気がするんだ。[END],"We've only just met,
 but I feel as if I 
 know you well.","会って 間もないのに
 こんなことたのむなんて 変だよね
 でも ボクは君のことを
-とても知ってるような気がするんだ˳",,
-AA3EA,AA2D5,[DEF][TPL:11][DLY:6]....Uhhn... [NXT],[DEF][TPL:11][DLY:6]···········うーん[NXT],"Rask:
+とても知ってるような気がするんだ。",,
+AA3EA,AA2D5,[DEF][TPL:11][DLY:6]....Uhhn... [NXT],[DEF][TPL:11][DLY:6]・・・・・・・・・・・うーん[NXT],"Rask:
 ....Uhhn... ","ラスク:
-···········うーん",,
+・・・・・・・・・・・うーん",,
 AA3FC,AA2EB,[DLY:0],[DLY:0],,,,
-AA3FE,AA2ED,"[DEF][TPL:11]...Na...[PAU:32]Napoleon?[FIN][TPL:C]You're awake![N][PAU:1E]Yes, it's me,[N]Napoleon![FIN]What have you been doing?[N]What's happened?[N]Please tell me.[NXT]",[DEF][TPL:11]···な·[PAU:32]ナポレオン?[FIN][TPL:C]気づかれましたか ラスク樣![N][PAU:1E]そうです!わたしです[N]ナポレオンで ございます![FIN]いったい どうなされたのですか?[N]なにがあったのか[N]ナポレオンに 話して[N]くださいませんか?[NXT],"Rask:
+AA3FE,AA2ED,"[DEF][TPL:11]...Na...[PAU:32]Napoleon?[FIN][TPL:C]You're awake![N][PAU:1E]Yes, it's me,[N]Napoleon![FIN]What have you been doing?[N]What's happened?[N]Please tell me.[NXT]",[DEF][TPL:11]・・・な・[PAU:32]ナポレオン?[FIN][TPL:C]気づかれましたか ラスク様![N][PAU:1E]そうです!わたしです[N]ナポレオンで ございます![FIN]いったい どうなされたのですか?[N]なにがあったのか[N]ナポレオンに 話して[N]くださいませんか?[NXT],"Rask:
 ...Na...Napoleon?
 
 Napoleon:
@@ -1411,10 +1411,10 @@ Napoleon!
 What have you been doing?
 What's happened?
 Please tell me.","ラスク:
-···な·ナポレオン?
+・・・な・ナポレオン?
 
 ナポレオン:
-気づかれましたか ラスク樣!
+気づかれましたか ラスク様!
 そうです!わたしです
 ナポレオンで ございます!
 
@@ -1422,7 +1422,7 @@ Please tell me.","ラスク:
 なにがあったのか
 ナポレオンに 話して
 くださいませんか?",,
-AA45A,AA364,[TPL:11]The ship...[PAU:1E] went out[N][PAU:1E]of control [PAU:1E]and [N]fell into a cave...[N]What about your ship?[FIN]I left a blueprint of[N]the new engine in there.[N][PAU:1E]...OK...[PAU:14] Then... [N][PAU:14]A... [PAU:1E][PAL:3]Woman[PAL:0] came...[NXT],[TPL:11]宇宙船が···[PAU:1E]急に暴走しはじめた[N][PAU:1E]そして [PAU:1E]どうくつの中に落ちて···[N][PAU:1E]ああ そういえば[N]宇宙船は どうなったんだろう?[FIN]あの中には 開発中のエンジンの[N]設計図とか 入れっぱなしだったなあ[N][PAU:1E]···そうだ···[PAU:14]そしたら···[N][PAU:14]そこへ···[PAU:1E][PAL:3]女[PAL:0]が きて···[NXT],"Rask:
+AA45A,AA364,[TPL:11]The ship...[PAU:1E] went out[N][PAU:1E]of control [PAU:1E]and [N]fell into a cave...[N]What about your ship?[FIN]I left a blueprint of[N]the new engine in there.[N][PAU:1E]...OK...[PAU:14] Then... [N][PAU:14]A... [PAU:1E][PAL:3]Woman[PAL:0] came...[NXT],[TPL:11]宇宙船が・・・[PAU:1E]急に暴走しはじめた[N][PAU:1E]そして [PAU:1E]どうくつの中に落ちて・・・[N][PAU:1E]ああ そういえば[N]宇宙船は どうなったんだろう?[FIN]あの中には 開発中のエンジンの[N]設計図とか 入れっぱなしだったなあ[N][PAU:1E]・・・そうだ・・・[PAU:14]そしたら・・・[N][PAU:14]そこへ・・・[PAU:1E][PAL:3]女[PAL:0]が きて・・・[NXT],"Rask:
 The ship... went out
 of control and 
 fell into a cave...
@@ -1432,16 +1432,16 @@ I left a blueprint of
 the new engine in there.
 ...OK... Then... 
 A... Woman came...","ラスク:
-宇宙船が···急に暴走しはじめた
-そして どうくつの中に落ちて···
+宇宙船が・・・急に暴走しはじめた
+そして どうくつの中に落ちて・・・
 ああ そういえば
 宇宙船は どうなったんだろう?
 
 あの中には 開発中のエンジンの
 設計図とか 入れっぱなしだったなあ
-···そうだ···そしたら···
-そこへ···女が きて···",,
-AA4FB,AA40E,[DEF]Ah![PAU:1E] She stole[N][PAU:1E]the [TPL:0]![N]We gotta go!![FIN][TPL:C]I see! But you[N][PAU:1E]have to take it[N]easy now...[FIN]I'll get[N]the [TPL:0][N]back for you.[FIN]I'll go tell Cookie and[N]Gateau right away.[N]I'll be back![NXT],[DEF]そうだ![PAU:1E]こうしてはいられない![N][PAU:1E]女に [TPL:0]を[N]うばわれてしまったんだ![FIN][TPL:C]わかりました!ラスク樣[N][PAU:1E]しかし 今 ラスク樣は[N]お休みに ならなければ···[FIN]この ナポレオンめが[N]かならずや [TPL:0]を[N]とり返してまいりましょう[FIN]とりあえず ミルフィ樣と[N]ガトー樣に このことを[N]つたえてまいります[N]また もどってまいります˳[NXT],"Ah! She stole
+・・・そうだ・・・そしたら・・・
+そこへ・・・女が きて・・・",,
+AA4FB,AA40E,[DEF]Ah![PAU:1E] She stole[N][PAU:1E]the [TPL:0]![N]We gotta go!![FIN][TPL:C]I see! But you[N][PAU:1E]have to take it[N]easy now...[FIN]I'll get[N]the [TPL:0][N]back for you.[FIN]I'll go tell Cookie and[N]Gateau right away.[N]I'll be back![NXT],[DEF]そうだ![PAU:1E]こうしてはいられない![N][PAU:1E]女に [TPL:0]を[N]うばわれてしまったんだ![FIN][TPL:C]わかりました!ラスク様[N][PAU:1E]しかし 今 ラスク様は[N]お休みに ならなければ・・・[FIN]この ナポレオンめが[N]かならずや [TPL:0]を[N]とり返してまいりましょう[FIN]とりあえず ミルフィ様と[N]ガトー様に このことを[N]つたえてまいります[N]また もどってまいります。[NXT],"Ah! She stole
 the Tetron!
 We gotta go!!
 
@@ -1461,19 +1461,19 @@ I'll be back!","そうだ!こうしてはいられない!
 うばわれてしまったんだ!
 
 ナポレオン:
-わかりました!ラスク樣
-しかし 今 ラスク樣は
-お休みに ならなければ···
+わかりました!ラスク様
+しかし 今 ラスク様は
+お休みに ならなければ・・・
 
 この ナポレオンめが
 かならずや ティアトロンを
 とり返してまいりましょう
 
-とりあえず ミルフィ樣と
-ガトー樣に このことを
+とりあえず ミルフィ様と
+ガトー様に このことを
 つたえてまいります
-また もどってまいります˳",,
-AA58D,AA4C7,"[DEF][TPL:11][DLY:1]...Gateau...?[N][PAU:28]Gateau is here?[FIN]Wait, Napoleon![N][PAU:1E]Don't tell Gateau![N]Napoleon! Don't go![N][PAU:28][DLY:6]Oh, no...[DLY:0][END]",[DEF][TPL:11][DLY:1]···ガトー···?[N][PAU:28]ガトーも 来ているのか···?[FIN]待てよ ナポレオン![N][PAU:1E]ガトーに 知らせてはいけない![N]ナポレオン!行くな···[N][PAU:28][DLY:6]う···い·いたたた···˳[DLY:0][END],"Rask:
+また もどってまいります。",,
+AA58D,AA4C7,"[DEF][TPL:11][DLY:1]...Gateau...?[N][PAU:28]Gateau is here?[FIN]Wait, Napoleon![N][PAU:1E]Don't tell Gateau![N]Napoleon! Don't go![N][PAU:28][DLY:6]Oh, no...[DLY:0][END]",[DEF][TPL:11][DLY:1]・・・ガトー・・・?[N][PAU:28]ガトーも 来ているのか・・・?[FIN]待てよ ナポレオン![N][PAU:1E]ガトーに 知らせてはいけない![N]ナポレオン!行くな・・・[N][PAU:28][DLY:6]う・・・い・いたたた・・・。[DLY:0][END],"Rask:
 ...Gateau...?
 Gateau is here?
 
@@ -1481,14 +1481,14 @@ Wait, Napoleon!
 Don't tell Gateau!
 Napoleon! Don't go!
 Oh, no...","ラスク:
-···ガトー···?
-ガトーも 来ているのか···?
+・・・ガトー・・・?
+ガトーも 来ているのか・・・?
 
 待てよ ナポレオン!
 ガトーに 知らせてはいけない!
-ナポレオン!行くな···
-う···い·いたたた···˳",,
-AA5EE,AA536,"[DEF]Oh, how cute.[END]",[DEF]うわあ ちいさくて かわいいな˳[END],"Oh, how cute.",うわあ ちいさくて かわいいな˳,,
+ナポレオン!行くな・・・
+う・・・い・いたたた・・・。",,
+AA5EE,AA536,"[DEF]Oh, how cute.[END]",[DEF]うわあ ちいさくて かわいいな。[END],"Oh, how cute.",うわあ ちいさくて かわいいな。,,
 C8451,158451,[DEF][TPL:2][NAM:0][PAU:1E] Come here.[END],[DEF][TPL:2][NAM:0][N][PAU:1E]ちょっと きてくれるか?[END],"Akihabara:
 HERONAM Come here.","アキハバラ:
 HERONAM
@@ -1500,18 +1500,18 @@ anything?","ナギサ:
 HERONAM
 おはようの あいさつもしないで
 でかけちゃうの?",,
-C8483,158485,[DF5][TPL:1][NAM:0] Come here.[N]I still need to talk.[END],[DF5][TPL:1][NAM:0]ちょっと きてくれる?[N]まだ 話があるの˳[END],"Nagisa:
+C8483,158485,[DF5][TPL:1][NAM:0] Come here.[N]I still need to talk.[END],[DF5][TPL:1][NAM:0]ちょっと きてくれる?[N]まだ 話があるの。[END],"Nagisa:
 HERONAM Come here.
 I still need to talk.","ナギサ:
 HERONAMちょっと きてくれる?
-まだ 話があるの˳",,
-C84A0,1584A1,[DF5][TPL:1][NAM:0].[N]Quit stalling.[N]Go and see the Mayor.[END],[DF5][TPL:1][NAM:0][N]そっちにはまだ 入っちゃだめよ[N]あとでゆっくり 案内するからね˳[END],"Nagisa:
+まだ 話があるの。",,
+C84A0,1584A1,[DF5][TPL:1][NAM:0].[N]Quit stalling.[N]Go and see the Mayor.[END],[DF5][TPL:1][NAM:0][N]そっちにはまだ 入っちゃだめよ[N]あとでゆっくり 案内するからね。[END],"Nagisa:
 HERONAM.
 Quit stalling.
 Go and see the Mayor.","ナギサ:
 HERONAM
 そっちにはまだ 入っちゃだめよ
-あとでゆっくり 案内するからね˳",,
+あとでゆっくり 案内するからね。",,
 C84C6,1584CB,[DF5][TPL:1]I just tested it.[N][PAU:A]The Transceiver[N]seems to be working.[FIN]Want to save??[N] Yes.[N] Not yet.,[DF5][TPL:1]ふふっ ちょっとためしてみたの[N][PAU:A]トランシーバーは[N]ちゃんと 動いてるみたいね[FIN]ついでに セーブしておいたら?[N] セーブしてみる[N] 今は しなくてもいいや,"Nagisa:
 I just tested it.
 The Transceiver
@@ -1527,15 +1527,15 @@ Want to save??
 ついでに セーブしておいたら?
  セーブしてみる
  今は しなくてもいいや",,
-C8518,158525,[CLR]I see.[N]Take care. Call me if[N]you have any trouble.[END],[CLR]はい わかったわ[N]気をつけていってらっしゃい[N]困ったことがあったら よんでね˳[END],"I see.
+C8518,158525,[CLR]I see.[N]Take care. Call me if[N]you have any trouble.[END],[CLR]はい わかったわ[N]気をつけていってらっしゃい[N]困ったことがあったら よんでね。[END],"I see.
 Take care. Call me if
 you have any trouble.","はい わかったわ
 気をつけていってらっしゃい
-困ったことがあったら よんでね˳",,
-C8540,158550,[CLR][PAU:30]Yes I saved.[N]Take care..[END],[CLR][PAU:30]はい セーブしておいたわ[N]気をつけていってらっしゃい˳[END],"Yes I saved.
+困ったことがあったら よんでね。",,
+C8540,158550,[CLR][PAU:30]Yes I saved.[N]Take care..[END],[CLR][PAU:30]はい セーブしておいたわ[N]気をつけていってらっしゃい。[END],"Yes I saved.
 Take care..","はい セーブしておいたわ
-気をつけていってらっしゃい˳",,
-C8559,158572,"[DF5][TPL:1]You know, [NAM:0].[PAL:2] Kurogane[N][PAL:0]went out for a walk,[N]and hasn't come back...[FIN]I thought your [PAL:2]Father's[N]House [PAL:0]would be a good[N]place to check.[N]Will you look??[END]",[DF5][TPL:1]あのね [NAM:0][N][PAL:2]クロガネ[PAL:0]が さんぽに行ったきり[N]もどってこないの···[FIN]もしかしたら [PAL:2]おとうさまの家[PAL:0]に[N]帰ったんじゃないかと思うんだけど[N]見てきてもらえないかしら?[END],"Nagisa:
+気をつけていってらっしゃい。",,
+C8559,158572,"[DF5][TPL:1]You know, [NAM:0].[PAL:2] Kurogane[N][PAL:0]went out for a walk,[N]and hasn't come back...[FIN]I thought your [PAL:2]Father's[N]House [PAL:0]would be a good[N]place to check.[N]Will you look??[END]",[DF5][TPL:1]あのね [NAM:0][N][PAL:2]クロガネ[PAL:0]が さんぽに行ったきり[N]もどってこないの・・・[FIN]もしかしたら [PAL:2]おとうさまの家[PAL:0]に[N]帰ったんじゃないかと思うんだけど[N]見てきてもらえないかしら?[END],"Nagisa:
 You know, HERONAM. Kurogane
 went out for a walk,
 and hasn't come back...
@@ -1546,12 +1546,12 @@ place to check.
 Will you look??","ナギサ:
 あのね HERONAM
 クロガネが さんぽに行ったきり
-もどってこないの···
+もどってこないの・・・
 
 もしかしたら おとうさまの家に
 帰ったんじゃないかと思うんだけど
 見てきてもらえないかしら?",,
-C85D3,1585D6,"[DF5][TPL:1]Welcome back, [NAM:0].[N]A cute customer[N]is waiting for you.[FIN]He need's to talk to[N]you. He's a[N]well-behaved kid.[END]",[DF5][TPL:1]おかえり [NAM:0][N]かわいい お客さんが[N]與に 来てるわよ[FIN]あなたに 用があるんですって[N]おとなしくて[N]れいぎ正しい いい子ね˳[END],"Nagisa:
+C85D3,1585D6,"[DF5][TPL:1]Welcome back, [NAM:0].[N]A cute customer[N]is waiting for you.[FIN]He need's to talk to[N]you. He's a[N]well-behaved kid.[END]",[DF5][TPL:1]おかえり [NAM:0][N]かわいい お客さんが[N]奥に 来てるわよ[FIN]あなたに 用があるんですって[N]おとなしくて[N]れいぎ正しい いい子ね。[END],"Nagisa:
 Welcome back, HERONAM.
 A cute customer
 is waiting for you.
@@ -1561,12 +1561,12 @@ you. He's a
 well-behaved kid.","ナギサ:
 おかえり HERONAM
 かわいい お客さんが
-與に 来てるわよ
+奥に 来てるわよ
 
 あなたに 用があるんですって
 おとなしくて
-れいぎ正しい いい子ね˳",,
-C862E,15861E,"[DF5][TPL:1]Hello, [NAM:0].[N]A letter came for you.[FIN][PAL:2]Residents - Invitation[N]to tropical South Isle.[N]Setting sail from harbor![N][PAL:0]That's all it said.[END]",[DF5][TPL:1]おかえり [NAM:0][N]あなたあてに 手紙がきてるわよ[FIN][PAL:2]┌ロココ町のみなさまを[N]常夏の南の島へ 無料ご招待![N]港からおむかえの船が出航します┘[N][PAL:0]ですって˳[END],"Nagisa:
+れいぎ正しい いい子ね。",,
+C862E,15861E,"[DF5][TPL:1]Hello, [NAM:0].[N]A letter came for you.[FIN][PAL:2]Residents - Invitation[N]to tropical South Isle.[N]Setting sail from harbor![N][PAL:0]That's all it said.[END]",[DF5][TPL:1]おかえり [NAM:0][N]あなたあてに 手紙がきてるわよ[FIN][PAL:2]「ロココ町のみなさまを[N]常夏の南の島へ 無料ご招待![N]港からおむかえの船が出航します」[N][PAL:0]ですって。[END],"Nagisa:
 Hello, HERONAM.
 A letter came for you.
 
@@ -1577,11 +1577,11 @@ That's all it said.","ナギサ:
 おかえり HERONAM
 あなたあてに 手紙がきてるわよ
 
-┌ロココ町のみなさまを
+「ロココ町のみなさまを
 常夏の南の島へ 無料ご招待!
-港からおむかえの船が出航します┘
-ですって˳",,
-C86A1,158680,"[DF5][TPL:1]Welcome, [NAM:0].[N]I heard you saved the[N]children.[FIN]The Mayor wants you to[N]come to his house. He[N]wants to thank you.[N][PAU:1E]See you later.[END]",[DF5][TPL:1]おかえり [NAM:0][N]子供たちを助けたんですって?[N]町中の うわさよ[FIN]それでね 町長さんが[N]感謝の気持ちを のべたいから[N]町長會にきてほしいって[N][PAU:1E]行ってらっしゃいな˳[END],"Nagisa:
+港からおむかえの船が出航します」
+ですって。",,
+C86A1,158680,"[DF5][TPL:1]Welcome, [NAM:0].[N]I heard you saved the[N]children.[FIN]The Mayor wants you to[N]come to his house. He[N]wants to thank you.[N][PAU:1E]See you later.[END]",[DF5][TPL:1]おかえり [NAM:0][N]子供たちを助けたんですって?[N]町中の うわさよ[FIN]それでね 町長さんが[N]感謝の気持ちを のべたいから[N]町長舎にきてほしいって[N][PAU:1E]行ってらっしゃいな。[END],"Nagisa:
 Welcome, HERONAM.
 I heard you saved the
 children.
@@ -1596,8 +1596,8 @@ See you later.","ナギサ:
 
 それでね 町長さんが
 感謝の気持ちを のべたいから
-町長會にきてほしいって
-行ってらっしゃいな˳",,
+町長舎にきてほしいって
+行ってらっしゃいな。",,
 C8705,1586E5,[DF5][TPL:1]Good morning [NAM:0].[FIN]You look tired from[N]moving. At least[N]everything's unpacked now.[FIN]Today you should[N][PAL:2]pay your respects[PAL:0] to[N]the Mayor.[FIN][JMP:&string_0C8785+M],[DF5][TPL:1]おはよう [NAM:0][N]ひっこしで つかれてたみたいね[N]でも もう全部片づいたわよ[FIN]今日はまず この町の[N][PAL:2]町長さんに おひっこしの[N]あいさつ[PAL:0]をしに行かないとね[FIN][JMP:&string_158744+M],"Nagisa:
 Good morning HERONAM.
 
@@ -1619,7 +1619,7 @@ the Mayor.
 あいさつをしに行かないとね
 
 ",,
-C8785,158744,"[DF5][TPL:1][::]He's in the big building.[N]It is located[N][PAL:2]↑ from here [PAL:0]right now.[FIN]When you're through,[N]come straight back here.[N]Don't wander around.[END]",[DF5][TPL:1][::]町長さんは [PAL:2]外に出て ↑の方の[N]大きなたてもの[PAL:0]の中に いるわよ[FIN]あいさつが終わったら[N]より道してないで[N]おうちに 帰ってらっしゃいね˳[END],"Nagisa:
+C8785,158744,"[DF5][TPL:1][::]He's in the big building.[N]It is located[N][PAL:2]↑ from here [PAL:0]right now.[FIN]When you're through,[N]come straight back here.[N]Don't wander around.[END]",[DF5][TPL:1][::]町長さんは [PAL:2]外に出て ↑の方の[N]大きなたてもの[PAL:0]の中に いるわよ[FIN]あいさつが終わったら[N]より道してないで[N]おうちに 帰ってらっしゃいね。[END],"Nagisa:
 He's in the big building.
 It is located
 ↑ from here right now.
@@ -1632,14 +1632,14 @@ Don't wander around.","ナギサ:
 
 あいさつが終わったら
 より道してないで
-おうちに 帰ってらっしゃいね˳",,
-C87F1,15879B,[DF5][TPL:1]Your father is thinking[N]of going back to the[N]house in the suburbs.[END],[DF5][TPL:1]おとうさまは そろそろ[N]ロココ町郊外のおうちの方に[N]お帰りになるんですって˳[END],"Nagisa:
+おうちに 帰ってらっしゃいね。",,
+C87F1,15879B,[DF5][TPL:1]Your father is thinking[N]of going back to the[N]house in the suburbs.[END],[DF5][TPL:1]おとうさまは そろそろ[N]ロココ町郊外のおうちの方に[N]お帰りになるんですって。[END],"Nagisa:
 Your father is thinking
 of going back to the
 house in the suburbs.","ナギサ:
 おとうさまは そろそろ
 ロココ町郊外のおうちの方に
-お帰りになるんですって˳",,
+お帰りになるんですって。",,
 C8822,1587CC,[DF5][TPL:1]First you have to read[N]this book.[FIN]You can't go out until[N]you're finished![END],[DF5][TPL:1]まずは この本を読まないとね[N]読み終わるまで 外に出ちゃだめよ[N]さあ がんばって![END],"Nagisa:
 First you have to read
 this book.
@@ -1649,14 +1649,14 @@ you're finished!","ナギサ:
 まずは この本を読まないとね
 読み終わるまで 外に出ちゃだめよ
 さあ がんばって!",,
-C8856,1587FF,"[DF5][TPL:1]Did you read it?[N]Come this way, I want[N]to show you something.[END]",[DF5][TPL:1]どう?ちゃんと読めた?[N]じゃあ こっちにいらっしゃい[N]あなたに みせたいものがあるの˳[END],"Nagisa:
+C8856,1587FF,"[DF5][TPL:1]Did you read it?[N]Come this way, I want[N]to show you something.[END]",[DF5][TPL:1]どう?ちゃんと読めた?[N]じゃあ こっちにいらっしゃい[N]あなたに みせたいものがあるの。[END],"Nagisa:
 Did you read it?
 Come this way, I want
 to show you something.","ナギサ:
 どう?ちゃんと読めた?
 じゃあ こっちにいらっしゃい
-あなたに みせたいものがあるの˳",,
-C8885,15882F,[DF5][TPL:1][NAM:0][PAU:28]don't do too much.[FIN]You can't gp out unless[N]your father gives[N]his permission.[END],[DF5][TPL:1][NAM:0][PAU:28] まだ無理しちゃだめよ[N]おとうさまの おゆるしが出るまで[N]おとなしくしなくっちゃ˳[END],"Nagisa:
+あなたに みせたいものがあるの。",,
+C8885,15882F,[DF5][TPL:1][NAM:0][PAU:28]don't do too much.[FIN]You can't gp out unless[N]your father gives[N]his permission.[END],[DF5][TPL:1][NAM:0][PAU:28] まだ無理しちゃだめよ[N]おとうさまの おゆるしが出るまで[N]おとなしくしなくっちゃ。[END],"Nagisa:
 HERONAMdon't do too much.
 
 You can't gp out unless
@@ -1664,14 +1664,14 @@ your father gives
 his permission.","ナギサ:
 HERONAM まだ無理しちゃだめよ
 おとうさまの おゆるしが出るまで
-おとなしくしなくっちゃ˳",,
-C88C1,158863,"[DF5][TPL:1]Wow... An earthquake.[N][PAU:28][NAM:0][PAU:1E], it's OK to go out.[N]Be careful.[END]",[DF5][TPL:1]あらやだ···地しんかしら[N][PAU:28][NAM:0][PAU:1E] 出かけるのはいいけど[N]まだ 無理しないでね˳[END],"Nagisa:
+おとなしくしなくっちゃ。",,
+C88C1,158863,"[DF5][TPL:1]Wow... An earthquake.[N][PAU:28][NAM:0][PAU:1E], it's OK to go out.[N]Be careful.[END]",[DF5][TPL:1]あらやだ・・・地しんかしら[N][PAU:28][NAM:0][PAU:1E] 出かけるのはいいけど[N]まだ 無理しないでね。[END],"Nagisa:
 Wow... An earthquake.
 HERONAM, it's OK to go out.
 Be careful.","ナギサ:
-あらやだ···地しんかしら
+あらやだ・・・地しんかしら
 HERONAM 出かけるのはいいけど
-まだ 無理しないでね˳",,
+まだ 無理しないでね。",,
 C88FE,158896,"[DF5][TPL:1]What's the matter, [NAM:0]?[N] I would like to save.[N] Give me a hint.",[DF5][TPL:1]どうしたの [NAM:0]?[N] セーブしたい[N] ヒントをちょうだい,"Nagisa:
 What's the matter, HERONAM?
  I would like to save.
@@ -1679,31 +1679,31 @@ What's the matter, HERONAM?
 どうしたの HERONAM?
  セーブしたい
  ヒントをちょうだい",,
-C8932,1588BA,"[CLR][PAU:30]OK, it's saved.[N]Don't worry.[N]Keep going.[END]",[CLR][PAU:30]はいっ セーブしたわ[N]安心して また[N]がんばっていらっしゃい˳[END],"OK, it's saved.
+C8932,1588BA,"[CLR][PAU:30]OK, it's saved.[N]Don't worry.[N]Keep going.[END]",[CLR][PAU:30]はいっ セーブしたわ[N]安心して また[N]がんばっていらっしゃい。[END],"OK, it's saved.
 Don't worry.
 Keep going.","はいっ セーブしたわ
 安心して また
-がんばっていらっしゃい˳",,
-C8957,1588E1,"[DF5][PAL:2][N] It's too noisy, I can't[N] use the transceiver.[PAL:0][END]",[DF5][PAL:2][N] ここでは 雑音がひどくて[N] トランシーバーが使えない···˳[PAL:0][END],"
+がんばっていらっしゃい。",,
+C8957,1588E1,"[DF5][PAL:2][N] It's too noisy, I can't[N] use the transceiver.[PAL:0][END]",[DF5][PAL:2][N] ここでは 雑音がひどくて[N] トランシーバーが使えない・・・。[PAL:0][END],"
  It's too noisy, I can't
  use the transceiver.","
  ここでは 雑音がひどくて
- トランシーバーが使えない···˳",,
-C8983,15890C,[CLR]Your father went back[N][PAL:2]to the suburbs.[N][PAL:0]Be careful of the[N][PAL:2]Hackers[PAL:0] if you go out.[END],[CLR]おとうさんは[N][PAL:2]郊外のおうちに 帰ってるわよ[N][PAL:0]町の外に出る時は[N][PAL:2]ハッカー[PAL:0]に 気をつけてね˳[END],"Your father went back
+ トランシーバーが使えない・・・。",,
+C8983,15890C,[CLR]Your father went back[N][PAL:2]to the suburbs.[N][PAL:0]Be careful of the[N][PAL:2]Hackers[PAL:0] if you go out.[END],[CLR]おとうさんは[N][PAL:2]郊外のおうちに 帰ってるわよ[N][PAL:0]町の外に出る時は[N][PAL:2]ハッカー[PAL:0]に 気をつけてね。[END],"Your father went back
 to the suburbs.
 Be careful of the
 Hackers if you go out.","おとうさんは
 郊外のおうちに 帰ってるわよ
 町の外に出る時は
-ハッカーに 気をつけてね˳",,
-C89CC,15894C,[CLR]With more experience[N]you'll be able to read[N]books and get hints[N]on inventing.[PAU:1E] Work hard.[END],[CLR]経驗をつんで レベルがあがれば[N]だんだん 本が読めるようになって[N]いろいろな 発明のヒントが[N]得られるはずよ [PAU:1E]がんばってね˳[END],"With more experience
+ハッカーに 気をつけてね。",,
+C89CC,15894C,[CLR]With more experience[N]you'll be able to read[N]books and get hints[N]on inventing.[PAU:1E] Work hard.[END],[CLR]経験をつんで レベルがあがれば[N]だんだん 本が読めるようになって[N]いろいろな 発明のヒントが[N]得られるはずよ [PAU:1E]がんばってね。[END],"With more experience
 you'll be able to read
 books and get hints
-on inventing. Work hard.","経驗をつんで レベルがあがれば
+on inventing. Work hard.","経験をつんで レベルがあがれば
 だんだん 本が読めるようになって
 いろいろな 発明のヒントが
-得られるはずよ がんばってね˳",,
-C8A21,158999,[CLR]You should search[N]the cave...[FIN]The shock of the[N]explosion must[N]have opened up[N]an entrance somewhere.[END],[CLR]どうくつのまわりは よく調べた?[N][PAU:1E]さっきの 爆発のショックで[N]どこかに 入口ができているかも[N]しれないわよ˳[END],"You should search
+得られるはずよ がんばってね。",,
+C8A21,158999,[CLR]You should search[N]the cave...[FIN]The shock of the[N]explosion must[N]have opened up[N]an entrance somewhere.[END],[CLR]どうくつのまわりは よく調べた?[N][PAU:1E]さっきの 爆発のショックで[N]どこかに 入口ができているかも[N]しれないわよ。[END],"You should search
 the cave...
 
 The shock of the
@@ -1712,33 +1712,33 @@ have opened up
 an entrance somewhere.","どうくつのまわりは よく調べた?
 さっきの 爆発のショックで
 どこかに 入口ができているかも
-しれないわよ˳",,
-C8A78,1589DA,[CLR]Try combining things you[N]find using the Invention[N]Machine. They could turn[N]out to be useful.[END],[CLR]気になるものを 見つけたら[N]発明マシンで 合成してみたら?[N]冒険の助けになるものが[N]できあがるかもしれないわよ˳[END],"Try combining things you
+しれないわよ。",,
+C8A78,1589DA,[CLR]Try combining things you[N]find using the Invention[N]Machine. They could turn[N]out to be useful.[END],[CLR]気になるものを 見つけたら[N]発明マシンで 合成してみたら?[N]冒険の助けになるものが[N]できあがるかもしれないわよ。[END],"Try combining things you
 find using the Invention
 Machine. They could turn
 out to be useful.","気になるものを 見つけたら
 発明マシンで 合成してみたら?
 冒険の助けになるものが
-できあがるかもしれないわよ˳",,
-C8ABB,158A1F,[CLR]If you're looking for[N]Carl try the cave again.[N]Maybe in a different[N]place than before.[END],[CLR]カール君をさがしに行くなら[N]もう一度どうくつに行ってみたら[N]どうかしら?前に行った時と[N]変わった所があるかもしれないわ˳[END],"If you're looking for
+できあがるかもしれないわよ。",,
+C8ABB,158A1F,[CLR]If you're looking for[N]Carl try the cave again.[N]Maybe in a different[N]place than before.[END],[CLR]カール君をさがしに行くなら[N]もう一度どうくつに行ってみたら[N]どうかしら?前に行った時と[N]変わった所があるかもしれないわ。[END],"If you're looking for
 Carl try the cave again.
 Maybe in a different
 place than before.","カール君をさがしに行くなら
 もう一度どうくつに行ってみたら
 どうかしら?前に行った時と
-変わった所があるかもしれないわ˳",,
-C8AFB,158A69,[CLR]Please visit my[N]house.[N]Your father is waiting.[END],[CLR]とにかく一度[N]おうちに 帰ってきてね[N]おとうさまが 待っているの˳[END],"Please visit my
+変わった所があるかもしれないわ。",,
+C8AFB,158A69,[CLR]Please visit my[N]house.[N]Your father is waiting.[END],[CLR]とにかく一度[N]おうちに 帰ってきてね[N]おとうさまが 待っているの。[END],"Please visit my
 house.
 Your father is waiting.","とにかく一度
 おうちに 帰ってきてね
-おとうさまが 待っているの˳",,
-C8B1E,158A90,[CLR]There's a guard there?[N][PAU:1E]Try getting his attention.[N]Maybe with a loud noise.[N][PAU:1E]Make a loud noise.[END],[CLR]見張りがいて 先に進めないの?[N][PAU:1E]相手の注意をひいてみたら[N]どうかしら?たとえば[N][PAU:1E]大きな音を たててみたりしてね˳[END],"There's a guard there?
+おとうさまが 待っているの。",,
+C8B1E,158A90,[CLR]There's a guard there?[N][PAU:1E]Try getting his attention.[N]Maybe with a loud noise.[N][PAU:1E]Make a loud noise.[END],[CLR]見張りがいて 先に進めないの?[N][PAU:1E]相手の注意をひいてみたら[N]どうかしら?たとえば[N][PAU:1E]大きな音を たててみたりしてね。[END],"There's a guard there?
 Try getting his attention.
 Maybe with a loud noise.
 Make a loud noise.","見張りがいて 先に進めないの?
 相手の注意をひいてみたら
 どうかしら?たとえば
-大きな音を たててみたりしてね˳",,
+大きな音を たててみたりしてね。",,
 C8B72,158AD8,[CLR]I'm worried about[N]Kurogane. I don't think[N]she's at your father's[N]house. Would you check?[END],[CLR]クロガネのことが 心配だわ[N]おとうさまの家に[N]いるんじゃないかと思うの[N]見てきてもらえないかしら?[END],"I'm worried about
 Kurogane. I don't think
 she's at your father's
@@ -1753,13 +1753,13 @@ Why not go?","船は ロココ町のとなりの
 港から出るんですって
 たまには 息ぬきも必要よ
 行ってきてみたら?",,
-C8BF6,158B50,[CLR]There are enemies whose[N]forms you can't see.[N]Try the [PAL:2]Chameleon Glasses[N][PAL:0]In suspicious places.[END],[CLR]敵の中には[N]姿の 見えないものもいるわ[N]あやしい所では [PAL:2]カメレオングラス[PAL:0]を[N]つけてごらんなさい˳[END],"There are enemies whose
+C8BF6,158B50,[CLR]There are enemies whose[N]forms you can't see.[N]Try the [PAL:2]Chameleon Glasses[N][PAL:0]In suspicious places.[END],[CLR]敵の中には[N]姿の 見えないものもいるわ[N]あやしい所では [PAL:2]カメレオングラス[PAL:0]を[N]つけてごらんなさい。[END],"There are enemies whose
 forms you can't see.
 Try the Chameleon Glasses
 In suspicious places.","敵の中には
 姿の 見えないものもいるわ
 あやしい所では カメレオングラスを
-つけてごらんなさい˳",,
+つけてごらんなさい。",,
 C8C41,158B8D,[CLR]Don't you care about the[N]Count's story?[N]Could something have[N]happened to Mint?[END],[CLR]さっきの はくしゃくの話が[N]気にならない?[N]もしかしたら ミントさんに[N]何かあったんじゃないかしら?[END],"Don't you care about the
 Count's story?
 Could something have
@@ -1767,18 +1767,18 @@ happened to Mint?","さっきの はくしゃくの話が
 気にならない?
 もしかしたら ミントさんに
 何かあったんじゃないかしら?",,
-C8C6B,158BC6,[CLR]That Soldier must be a[N]coward. Is there a way[N]to scare him? Maybe[N]the circuit breaker...[END],[CLR]きっとあの戦闘員は こわがりなのよ[N]何か こわがらせる方法はないかしら[N]そういえば たしか[N]ブレーカーがあったわね···˳[END],"That Soldier must be a
+C8C6B,158BC6,[CLR]That Soldier must be a[N]coward. Is there a way[N]to scare him? Maybe[N]the circuit breaker...[END],[CLR]きっとあの戦闘員は こわがりなのよ[N]何か こわがらせる方法はないかしら[N]そういえば たしか[N]ブレーカーがあったわね・・・。[END],"That Soldier must be a
 coward. Is there a way
 to scare him? Maybe
 the circuit breaker...","きっとあの戦闘員は こわがりなのよ
 何か こわがらせる方法はないかしら
 そういえば たしか
-ブレーカーがあったわね···˳",,
-C8CB6,158C0D,[CLR]Destroy the Earthquake[N]Device for the villagers.[N]Is there someone who[N]knows the way?[END],[CLR]村の人たちのためにも[N]地震発生裝置をこわさないとね[N]方法を知っている人は[N]もうさがしてみた?[END],"Destroy the Earthquake
+ブレーカーがあったわね・・・。",,
+C8CB6,158C0D,[CLR]Destroy the Earthquake[N]Device for the villagers.[N]Is there someone who[N]knows the way?[END],[CLR]村の人たちのためにも[N]地震発生装置をこわさないとね[N]方法を知っている人は[N]もうさがしてみた?[END],"Destroy the Earthquake
 Device for the villagers.
 Is there someone who
 knows the way?","村の人たちのためにも
-地震発生裝置をこわさないとね
+地震発生装置をこわさないとね
 方法を知っている人は
 もうさがしてみた?",,
 C8CFA,158C49,"[CLR]Calm down, [NAM:0].[N]First you need a chance[N]to escape. Are there any[N]Items you can use?[END]",[CLR]おちついてね [NAM:0][N]まずは そこからにげ出す[N]チャンスを作るのよ[N]アイテムで使えそうなものはない?[END],"Calm down, HERONAM.
@@ -1795,14 +1795,14 @@ that the fake Mayor's in?","どこかに 町長のいる部屋の
 カギが あるはずよ
 にせ町長の すわっていた所は
 よく しらべてみた?",,
-C8D77,158CBF,[CLR]Your father may have lost[N]his memory.[N]First you have to find a[N]way to get it back.[END],[CLR]おとうさまは きおくを[N]失っているのではないかしら[N]まずは それをもどす方法を[N]さがさないとね˳[END],"Your father may have lost
+C8D77,158CBF,[CLR]Your father may have lost[N]his memory.[N]First you have to find a[N]way to get it back.[END],[CLR]おとうさまは きおくを[N]失っているのではないかしら[N]まずは それをもどす方法を[N]さがさないとね。[END],"Your father may have lost
 his memory.
 First you have to find a
 way to get it back.","おとうさまは きおくを
 失っているのではないかしら
 まずは それをもどす方法を
-さがさないとね˳",,
-C8DAE,158CF4,"[CLR]When you go to a place[N]you don't know,[FIN]listen to the people[N]you meet. You might[N]find out what to do.[END]",[CLR]知らない所へ 来た時は[N]まずは まわりの人たちの[N]話を よく聞いてごらんなさい[N]きっと するべきことがみつかるわ˳[END],"When you go to a place
+さがさないとね。",,
+C8DAE,158CF4,"[CLR]When you go to a place[N]you don't know,[FIN]listen to the people[N]you meet. You might[N]find out what to do.[END]",[CLR]知らない所へ 来た時は[N]まずは まわりの人たちの[N]話を よく聞いてごらんなさい[N]きっと するべきことがみつかるわ。[END],"When you go to a place
 you don't know,
 
 listen to the people
@@ -1810,36 +1810,36 @@ you meet. You might
 find out what to do.","知らない所へ 来た時は
 まずは まわりの人たちの
 話を よく聞いてごらんなさい
-きっと するべきことがみつかるわ˳",,
-C8DFB,158D36,[CLR]Can we use a Repair[N]on Napolean? Show it[N]to him and see[N]what happens.[END],[CLR]ナポレオンに しゅうりキットは[N]使えないかしら?[N]裝備して ナポレオンに[N]見せてみたらどう?[END],"Can we use a Repair
+きっと するべきことがみつかるわ。",,
+C8DFB,158D36,[CLR]Can we use a Repair[N]on Napolean? Show it[N]to him and see[N]what happens.[END],[CLR]ナポレオンに しゅうりキットは[N]使えないかしら?[N]装備して ナポレオンに[N]見せてみたらどう?[END],"Can we use a Repair
 on Napolean? Show it
 to him and see
 what happens.","ナポレオンに しゅうりキットは
 使えないかしら?
-裝備して ナポレオンに
+装備して ナポレオンに
 見せてみたらどう?",,
-C8E39,158D70,"[CLR]The Jars are arranged[N]Red, Yellow, Blue.[N][NAM:0], stay calm.[N]Persevere.[END]",[CLR]ポットは 赤·黄·青の[N]順番で しかけるんだったわね[N][NAM:0] おちついて[N]がんばってね˳[END],"The Jars are arranged
+C8E39,158D70,"[CLR]The Jars are arranged[N]Red, Yellow, Blue.[N][NAM:0], stay calm.[N]Persevere.[END]",[CLR]ポットは 赤・黄・青の[N]順番で しかけるんだったわね[N][NAM:0] おちついて[N]がんばってね。[END],"The Jars are arranged
 Red, Yellow, Blue.
 HERONAM, stay calm.
-Persevere.","ポットは 赤·黄·青の
+Persevere.","ポットは 赤・黄・青の
 順番で しかけるんだったわね
 HERONAM おちついて
-がんばってね˳",,
-C8E79,158DA4,"[CLR]An Engine Room explosion[N]might open a path to[N]the back of the Fortress.[N][NAM:0], keep going.[END]",[CLR]エンジンルームの爆発で[N]この要塞の さらに與へと[N]進む道が できたはずよ[N][NAM:0] がんばってね˳[END],"An Engine Room explosion
+がんばってね。",,
+C8E79,158DA4,"[CLR]An Engine Room explosion[N]might open a path to[N]the back of the Fortress.[N][NAM:0], keep going.[END]",[CLR]エンジンルームの爆発で[N]この要塞の さらに奥へと[N]進む道が できたはずよ[N][NAM:0] がんばってね。[END],"An Engine Room explosion
 might open a path to
 the back of the Fortress.
 HERONAM, keep going.","エンジンルームの爆発で
-この要塞の さらに與へと
+この要塞の さらに奥へと
 進む道が できたはずよ
-HERONAM がんばってね˳",,
-C8EC4,158DDE,[CLR]The Scraps each have[N]different characteristics.[N]Look at the combinations[N]and remember them.[END],[CLR]スクラップには それぞれ[N]ちがった 性質があるのよ[N]合成してできあがったものを見て[N]おぼえておくといいわよ˳[END],"The Scraps each have
+HERONAM がんばってね。",,
+C8EC4,158DDE,[CLR]The Scraps each have[N]different characteristics.[N]Look at the combinations[N]and remember them.[END],[CLR]スクラップには それぞれ[N]ちがった 性質があるのよ[N]合成してできあがったものを見て[N]おぼえておくといいわよ。[END],"The Scraps each have
 different characteristics.
 Look at the combinations
 and remember them.","スクラップには それぞれ
 ちがった 性質があるのよ
 合成してできあがったものを見て
-おぼえておくといいわよ˳",,
-C8F0C,158E1D,"[CLR]By combining more than[N]one weapon, or the same[N]kind of weapon,[FIN]you can make[N]a higher level weapon.[END]",[CLR]同じ武器や同じしゅるいの武器を[N]合成してみると 高いレベルの[N]武器が できあがるかもよ[N]いろいろ ためしてごらんなさい˳[END],"By combining more than
+おぼえておくといいわよ。",,
+C8F0C,158E1D,"[CLR]By combining more than[N]one weapon, or the same[N]kind of weapon,[FIN]you can make[N]a higher level weapon.[END]",[CLR]同じ武器や同じしゅるいの武器を[N]合成してみると 高いレベルの[N]武器が できあがるかもよ[N]いろいろ ためしてごらんなさい。[END],"By combining more than
 one weapon, or the same
 kind of weapon,
 
@@ -1847,24 +1847,24 @@ you can make
 a higher level weapon.","同じ武器や同じしゅるいの武器を
 合成してみると 高いレベルの
 武器が できあがるかもよ
-いろいろ ためしてごらんなさい˳",,
-C8F58,158E68,[CLR]Some enemies aren't[N]affected by some weapons[N]or attacks. Try all kinds[N]of weapons.[END],[CLR]敵には 連続攻擊や ある武器が[N]ききにくいものもいるわ[N]苦戦するようだったら 武器を[N]変えて ためしてごらんなさい˳[END],"Some enemies aren't
+いろいろ ためしてごらんなさい。",,
+C8F58,158E68,[CLR]Some enemies aren't[N]affected by some weapons[N]or attacks. Try all kinds[N]of weapons.[END],[CLR]敵には 連続攻撃や ある武器が[N]ききにくいものもいるわ[N]苦戦するようだったら 武器を[N]変えて ためしてごらんなさい。[END],"Some enemies aren't
 affected by some weapons
 or attacks. Try all kinds
-of weapons.","敵には 連続攻擊や ある武器が
+of weapons.","敵には 連続攻撃や ある武器が
 ききにくいものもいるわ
 苦戦するようだったら 武器を
-変えて ためしてごらんなさい˳",,
-C8FA7,158EB0,"[CLR]If your enemy has a lot[N]of evasion power, try[N]increasing your Robot's[N]defense power.[END]",[CLR]敵に攻擊して スカが多い時は[N]相手のかいひ力が 高い時よ[N]ロボットのかいひ力を 上げると[N]そういう敵にも 攻擊しやすいわ˳[END],"If your enemy has a lot
+変えて ためしてごらんなさい。",,
+C8FA7,158EB0,"[CLR]If your enemy has a lot[N]of evasion power, try[N]increasing your Robot's[N]defense power.[END]",[CLR]敵に攻撃して スカが多い時は[N]相手のかいひ力が 高い時よ[N]ロボットのかいひ力を 上げると[N]そういう敵にも 攻撃しやすいわ。[END],"If your enemy has a lot
 of evasion power, try
 increasing your Robot's
-defense power.","敵に攻擊して スカが多い時は
+defense power.","敵に攻撃して スカが多い時は
 相手のかいひ力が 高い時よ
 ロボットのかいひ力を 上げると
-そういう敵にも 攻擊しやすいわ˳",,
-C90B8,158FC5,"[DEF] [NAM:0] reads the [N][PAL:2] ""[TPL:1C] Bookˮ[PAL:0].[NXT]",[DEF] [NAM:0]は[N][PAL:2] ┌[TPL:1A]の本┘[PAL:0]を 読んでみた[NXT]," HERONAM reads the 
- ""Robot Bookˮ."," HERONAMは
- ┌ロボットの本┘を 読んでみた",,
+そういう敵にも 攻撃しやすいわ。",,
+C90B8,158FC5,[DEF] [NAM:0] reads the [N][PAL:2] “[TPL:1C] Book”[PAL:0].[NXT],[DEF] [NAM:0]は[N][PAL:2] 「[TPL:1A]の本」[PAL:0]を 読んでみた[NXT]," HERONAM reads the 
+ “Robot Book”."," HERONAMは
+ 「ロボットの本」を 読んでみた",,
 C90D6,158FE0,"[DEF] [NAM:0] understood[N] [TPL:1D].[N][PAU:3C][PAL:2][DLY:5] Now you can make a [N] [TPL:1C]![FIN][PAL:0][DLY:0] When he looks at the[N] last page of the book,[N][PAL:2] 2000 GP[PAL:0] are there.[FIN] [NAM:0] found[N][PAL:2] 2000 GP[PAL:0].",[DEF] [NAM:0]は [TPL:1A]のことが[N] わかってきた[N][PAU:3C][N][PAL:2][DLY:5] [TPL:1A]が作れるようになった![FIN][PAL:0][DLY:0] よく見ると[N] 本の 一番最後のペ-ジに[N][PAL:2] 2000トロン[PAL:0]が はさまっていた[FIN] [NAM:0]は[N][PAL:2] 2000トロン[PAL:0]を 手に入れた!," HERONAM understood
  Robots.
  Now you can make a 
@@ -1886,9 +1886,9 @@ C90D6,158FE0,"[DEF] [NAM:0] understood[N] [TPL:1D].[N][PAU:3C][PAL:2][DLY:5] Now
 
  HERONAMは
  2000トロンを 手に入れた!",,
-C9159,159063,"[DEF] [NAM:0] reread[N][PAL:2] ""[TPL:1A] Bookˮ.[PAL:0][NXT]",[DEF] [NAM:0]は[N][PAL:2] ┌[TPL:1A]の本┘[PAL:0]を 読みかえした[NXT]," HERONAM reread
- ""Robot Bookˮ."," HERONAMは
- ┌ロボットの本┘を 読みかえした",,
+C9159,159063,[DEF] [NAM:0] reread[N][PAL:2] “[TPL:1A] Book”.[PAL:0][NXT],[DEF] [NAM:0]は[N][PAL:2] 「[TPL:1A]の本」[PAL:0]を 読みかえした[NXT]," HERONAM reread
+ “Robot Book”."," HERONAMは
+ 「ロボットの本」を 読みかえした",,
 C9175,15907F,[DEF][STR:@string_0C91BE][END],[DEF][STR:@string_1590CC][END],,,,
 C917B,159085,[DEF] 1. Robots[N] 2. Robot Parameters[N] 3. Robot Traits[N] Finished reading.,[DEF] その1 ロボットとは?[N] その2 ロボットのパラメーター[N] その3 ロボットのとくちょう[N] 読むのをやめる," 1. Robots
  2. Robot Parameters
@@ -1898,7 +1898,7 @@ C917B,159085,[DEF] 1. Robots[N] 2. Robot Parameters[N] 3. Robot Traits[N] Finish
  その3 ロボットのとくちょう
  読むのをやめる",,
 C91B8,1590C6,[CLR][STR:@string_0C91BE][NXT],[CLR][STR:@string_1590CC][NXT],,,,
-C91BE,1590CC,"""I'm leaving information[N] about [TPL:1D] here[N] in this book.[FIN] A [TPL:1C] is not just[N] a tool,[FIN] it is an ally[N] who can do things[N] that humans can't[N] do themselves.[FIN] Like friends,[N] [TPL:1D] can be trusted.[FIN] [TPL:1D] will help[N] you like friends[N] do sometimes.ˮ",╔私の 子孫たちのために[N] ここに [TPL:1A]にかんする[N] 知識を 書き記すことにする[FIN] [TPL:1A]は 単なる道具ではなく[N] 人の力のおよばない部分を[N] おぎなってくれる[N] 心強いパートナーである[FIN] 友だちと同じように[N] [TPL:1A]を 信じ 助ければ[N] [TPL:1A]もまた 友だちのように[N] 人を 助けてくれるだろう˳╝,"""I'm leaving information
+C91BE,1590CC,"“I'm leaving information[N] about [TPL:1D] here[N] in this book.[FIN] A [TPL:1C] is not just[N] a tool,[FIN] it is an ally[N] who can do things[N] that humans can't[N] do themselves.[FIN] Like friends,[N] [TPL:1D] can be trusted.[FIN] [TPL:1D] will help[N] you like friends[N] do sometimes.”",『私の 子孫たちのために[N] ここに [TPL:1A]にかんする[N] 知識を 書き記すことにする[FIN] [TPL:1A]は 単なる道具ではなく[N] 人の力のおよばない部分を[N] おぎなってくれる[N] 心強いパートナーである[FIN] 友だちと同じように[N] [TPL:1A]を 信じ 助ければ[N] [TPL:1A]もまた 友だちのように[N] 人を 助けてくれるだろう。』,"“I'm leaving information
  about Robots here
  in this book.
 
@@ -1915,7 +1915,7 @@ C91BE,1590CC,"""I'm leaving information[N] about [TPL:1D] here[N] in this book.[
 
  Robots will help
  you like friends
- do sometimes.ˮ","╔私の 子孫たちのために
+ do sometimes.”","『私の 子孫たちのために
  ここに ロボットにかんする
  知識を 書き記すことにする
 
@@ -1927,8 +1927,8 @@ C91BE,1590CC,"""I'm leaving information[N] about [TPL:1D] here[N] in this book.[
  友だちと同じように
  ロボットを 信じ 助ければ
  ロボットもまた 友だちのように
- 人を 助けてくれるだろう˳╝",,
-C928C,15917D,"[CLR]""[TPL:1A]'s Parameter[N][PAL:2] Program Points[PAL:0] - [N] How to allocate Robot's[N] capacity, and vary it.[FIN][PAL:2] Power[PAL:0] - If this is raised,[N] it increases enemy[N] damage.[FIN][PAL:2] Guard[PAL:0] - If this is raised,[N] you will suffer less[N] damage.[FIN][PAL:2] Speed[PAL:0] - If this is raised,[N] You can avoid attacks.[FIN][PAL:2] Charge[PAL:0] - If this is[N] raised, increases[N] rate of recovery.[FIN] If you understand your[N] enemy's traits and[N] condition, you can use[N] your robots well.ˮ[NXT]",[CLR]╔[TPL:1A]のパラメーターに[N][PAL:2] プログラムポイント[PAL:0]を[N] どのように わりふるかで[N] ロボットの性能は 大きく変わる[FIN][PAL:2] パワー[PAL:0]をあげれば[N] 敵にあたえるダメージが大きくなり[N][PAL:2] ガード[PAL:0]をあげれば[N] 敵から受けるダメージが少なくなる[FIN][PAL:2] スピード[PAL:0]をあげれば[N] 敵の攻擊を よけやすくなり[N][PAL:2] チャージ[PAL:0]をあげれば[N] チャージバーの回復が速くなる[FIN] 敵のとくちょうや じょうきょうを[N] よく考えて プログラムを行えば[N] ロボットを よりよく[N] 動かすことができるだろう˳╝[NXT],"""Robot's Parameter
+ 人を 助けてくれるだろう。』",,
+C928C,15917D,"[CLR]“[TPL:1A]'s Parameter[N][PAL:2] Program Points[PAL:0] - [N] How to allocate Robot's[N] capacity, and vary it.[FIN][PAL:2] Power[PAL:0] - If this is raised,[N] it increases enemy[N] damage.[FIN][PAL:2] Guard[PAL:0] - If this is raised,[N] you will suffer less[N] damage.[FIN][PAL:2] Speed[PAL:0] - If this is raised,[N] You can avoid attacks.[FIN][PAL:2] Charge[PAL:0] - If this is[N] raised, increases[N] rate of recovery.[FIN] If you understand your[N] enemy's traits and[N] condition, you can use[N] your robots well.”[NXT]",[CLR]『[TPL:1A]のパラメーターに[N][PAL:2] プログラムポイント[PAL:0]を[N] どのように わりふるかで[N] ロボットの性能は 大きく変わる[FIN][PAL:2] パワー[PAL:0]をあげれば[N] 敵にあたえるダメージが大きくなり[N][PAL:2] ガード[PAL:0]をあげれば[N] 敵から受けるダメージが少なくなる[FIN][PAL:2] スピード[PAL:0]をあげれば[N] 敵の攻撃を よけやすくなり[N][PAL:2] チャージ[PAL:0]をあげれば[N] チャージバーの回復が速くなる[FIN] 敵のとくちょうや じょうきょうを[N] よく考えて プログラムを行えば[N] ロボットを よりよく[N] 動かすことができるだろう。』[NXT],"“Robot's Parameter
  Program Points - 
  How to allocate Robot's
  capacity, and vary it.
@@ -1951,7 +1951,7 @@ C928C,15917D,"[CLR]""[TPL:1A]'s Parameter[N][PAL:2] Program Points[PAL:0] - [N] 
  If you understand your
  enemy's traits and
  condition, you can use
- your robots well.ˮ","╔ロボットのパラメーターに
+ your robots well.”","『ロボットのパラメーターに
  プログラムポイントを
  どのように わりふるかで
  ロボットの性能は 大きく変わる
@@ -1962,15 +1962,15 @@ C928C,15917D,"[CLR]""[TPL:1A]'s Parameter[N][PAL:2] Program Points[PAL:0] - [N] 
  敵から受けるダメージが少なくなる
 
  スピードをあげれば
- 敵の攻擊を よけやすくなり
+ 敵の攻撃を よけやすくなり
  チャージをあげれば
  チャージバーの回復が速くなる
 
  敵のとくちょうや じょうきょうを
  よく考えて プログラムを行えば
  ロボットを よりよく
- 動かすことができるだろう˳╝",,
-C93FF,1592A4,"[CLR]""You can register[N] up to 3 Robots, but[N] #2 and #3 will[N] have their own traits.[FIN] #2 can fight close in,[N] #3 has a strong special[N] attack. Use each one[N] accordingly.ˮ[NXT]",[CLR]╔ロボットは 3体まで[N] とうろくすることができるが[N] 2体目·3体目には[N] それぞれ とくちょうがある[FIN] 2体目は 敵の近接攻擊に強く[N] 3体目は 敵のとくしゅ攻擊に強い[N] 場合におうじて ロボットを[N] 使いわけるのも いいだろう˳╝[NXT],"""You can register
+ 動かすことができるだろう。』",,
+C93FF,1592A4,"[CLR]“You can register[N] up to 3 Robots, but[N] #2 and #3 will[N] have their own traits.[FIN] #2 can fight close in,[N] #3 has a strong special[N] attack. Use each one[N] accordingly.”[NXT]",[CLR]『ロボットは 3体まで[N] とうろくすることができるが[N] 2体目・3体目には[N] それぞれ とくちょうがある[FIN] 2体目は 敵の近接攻撃に強く[N] 3体目は 敵のとくしゅ攻撃に強い[N] 場合におうじて ロボットを[N] 使いわけるのも いいだろう。』[NXT],"“You can register
  up to 3 Robots, but
  #2 and #3 will
  have their own traits.
@@ -1978,15 +1978,15 @@ C93FF,1592A4,"[CLR]""You can register[N] up to 3 Robots, but[N] #2 and #3 will[N
  #2 can fight close in,
  #3 has a strong special
  attack. Use each one
- accordingly.ˮ","╔ロボットは 3体まで
+ accordingly.”","『ロボットは 3体まで
  とうろくすることができるが
- 2体目·3体目には
+ 2体目・3体目には
  それぞれ とくちょうがある
 
- 2体目は 敵の近接攻擊に強く
- 3体目は 敵のとくしゅ攻擊に強い
+ 2体目は 敵の近接攻撃に強く
+ 3体目は 敵のとくしゅ攻撃に強い
  場合におうじて ロボットを
- 使いわけるのも いいだろう˳╝",,
+ 使いわけるのも いいだろう。』",,
 CADCF,15AC0B,"[POS:2,1][BOX:5,C,0]      [POS:2,1]No[NUM:4,B86][N] End[N] 0[N] 1[N] 2[N] 3[N] 4[N] 5[N] 6[N] 7[N] 8[N] 9","[POS:2,1][BOX:5,C,0]      [POS:2,1]No[NUM:4,B84][N] おわり[N] 0[N] 1[N] 2[N] 3[N] 4[N] 5[N] 6[N] 7[N] 8[N] 9","      No
  End
  0
@@ -2010,8 +2010,8 @@ CADCF,15AC0B,"[POS:2,1][BOX:5,C,0]      [POS:2,1]No[NUM:4,B86][N] End[N] 0[N] 1[
  7
  8
  9",,
-CAE09,15AC47,"[DES][DEF]Party No.[NUM:4,B86] You fought with [END]","[DES][DEF]パーティーNo[NUM:4,B84]と戦闘します˳[END]",Party No. You fought with ,パーティーNoと戦闘します˳,,
-CBB2E,AC992,[DEF][TPL:D]Really. A good job.[N][PAU:14]Never be fooled[N]by a fake.[FIN]After coming this far...[N][PAU:14]I'll take you to a[N]suitable place.[N][PAU:1E]Take a break there.[END],[DEF][TPL:D]本当に ごくろうだったな[N][PAU:14]にせものに だまされるとは[N]たわいもない[FIN]せっかく ここまでやってきたのだ[N][PAU:14]お前に ふさわしい場所へ[N]案内してやろう[N][PAU:1E]そこで ゆっくりしていくがいい˳[END],"Gateau:
+CAE09,15AC47,"[DES][DEF]Party No.[NUM:4,B86] You fought with [END]","[DES][DEF]パーティーNo[NUM:4,B84]と戦闘します。[END]",Party No. You fought with ,パーティーNoと戦闘します。,,
+CBB2E,AC992,[DEF][TPL:D]Really. A good job.[N][PAU:14]Never be fooled[N]by a fake.[FIN]After coming this far...[N][PAU:14]I'll take you to a[N]suitable place.[N][PAU:1E]Take a break there.[END],[DEF][TPL:D]本当に ごくろうだったな[N][PAU:14]にせものに だまされるとは[N]たわいもない[FIN]せっかく ここまでやってきたのだ[N][PAU:14]お前に ふさわしい場所へ[N]案内してやろう[N][PAU:1E]そこで ゆっくりしていくがいい。[END],"Gateau:
 Really. A good job.
 Never be fooled
 by a fake.
@@ -2027,4 +2027,4 @@ Take a break there.","ガトー:
 せっかく ここまでやってきたのだ
 お前に ふさわしい場所へ
 案内してやろう
-そこで ゆっくりしていくがいい˳",,
+そこで ゆっくりしていくがいい。",,

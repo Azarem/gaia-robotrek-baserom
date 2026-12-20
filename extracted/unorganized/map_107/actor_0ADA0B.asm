@@ -94,4 +94,4 @@ string_0ADAFF `[DEF]What? Your real[N]father is in here?[N]You've been separated
 
 string_0ADB3D `[DEF]Oh... too bad.[N][PAU:1E]I get emotional when I[N]hear a story like that...[FIN]I'm somebody's child, too![N]I will take you to your[N]father. I won't say[N]anything to Blackmore![END]`
 
-string_0ADBBF `[DEF]Be strong! Go for it![N]"Carpe diemˮ![N]Seize the day![END]`
+string_0ADBBF `[DEF]Be strong! Go for it![N]“Carpe diem”![N]Seize the day![END]`

@@ -1,17 +1,17 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-5D5A9,5D239,[DEF]Meeting the Mayor?[N]He's in the room all the[N]way in the back.[END],[DEF]町長に面会ですか?[N]町長は このおくのつきあたりの[N]部屋にいらっしゃいます˳[END],"Meeting the Mayor?
+5D5A9,5D239,[DEF]Meeting the Mayor?[N]He's in the room all the[N]way in the back.[END],[DEF]町長に面会ですか?[N]町長は このおくのつきあたりの[N]部屋にいらっしゃいます。[END],"Meeting the Mayor?
 He's in the room all the
 way in the back.","町長に面会ですか?
 町長は このおくのつきあたりの
-部屋にいらっしゃいます˳",,
-5D5DA,5D269,[DEF]Did you meet the Mayor?[N]Next to him was his[N]New secretary [PAL:3]Rose[PAL:0].[N]Beautiful and brainy.[END],[DEF]町長には お会いになりました?[N]町長のとなりにいらっしゃったのが[N]新しい秘書の[PAL:3]ローズ[PAL:0]さんで[N]美人で有能と 評判なんですよ˳[END],"Did you meet the Mayor?
+部屋にいらっしゃいます。",,
+5D5DA,5D269,[DEF]Did you meet the Mayor?[N]Next to him was his[N]New secretary [PAL:3]Rose[PAL:0].[N]Beautiful and brainy.[END],[DEF]町長には お会いになりました?[N]町長のとなりにいらっしゃったのが[N]新しい秘書の[PAL:3]ローズ[PAL:0]さんで[N]美人で有能と 評判なんですよ。[END],"Did you meet the Mayor?
 Next to him was his
 New secretary Rose.
 Beautiful and brainy.","町長には お会いになりました?
 町長のとなりにいらっしゃったのが
 新しい秘書のローズさんで
-美人で有能と 評判なんですよ˳",,
-5D61E,5D2BC,"[DEF]Oh, [NAM:0].[N]You shouldn't come here.[N]People are still[N]suspicious of you.[FIN]But [PAU:1E]since you were[N]arrested he's been odd.[N]He works so hard, he's[N]like a different person.[END]",[DEF]あら [NAM:0]さん[N]このあたりに来ない方がいいわよ[N]あなたの疑いは まだ[N]はれていないんでしょ?[FIN]でもね [PAU:1E]あなたがつかまってから[N]町長のようすが 変なの···[N]人が変わったように 仕事をするし[N]かえって気味が悪くてねえ···˳[END],"Oh, HERONAM.
+美人で有能と 評判なんですよ。",,
+5D61E,5D2BC,"[DEF]Oh, [NAM:0].[N]You shouldn't come here.[N]People are still[N]suspicious of you.[FIN]But [PAU:1E]since you were[N]arrested he's been odd.[N]He works so hard, he's[N]like a different person.[END]",[DEF]あら [NAM:0]さん[N]このあたりに来ない方がいいわよ[N]あなたの疑いは まだ[N]はれていないんでしょ?[FIN]でもね [PAU:1E]あなたがつかまってから[N]町長のようすが 変なの・・・[N]人が変わったように 仕事をするし[N]かえって気味が悪くてねえ・・・。[END],"Oh, HERONAM.
 You shouldn't come here.
 People are still
 suspicious of you.
@@ -25,15 +25,15 @@ like a different person.","あら HERONAMさん
 はれていないんでしょ?
 
 でもね あなたがつかまってから
-町長のようすが 変なの···
+町長のようすが 変なの・・・
 人が変わったように 仕事をするし
-かえって気味が悪くてねえ···˳",,
-5D68D,5D33C,[DEF]Uhmmm [DLY:5]......[DLY:0][NAM:0]?[N]Can we talk for a minute?[END],[DEF]あのぉ[DLY:5]······[N][DLY:0][NAM:0]さん?[N]ちょっと お話があるの[N]いいかしら?[END],"Uhmmm ......HERONAM?
-Can we talk for a minute?","あのぉ······
+かえって気味が悪くてねえ・・・。",,
+5D68D,5D33C,[DEF]Uhmmm [DLY:5]......[DLY:0][NAM:0]?[N]Can we talk for a minute?[END],[DEF]あのぉ[DLY:5]・・・・・・[N][DLY:0][NAM:0]さん?[N]ちょっと お話があるの[N]いいかしら?[END],"Uhmmm ......HERONAM?
+Can we talk for a minute?","あのぉ・・・・・・
 HERONAMさん?
 ちょっと お話があるの
 いいかしら?",,
-5D6B7,5D365,"[DEF]Well, [NAM:0].[N]Those children you saved[N]by the river...[N][PAL:2]Carl[PAL:0] was one of them?[FIN]... He's my son.[N]I hope I'm not bothering[N]you but... He hasn't[N]come back yet.[FIN]He's not the kind[N]who would come[N]back easily...[N]... The poor child![END]",[DEF]あのね [NAM:0]さん[N]あなたが 助けた[N]河原の子供たちの中に[N][PAL:2]カール[PAL:0]って子がいたでしょう?[FIN]···おばさんの子なの[N]迷惑かけて ごめんなさいね[N]でも···あの子ったら[N]まだ もどっていないのよ[FIN]あの子のことだから[N]すなおには 帰ってこないと[N]思っていたけど···[N]···ああ 困った子だわ![END],"Well, HERONAM.
+5D6B7,5D365,"[DEF]Well, [NAM:0].[N]Those children you saved[N]by the river...[N][PAL:2]Carl[PAL:0] was one of them?[FIN]... He's my son.[N]I hope I'm not bothering[N]you but... He hasn't[N]come back yet.[FIN]He's not the kind[N]who would come[N]back easily...[N]... The poor child![END]",[DEF]あのね [NAM:0]さん[N]あなたが 助けた[N]河原の子供たちの中に[N][PAL:2]カール[PAL:0]って子がいたでしょう?[FIN]・・・おばさんの子なの[N]迷惑かけて ごめんなさいね[N]でも・・・あの子ったら[N]まだ もどっていないのよ[FIN]あの子のことだから[N]すなおには 帰ってこないと[N]思っていたけど・・・[N]・・・ああ 困った子だわ![END],"Well, HERONAM.
 Those children you saved
 by the river...
 Carl was one of them?
@@ -51,15 +51,15 @@ back easily...
 河原の子供たちの中に
 カールって子がいたでしょう?
 
-···おばさんの子なの
+・・・おばさんの子なの
 迷惑かけて ごめんなさいね
-でも···あの子ったら
+でも・・・あの子ったら
 まだ もどっていないのよ
 
 あの子のことだから
 すなおには 帰ってこないと
-思っていたけど···
-···ああ 困った子だわ!",,
+思っていたけど・・・
+・・・ああ 困った子だわ!",,
 5D763,5D40C,"[DEF][NAM:0],[N]if you find Carl,[N]will you bring him here?[FIN]I'll have to punish him[N]but it's for his own[N]good.[END]",[DEF][NAM:0]さん[N]もし カールをみつけたら[N]ここに つれてきて[N]もらえないかしら?[FIN]おしりを ひっぱたかないと[N]わからないんだから[N]あの子は![END],"HERONAM,
 if you find Carl,
 will you bring him here?
@@ -74,7 +74,7 @@ good.","HERONAMさん
 おしりを ひっぱたかないと
 わからないんだから
 あの子は!",,
-5D7A7,5D454,"[DEF][NAM:0],[N]thank you so much.[N]Carl has come back, and[N]he's been punished![FIN]We don't know where his[N]father is. He's just[N]lonely... That's why he[N]seems thoughtless...[FIN][NAM:0],[N]would you visit[N]him once in a while?[N]He's really a good child.[END]",[DEF][NAM:0]さん[N]このあいだは ありがとう[N]カールが 帰ってきてから[N]たっぷりおしおきしておいたわ[FIN]あの子の父親は 今[N]行方知れずになっていてね···[N]さびしいのかしらね[N]あんな むちゃばかりするのは···[FIN][NAM:0]さん[N]たまにでいいですから[N]あの子と 遊んでやってくださいね[N]本当はすなおでいい子なんですよ˳[END],"HERONAM,
+5D7A7,5D454,"[DEF][NAM:0],[N]thank you so much.[N]Carl has come back, and[N]he's been punished![FIN]We don't know where his[N]father is. He's just[N]lonely... That's why he[N]seems thoughtless...[FIN][NAM:0],[N]would you visit[N]him once in a while?[N]He's really a good child.[END]",[DEF][NAM:0]さん[N]このあいだは ありがとう[N]カールが 帰ってきてから[N]たっぷりおしおきしておいたわ[FIN]あの子の父親は 今[N]行方知れずになっていてね・・・[N]さびしいのかしらね[N]あんな むちゃばかりするのは・・・[FIN][NAM:0]さん[N]たまにでいいですから[N]あの子と 遊んでやってくださいね[N]本当はすなおでいい子なんですよ。[END],"HERONAM,
 thank you so much.
 Carl has come back, and
 he's been punished!
@@ -93,26 +93,26 @@ He's really a good child.","HERONAMさん
 たっぷりおしおきしておいたわ
 
 あの子の父親は 今
-行方知れずになっていてね···
+行方知れずになっていてね・・・
 さびしいのかしらね
-あんな むちゃばかりするのは···
+あんな むちゃばかりするのは・・・
 
 HERONAMさん
 たまにでいいですから
 あの子と 遊んでやってくださいね
-本当はすなおでいい子なんですよ˳",,
-5D84C,5D4FA,"[DEF]The Mayor's not here.[N]He's in [PAL:2]South Isle[PAL:0], [N]with Rose, on business.[END]",[DEF]町長は 今いないのよ[N]なんでも [PAL:2]南の島[PAL:0]に[N]ローズさんと 出張ですって˳[END],"The Mayor's not here.
+本当はすなおでいい子なんですよ。",,
+5D84C,5D4FA,"[DEF]The Mayor's not here.[N]He's in [PAL:2]South Isle[PAL:0], [N]with Rose, on business.[END]",[DEF]町長は 今いないのよ[N]なんでも [PAL:2]南の島[PAL:0]に[N]ローズさんと 出張ですって。[END],"The Mayor's not here.
 He's in South Isle, 
 with Rose, on business.","町長は 今いないのよ
 なんでも 南の島に
-ローズさんと 出張ですって˳",,
-5D880,5D52C,"[DEF]...Uhmmm...[N][PAU:3C]If you're going to[N]see the Mayor, don't[N]take the dog...[END]",[DEF]···あのぉ[N][PAU:3C]町長にお会いになるんでしたら[N]犬は おいてきた方が[N]いいと思いますけど···˳[END],"...Uhmmm...
+ローズさんと 出張ですって。",,
+5D880,5D52C,"[DEF]...Uhmmm...[N][PAU:3C]If you're going to[N]see the Mayor, don't[N]take the dog...[END]",[DEF]・・・あのぉ[N][PAU:3C]町長にお会いになるんでしたら[N]犬は おいてきた方が[N]いいと思いますけど・・・。[END],"...Uhmmm...
 If you're going to
 see the Mayor, don't
-take the dog...","···あのぉ
+take the dog...","・・・あのぉ
 町長にお会いになるんでしたら
 犬は おいてきた方が
-いいと思いますけど···˳",,
+いいと思いますけど・・・。",,
 5D8B5,5D564,"[DEF][NAM:0], [N]you shouldn't go in[N]there. People are still[N]suspicious of you.[END]",[DEF][NAM:0]さん[N]今は 中に入らない方がいいわよ[N]まだ あなたの疑いは[N]はれていないんでしょ?[END],"HERONAM, 
 you shouldn't go in
 there. People are still
@@ -120,7 +120,7 @@ suspicious of you.","HERONAMさん
 今は 中に入らない方がいいわよ
 まだ あなたの疑いは
 はれていないんでしょ?",,
-5D8E0,5D596,"[DEF][NAM:0], [N]you shouldn't go in there.[FIN][DLY:9]...[DLY:0]Don't you know?[N][PAU:1E]The Mayor said[N]his [PAL:2]Jewelry[PAL:0] was taken.[N]You're the suspect.[END]",[DEF][NAM:0]さん[N]中に入らない方がいいわよ[FIN][DLY:9]···[DLY:0]ごぞんじないの?[N][PAU:1E]あなたには 町長の[PAL:2]宝石[PAL:0]をぬすんだ[N]疑いが かかってるのよ˳[END],"HERONAM, 
+5D8E0,5D596,"[DEF][NAM:0], [N]you shouldn't go in there.[FIN][DLY:9]...[DLY:0]Don't you know?[N][PAU:1E]The Mayor said[N]his [PAL:2]Jewelry[PAL:0] was taken.[N]You're the suspect.[END]",[DEF][NAM:0]さん[N]中に入らない方がいいわよ[FIN][DLY:9]・・・[DLY:0]ごぞんじないの?[N][PAU:1E]あなたには 町長の[PAL:2]宝石[PAL:0]をぬすんだ[N]疑いが かかってるのよ。[END],"HERONAM, 
 you shouldn't go in there.
 
 ...Don't you know?
@@ -129,21 +129,21 @@ his Jewelry was taken.
 You're the suspect.","HERONAMさん
 中に入らない方がいいわよ
 
-···ごぞんじないの?
+・・・ごぞんじないの?
 あなたには 町長の宝石をぬすんだ
-疑いが かかってるのよ˳",,
-5D937,5D5E5,"[DEF]Please mouse, don't go in.[END]",[DEF]ネズミさん 中に入らないでね˳[END],"Please mouse, don't go in.",ネズミさん 中に入らないでね˳,,
-5D94A,5D5FA,"[DEF]No, mouse, you[N]can't be in here...[END]",[DEF]あらやだ ネズミだわ[N]中に入られちゃ 困るのに···˳[END],"No, mouse, you
+疑いが かかってるのよ。",,
+5D937,5D5E5,"[DEF]Please mouse, don't go in.[END]",[DEF]ネズミさん 中に入らないでね。[END],"Please mouse, don't go in.",ネズミさん 中に入らないでね。,,
+5D94A,5D5FA,"[DEF]No, mouse, you[N]can't be in here...[END]",[DEF]あらやだ ネズミだわ[N]中に入られちゃ 困るのに・・・。[END],"No, mouse, you
 can't be in here...","あらやだ ネズミだわ
-中に入られちゃ 困るのに···˳",,
-5D968,5D61C,"[DEF]They say that Mayor was[N]a fake, but he was a nice[N]man, and did his share[N]of the work...[END]",[DEF]あの町長が[N]にせものだったなんてねえ[N]仕事も まじめにこなして[N]いい人だったのに···˳[END],"They say that Mayor was
+中に入られちゃ 困るのに・・・。",,
+5D968,5D61C,"[DEF]They say that Mayor was[N]a fake, but he was a nice[N]man, and did his share[N]of the work...[END]",[DEF]あの町長が[N]にせものだったなんてねえ[N]仕事も まじめにこなして[N]いい人だったのに・・・。[END],"They say that Mayor was
 a fake, but he was a nice
 man, and did his share
 of the work...","あの町長が
 にせものだったなんてねえ
 仕事も まじめにこなして
-いい人だったのに···˳",,
-5DA90,5D734,"[DEF][TPL:4]I heard you were arrested[N]on suspicion of stealing[N]the Mayor's Jewelry.[FIN]I know.[N]You're kind of goofy,[N]you would never steal.[N]It's a plot against you.[FIN]The Mayor's acting[N]strange. Have you heard[N]the rumors?[FIN]I'm sure there's[N]something to them.[FIN]No matter how many times[N]I see him, he won't[N]let on what he's doings.[N]Ah, it's so frustrating![END]",[DEF][TPL:4]聞いたわよ 君[N]町長の宝石を ぬすんだ疑いで[N]つかまってたんですって?[FIN]だいじょうぶ あたしは知ってるわ[N]君は ちょっと まがぬけてるけど[N]人のものを取ったりする子じゃない[N]だれかの いんぼうにちがいないわ[FIN]町長の樣子が 変だっていう[N]うわさは聞いてる?[N]あたしは ぜったいこれには[N]何かあると思ってるのよ[FIN]でも 何度町長に会っても[N]ちっとも しっぽがつかめないのよ[N]あーーーーーーっ くやしいっ![END],"Mint:
+いい人だったのに・・・。",,
+5DA90,5D734,"[DEF][TPL:4]I heard you were arrested[N]on suspicion of stealing[N]the Mayor's Jewelry.[FIN]I know.[N]You're kind of goofy,[N]you would never steal.[N]It's a plot against you.[FIN]The Mayor's acting[N]strange. Have you heard[N]the rumors?[FIN]I'm sure there's[N]something to them.[FIN]No matter how many times[N]I see him, he won't[N]let on what he's doings.[N]Ah, it's so frustrating![END]",[DEF][TPL:4]聞いたわよ 君[N]町長の宝石を ぬすんだ疑いで[N]つかまってたんですって?[FIN]だいじょうぶ あたしは知ってるわ[N]君は ちょっと まがぬけてるけど[N]人のものを取ったりする子じゃない[N]だれかの いんぼうにちがいないわ[FIN]町長の様子が 変だっていう[N]うわさは聞いてる?[N]あたしは ぜったいこれには[N]何かあると思ってるのよ[FIN]でも 何度町長に会っても[N]ちっとも しっぽがつかめないのよ[N]あーーーーーーっ くやしいっ![END],"Mint:
 I heard you were arrested
 on suspicion of stealing
 the Mayor's Jewelry.
@@ -173,7 +173,7 @@ Ah, it's so frustrating!","ミント:
 人のものを取ったりする子じゃない
 だれかの いんぼうにちがいないわ
 
-町長の樣子が 変だっていう
+町長の様子が 変だっていう
 うわさは聞いてる?
 あたしは ぜったいこれには
 何かあると思ってるのよ
@@ -181,14 +181,14 @@ Ah, it's so frustrating!","ミント:
 でも 何度町長に会っても
 ちっとも しっぽがつかめないのよ
 あーーーーーーっ くやしいっ!",,
-5DB90,5D81A,[DEF][TPL:4]The Mayor and you...[N]I smell a rat. Call it[N]a journalist's hunch.[END],[DEF][TPL:4]町長のことと言い 君のことと言い[N]なにか事件のにおいがするのよ[N]まあ 事件記者のカンね˳[END],"Mint:
+5DB90,5D81A,[DEF][TPL:4]The Mayor and you...[N]I smell a rat. Call it[N]a journalist's hunch.[END],[DEF][TPL:4]町長のことと言い 君のことと言い[N]なにか事件のにおいがするのよ[N]まあ 事件記者のカンね。[END],"Mint:
 The Mayor and you...
 I smell a rat. Call it
 a journalist's hunch.","ミント:
 町長のことと言い 君のことと言い
 なにか事件のにおいがするのよ
-まあ 事件記者のカンね˳",,
-5DBCB,5D857,"[DEF][TPL:4][DLY:1]...What?[PAU:1E] The guy in the[N]Mayor's office[N]is a fake!?[FIN][DLY:0]Hmmm...[PAU:1E] Just as[N]I suspected![N]I'll investigate further,[N]then I'll expose him![END]",[DEF][TPL:4][DLY:1]···え?[PAU:1E]なんですって!?[N]今 町長室にいる町長は[N]にせものですって!?[FIN][DLY:0]ふふんっ[PAU:1E] やっぱりあたしの[N]にらんだ通りね![N]もう一回 取材に行って[N]正体をあばいてやるわっ![END],"Mint:
+まあ 事件記者のカンね。",,
+5DBCB,5D857,"[DEF][TPL:4][DLY:1]...What?[PAU:1E] The guy in the[N]Mayor's office[N]is a fake!?[FIN][DLY:0]Hmmm...[PAU:1E] Just as[N]I suspected![N]I'll investigate further,[N]then I'll expose him![END]",[DEF][TPL:4][DLY:1]・・・え?[PAU:1E]なんですって!?[N]今 町長室にいる町長は[N]にせものですって!?[FIN][DLY:0]ふふんっ[PAU:1E] やっぱりあたしの[N]にらんだ通りね![N]もう一回 取材に行って[N]正体をあばいてやるわっ![END],"Mint:
 ...What? The guy in the
 Mayor's office
 is a fake!?
@@ -197,7 +197,7 @@ Hmmm... Just as
 I suspected!
 I'll investigate further,
 then I'll expose him!","ミント:
-···え?なんですって!?
+・・・え?なんですって!?
 今 町長室にいる町長は
 にせものですって!?
 
@@ -212,14 +212,14 @@ from the real Mayor!","ミント:
 ああっ!だめっ!
 ちっとも しっぽがつかめないわ!
 本物の町長と 見分けがつかない!",,
-5DC74,5D8F9,"[DEF][TPL:4]There must be some way[N]to tell...[N]Well,[PAU:1E] any ideas?[END]",[DEF][TPL:4]なにか 町長の正体をあばく[N]方法はないかしら···[N]ねえ [PAU:1E]なにか 思いつかない?[END],"Mint:
+5DC74,5D8F9,"[DEF][TPL:4]There must be some way[N]to tell...[N]Well,[PAU:1E] any ideas?[END]",[DEF][TPL:4]なにか 町長の正体をあばく[N]方法はないかしら・・・[N]ねえ [PAU:1E]なにか 思いつかない?[END],"Mint:
 There must be some way
 to tell...
 Well, any ideas?","ミント:
 なにか 町長の正体をあばく
-方法はないかしら···
+方法はないかしら・・・
 ねえ なにか 思いつかない?",,
-5DCA0,5D92E,"[DEF][TPL:4][DLY:9]......[PAU:3C][DLY:1]Got it![N][PAU:1E]The Mayor hates dogs.[N]Everybody knows that![FIN][DLY:0]So, [NAM:0] bring the[N]dog to his office.[N]I'll go first, and ask[N]for an interview![END]",[DEF][TPL:4][DLY:9]······[PAU:3C][DLY:1]それよっ![N][PAU:1E]町長が 犬が大きらいなのは[N]町の人は だれだって知ってるわ![FIN][DLY:0]ねえ [NAM:0][N]その犬を 町長室まで[N]つれてきてちょうだい[N]あたしは 先に行って[N]取材の もうしこみをしてくるわ![END],"Mint:
+5DCA0,5D92E,"[DEF][TPL:4][DLY:9]......[PAU:3C][DLY:1]Got it![N][PAU:1E]The Mayor hates dogs.[N]Everybody knows that![FIN][DLY:0]So, [NAM:0] bring the[N]dog to his office.[N]I'll go first, and ask[N]for an interview![END]",[DEF][TPL:4][DLY:9]・・・・・・[PAU:3C][DLY:1]それよっ![N][PAU:1E]町長が 犬が大きらいなのは[N]町の人は だれだって知ってるわ![FIN][DLY:0]ねえ [NAM:0][N]その犬を 町長室まで[N]つれてきてちょうだい[N]あたしは 先に行って[N]取材の もうしこみをしてくるわ![END],"Mint:
 ......Got it!
 The Mayor hates dogs.
 Everybody knows that!
@@ -228,7 +228,7 @@ So, HERONAM bring the
 dog to his office.
 I'll go first, and ask
 for an interview!","ミント:
-······それよっ!
+・・・・・・それよっ!
 町長が 犬が大きらいなのは
 町の人は だれだって知ってるわ!
 

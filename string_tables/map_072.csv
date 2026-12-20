@@ -1,18 +1,18 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-7A409,7A318,"[DEF]I'm so unhappy![N]My pretty Katrina... ..Oh,[N][PAU:3C]it's my chicken's name.[N][PAU:1E]But [PAU:1E]she's not here![END]",[DEF]オレはなあ 今悲しいんだ![N]オレのかわいい カトリーヌ···[N]···あ [PAU:3C]にわとりの名前だけどね[N][PAU:1E]が [PAU:1E]いなくなっちまったんだよ![END],"I'm so unhappy!
+7A409,7A318,"[DEF]I'm so unhappy![N]My pretty Katrina... ..Oh,[N][PAU:3C]it's my chicken's name.[N][PAU:1E]But [PAU:1E]she's not here![END]",[DEF]オレはなあ 今悲しいんだ![N]オレのかわいい カトリーヌ・・・[N]・・・あ [PAU:3C]にわとりの名前だけどね[N][PAU:1E]が [PAU:1E]いなくなっちまったんだよ![END],"I'm so unhappy!
 My pretty Katrina... ..Oh,
 it's my chicken's name.
 But she's not here!","オレはなあ 今悲しいんだ!
-オレのかわいい カトリーヌ···
-···あ にわとりの名前だけどね
+オレのかわいい カトリーヌ・・・
+・・・あ にわとりの名前だけどね
 が いなくなっちまったんだよ!",,
-7A455,7A369,[DEF]Ka..[PAU:1E]Katrina!![N]Where are you![N]I'm worried about you!![FIN]You found her?[N]Thank you![N]I'll give you something![NXT],[DEF]カ·[PAU:1E]カトリーヌぅっ!!![N]どこに行ってたんだあっ![N]とても 心配したんだぞぉっ!![FIN]君が 見つけてくれたのか?[N]ありがとう![N]そうだ!何か礼をさせてくれ![NXT],"Ka..Katrina!!
+7A455,7A369,[DEF]Ka..[PAU:1E]Katrina!![N]Where are you![N]I'm worried about you!![FIN]You found her?[N]Thank you![N]I'll give you something![NXT],[DEF]カ・[PAU:1E]カトリーヌぅっ!!![N]どこに行ってたんだあっ![N]とても 心配したんだぞぉっ!![FIN]君が 見つけてくれたのか?[N]ありがとう![N]そうだ!何か礼をさせてくれ![NXT],"Ka..Katrina!!
 Where are you!
 I'm worried about you!!
 
 You found her?
 Thank you!
-I'll give you something!","カ·カトリーヌぅっ!!!
+I'll give you something!","カ・カトリーヌぅっ!!!
 どこに行ってたんだあっ!
 とても 心配したんだぞぉっ!!
 
@@ -37,11 +37,11 @@ show my gratitude!
 
  HERONAMは
  プラズマブレイドを いただいた!",,
-7A521,7A443,[DEF]Chickens are so cute.[N]I'm relieved just[N]seeing her.[END],[DEF]にわとりはねぇ かわいいよ[N]もう 見ているだけで[N]ほっとするねえ˳[END],"Chickens are so cute.
+7A521,7A443,[DEF]Chickens are so cute.[N]I'm relieved just[N]seeing her.[END],[DEF]にわとりはねぇ かわいいよ[N]もう 見ているだけで[N]ほっとするねえ。[END],"Chickens are so cute.
 I'm relieved just
 seeing her.","にわとりはねぇ かわいいよ
 もう 見ているだけで
-ほっとするねえ˳",,
-7A552,7A467,[DEF]Chickens are 10 times[N]cuter than mice.[END],[DEF]ネズミより にわとりの方が[N]数十倍かわいいねえ˳[END],"Chickens are 10 times
+ほっとするねえ。",,
+7A552,7A467,[DEF]Chickens are 10 times[N]cuter than mice.[END],[DEF]ネズミより にわとりの方が[N]数十倍かわいいねえ。[END],"Chickens are 10 times
 cuter than mice.","ネズミより にわとりの方が
-数十倍かわいいねえ˳",,
+数十倍かわいいねえ。",,

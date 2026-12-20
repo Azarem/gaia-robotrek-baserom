@@ -19,7 +19,7 @@ my house!
 Get out! Get out!","勝手に うちの中に
 入ってくるな!!
 出てけ!出てけ!!",,
-5BC3C,5B9F1,[DEF][DLY:1]Y..you!! Do you know[N]my daughter? She has[N]left a note behind[N]and disappeared![FIN]Read this![N][PAU:14][PAL:3] I'm going with him.[N] Please forgive me.[N][PAL:0]What does this mean![DLY:0][END],[DEF][DLY:1]お·おまえっ!![N]うちの娘を 知らないかっ?![N]書き置きを残して[N]消えちまったんだっ!![FIN]読んでみてくれっ![N][PAU:14][PAL:3] 彼といっしょに行きます[N] ごめんなさい˳[N][PAL:0]ああっ!なんということだっ!![DLY:0][END],"Y..you!! Do you know
+5BC3C,5B9F1,[DEF][DLY:1]Y..you!! Do you know[N]my daughter? She has[N]left a note behind[N]and disappeared![FIN]Read this![N][PAU:14][PAL:3] I'm going with him.[N] Please forgive me.[N][PAL:0]What does this mean![DLY:0][END],[DEF][DLY:1]お・おまえっ!![N]うちの娘を 知らないかっ?![N]書き置きを残して[N]消えちまったんだっ!![FIN]読んでみてくれっ![N][PAU:14][PAL:3] 彼といっしょに行きます[N] ごめんなさい。[N][PAL:0]ああっ!なんということだっ!![DLY:0][END],"Y..you!! Do you know
 my daughter? She has
 left a note behind
 and disappeared!
@@ -27,36 +27,36 @@ and disappeared!
 Read this!
  I'm going with him.
  Please forgive me.
-What does this mean!","お·おまえっ!!
+What does this mean!","お・おまえっ!!
 うちの娘を 知らないかっ?!
 書き置きを残して
 消えちまったんだっ!!
 
 読んでみてくれっ!
  彼といっしょに行きます
- ごめんなさい˳
+ ごめんなさい。
 ああっ!なんということだっ!!",,
-5BCC0,5BA62,"[DEF]You...[PAU:1E][DLY:1]Hey , you....![N]If you see my daughter,[N]bring her back![PAU:1E] Please!![DLY:0][END]",[DEF]おまえ···[PAU:1E][DLY:1]じゃなくて きみっ![N]もし うちの娘を見かけたら[N]連れもどしてくれ![PAU:1E]たのむっ!![DLY:0][END],"You...Hey , you....!
+5BCC0,5BA62,"[DEF]You...[PAU:1E][DLY:1]Hey , you....![N]If you see my daughter,[N]bring her back![PAU:1E] Please!![DLY:0][END]",[DEF]おまえ・・・[PAU:1E][DLY:1]じゃなくて きみっ![N]もし うちの娘を見かけたら[N]連れもどしてくれ![PAU:1E]たのむっ!![DLY:0][END],"You...Hey , you....!
 If you see my daughter,
-bring her back! Please!!","おまえ···じゃなくて きみっ!
+bring her back! Please!!","おまえ・・・じゃなくて きみっ!
 もし うちの娘を見かけたら
 連れもどしてくれ!たのむっ!!",,
 5BD05,5BA9D,[DEF]My daughter is going[N]to marry Coker's son...[NXT],[DEF]いやあ 今度うちの娘が[N]コッカーさんの息子さんと[N]けっこんすることになりましてね[NXT],"My daughter is going
 to marry Coker's son...","いやあ 今度うちの娘が
 コッカーさんの息子さんと
 けっこんすることになりましてね",,
-5BD33,5BACE,"[DEF]I'll be lonely, but he's[N]such a fine man I[N]guess it's a good thing.[END]",[DEF]さびしくなりますが[N]コッカーさんの息子さんは[N]いい青年だし めでたい話ですよ˳[END],"I'll be lonely, but he's
+5BD33,5BACE,"[DEF]I'll be lonely, but he's[N]such a fine man I[N]guess it's a good thing.[END]",[DEF]さびしくなりますが[N]コッカーさんの息子さんは[N]いい青年だし めでたい話ですよ。[END],"I'll be lonely, but he's
 such a fine man I
 guess it's a good thing.","さびしくなりますが
 コッカーさんの息子さんは
-いい青年だし めでたい話ですよ˳",,
+いい青年だし めでたい話ですよ。",,
 5BD6A,5BAFE,[DEF]A mouse can't understand[N]how I feel![N]Go away!![END],[DEF]ネズミなんかに 私の気持ちが[N]わかるものかっ![N]あっちに 行けっ!![END],"A mouse can't understand
 how I feel!
 Go away!!","ネズミなんかに 私の気持ちが
 わかるものかっ!
 あっちに 行けっ!!",,
-5BD92,5BB28,[DEF]Oh?[N]You're celebrating too?[N]Thank you.[END],[DEF]お?[N]おまえも いわってくれるのか?[N]ありがとうよ˳[END],"Oh?
+5BD92,5BB28,[DEF]Oh?[N]You're celebrating too?[N]Thank you.[END],[DEF]お?[N]おまえも いわってくれるのか?[N]ありがとうよ。[END],"Oh?
 You're celebrating too?
 Thank you.","お?
 おまえも いわってくれるのか?
-ありがとうよ˳",,
+ありがとうよ。",,

@@ -1,12 +1,12 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-7808E,7808E,[DEF][TPL:F]Talk to me when you're[N]troubled. I'm older and[N]more experienced.[END],[DEF][TPL:F]困った時は 相談してくれ[N]だてに 年はとっておらん[N]力になれることも あるだろう˳[END],"Flavon:
+7808E,7808E,[DEF][TPL:F]Talk to me when you're[N]troubled. I'm older and[N]more experienced.[END],[DEF][TPL:F]困った時は 相談してくれ[N]だてに 年はとっておらん[N]力になれることも あるだろう。[END],"Flavon:
 Talk to me when you're
 troubled. I'm older and
 more experienced.","フラボノ:
 困った時は 相談してくれ
 だてに 年はとっておらん
-力になれることも あるだろう˳",,
-780CA,780C1,"[DEF][TPL:F][NAM:0],[N]I heard the rumor[N]about the Tetron.[FIN]It's odd the[N]Mayor is after the[N]Tetron. I think[N]this Mayor is a fake.[FIN]His [PAL:2]weakness[PAL:0]...[N]Do you know what it is?[FIN]If we used it[N]we could expose him[N]for what he is.[END]",[DEF][TPL:F][NAM:0]くん[N]うわさは 聞いたよ[N]ティアトロンのこともな[FIN]しかし 町長がティアトロンを[N]ねらうなんて どうもおかしい[N]わしは 今の町長は[N]にせものではないかと思うのだ[FIN]君は [PAL:2]町長の苦手なもの[PAL:0]を[N]知らんか?[N]それを利用すれば 町長の正体を[N]うまく あばけるかもしれんぞ˳[END],"Flavon:
+力になれることも あるだろう。",,
+780CA,780C1,"[DEF][TPL:F][NAM:0],[N]I heard the rumor[N]about the Tetron.[FIN]It's odd the[N]Mayor is after the[N]Tetron. I think[N]this Mayor is a fake.[FIN]His [PAL:2]weakness[PAL:0]...[N]Do you know what it is?[FIN]If we used it[N]we could expose him[N]for what he is.[END]",[DEF][TPL:F][NAM:0]くん[N]うわさは 聞いたよ[N]ティアトロンのこともな[FIN]しかし 町長がティアトロンを[N]ねらうなんて どうもおかしい[N]わしは 今の町長は[N]にせものではないかと思うのだ[FIN]君は [PAL:2]町長の苦手なもの[PAL:0]を[N]知らんか?[N]それを利用すれば 町長の正体を[N]うまく あばけるかもしれんぞ。[END],"Flavon:
 HERONAM,
 I heard the rumor
 about the Tetron.
@@ -34,8 +34,8 @@ HERONAMくん
 君は 町長の苦手なものを
 知らんか?
 それを利用すれば 町長の正体を
-うまく あばけるかもしれんぞ˳",,
-7816E,78164,"[DEF][TPL:F]At last I've calmed down[N]enough to talk.[FIN]First we have to talk[N]about your father...[N][PAU:1E]OK, [NAM:0]?[N]Calm down and listen.[FIN]A few days ago...[FIN]Your father and I[N]left on a journey.[N]We were looking for the[N][TPL:0].[END]",[DEF][TPL:F]ようやく おちついて[N]話をすることが できるな[FIN]まずは 君のとうさんのことを[N]話しておかないと いかんな···[N][PAU:1E]いいか [NAM:0]くん[N]おちついて よくきいておくれ[FIN]あれは 数日前のこと···[N]わしと 君のとうさんは[N][TPL:0]さがしの[N]旅に 出たばかりだった···˳[END],"Flavon:
+うまく あばけるかもしれんぞ。",,
+7816E,78164,"[DEF][TPL:F]At last I've calmed down[N]enough to talk.[FIN]First we have to talk[N]about your father...[N][PAU:1E]OK, [NAM:0]?[N]Calm down and listen.[FIN]A few days ago...[FIN]Your father and I[N]left on a journey.[N]We were looking for the[N][TPL:0].[END]",[DEF][TPL:F]ようやく おちついて[N]話をすることが できるな[FIN]まずは 君のとうさんのことを[N]話しておかないと いかんな・・・[N][PAU:1E]いいか [NAM:0]くん[N]おちついて よくきいておくれ[FIN]あれは 数日前のこと・・・[N]わしと 君のとうさんは[N][TPL:0]さがしの[N]旅に 出たばかりだった・・・。[END],"Flavon:
 At last I've calmed down
 enough to talk.
 
@@ -54,15 +54,15 @@ Tetron.","フラボノ:
 話をすることが できるな
 
 まずは 君のとうさんのことを
-話しておかないと いかんな···
+話しておかないと いかんな・・・
 いいか HERONAMくん
 おちついて よくきいておくれ
 
-あれは 数日前のこと···
+あれは 数日前のこと・・・
 わしと 君のとうさんは
 ティアトロンさがしの
-旅に 出たばかりだった···˳",,
-7820D,781F3,"[DEF][TPL:F]While looking I lost[N]sight of your father.[N]I couldn't find him...[FIN]I feel that the[N][TPL:0] he was[N]looking for is the key[N]to his whereabouts...[FIN]Long ago I went to the[N][PAL:2]South Isle[PAL:0].[FIN]There was a statue[N]there with a strange[N]stone embedded in it.[FIN]Unfortunately, I never[N]got to see it...[N][PAU:28]Maybe it was a[N][TPL:0], I don't know.[END]",[DEF][TPL:F]その後 ずいぶんさがしたが[N]きみの とうさんの姿を[N]見つけることは できなかった···[FIN]わしは 君のとうさんがさがしてた[N][TPL:0]というものが[N]君のとうさんの 行方を知る[N]カギのような気がしてな···[FIN]そういえば わしは昔[N][PAL:2]南の島[PAL:0]に行ったことがあってな[N]そこの 神樣の像には[N]不思誄な石がはまっているという[FIN]残念ながら 結局見ることは[N]できなかったが···[N][PAU:28]ひょっとしたら それが[N][TPL:0]のひとつかもしれんな˳[END],"Flavon:
+旅に 出たばかりだった・・・。",,
+7820D,781F3,"[DEF][TPL:F]While looking I lost[N]sight of your father.[N]I couldn't find him...[FIN]I feel that the[N][TPL:0] he was[N]looking for is the key[N]to his whereabouts...[FIN]Long ago I went to the[N][PAL:2]South Isle[PAL:0].[FIN]There was a statue[N]there with a strange[N]stone embedded in it.[FIN]Unfortunately, I never[N]got to see it...[N][PAU:28]Maybe it was a[N][TPL:0], I don't know.[END]",[DEF][TPL:F]その後 ずいぶんさがしたが[N]きみの とうさんの姿を[N]見つけることは できなかった・・・[FIN]わしは 君のとうさんがさがしてた[N][TPL:0]というものが[N]君のとうさんの 行方を知る[N]カギのような気がしてな・・・[FIN]そういえば わしは昔[N][PAL:2]南の島[PAL:0]に行ったことがあってな[N]そこの 神様の像には[N]不思議な石がはまっているという[FIN]残念ながら 結局見ることは[N]できなかったが・・・[N][PAU:28]ひょっとしたら それが[N][TPL:0]のひとつかもしれんな。[END],"Flavon:
 While looking I lost
 sight of your father.
 I couldn't find him...
@@ -85,30 +85,30 @@ Maybe it was a
 Tetron, I don't know.","フラボノ:
 その後 ずいぶんさがしたが
 きみの とうさんの姿を
-見つけることは できなかった···
+見つけることは できなかった・・・
 
 わしは 君のとうさんがさがしてた
 ティアトロンというものが
 君のとうさんの 行方を知る
-カギのような気がしてな···
+カギのような気がしてな・・・
 
 そういえば わしは昔
 南の島に行ったことがあってな
-そこの 神樣の像には
-不思誄な石がはまっているという
+そこの 神様の像には
+不思議な石がはまっているという
 
 残念ながら 結局見ることは
-できなかったが···
+できなかったが・・・
 ひょっとしたら それが
-ティアトロンのひとつかもしれんな˳",,
-7830A,782E2,"[DEF]Oh, a mouse.[N]A friendly little mouse.[END]",[DEF]おや ネズミか[N]ずいぶん 人なつっこいネズミだな˳[END],"Oh, a mouse.
+ティアトロンのひとつかもしれんな。",,
+7830A,782E2,"[DEF]Oh, a mouse.[N]A friendly little mouse.[END]",[DEF]おや ネズミか[N]ずいぶん 人なつっこいネズミだな。[END],"Oh, a mouse.
 A friendly little mouse.","おや ネズミか
-ずいぶん 人なつっこいネズミだな˳",,
+ずいぶん 人なつっこいネズミだな。",,
 78367,7833F,[DEF][N]Woof![END],[DEF][N]くうん[END],"
 Woof!","
 くうん",,
-7836F,78345,[DEF]I've been traveling with[N]my master. Now[N]I'm settled in. Woof.[END],[DEF]ずいぶん長い間[N]ご主人樣と旅してたワン[N]久しぶりに 落ちつけるワン˳[END],"I've been traveling with
+7836F,78345,[DEF]I've been traveling with[N]my master. Now[N]I'm settled in. Woof.[END],[DEF]ずいぶん長い間[N]ご主人様と旅してたワン[N]久しぶりに 落ちつけるワン。[END],"I've been traveling with
 my master. Now
 I'm settled in. Woof.","ずいぶん長い間
-ご主人樣と旅してたワン
-久しぶりに 落ちつけるワン˳",,
+ご主人様と旅してたワン
+久しぶりに 落ちつけるワン。",,

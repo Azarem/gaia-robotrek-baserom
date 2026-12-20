@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-7D58E,7CF9F,[DEF]The Shaman has devoted[N]himself to the service of[N]the Deity! It's a[N]very important job![FIN]The Shaman can hear the[N]voice of the Deity! If you[N]interfere you will be[N]punished! Go away![END],[DEF]おまえ なに!?[N]えらいきとう師 神樣に[N]おいのりささげてる![N]たいせつな お仕事![FIN]えらいきとう師 いのると[N]神樣の声 きこえる[N]じゃますると 天ばつくだる![N]帰る!帰る![END],"The Shaman has devoted
+7D58E,7CF9F,[DEF]The Shaman has devoted[N]himself to the service of[N]the Deity! It's a[N]very important job![FIN]The Shaman can hear the[N]voice of the Deity! If you[N]interfere you will be[N]punished! Go away![END],[DEF]おまえ なに!?[N]えらいきとう師 神様に[N]おいのりささげてる![N]たいせつな お仕事![FIN]えらいきとう師 いのると[N]神様の声 きこえる[N]じゃますると 天ばつくだる![N]帰る!帰る![END],"The Shaman has devoted
 himself to the service of
 the Deity! It's a
 very important job!
@@ -8,16 +8,16 @@ The Shaman can hear the
 voice of the Deity! If you
 interfere you will be
 punished! Go away!","おまえ なに!?
-えらいきとう師 神樣に
+えらいきとう師 神様に
 おいのりささげてる!
 たいせつな お仕事!
 
 えらいきとう師 いのると
-神樣の声 きこえる
+神様の声 きこえる
 じゃますると 天ばつくだる!
 帰る!帰る!",,
-7D697,7D07A,[DEF][N]Hey! You can't go near[N]the Place of the Deity![END],[DEF][N]こらっ![N]神樣の場所に 近づくだめっ![END],"
+7D697,7D07A,[DEF][N]Hey! You can't go near[N]the Place of the Deity![END],[DEF][N]こらっ![N]神様の場所に 近づくだめっ![END],"
 Hey! You can't go near
 the Place of the Deity!","
 こらっ!
-神樣の場所に 近づくだめっ!",,
+神様の場所に 近づくだめっ!",,

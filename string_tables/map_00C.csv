@@ -33,19 +33,19 @@ are also possible.
 することが できるのよ
 
 ",,
-5F9E3,5F4F5,"[DEF][::][PAL:2][TPL:1][PAL:0]First [NAM:0], Create a[N]Robot.[N][END]",[DEF][TPL:1][::]まず [TPL:1A]を作ってみたら?[N]発明家一年生の [NAM:0]の[N]たのもしい仲間になってくれるわ˳[END],"Nagisa:
+5F9E3,5F4F5,"[DEF][::][PAL:2][TPL:1][PAL:0]First [NAM:0], Create a[N]Robot.[N][END]",[DEF][TPL:1][::]まず [TPL:1A]を作ってみたら?[N]発明家一年生の [NAM:0]の[N]たのもしい仲間になってくれるわ。[END],"Nagisa:
 First HERONAM, Create a
 Robot.
 ","ナギサ:
 まず ロボットを作ってみたら?
 発明家一年生の HERONAMの
-たのもしい仲間になってくれるわ˳",,
-5FA01,5F52C,"[DEF][TPL:1] Then you might become[N] an ""Inventor in training.ˮ[END]",[DEF][TPL:1]···あら[N]どうして 持ち物がいっぱいなの?[END],"Nagisa:
+たのもしい仲間になってくれるわ。",,
+5FA01,5F52C,[DEF][TPL:1] Then you might become[N] an “Inventor in training.”[END],[DEF][TPL:1]・・・あら[N]どうして 持ち物がいっぱいなの?[END],"Nagisa:
  Then you might become
- an ""Inventor in training.ˮ","ナギサ:
-···あら
+ an “Inventor in training.”","ナギサ:
+・・・あら
 どうして 持ち物がいっぱいなの?",,
-5FA31,5F548,"[DEF][TPL:1]Cool! A [TPL:1C].[N]Now do the maintenance[N]and Power Ups.[FIN]With the Invention[N]Machine, A [PAL:2][TPL:1C]'s strength[N]can be programmed.[N][PAL:0]Test it later.[FIN]Now I'll give you a[N]little transceiver.[N]You can communicate[N]with me anywhere.[FIN]Use it when you need me.[N]When you want to use it,[N][PAL:2]equip, it first.[N]Then use the [E2:4000] Button.[FIN][PAL:0] [NAM:0] received the[N][PAL:2] Transceiver[PAL:0]!",[DEF][TPL:1]すてきな [TPL:1A]ができたわね[N]これからも メンテナンスや[N]パワーアップをしてあげてね[FIN]発明マシンで[PAL:2][TPL:1A]の強さを[N]プログラムしなおすことも[N]できるのよ[N][PAL:0]あとで ためしてごらんなさい[FIN]それと 私からのプレゼント[N]小型トランシーバーよ[N]これがあれば どこにいても[N]私と れんらくが取れるわ[FIN]なにか用があったら 使ってね[N]使う時は [PAL:2]裝備して[N][E2:4000]ボタンを おすのよ[FIN][PAL:0] [NAM:0]は[N][PAL:2] トランシーバー[PAL:0]を もらった!,"Nagisa:
+5FA31,5F548,"[DEF][TPL:1]Cool! A [TPL:1C].[N]Now do the maintenance[N]and Power Ups.[FIN]With the Invention[N]Machine, A [PAL:2][TPL:1C]'s strength[N]can be programmed.[N][PAL:0]Test it later.[FIN]Now I'll give you a[N]little transceiver.[N]You can communicate[N]with me anywhere.[FIN]Use it when you need me.[N]When you want to use it,[N][PAL:2]equip, it first.[N]Then use the [E2:4000] Button.[FIN][PAL:0] [NAM:0] received the[N][PAL:2] Transceiver[PAL:0]!",[DEF][TPL:1]すてきな [TPL:1A]ができたわね[N]これからも メンテナンスや[N]パワーアップをしてあげてね[FIN]発明マシンで[PAL:2][TPL:1A]の強さを[N]プログラムしなおすことも[N]できるのよ[N][PAL:0]あとで ためしてごらんなさい[FIN]それと 私からのプレゼント[N]小型トランシーバーよ[N]これがあれば どこにいても[N]私と れんらくが取れるわ[FIN]なにか用があったら 使ってね[N]使う時は [PAL:2]装備して[N][E2:4000]ボタンを おすのよ[FIN][PAL:0] [NAM:0]は[N][PAL:2] トランシーバー[PAL:0]を もらった!,"Nagisa:
 Cool! A Robot.
 Now do the maintenance
 and Power Ups.
@@ -82,17 +82,17 @@ Then use the  Button.
 私と れんらくが取れるわ
 
 なにか用があったら 使ってね
-使う時は 裝備して
+使う時は 装備して
 ボタンを おすのよ
 
  HERONAMは
  トランシーバーを もらった!",,
-5FB53,5F63D,[DEF]I will call you when I[N]need you.[N].....[NXT],[DEF]私も あなたに用がある時は[N]これを使って 呼ぶわね[N]その時は···[NXT],"I will call you when I
+5FB53,5F63D,[DEF]I will call you when I[N]need you.[N].....[NXT],[DEF]私も あなたに用がある時は[N]これを使って 呼ぶわね[N]その時は・・・[NXT],"I will call you when I
 need you.
 .....","私も あなたに用がある時は
 これを使って 呼ぶわね
-その時は···",,
-5FB6E,5F666,"[DEF]You'll know by this[N]sound. Remember it.[FIN]Well, one task is done.[N]Well, let's go upstairs.[FIN]Oh, yeah,[N][PAL:2]about your [TPL:1C].[N]Show it to your father.[N][PAL:0]It will make him happy.[END]",[DEF]この音で 知らせるわ[N]おぼえていてね[FIN]これで ひと仕事おしまいね[N]さあ もどりましょう[FIN]そうそう[N][PAL:2]せっかくできた [TPL:1A]を[N]おとうさんに 見せに行ったら?[N][PAL:0]きっと よろこぶわよ˳[END],"You'll know by this
+その時は・・・",,
+5FB6E,5F666,"[DEF]You'll know by this[N]sound. Remember it.[FIN]Well, one task is done.[N]Well, let's go upstairs.[FIN]Oh, yeah,[N][PAL:2]about your [TPL:1C].[N]Show it to your father.[N][PAL:0]It will make him happy.[END]",[DEF]この音で 知らせるわ[N]おぼえていてね[FIN]これで ひと仕事おしまいね[N]さあ もどりましょう[FIN]そうそう[N][PAL:2]せっかくできた [TPL:1A]を[N]おとうさんに 見せに行ったら?[N][PAL:0]きっと よろこぶわよ。[END],"You'll know by this
 sound. Remember it.
 
 Well, one task is done.
@@ -110,4 +110,4 @@ It will make him happy.","この音で 知らせるわ
 そうそう
 せっかくできた ロボットを
 おとうさんに 見せに行ったら?
-きっと よろこぶわよ˳",,
+きっと よろこぶわよ。",,

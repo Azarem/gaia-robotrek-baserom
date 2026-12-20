@@ -3,7 +3,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 It's raining!
 You did it!","ぐBぐこぐるぐ復ぐ報ぐぽぅ雨ふった!雨ふった!
 やった やった!",,
-7B371,7B23D,"[DEF]This is my village! I'll[N]show you the Volcano,[N]you'll really like it![FIN]Look around the village[N]today.[END]",[DEF]ここ おれの村![N]あした おまえを火山に案内する[N]火山すごい おまえ気に入る![N]今日は 村の中見るといい˳[END],"This is my village! I'll
+7B371,7B23D,"[DEF]This is my village! I'll[N]show you the Volcano,[N]you'll really like it![FIN]Look around the village[N]today.[END]",[DEF]ここ おれの村![N]あした おまえを火山に案内する[N]火山すごい おまえ気に入る![N]今日は 村の中見るといい。[END],"This is my village! I'll
 show you the Volcano,
 you'll really like it!
 
@@ -11,8 +11,8 @@ Look around the village
 today.","ここ おれの村!
 あした おまえを火山に案内する
 火山すごい おまえ気に入る!
-今日は 村の中見るといい˳",,
-7B3BE,7B282,[DEF]A good day to see the[N]Volcano! Follow me![N]I'll show you the[N]Volcano![FIN]The Deity is happy![END],[DEF]今日は 火山見るのにいい日![N]おまえ 俺の後ついてくる![N]おれ 火山に案内する![N]神樣よろこぶ!みんなよろこぶ![END],"A good day to see the
+今日は 村の中見るといい。",,
+7B3BE,7B282,[DEF]A good day to see the[N]Volcano! Follow me![N]I'll show you the[N]Volcano![FIN]The Deity is happy![END],[DEF]今日は 火山見るのにいい日![N]おまえ 俺の後ついてくる![N]おれ 火山に案内する![N]神様よろこぶ!みんなよろこぶ![END],"A good day to see the
 Volcano! Follow me!
 I'll show you the
 Volcano!
@@ -20,29 +20,29 @@ Volcano!
 The Deity is happy!","今日は 火山見るのにいい日!
 おまえ 俺の後ついてくる!
 おれ 火山に案内する!
-神樣よろこぶ!みんなよろこぶ!",,
-7B4AD,7B36E,"[DEF]The Deity's in the[N]Volcano. But when he[N]gets mad, he's awful!![END]",[DEF]火山 神樣が住んでる[N]でも 神樣おこってる[N]神樣おこると とてもこわい![END],"The Deity's in the
+神様よろこぶ!みんなよろこぶ!",,
+7B4AD,7B36E,"[DEF]The Deity's in the[N]Volcano. But when he[N]gets mad, he's awful!![END]",[DEF]火山 神様が住んでる[N]でも 神様おこってる[N]神様おこると とてもこわい![END],"The Deity's in the
 Volcano. But when he
-gets mad, he's awful!!","火山 神樣が住んでる
-でも 神樣おこってる
-神樣おこると とてもこわい!",,
-7B4E3,7B39D,"[DEF]Terrible, terrible![N]The Deity is angry again![END]",[DEF]こわい こわい[N]また 神樣おこってる![END],"Terrible, terrible!
+gets mad, he's awful!!","火山 神様が住んでる
+でも 神様おこってる
+神様おこると とてもこわい!",,
+7B4E3,7B39D,"[DEF]Terrible, terrible![N]The Deity is angry again![END]",[DEF]こわい こわい[N]また 神様おこってる![END],"Terrible, terrible!
 The Deity is angry again!","こわい こわい
-また 神樣おこってる!",,
-7B510,7B3B4,[DEF]This is terrible! The[N]Shaman says it's the curse[N]of the Deity![FIN]Everyone's[N]been turned into mice![END],[DEF]たいへん たいへん[N]きとう師が 神樣のたたりと言って[N]村の人 みんなネズミにした![N]どうしよう どうしよう˳[END],"This is terrible! The
+また 神様おこってる!",,
+7B510,7B3B4,[DEF]This is terrible! The[N]Shaman says it's the curse[N]of the Deity![FIN]Everyone's[N]been turned into mice![END],[DEF]たいへん たいへん[N]きとう師が 神様のたたりと言って[N]村の人 みんなネズミにした![N]どうしよう どうしよう。[END],"This is terrible! The
 Shaman says it's the curse
 of the Deity!
 
 Everyone's
 been turned into mice!","たいへん たいへん
-きとう師が 神樣のたたりと言って
+きとう師が 神様のたたりと言って
 村の人 みんなネズミにした!
-どうしよう どうしよう˳",,
-7B565,7B3F4,"[DEF]You saved the village![N]The Deity is happy, we're[N]all happy, everyone's[N]grateful to you![END]",[DEF]おまえ 村の人助けた![N]神樣も おこらなくなった![N]おれたち うれしい![N]みんな おまえのおかげ![END],"You saved the village!
+どうしよう どうしよう。",,
+7B565,7B3F4,"[DEF]You saved the village![N]The Deity is happy, we're[N]all happy, everyone's[N]grateful to you![END]",[DEF]おまえ 村の人助けた![N]神様も おこらなくなった![N]おれたち うれしい![N]みんな おまえのおかげ![END],"You saved the village!
 The Deity is happy, we're
 all happy, everyone's
 grateful to you!","おまえ 村の人助けた!
-神樣も おこらなくなった!
+神様も おこらなくなった!
 おれたち うれしい!
 みんな おまえのおかげ!",,
 7B5A8,7B42C,[DEF]I've got no use for mice![N]Get away from me![END],[DEF]ネズミいらない![N]あっち行く![END],"I've got no use for mice!
@@ -58,12 +58,12 @@ I can't concentrate!
 Now I'm out of step!","たくさん 話しかけるのだめ!
 おどり みんなといっしょに
 うまく おどれなくなる!",,
-7B6CE,7B53E,[DEF]This is a protective[N]dance. People shouldn't[N]come back from[N]the other side![END],[DEF]こ·これ まよけのおどりっ![N]死んだ人 帰ってきちゃだめ![END],"This is a protective
+7B6CE,7B53E,[DEF]This is a protective[N]dance. People shouldn't[N]come back from[N]the other side![END],[DEF]こ・これ まよけのおどりっ![N]死んだ人 帰ってきちゃだめ![END],"This is a protective
 dance. People shouldn't
 come back from
-the other side!","こ·これ まよけのおどりっ!
+the other side!","こ・これ まよけのおどりっ!
 死んだ人 帰ってきちゃだめ!",,
-7B709,7B560,[DEF]It's terrible![N]Everyone's been changed[N]to mice![FIN]Mice can't dance![N]What will I do?![END],[DEF]たいへん たいへん![N]みんな ねずみになった![N]ねずみ おどることできない[N]こまった こまった˳[END],"It's terrible!
+7B709,7B560,[DEF]It's terrible![N]Everyone's been changed[N]to mice![FIN]Mice can't dance![N]What will I do?![END],[DEF]たいへん たいへん![N]みんな ねずみになった![N]ねずみ おどることできない[N]こまった こまった。[END],"It's terrible!
 Everyone's been changed
 to mice!
 
@@ -71,11 +71,11 @@ Mice can't dance!
 What will I do?!","たいへん たいへん!
 みんな ねずみになった!
 ねずみ おどることできない
-こまった こまった˳",,
-7B74D,7B592,[DEF]You're a messenger of[N]the Deity! This is[N]a Praise Dance!![END],[DEF]おまえ やっぱり神樣の使い![N]これ 神樣をたたえるおどり![END],"You're a messenger of
+こまった こまった。",,
+7B74D,7B592,[DEF]You're a messenger of[N]the Deity! This is[N]a Praise Dance!![END],[DEF]おまえ やっぱり神様の使い![N]これ 神様をたたえるおどり![END],"You're a messenger of
 the Deity! This is
-a Praise Dance!!","おまえ やっぱり神樣の使い!
-これ 神樣をたたえるおどり!",,
+a Praise Dance!!","おまえ やっぱり神様の使い!
+これ 神様をたたえるおどり!",,
 7B77E,7B5B6,[DEF]This is a rain Dance![N]It's hard to dance when[N]it's so hot![END],[DEF]これ 雨ごいのおどり![N]あつくて おどるのもたいへん![END],"This is a rain Dance!
 It's hard to dance when
 it's so hot!","これ 雨ごいのおどり!
@@ -83,17 +83,17 @@ it's so hot!","これ 雨ごいのおどり!
 7B7AE,7B5D4,[DEF]It's raining! This is a[N]celebration dance![END],[DEF]雨ふった 雨ふった![N]これ かんげきのおどり![END],"It's raining! This is a
 celebration dance!","雨ふった 雨ふった!
 これ かんげきのおどり!",,
-7B8A5,7B6C0,[DEF]Now that I'm a mouse I[N]can't cook. I'm out of a[N]job! What am I gonna do?[END],[DEF]ねずみになると 料理できない![N]料理できないと おれ 仕事ない![N]こまった こまった˳[END],"Now that I'm a mouse I
+7B8A5,7B6C0,[DEF]Now that I'm a mouse I[N]can't cook. I'm out of a[N]job! What am I gonna do?[END],[DEF]ねずみになると 料理できない![N]料理できないと おれ 仕事ない![N]こまった こまった。[END],"Now that I'm a mouse I
 can't cook. I'm out of a
 job! What am I gonna do?","ねずみになると 料理できない!
 料理できないと おれ 仕事ない!
-こまった こまった˳",,
+こまった こまった。",,
 7B8D9,7B6F3,[DEF]A mouse![N]Mice are tasty![N]You could be lunch![END],[DEF]ねずみっ![N]ねずみ すごいごちそう![N]おまえ 料理の材料になる![END],"A mouse!
 Mice are tasty!
 You could be lunch!","ねずみっ!
 ねずみ すごいごちそう!
 おまえ 料理の材料になる!",,
-7B8FF,7B719,"[DEF]I'm the village cook, I[N]make delicious food![N]I simmer food for the[N]village in this Jar![FIN]Today's entree is...[N][PAL:2][PAU:1E]r[PAU:A]o[PAU:A]a[PAU:A]st[PAU:A] y[PAU:A]o[PAU:A]u![PAU:A][PAL:0][END]",[DEF]オレ この村の料理人![N]オレ おいしい料理作る![N]料理の材料 このつぼで[N]ぐつぐつ にこむ!![FIN]今日の 料理の材料は···[N][PAL:2][PAU:1E]あ[PAU:A]ん[PAU:A]た[PAU:A]の [PAU:A]肉[PAU:A]だ[PAU:A]よ[PAL:0][END],"I'm the village cook, I
+7B8FF,7B719,"[DEF]I'm the village cook, I[N]make delicious food![N]I simmer food for the[N]village in this Jar![FIN]Today's entree is...[N][PAL:2][PAU:1E]r[PAU:A]o[PAU:A]a[PAU:A]st[PAU:A] y[PAU:A]o[PAU:A]u![PAU:A][PAL:0][END]",[DEF]オレ この村の料理人![N]オレ おいしい料理作る![N]料理の材料 このつぼで[N]ぐつぐつ にこむ!![FIN]今日の 料理の材料は・・・[N][PAL:2][PAU:1E]あ[PAU:A]ん[PAU:A]た[PAU:A]の [PAU:A]肉[PAU:A]だ[PAU:A]よ[PAL:0][END],"I'm the village cook, I
 make delicious food!
 I simmer food for the
 village in this Jar!
@@ -104,15 +104,15 @@ roast you!","オレ この村の料理人!
 料理の材料 このつぼで
 ぐつぐつ にこむ!!
 
-今日の 料理の材料は···
+今日の 料理の材料は・・・
 あんたの 肉だよ",,
-7B980,7B789,[DEF]Did I scare you?[N][PAU:1E]That's an old joke handed[N]down through the years![N]It scares everyone.[END],[DEF]おどろいたか?[N][PAU:1E]これ おれたちの村につたわる[N]古いじょうだん![N]みんな おどろく˳[END],"Did I scare you?
+7B980,7B789,[DEF]Did I scare you?[N][PAU:1E]That's an old joke handed[N]down through the years![N]It scares everyone.[END],[DEF]おどろいたか?[N][PAU:1E]これ おれたちの村につたわる[N]古いじょうだん![N]みんな おどろく。[END],"Did I scare you?
 That's an old joke handed
 down through the years!
 It scares everyone.","おどろいたか?
 これ おれたちの村につたわる
 古いじょうだん!
-みんな おどろく˳",,
+みんな おどろく。",,
 7B9CE,7B7B8,"[DEF]Ghosts have been showing[N]up at the Volcano. Broiled[N]or baked, you can't eat[N]them. I'm not happy![END]",[DEF]このごろ 火山に[N]ばけもの あらわれる[N]ばけもの にてもやいても食えない[N]おれ うれしくない![END],"Ghosts have been showing
 up at the Volcano. Broiled
 or baked, you can't eat
@@ -120,9 +120,9 @@ them. I'm not happy!","このごろ 火山に
 ばけもの あらわれる
 ばけもの にてもやいても食えない
 おれ うれしくない!",,
-7BA1E,7B7EC,[DEF]I...I'm the cook!![N]I'm not evil![N]You shouldn't hate me![END],[DEF]お·おれ ただの料理作る人![N]おれ ちっとも悪くない![N]だから おれ うらむのよくない![END],"I...I'm the cook!!
+7BA1E,7B7EC,[DEF]I...I'm the cook!![N]I'm not evil![N]You shouldn't hate me![END],[DEF]お・おれ ただの料理作る人![N]おれ ちっとも悪くない![N]だから おれ うらむのよくない![END],"I...I'm the cook!!
 I'm not evil!
-You shouldn't hate me!","お·おれ ただの料理作る人!
+You shouldn't hate me!","お・おれ ただの料理作る人!
 おれ ちっとも悪くない!
 だから おれ うらむのよくない!",,
 7BA45,7B81F,"[DEF]You're the town hero![N]I'll make food for you.[N]Today, fried alligator![N]It's famous in Ogikubo![END]",[DEF]おまえ 村のえいゆう![N]おれ おまえのため 料理つくる[N]今日は アリゲーターのからあげ![N]おぎくぼでは ちょっと有名![END],"You're the town hero!
@@ -135,37 +135,37 @@ It's famous in Ogikubo!","おまえ 村のえいゆう!
 7BA92,7B865,[DEF]It's hard to cook![N]I'm sweating like a pig![END],[DEF]あつくて 料理もたいへん![N]おれ あせ だくだく![END],"It's hard to cook!
 I'm sweating like a pig!","あつくて 料理もたいへん!
 おれ あせ だくだく!",,
-7BFF6,7BD44,"[DEF]This is the Shaman's home![N]The Shaman calmed the rage[N]of the Deity. He's great,[N]and has many tributes.[END]",[DEF]ここ 村のきとう師樣の家![N]きとう師 神樣のいかりおさめる[N]だから きとう師樣えらい[N]だから みつぎものいっぱい![END],"This is the Shaman's home!
+7BFF6,7BD44,"[DEF]This is the Shaman's home![N]The Shaman calmed the rage[N]of the Deity. He's great,[N]and has many tributes.[END]",[DEF]ここ 村のきとう師様の家![N]きとう師 神様のいかりおさめる[N]だから きとう師様えらい[N]だから みつぎものいっぱい![END],"This is the Shaman's home!
 The Shaman calmed the rage
 of the Deity. He's great,
-and has many tributes.","ここ 村のきとう師樣の家!
-きとう師 神樣のいかりおさめる
-だから きとう師樣えらい
+and has many tributes.","ここ 村のきとう師様の家!
+きとう師 神様のいかりおさめる
+だから きとう師様えらい
 だから みつぎものいっぱい!",,
-7C04A,7BD88,[DEF]The Shaman isn't here![N]No one is allowed in his[N]house when he's not here![N]Go home![END],[DEF]きとう師樣 今 おでかけ![N]きとう師樣 るすの間[N]家の中には だれも入れない[N]だから おまえも帰る![END],"The Shaman isn't here!
+7C04A,7BD88,[DEF]The Shaman isn't here![N]No one is allowed in his[N]house when he's not here![N]Go home![END],[DEF]きとう師様 今 おでかけ![N]きとう師様 るすの間[N]家の中には だれも入れない[N]だから おまえも帰る![END],"The Shaman isn't here!
 No one is allowed in his
 house when he's not here!
-Go home!","きとう師樣 今 おでかけ!
-きとう師樣 るすの間
+Go home!","きとう師様 今 おでかけ!
+きとう師様 るすの間
 家の中には だれも入れない
 だから おまえも帰る!",,
-7C08E,7BDC6,[DEF]I made a big mistake.[N]The Shaman is truly a[N]bad man. I'm so ashamed.[END],[DEF]おれ とてもまちがってた[N]きとう師 本当は悪い奴[N]おれ とてもはずかしい˳[END],"I made a big mistake.
+7C08E,7BDC6,[DEF]I made a big mistake.[N]The Shaman is truly a[N]bad man. I'm so ashamed.[END],[DEF]おれ とてもまちがってた[N]きとう師 本当は悪い奴[N]おれ とてもはずかしい。[END],"I made a big mistake.
 The Shaman is truly a
 bad man. I'm so ashamed.","おれ とてもまちがってた
 きとう師 本当は悪い奴
-おれ とてもはずかしい˳",,
-7C0D0,7BDF2,"[DEF]The Shaman is at the[N]Elder's house. If the[N]Elder listens to him,[N]we'll all be changed back![END]",[DEF]きとう師樣 今村長の家にいる[N]村長 きとう師樣の言うこと聞けば[N]ちゃんと みんな元にもどる![END],"The Shaman is at the
+おれ とてもはずかしい。",,
+7C0D0,7BDF2,"[DEF]The Shaman is at the[N]Elder's house. If the[N]Elder listens to him,[N]we'll all be changed back![END]",[DEF]きとう師様 今村長の家にいる[N]村長 きとう師様の言うこと聞けば[N]ちゃんと みんな元にもどる![END],"The Shaman is at the
 Elder's house. If the
 Elder listens to him,
-we'll all be changed back!","きとう師樣 今村長の家にいる
-村長 きとう師樣の言うこと聞けば
+we'll all be changed back!","きとう師様 今村長の家にいる
+村長 きとう師様の言うこと聞けば
 ちゃんと みんな元にもどる!",,
-7C124,7BE2F,[DEF]I..I'm not scared![N]I believe in the Shaman![N]He's close to the Deity![END],[DEF]お·おれ ちっともこわくない![N]おれ きとう師樣 信じてる![N]きとう師樣には 神樣ついてる![END],"I..I'm not scared!
+7C124,7BE2F,[DEF]I..I'm not scared![N]I believe in the Shaman![N]He's close to the Deity![END],[DEF]お・おれ ちっともこわくない![N]おれ きとう師様 信じてる![N]きとう師様には 神様ついてる![END],"I..I'm not scared!
 I believe in the Shaman!
-He's close to the Deity!","お·おれ ちっともこわくない!
-おれ きとう師樣 信じてる!
-きとう師樣には 神樣ついてる!",,
-7C15F,7BE66,"[DEF][N]Yaaaaaah![N][DLY:9]You!?[FIN][DLY:1]Oh, no![N]He's come back to life![N]A curse! A curse![DLY:0][END]",[DEF][N]やややややややややっ![N][DLY:9]お·お·おまえっ!?[FIN][DLY:1]たいへん たいへん![N]死んだ人 生き返った![N]たたり!たたり![DLY:0][END],"
+He's close to the Deity!","お・おれ ちっともこわくない!
+おれ きとう師様 信じてる!
+きとう師様には 神様ついてる!",,
+7C15F,7BE66,"[DEF][N]Yaaaaaah![N][DLY:9]You!?[FIN][DLY:1]Oh, no![N]He's come back to life![N]A curse! A curse![DLY:0][END]",[DEF][N]やややややややややっ![N][DLY:9]お・お・おまえっ!?[FIN][DLY:1]たいへん たいへん![N]死んだ人 生き返った![N]たたり!たたり![DLY:0][END],"
 Yaaaaaah!
 You!?
 
@@ -173,7 +173,7 @@ Oh, no!
 He's come back to life!
 A curse! A curse!","
 やややややややややっ!
-お·お·おまえっ!?
+お・お・おまえっ!?
 
 たいへん たいへん!
 死んだ人 生き返った!
@@ -190,7 +190,7 @@ island. Want to hear it?
 聞きたいか?
  聞かせて 聞かせて
  別に いいよ",,
-7C2AE,7BF99,"[CLR]Long ago a Deity[N]landed on this island.[N]Fire couldn't burn him.[N]Spears couldn't harm him.[FIN]The Volcano troubled the[N]people with earthquakes[N]and ash. He went into[N]the Volcano, and tamed it![FIN]Only the village Elder[N]knows where he is now.[N]But he'll save us[N]again if we're troubled.[END]",[CLR]むかしむかし この島に[N]神樣 空からふってきた[N]神樣 火も熱くない[N]神樣 ヤリも痛くない[FIN]むかしの村の人 火山に困ってた[N]じしんいっぱい 火の粉いっぱい[N]でも神樣 火山に行って[N]火山を おとなしくさせた![FIN]ある時 神樣いなくなった[N]神樣のいる場所 村長だけ知ってる[N]でも神樣 村の人困った時[N]きっと また 助けてくれる˳[END],"Long ago a Deity
+7C2AE,7BF99,"[CLR]Long ago a Deity[N]landed on this island.[N]Fire couldn't burn him.[N]Spears couldn't harm him.[FIN]The Volcano troubled the[N]people with earthquakes[N]and ash. He went into[N]the Volcano, and tamed it![FIN]Only the village Elder[N]knows where he is now.[N]But he'll save us[N]again if we're troubled.[END]",[CLR]むかしむかし この島に[N]神様 空からふってきた[N]神様 火も熱くない[N]神様 ヤリも痛くない[FIN]むかしの村の人 火山に困ってた[N]じしんいっぱい 火の粉いっぱい[N]でも神様 火山に行って[N]火山を おとなしくさせた![FIN]ある時 神様いなくなった[N]神様のいる場所 村長だけ知ってる[N]でも神様 村の人困った時[N]きっと また 助けてくれる。[END],"Long ago a Deity
 landed on this island.
 Fire couldn't burn him.
 Spears couldn't harm him.
@@ -204,26 +204,26 @@ Only the village Elder
 knows where he is now.
 But he'll save us
 again if we're troubled.","むかしむかし この島に
-神樣 空からふってきた
-神樣 火も熱くない
-神樣 ヤリも痛くない
+神様 空からふってきた
+神様 火も熱くない
+神様 ヤリも痛くない
 
 むかしの村の人 火山に困ってた
 じしんいっぱい 火の粉いっぱい
-でも神樣 火山に行って
+でも神様 火山に行って
 火山を おとなしくさせた!
 
-ある時 神樣いなくなった
-神樣のいる場所 村長だけ知ってる
-でも神樣 村の人困った時
-きっと また 助けてくれる˳",,
+ある時 神様いなくなった
+神様のいる場所 村長だけ知ってる
+でも神様 村の人困った時
+きっと また 助けてくれる。",,
 7C3A2,7C067,"[CLR]If you listen, shame for[N]an hour. If you don't,[N]shame for a lifetime![N]Come any time![END]",[CLR]聞くは 一時のはじ![N]聞かぬは 一生のはじ![N]いつでも 聞きにこい![END],"If you listen, shame for
 an hour. If you don't,
 shame for a lifetime!
 Come any time!","聞くは 一時のはじ!
 聞かぬは 一生のはじ!
 いつでも 聞きにこい!",,
-7C3ED,7C092,"[DEF]The Shaman used a strange[N]light to turn us into[N]mice![FIN]He's gone to ask the[N]Elder where the Deity is![FIN]He is a bad man! If he[N]finds out where the Deity[N]is.... Use the Deity,[N]save the Elder![END]",[DEF]きとう師 変な光で[N]みんなを ネズミにした![N]きとう師 神樣のいる場所聞きに[N]村長の家に 行った![FIN]あいつ 本当は悪い奴![N]神樣の場所 知られたら大変![N]おまえ 神樣の使い![N]村長 助ける![END],"The Shaman used a strange
+7C3ED,7C092,"[DEF]The Shaman used a strange[N]light to turn us into[N]mice![FIN]He's gone to ask the[N]Elder where the Deity is![FIN]He is a bad man! If he[N]finds out where the Deity[N]is.... Use the Deity,[N]save the Elder![END]",[DEF]きとう師 変な光で[N]みんなを ネズミにした![N]きとう師 神様のいる場所聞きに[N]村長の家に 行った![FIN]あいつ 本当は悪い奴![N]神様の場所 知られたら大変![N]おまえ 神様の使い![N]村長 助ける![END],"The Shaman used a strange
 light to turn us into
 mice!
 
@@ -235,32 +235,32 @@ finds out where the Deity
 is.... Use the Deity,
 save the Elder!","きとう師 変な光で
 みんなを ネズミにした!
-きとう師 神樣のいる場所聞きに
+きとう師 神様のいる場所聞きに
 村長の家に 行った!
 
 あいつ 本当は悪い奴!
-神樣の場所 知られたら大変!
-おまえ 神樣の使い!
+神様の場所 知られたら大変!
+おまえ 神様の使い!
 村長 助ける!",,
-7C491,7C113,"[DEF]The village legend says[N]that a messenger will come[N]to save the village, and[N]will earn the treasure.[END]",[DEF]村の言い伝え こう言ってる[N]いつか 神樣の使いやってきて[N]村を救い 村の宝受け取る[N]おまえきっと 宝 手に入れる![END],"The village legend says
+7C491,7C113,"[DEF]The village legend says[N]that a messenger will come[N]to save the village, and[N]will earn the treasure.[END]",[DEF]村の言い伝え こう言ってる[N]いつか 神様の使いやってきて[N]村を救い 村の宝受け取る[N]おまえきっと 宝 手に入れる![END],"The village legend says
 that a messenger will come
 to save the village, and
 will earn the treasure.","村の言い伝え こう言ってる
-いつか 神樣の使いやってきて
+いつか 神様の使いやってきて
 村を救い 村の宝受け取る
 おまえきっと 宝 手に入れる!",,
-7C4E7,7C15E,[DEF]I saw it! A strange man[N]fled to a hidden bay[N]behind the Volcano.[FIN]Then he rode a strange[N]boat out of the bay![END],[DEF]おれ 見た![N]火山の裹の 秘密のいりえに[N]変な男 にげてった[FIN]変な男 変な船に乘って[N]いりえから 出てった![END],"I saw it! A strange man
+7C4E7,7C15E,[DEF]I saw it! A strange man[N]fled to a hidden bay[N]behind the Volcano.[FIN]Then he rode a strange[N]boat out of the bay![END],[DEF]おれ 見た![N]火山の裏の 秘密のいりえに[N]変な男 にげてった[FIN]変な男 変な船に乗って[N]いりえから 出てった![END],"I saw it! A strange man
 fled to a hidden bay
 behind the Volcano.
 
 Then he rode a strange
 boat out of the bay!","おれ 見た!
-火山の裹の 秘密のいりえに
+火山の裏の 秘密のいりえに
 変な男 にげてった
 
-変な男 変な船に乘って
+変な男 変な船に乗って
 いりえから 出てった!",,
-7C584,7C1D9,"[DEF][TPL:4][NAM:0], isn't it?![N]Did you get an invitation[N]to come here?[FIN]You're so gullible! Don't[N]you know that everyone[N]who got an invitation[N]has disappeared?[FIN]I think there's a[N]connection between this[N]and the Hackers.[FIN]If anything changes,[N]let me know. Got it?[END]",[DEF][TPL:4][NAM:0]じゃないの![N]···ひょっとして君も招待状を[N]もらって ここに来たの?[FIN]ああもうっ だまされやすい子ね![N]あの招待状をもらった人たちが[N]行方不明になってるの 知らないの?[FIN]あたしはね この一件に[N]あの ハッカーとかいう奴らが[N]關係してると にらんでるのよ[FIN]いい?何か変わったことがあったら[N]あたしに知らせるのよ わかった?[END],"Mint:
+7C584,7C1D9,"[DEF][TPL:4][NAM:0], isn't it?![N]Did you get an invitation[N]to come here?[FIN]You're so gullible! Don't[N]you know that everyone[N]who got an invitation[N]has disappeared?[FIN]I think there's a[N]connection between this[N]and the Hackers.[FIN]If anything changes,[N]let me know. Got it?[END]",[DEF][TPL:4][NAM:0]じゃないの![N]・・・ひょっとして君も招待状を[N]もらって ここに来たの?[FIN]ああもうっ だまされやすい子ね![N]あの招待状をもらった人たちが[N]行方不明になってるの 知らないの?[FIN]あたしはね この一件に[N]あの ハッカーとかいう奴らが[N]関係してると にらんでるのよ[FIN]いい?何か変わったことがあったら[N]あたしに知らせるのよ わかった?[END],"Mint:
 HERONAM, isn't it?!
 Did you get an invitation
 to come here?
@@ -277,7 +277,7 @@ and the Hackers.
 If anything changes,
 let me know. Got it?","ミント:
 HERONAMじゃないの!
-···ひょっとして君も招待状を
+・・・ひょっとして君も招待状を
 もらって ここに来たの?
 
 ああもうっ だまされやすい子ね!
@@ -286,17 +286,17 @@ HERONAMじゃないの!
 
 あたしはね この一件に
 あの ハッカーとかいう奴らが
-關係してると にらんでるのよ
+関係してると にらんでるのよ
 
 いい?何か変わったことがあったら
 あたしに知らせるのよ わかった?",,
-7C64E,7C299,[DEF][TPL:4]What? What's changed?[N]What?[PAU:A] You sent for me??[N][PAU:1E]Such a nice thing to say![END],[DEF][TPL:4]どう?何かわかったの?[N]え?[PAU:A]あたしと 話がしたかっただけ?[N][PAU:1E]か·かわいいこと言うじゃないの˳[END],"Mint:
+7C64E,7C299,[DEF][TPL:4]What? What's changed?[N]What?[PAU:A] You sent for me??[N][PAU:1E]Such a nice thing to say![END],[DEF][TPL:4]どう?何かわかったの?[N]え?[PAU:A]あたしと 話がしたかっただけ?[N][PAU:1E]か・かわいいこと言うじゃないの。[END],"Mint:
 What? What's changed?
 What? You sent for me??
 Such a nice thing to say!","ミント:
 どう?何かわかったの?
 え?あたしと 話がしたかっただけ?
-か·かわいいこと言うじゃないの˳",,
+か・かわいいこと言うじゃないの。",,
 7C6A1,7C2E3,[DEF][N]  Elder's House[END],[DEF][N] えらい 村長の家[END],"
   Elder's House","
  えらい 村長の家",,
@@ -307,7 +307,7 @@ factory blew up!","おやっ おちびちゃん!
 面白い ツアーだったねえ!
 最後に 工場が爆発する所なんて
 年がいもなく どきどきしたよ!",,
-7D8A2,7D280,"[DEF]Oh, you're back. We're[N]returning to the village.[N]We've had about enough[N]of this tour![FIN]What? You saved us.[N]What happened to the[N]girl? She went to look[N]for someone.[END]",[DEF]やれやれ ようやく[N]町に 帰ることができる[N]こんなツアー[N]もう こりごりだ![FIN]え?我々を助け出してくれた[N]娘はどうしたかって?[N]なんでも 人をさがすとかで[N]どこかに 行ってしまったぞ˳[END],"Oh, you're back. We're
+7D8A2,7D280,"[DEF]Oh, you're back. We're[N]returning to the village.[N]We've had about enough[N]of this tour![FIN]What? You saved us.[N]What happened to the[N]girl? She went to look[N]for someone.[END]",[DEF]やれやれ ようやく[N]町に 帰ることができる[N]こんなツアー[N]もう こりごりだ![FIN]え?我々を助け出してくれた[N]娘はどうしたかって?[N]なんでも 人をさがすとかで[N]どこかに 行ってしまったぞ。[END],"Oh, you're back. We're
 returning to the village.
 We've had about enough
 of this tour!
@@ -323,4 +323,4 @@ for someone.","やれやれ ようやく
 え?我々を助け出してくれた
 娘はどうしたかって?
 なんでも 人をさがすとかで
-どこかに 行ってしまったぞ˳",,
+どこかに 行ってしまったぞ。",,

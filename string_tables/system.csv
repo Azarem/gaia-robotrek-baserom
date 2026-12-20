@@ -1,11 +1,11 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 1CE1F,1CF63,[CA][DES],[CA][DES],,,,
 1CE22,1CF66,[CB][DES],[CB][DES],,,,
-1CE25,1CF69,"[CLR][DLY:1]Sorry, but you[N]don't have enough[N]money.[WAI]",[CLR]もうしわけございません[N]トロンが たりないので[N]またおこしください˳[WAI],"Sorry, but you
+1CE25,1CF69,"[CLR][DLY:1]Sorry, but you[N]don't have enough[N]money.[WAI]",[CLR]もうしわけございません[N]トロンが たりないので[N]またおこしください。[WAI],"Sorry, but you
 don't have enough
 money.","もうしわけございません
 トロンが たりないので
-またおこしください˳",,
+またおこしください。",,
 1CE5B,1CF9A,     ,     ,     ,     ,,
 1CE69,1CFA8,"[CA][POS:2,1C][BOX:E,1,2][DLY:1]     Enter name.","[CA][POS:2,1C][BOX:E,1,2][DLY:1]     名前をつけてください",     Enter name.,     名前をつけてください,,
 1CE84,1CFC4,"[CA][POS:2,1C][BOX:E,1,2][DLY:1]   Name the skill.","[CA][POS:2,1C][BOX:E,1,2][DLY:1]   技の名前をつけてください",   Name the skill.,   技の名前をつけてください,,
@@ -29,12 +29,12 @@ Total  Megs of data.
 1CF6E,1D098, 0.5 Megs Bonus.,ボーナスデータを0.5メガ集めた, 0.5 Megs Bonus.,ボーナスデータを0.5メガ集めた,,
 1CF7F,1D0B0, 1.0 Megs Bonus.,ボーナスデータを1.0メガ集めた, 1.0 Megs Bonus.,ボーナスデータを1.0メガ集めた,,
 1CF90,1D0C8,Energy restored.,エネルギーが回復した,Energy restored.,エネルギーが回復した,,
-1CFA1,1D0D7,Equip Level up.,裝備のレベルがあがった,Equip Level up.,裝備のレベルがあがった,,
+1CFA1,1D0D7,Equip Level up.,装備のレベルがあがった,Equip Level up.,装備のレベルがあがった,,
 1CFB1,1D0E7,Inventory full.,持ち物がいっぱいでひろえない,Inventory full.,持ち物がいっぱいでひろえない,,
-1CFC1,1D0F8,[CLR]Need anything?,[CLR]何がほしいんだ?選んでくれよ˳,Need anything?,何がほしいんだ?選んでくれよ˳,,
-1CFD1,1D10B,[CLR]Come back[N]any time.[END],[CLR]ほしいものがあったら[N]いつでも 来なよ˳[END],"Come back
+1CFC1,1D0F8,[CLR]Need anything?,[CLR]何がほしいんだ?選んでくれよ。,Need anything?,何がほしいんだ?選んでくれよ。,,
+1CFD1,1D10B,[CLR]Come back[N]any time.[END],[CLR]ほしいものがあったら[N]いつでも 来なよ。[END],"Come back
 any time.","ほしいものがあったら
-いつでも 来なよ˳",,
+いつでも 来なよ。",,
 1CFE6,1D122,"[CLR]This is [TBL:&string_list_01E306,0B82].[N][TBL:&string_list_01DA7E,0B82] [FIN][NUM:4,B84]GP.[N] Buy[N] Quit","[CLR]これは[N][TBL:&string_list_01DB1F,0B80]だよ[FIN][NUM:4,B82]トロンだけど買うかい?[N] 買う[N] やめておく","This is .
  
 
@@ -46,13 +46,13 @@ GP.
 トロンだけど買うかい?
  買う
  やめておく",,
-1D010,1D14E,[CLR]Your inventory[N]is full.[WAI],[CLR]なんだ 持ち物がいっぱいで[N]わたせないじゃないか˳[WAI],"Your inventory
+1D010,1D14E,[CLR]Your inventory[N]is full.[WAI],[CLR]なんだ 持ち物がいっぱいで[N]わたせないじゃないか。[WAI],"Your inventory
 is full.","なんだ 持ち物がいっぱいで
-わたせないじゃないか˳",,
-1D02A,1D16C,[CLR]Not enough GP.[N]Can't buy this.[N][WAI],[CLR]トロンが たりないよ[N]かわいそうだが 売れないな˳[N][WAI],"Not enough GP.
+わたせないじゃないか。",,
+1D02A,1D16C,[CLR]Not enough GP.[N]Can't buy this.[N][WAI],[CLR]トロンが たりないよ[N]かわいそうだが 売れないな。[N][WAI],"Not enough GP.
 Can't buy this.
 ","トロンが たりないよ
-かわいそうだが 売れないな˳
+かわいそうだが 売れないな。
 ",,
 1D04C,1D18C,"[POS:3,13][BOX:D,3,0][CLR][DLY:1]Choose an Item[N]for the Robot.[N][E2:4000] About Items.","[POS:3,13][BOX:D,3,0][CLR][DLY:1]ロボットに使うアイテムを[N]選んでください[N][E2:4000]ボタンでアイテム説明です","Choose an Item
 for the Robot.
@@ -60,20 +60,20 @@ for the Robot.
 選んでください
 ボタンでアイテム説明です",,
 1D085,1D1C7,[CLR][DLY:1]Use which Robot?,[CLR]どのロボットに使いますか?,Use which Robot?,どのロボットに使いますか?,,
-1D099,1D1D9,[CLR][DLY:1]Don't need that[N]for this Robot.[WAI],[CLR]このロボットには[N]使う必要がありません˳[WAI],"Don't need that
+1D099,1D1D9,[CLR][DLY:1]Don't need that[N]for this Robot.[WAI],[CLR]このロボットには[N]使う必要がありません。[WAI],"Don't need that
 for this Robot.","このロボットには
-使う必要がありません˳",,
+使う必要がありません。",,
 1D0BD,1D1F5,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] Use?[N] Use[N] Quit","[CLR][TBL:&string_list_01E23C,0B80]を 使いますか?[N] 使う[N] やめておく"," Use?
  Use
  Quit","を 使いますか?
  使う
  やめておく",,
-1D0D6,1D211,[CLR][DLY:1]Select order [E2:80] Button.[N],[CLR]戦闘に登場させる順に[E2:80]ボタンを[N]おしてください˳,"Select order  Button.
+1D0D6,1D211,[CLR][DLY:1]Select order [E2:80] Button.[N],[CLR]戦闘に登場させる順に[E2:80]ボタンを[N]おしてください。,"Select order  Button.
 ","戦闘に登場させる順にボタンを
-おしてください˳",,
-1D0F3,1D234,"[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80] Button[PAL:0]: Equip[N][PAL:4][E2:40] Button[PAL:0]: Exchange[N][PAL:4][E2:4000] Button[PAL:0]: About Item","[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80]ボタン[PAL:0]:裝備(ならびかえ)[N][PAL:4][E2:40]ボタン[PAL:0]:ならびかえ[N][PAL:4][E2:4000]ボタン[PAL:0]:アイテム説明"," Button: Equip
+おしてください。",,
+1D0F3,1D234,"[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80] Button[PAL:0]: Equip[N][PAL:4][E2:40] Button[PAL:0]: Exchange[N][PAL:4][E2:4000] Button[PAL:0]: About Item","[POS:3,13][BOX:D,3,0][CLR][DLY:1][PAL:4][E2:80]ボタン[PAL:0]:装備(ならびかえ)[N][PAL:4][E2:40]ボタン[PAL:0]:ならびかえ[N][PAL:4][E2:4000]ボタン[PAL:0]:アイテム説明"," Button: Equip
  Button: Exchange
- Button: About Item","ボタン:裝備(ならびかえ)
+ Button: About Item","ボタン:装備(ならびかえ)
 ボタン:ならびかえ
 ボタン:アイテム説明",,
 1D147,1D282,"[CLR][DLY:1][TBL:&string_list_01DA7E,0B9E][WAI]","[CLR][TBL:&string_list_01DB1F,0B9C][WAI]",,,,
@@ -82,11 +82,11 @@ for this Robot.","このロボットには
  Discard","を すてますか?
  やめておく
  すてる",,
-1D172,1D2A5,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] Can't discard.[WAI]","[CLR][TBL:&string_list_01E23C,0B80]は すてられません˳[WAI]", Can't discard.,は すてられません˳,,
-1D18B,1D2B7,"[DEF][DLY:1][TBL:&string_list_01E306,0676] can't be[N]used here.[END]","[DEF][TBL:&string_list_01E23C,0676]は[N]ここでは使えません˳[END]"," can't be
+1D172,1D2A5,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] Can't discard.[WAI]","[CLR][TBL:&string_list_01E23C,0B80]は すてられません。[WAI]", Can't discard.,は すてられません。,,
+1D18B,1D2B7,"[DEF][DLY:1][TBL:&string_list_01E306,0676] can't be[N]used here.[END]","[DEF][TBL:&string_list_01E23C,0676]は[N]ここでは使えません。[END]"," can't be
 used here.","は
-ここでは使えません˳",,
-1D1A8,1D2CB,[DEF][DLY:1] [NAM:0] used Key.[WAI][DES],[DEF] [NAM:0]は カギを使った˳[WAI][DES], HERONAM used Key., HERONAMは カギを使った˳,,
+ここでは使えません。",,
+1D1A8,1D2CB,[DEF][DLY:1] [NAM:0] used Key.[WAI][DES],[DEF] [NAM:0]は カギを使った。[WAI][DES], HERONAM used Key., HERONAMは カギを使った。,,
 1D1BB,1D2DE,[CLR][DLY:1]Fill in Item?[N] Fill in[N] Quit,[CLR]アイテムの空きをつめますか?[N] 空きをつめる[N] やめておく,"Fill in Item?
  Fill in
  Quit","アイテムの空きをつめますか?
@@ -97,49 +97,49 @@ used here.","は
  Quit","アイテムを順番にならびかえますか?
  ならびかえる
  やめておく",,
-1D1FC,1D327,"[POS:3,1B][BOX:D,1,0][DLY:1]Enter - RUN Key","[POS:3,1B][BOX:D,1,0][DLY:1]技は戦闘中のRUNで実行します˳",Enter - RUN Key,技は戦闘中のRUNで実行します˳,,
-1D215,1D347,[DEF][N] ...I can't reach it ...[END],[DEF][N] ···背が とどかない···[END],"
+1D1FC,1D327,"[POS:3,1B][BOX:D,1,0][DLY:1]Enter - RUN Key","[POS:3,1B][BOX:D,1,0][DLY:1]技は戦闘中のRUNで実行します。",Enter - RUN Key,技は戦闘中のRUNで実行します。,,
+1D215,1D347,[DEF][N] ...I can't reach it ...[END],[DEF][N] ・・・背が とどかない・・・[END],"
  ...I can't reach it ...","
- ···背が とどかない···",,
-1D230,1D35A,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Choose a task from[N]the Commands at the[N]top of the screen.","[POS:3,11][BOX:D,4,0][DLY:1][CLR]画面の上の コマンドから[N]やりたい作業を えらぶんじゃよ˳","Choose a task from
+ ・・・背が とどかない・・・",,
+1D230,1D35A,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Choose a task from[N]the Commands at the[N]top of the screen.","[POS:3,11][BOX:D,4,0][DLY:1][CLR]画面の上の コマンドから[N]やりたい作業を えらぶんじゃよ。","Choose a task from
 the Commands at the
 top of the screen.","画面の上の コマンドから
-やりたい作業を えらぶんじゃよ˳",,
+やりたい作業を えらぶんじゃよ。",,
 1D274,1D389,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Oh, a stranger.[N]Never used this[N]machine before eh?[NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]ほお はじめてみる顔だのぉ[N]この マシンを使うのは[N]はじめてか?[NXT]","Oh, a stranger.
 Never used this
 machine before eh?","ほお はじめてみる顔だのぉ
 この マシンを使うのは
 はじめてか?",,
-1D2B1,1D3B8,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Gained a level![N]You can now use[N]Portable.[NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]おめでとう!レベルアップです![N]今なら もれなく[N]ポータブルマシンが 使えます˳[NXT]","Gained a level!
+1D2B1,1D3B8,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Gained a level![N]You can now use[N]Portable.[NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]おめでとう!レベルアップです![N]今なら もれなく[N]ポータブルマシンが 使えます。[NXT]","Gained a level!
 You can now use
 Portable.","おめでとう!レベルアップです!
 今なら もれなく
-ポータブルマシンが 使えます˳",,
+ポータブルマシンが 使えます。",,
 1D2E5,1D3F1,"[POS:3,11][BOX:D,4,0][DLY:1][CLR]Can't build[N]Robots with[N]Portable![NXT]","[POS:3,11][BOX:D,4,0][DLY:1][CLR]ポータブルマシンでは[N]ロボットは 作れません[N]ごめんなさい![NXT]","Can't build
 Robots with
 Portable!","ポータブルマシンでは
 ロボットは 作れません
 ごめんなさい!",,
-1D311,1D41F,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Select Item[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]作りたいアイテムを選んでね˳[N][TBL:&string_list_01D4C1,0BA0]","Select Item
-","作りたいアイテムを選んでね˳
+1D311,1D41F,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Select Item[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]作りたいアイテムを選んでね。[N][TBL:&string_list_01D4C1,0BA0]","Select Item
+","作りたいアイテムを選んでね。
 ",,
-1D32D,1D440,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] costs[N][NUM:4,B84]GP.[N] Make        Quit","[CLR][TBL:&string_list_01E23C,0B80]を作るには[N][NUM:4,B82]トロン必要です˳[N] 作る      やめておく"," costs
+1D32D,1D440,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] costs[N][NUM:4,B84]GP.[N] Make        Quit","[CLR][TBL:&string_list_01E23C,0B80]を作るには[N][NUM:4,B82]トロン必要です。[N] 作る      やめておく"," costs
 GP.
  Make        Quit","を作るには
-トロン必要です˳
+トロン必要です。
  作る      やめておく",,
 1D356,1D46E,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] successful![WAI]","[CLR][TBL:&string_list_01E23C,0B80]ができました![WAI]", successful!,ができました!,,
-1D36C,1D47D,[CLR][DLY:1]Full. Can't[N]make Items.[WAI],[CLR]持ち物が いっぱいで[N]新しいものは 作れませんよ˳[WAI],"Full. Can't
+1D36C,1D47D,[CLR][DLY:1]Full. Can't[N]make Items.[WAI],[CLR]持ち物が いっぱいで[N]新しいものは 作れませんよ。[WAI],"Full. Can't
 make Items.","持ち物が いっぱいで
-新しいものは 作れませんよ˳",,
-1D388,1D49D,[CLR][DLY:1]You already[N]have this.[WAI],[CLR]これは もう持っておるじゃろ[N]たくさん作っても仕方ないぞ˳[WAI],"You already
+新しいものは 作れませんよ。",,
+1D388,1D49D,[CLR][DLY:1]You already[N]have this.[WAI],[CLR]これは もう持っておるじゃろ[N]たくさん作っても仕方ないぞ。[WAI],"You already
 have this.","これは もう持っておるじゃろ
-たくさん作っても仕方ないぞ˳",,
-1D3A7,1D4C5,[PAL:4][DLY:1]L·R Button[PAL:0]: Robot Item[N][PAL:4][E2:4000] Button[PAL:0] : About Item,[PAL:4]L·Rボタン[PAL:0]:ロボットアイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: Robot Item
- Button : About Item","L·Rボタン:ロボットアイテム
+たくさん作っても仕方ないぞ。",,
+1D3A7,1D4C5,[PAL:4][DLY:1]L·R Button[PAL:0]: Robot Item[N][PAL:4][E2:4000] Button[PAL:0] : About Item,[PAL:4]L・Rボタン[PAL:0]:ロボットアイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: Robot Item
+ Button : About Item","L・Rボタン:ロボットアイテム
 ボタン  :アイテム説明",,
-1D3E0,1D4F7,[PAL:4][DLY:1]L·R Button[PAL:0]: [NAM:0] Item[N][PAL:4][E2:4000] Button[PAL:0]  : About Item,[PAL:4]L·Rボタン[PAL:0]:[NAM:0]アイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: HERONAM Item
- Button  : About Item","L·Rボタン:HERONAMアイテム
+1D3E0,1D4F7,[PAL:4][DLY:1]L·R Button[PAL:0]: [NAM:0] Item[N][PAL:4][E2:4000] Button[PAL:0]  : About Item,[PAL:4]L・Rボタン[PAL:0]:[NAM:0]アイテム[N][PAL:4][E2:4000]ボタン[PAL:0]  :アイテム説明,"L·R Button: HERONAM Item
+ Button  : About Item","L・Rボタン:HERONAMアイテム
 ボタン  :アイテム説明",,
 1D417,1D527,"[POS:3,13][DLY:1][BOX:D,3,0][CLR][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0][N] Attack + [NUM:3,B9A][N] Lv9    + [NUM:3,B9C][WAI]","[POS:3,13][BOX:D,3,0][CLR][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]は[N] こうげき +[NUM:3,B98][N] ŁⅨのとき +[NUM:3,B9A]だよ[WAI]"," 
  Attack + 
@@ -154,39 +154,39 @@ have this.","これは もう持っておるじゃろ
 1D47D,1D589,"[POS:3,13][BOX:D,3,0][JMP:&string_01D147]","[POS:3,13][BOX:D,3,0][JMP:&string_01D282]",,,,
 1D487,1D593,"[POS:3,13][BOX:D,3,0][JMP:&string_01D151]","[POS:3,13][BOX:D,3,0][JMP:&string_01D28A]",,,,
 1D491,1D59D,"[POS:3,13][BOX:D,3,0][JMP:&string_01D172]","[POS:3,13][BOX:D,3,0][JMP:&string_01D2A5]",,,,
-1D49B,1D5A7,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Combine 2 Items[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]合成するアイテムを 2つ選んでね˳[N][TBL:&string_list_01D4C1,0BA0]","Combine 2 Items
-","合成するアイテムを 2つ選んでね˳
+1D49B,1D5A7,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Combine 2 Items[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]合成するアイテムを 2つ選んでね。[N][TBL:&string_list_01D4C1,0BA0]","Combine 2 Items
+","合成するアイテムを 2つ選んでね。
 ",,
-1D4BB,1D5CC,"[CLR][DLY:1]Combination[N][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0] possible[N] Quit        Combine","[CLR]合成すると[N][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]が できるよ˳[N] やめておく   合成する","Combination
+1D4BB,1D5CC,"[CLR][DLY:1]Combination[N][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0] possible[N] Quit        Combine","[CLR]合成すると[N][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]が できるよ。[N] やめておく   合成する","Combination
   possible
  Quit        Combine","合成すると
-が できるよ˳
+が できるよ。
  やめておく   合成する",,
 1D4F4,1D5F7,"[CLR][DLY:1][TBL:&string_list_01E306,0B9E] [TBL:&string_list_01E72D,0BA0]![WAI]","[CLR][TBL:&string_list_01E23C,0B9C][TBL:&string_list_01E6B3,0B9E]ができました![WAI]", !,ができました!,,
-1D505,1D60B,[CLR][::][DLY:1]Can't combine.[WAI],[CLR][::]これは 合成できないよ˳[WAI],Can't combine.,これは 合成できないよ˳,,
+1D505,1D60B,[CLR][::][DLY:1]Can't combine.[WAI],[CLR][::]これは 合成できないよ。[WAI],Can't combine.,これは 合成できないよ。,,
 1D518,1D61C,"[CLR][DLY:1]Inventory full,[N][JMP:&string_01D505+M]",[CLR]持ち物がいっぱいで[N][JMP:&string_01D60B+M],"Inventory full,
 ","持ち物がいっぱいで
 ",,
 1D52E,1D62C,"[POS:3,13][DLY:1][BOX:D,3,0][CLR]Recycle Items[N][TBL:&string_list_01D3A3,0BA2]","[POS:3,13][BOX:D,3,0][CLR]いらないアイテムをリサイクルします[N][TBL:&string_list_01D4C1,0BA0]","Recycle Items
 ","いらないアイテムをリサイクルします
 ",,
-1D54C,1D650,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] recycle, [N][NUM:4,B84] GP.[N] Quit        Recycle","[CLR][TBL:&string_list_01E23C,0B80]をリサイクルすると[N][NUM:4,B82]トロンもどりますよ˳[N] やめておく   リサイクルする"," recycle, 
+1D54C,1D650,"[CLR][DLY:1][TBL:&string_list_01E306,0B82] recycle, [N][NUM:4,B84] GP.[N] Quit        Recycle","[CLR][TBL:&string_list_01E23C,0B80]をリサイクルすると[N][NUM:4,B82]トロンもどりますよ。[N] やめておく   リサイクルする"," recycle, 
  GP.
  Quit        Recycle","をリサイクルすると
-トロンもどりますよ˳
+トロンもどりますよ。
  やめておく   リサイクルする",,
-1D57D,1D686,[CLR][DLY:1]Can't recycle[N]this Item.[WAI],[CLR]このアイテムは リサイクル[N]できませんね˳[WAI],"Can't recycle
+1D57D,1D686,[CLR][DLY:1]Can't recycle[N]this Item.[WAI],[CLR]このアイテムは リサイクル[N]できませんね。[WAI],"Can't recycle
 this Item.","このアイテムは リサイクル
-できませんね˳",,
-1D59A,1D6A2,"[POS:3,11][DLY:1][BOX:D,4,0]To make Robot,[N][NUM:4,B84] GP.[N] Make        Quit","[POS:3,11][BOX:D,4,0]ロボットを作るには[N][NUM:4,B82]トロン必要じゃぞ˳[N] 作る      やめておく","To make Robot,
+できませんね。",,
+1D59A,1D6A2,"[POS:3,11][DLY:1][BOX:D,4,0]To make Robot,[N][NUM:4,B84] GP.[N] Make        Quit","[POS:3,11][BOX:D,4,0]ロボットを作るには[N][NUM:4,B82]トロン必要じゃぞ。[N] 作る      やめておく","To make Robot,
  GP.
  Make        Quit","ロボットを作るには
-トロン必要じゃぞ˳
+トロン必要じゃぞ。
  作る      やめておく",,
-1D5CD,1D6D8,"[POS:3,11][DLY:1][BOX:D,4,0]You've made 3 Robots.[N]That's enough.[END]","[POS:3,11][BOX:D,4,0]おまえさんは もう3台も[N]ロボットを 持っておるじゃろう[N]それだけおれば 十分じゃ˳[END]","You've made 3 Robots.
+1D5CD,1D6D8,"[POS:3,11][DLY:1][BOX:D,4,0]You've made 3 Robots.[N]That's enough.[END]","[POS:3,11][BOX:D,4,0]おまえさんは もう3台も[N]ロボットを 持っておるじゃろう[N]それだけおれば 十分じゃ。[END]","You've made 3 Robots.
 That's enough.","おまえさんは もう3台も
 ロボットを 持っておるじゃろう
-それだけおれば 十分じゃ˳",,
+それだけおれば 十分じゃ。",,
 1D5FB,1D710,[CLR][DLY:1]Let's get to work!!,[CLR]ほい きたっ!さっそく[N]作業にとりかかるぞ!!,Let's get to work!!,"ほい きたっ!さっそく
 作業にとりかかるぞ!!",,
 1D612,1D72B,"[POS:3,13][DLY:1][BOX:D,3,0][CLR][NUM:4,B82] GP - [N]Maintenance?[N] Yes         Quit","[POS:3,13][BOX:D,3,0][CLR][NUM:4,B80]トロンかかりますが[N]メンテナンスしますか?[N] する      やめておく"," GP - 
@@ -194,22 +194,22 @@ Maintenance?
  Yes         Quit","トロンかかりますが
 メンテナンスしますか?
  する      やめておく",,
-1D646,1D760,[CLR][DLY:1]Maintenance done.[WAI],[CLR]メンテナンスが終わりました˳[WAI],Maintenance done.,メンテナンスが終わりました˳,,
-1D65C,1D774,"[POS:3,13][DLY:1][BOX:D,3,0]Maintenance[N]not needed.[WAI]","[POS:3,13][BOX:D,3,0]このロボットは メンテナンスの[N]必要がありませんよ˳[WAI]","Maintenance
+1D646,1D760,[CLR][DLY:1]Maintenance done.[WAI],[CLR]メンテナンスが終わりました。[WAI],Maintenance done.,メンテナンスが終わりました。,,
+1D65C,1D774,"[POS:3,13][DLY:1][BOX:D,3,0]Maintenance[N]not needed.[WAI]","[POS:3,13][BOX:D,3,0]このロボットは メンテナンスの[N]必要がありませんよ。[WAI]","Maintenance
 not needed.","このロボットは メンテナンスの
-必要がありませんよ˳",,
-1D67E,1D79D,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to maintain.","[POS:3,15][BOX:D,2,0]メンテナンスする[N]ロボットを選んでください˳","Pick Robot
+必要がありませんよ。",,
+1D67E,1D79D,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to maintain.","[POS:3,15][BOX:D,2,0]メンテナンスする[N]ロボットを選んでください。","Pick Robot
 to maintain.","メンテナンスする
-ロボットを選んでください˳",,
-1D69F,1D7C0,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to program.","[POS:3,15][BOX:D,2,0]プログラムする[N]ロボットを選んでください˳","Pick Robot
+ロボットを選んでください。",,
+1D69F,1D7C0,"[POS:3,15][DLY:1][BOX:D,2,0]Pick Robot[N]to program.","[POS:3,15][BOX:D,2,0]プログラムする[N]ロボットを選んでください。","Pick Robot
 to program.","プログラムする
-ロボットを選んでください˳",,
+ロボットを選んでください。",,
 1D6BF,1D7E2,"[POS:2,17][DLY:1][BOX:E,1,0]    ← Program which? →","[POS:2,17][BOX:E,1,0]←→どちらをプログラムしますか?",    ← Program which? →,←→どちらをプログラムしますか?,,
-1D6DF,1D7FE,"[POS:2,15][DLY:1][BOX:E,2,0]Allot points.[N]← Lower · Raise →","[POS:2,15][BOX:E,2,0]ポイントをふりわけてください[N]→キーでふえて ←キーでへります˳","Allot points.
+1D6DF,1D7FE,"[POS:2,15][DLY:1][BOX:E,2,0]Allot points.[N]← Lower · Raise →","[POS:2,15][BOX:E,2,0]ポイントをふりわけてください[N]→キーでふえて ←キーでへります。","Allot points.
 ← Lower · Raise →","ポイントをふりわけてください
-→キーでふえて ←キーでへります˳",,
+→キーでふえて ←キーでへります。",,
 1D708,1D82C,"[POS:3,1B][DLY:1][BOX:D,1,0][CLR]Change Skill?","[POS:3,1B][BOX:D,1,0][CLR]どの技をかえますか?",Change Skill?,どの技をかえますか?,,
-1D720,1D840,[CLR][DLY:1]R L [E2:40] Button - set,[CLR]R·L·[E2:40]ボタンで設定してください,R L  Button - set,R·L·ボタンで設定してください,,
+1D720,1D840,[CLR][DLY:1]R L [E2:40] Button - set,[CLR]R・L・[E2:40]ボタンで設定してください,R L  Button - set,R・L・ボタンで設定してください,,
 1D738,1D859,[CLR][DLY:1]This Skill?,[CLR]この技をとうろくしますか?,This Skill?,この技をとうろくしますか?,,
 1D747,1D869,[CLR][DLY:1] Enter       Delete,[CLR] とうろく    さくじょ, Enter       Delete, とうろく    さくじょ,,
 1D75E,1D878,"[DD][POS:9,B][BOX:7,3,2] Start Game[N] Copy Log[N] Erase Log","[DD][POS:9,C][BOX:7,3,2] 冒険をはじめる[N] きろくのコピー[N] きろくを消す"," Start Game
@@ -256,7 +256,7 @@ to program.","プログラムする
 1D916,1D9DE,"[DD][POS:8,15] Quit           [N] Erase          ","[DD][POS:8,15] やめておく      [N] 消します       "," Quit           
  Erase          "," やめておく      
  消します       ",,
-1D93C,1D9FD,"[DES][::][POS:A,2][BOX:7,1,2][DLY:1] View Mode","[DES][POS:A,2][BOX:7,1,2][DLY:1] ビュー·モード ", View Mode, ビュー·モード ,,
+1D93C,1D9FD,"[DES][::][POS:A,2][BOX:7,1,2][DLY:1] View Mode","[DES][POS:A,2][BOX:7,1,2][DLY:1] ビュー・モード ", View Mode, ビュー・モード ,,
 1D951,1DA15,[DES],[DES],,,,
 1D953,1DA17,"[DEF] [NAM:0] got[N] [PAL:2][TBL:&string_list_01E306,05EA][PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [TBL:&string_list_01E23C,05EA][PAL:0]を 手に入れた!"," HERONAM got
  !!"," HERONAMは
@@ -264,18 +264,18 @@ to program.","プログラムする
 1D969,1DA32,"[DEF] [NAM:0] found[N] [PAL:2][TBL:&string_list_01E306,05EA][PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [TBL:&string_list_01E23C,05EA][PAL:0]を 見つけた!"," HERONAM found
  !!"," HERONAMは
  を 見つけた!",,
-1D981,1DA4B,[DEF][N] empty.[END],[DEF][N] 中は からっぽだった˳[END],"
+1D981,1DA4B,[DEF][N] empty.[END],[DEF][N] 中は からっぽだった。[END],"
  empty.","
- 中は からっぽだった˳",,
+ 中は からっぽだった。",,
 1D98B,1DA5B,"[DEF] [NAM:0] has found[N] [PAL:2][NUM:4,5EA] GP[PAL:0]!!","[DEF] [NAM:0]は[N][PAL:2] [NUM:4,5EA]トロン[PAL:0]を 見つけた!"," HERONAM has found
   GP!!"," HERONAMは
  トロンを 見つけた!",,
-1D9A9,1DA78,[DEF][N] Inventory full.[END],[DEF][N] 持ち物が いっぱいだ˳[END],"
+1D9A9,1DA78,[DEF][N] Inventory full.[END],[DEF][N] 持ち物が いっぱいだ。[END],"
  Inventory full.","
- 持ち物が いっぱいだ˳",,
-1D9BC,1DA89,[DEF][N][DLY:7] ········[PAU:1E][DLY:3]Doesn't open?[END],[DEF][N][DLY:7] ········[PAU:1E][DLY:3]開かない?[END],"
+ 持ち物が いっぱいだ。",,
+1D9BC,1DA89,[DEF][N][DLY:7] ········[PAU:1E][DLY:3]Doesn't open?[END],[DEF][N][DLY:7] ・・・・・・・・[PAU:1E][DLY:3]開かない?[END],"
  ········Doesn't open?","
- ········開かない?",,
+ ・・・・・・・・開かない?",,
 1D9DB,1DAA1,[WAI][DES],[WAI][DES],,,,
 1D9DE,1DAA4,"[DEF] [NAM:0] learned[N] how to make [PAL:2][TBL:&string_list_01E306,05EE][PAL:0].[END]","[DEF] [NAM:0]は [PAL:2][TBL:&string_list_01E23C,05EE][PAL:0][N] をひらめいた![END]"," HERONAM learned
  how to make ."," HERONAMは 
@@ -283,15 +283,15 @@ to program.","プログラムする
 1DA03,1DABD,"[DEF] [NAM:0] learned[N] how to make [PAL:2][TBL:&string_list_01E306,05EE][PAL:0].[END]","[DEF] [NAM:0]は [PAL:2][TBL:&string_list_01E23C,05EE][PAL:0][N] を半分ひらめいた![END]"," HERONAM learned
  how to make ."," HERONAMは 
  を半分ひらめいた!",,
-1DA28,1DADA,"[PAL:2] [TBL:&string_list_01E306,05EE][PAL:0] information[N] is written.","[PAL:2] [TBL:&string_list_01E23C,05EE][PAL:0]のことが[N] 書いてある˳","  information
+1DA28,1DADA,"[PAL:2] [TBL:&string_list_01E306,05EE][PAL:0] information[N] is written.","[PAL:2] [TBL:&string_list_01E23C,05EE][PAL:0]のことが[N] 書いてある。","  information
  is written."," のことが
- 書いてある˳",,
+ 書いてある。",,
 1DA4C,1DAF2,"[DEF] [NAM:0] received[N] [PAL:2][DEC:1,4,5EA][PAL:0] Megs of data![END]","[DEF] [NAM:0]は [PAL:2][DEC:1,4,5EA]メガ[N][PAL:0] のデータを集めた![END]"," HERONAM received
   Megs of data!"," HERONAMは メガ
  のデータを集めた!",,
-1DA73,1DB14,[DEF] ·····???[END],[DEF] ·····???[END], ·····???, ·····???,,
-1DBAA,1DC4B,Hey...[N]There's nothing there. ,おっと···[N]そこには なにもない,"Hey...
-There's nothing there. ","おっと···
+1DA73,1DB14,[DEF] ·····???[END],[DEF] ・・・・・???[END], ·····???, ・・・・・???,,
+1DBAA,1DC4B,Hey...[N]There's nothing there. ,おっと・・・[N]そこには なにもない,"Hey...
+There's nothing there. ","おっと・・・
 そこには なにもない",,
 1DBC9,1DC5D,Lets you network with[N]Nagisa if electrical[N]currents are right.,研究所のナギサさんと 通信できる[N]しかし 電波状態が悪いと[N]通信できない,"Lets you network with
 Nagisa if electrical
@@ -318,17 +318,17 @@ mouse. Get through mouse
 holes and speak Mouse.","これを 使うと ネズミに変身して
 ネズミ穴を 通ることができたり
 ネズミと 話すことができる",,
-1DD00,1DD59,Lets you see[N]Enemy's traps and[N]hidden doors.,これを裝備しておくと[N]敵のワナや かくしトビラなど[N]ふだん 見えないものが見える,"Lets you see
+1DD00,1DD59,Lets you see[N]Enemy's traps and[N]hidden doors.,これを装備しておくと[N]敵のワナや かくしトビラなど[N]ふだん 見えないものが見える,"Lets you see
 Enemy's traps and
-hidden doors.","これを裝備しておくと
+hidden doors.","これを装備しておくと
 敵のワナや かくしトビラなど
 ふだん 見えないものが見える",,
 1DD2D,1DD8B,Key to open locked doors.[N]Can only be used once.,カギのかかったドアを開けるカギ[N]使うと なくなってしまう,"Key to open locked doors.
 Can only be used once.","カギのかかったドアを開けるカギ
 使うと なくなってしまう",,
-1DD5E,1DDB0,Robot for housekeeping[N]and home improvement.[N]I'll lend him to you.,家事全般·日曜大工などをこなす[N]ロボット[N]困っている人に 貸してあげよう,"Robot for housekeeping
+1DD5E,1DDB0,Robot for housekeeping[N]and home improvement.[N]I'll lend him to you.,家事全般・日曜大工などをこなす[N]ロボット[N]困っている人に 貸してあげよう,"Robot for housekeeping
 and home improvement.
-I'll lend him to you.","家事全般·日曜大工などをこなす
+I'll lend him to you.","家事全般・日曜大工などをこなす
 ロボット
 困っている人に 貸してあげよう",,
 1DDA1,1DDE2,Lights up the darkness.,くらやみをてらすことのできる[N]ライト,Lights up the darkness.,"くらやみをてらすことのできる
@@ -336,13 +336,13 @@ I'll lend him to you.","家事全般·日曜大工などをこなす
 1DDB9,1DDF7,Flower seeds found in[N]Forest. Use is unclear.,森で手に入れた 花のたね[N]その使い道は 不明,"Flower seeds found in
 Forest. Use is unclear.","森で手に入れた 花のたね
 その使い道は 不明",,
-1DDE7,1DE16,Airplane from Carl's[N]father. Lets you go to[N]places you can't walk to.,カールのおとうさんがくれた[N]飛行機で 步いていけないような[N]土地へ 移動することができる,"Airplane from Carl's
+1DDE7,1DE16,Airplane from Carl's[N]father. Lets you go to[N]places you can't walk to.,カールのおとうさんがくれた[N]飛行機で 歩いていけないような[N]土地へ 移動することができる,"Airplane from Carl's
 father. Lets you go to
 places you can't walk to.","カールのおとうさんがくれた
-飛行機で 步いていけないような
+飛行機で 歩いていけないような
 土地へ 移動することができる",,
-1DE2D,1DE4D,With this you can[N]go into outer space.,これに乘ると はるか宇宙のかなた[N]ショコラ星へと 移動できる,"With this you can
-go into outer space.","これに乘ると はるか宇宙のかなた
+1DE2D,1DE4D,With this you can[N]go into outer space.,これに乗ると はるか宇宙のかなた[N]ショコラ星へと 移動できる,"With this you can
+go into outer space.","これに乗ると はるか宇宙のかなた
 ショコラ星へと 移動できる",,
 1DE54,1DE74,[E2:4000] Button lets you[N]warp to world map.[N]Can't always be used.,[E2:4000]ボタンで使用すると[N]ワールドマップへワープできる[N]ただし 使えないこともある," Button lets you
 warp to world map.
@@ -352,9 +352,9 @@ Can't always be used.","ボタンで使用すると
 1DE91,1DEA7,When you wear this[N]you can talk to animals.,これを身につけると[N]動物と 話ができるようになる,"When you wear this
 you can talk to animals.","これを身につけると
 動物と 話ができるようになる",,
-1DEBD,1DEC4,Lets you go into[N]the Computer.[N]A Cyberspace Item.,裝備すると コンピューターの[N]中に入れるようになるという[N]サイバーなしろもの,"Lets you go into
+1DEBD,1DEC4,Lets you go into[N]the Computer.[N]A Cyberspace Item.,装備すると コンピューターの[N]中に入れるようになるという[N]サイバーなしろもの,"Lets you go into
 the Computer.
-A Cyberspace Item.","裝備すると コンピューターの
+A Cyberspace Item.","装備すると コンピューターの
 中に入れるようになるという
 サイバーなしろもの",,
 1DEEF,1DEF3,Red Jar. Stops[N]Engine in Fortress.,ハッカー宇宙要塞の[N]エンジンを止める 赤いポット,"Red Jar. Stops
@@ -379,15 +379,15 @@ restricted areas.","ハッカーの幹部しか入れない場所へ
 1DFE0,1DFCF,Badge. Sign of a[N]Hacker member.,ハッカーのメンバーのしるしの[N]バッチ,"Badge. Sign of a
 Hacker member.","ハッカーのメンバーのしるしの
 バッチ",,
-1E000,1DFE8,Flashes with a strange[N]light. Mysterious Stone 1,不思誄な光を キラキラと放つ[N]不思誄な石 その1,"Flashes with a strange
-light. Mysterious Stone 1","不思誄な光を キラキラと放つ
-不思誄な石 その1",,
-1E031,1E00C,Flashes with a strange[N]light. Mysterious Stone 2,不思誄な光を キラキラと放つ[N]不思誄な石 その2,"Flashes with a strange
-light. Mysterious Stone 2","不思誄な光を キラキラと放つ
-不思誄な石 その2",,
-1E062,1E030,Flashes with a strange[N]light. Mysterious Stone 3,不思誄な光を キラキラと放つ[N]不思誄な石 その3,"Flashes with a strange
-light. Mysterious Stone 3","不思誄な光を キラキラと放つ
-不思誄な石 その3",,
+1E000,1DFE8,Flashes with a strange[N]light. Mysterious Stone 1,不思議な光を キラキラと放つ[N]不思議な石 その1,"Flashes with a strange
+light. Mysterious Stone 1","不思議な光を キラキラと放つ
+不思議な石 その1",,
+1E031,1E00C,Flashes with a strange[N]light. Mysterious Stone 2,不思議な光を キラキラと放つ[N]不思議な石 その2,"Flashes with a strange
+light. Mysterious Stone 2","不思議な光を キラキラと放つ
+不思議な石 その2",,
+1E062,1E030,Flashes with a strange[N]light. Mysterious Stone 3,不思議な光を キラキラと放つ[N]不思議な石 その3,"Flashes with a strange
+light. Mysterious Stone 3","不思議な光を キラキラと放つ
+不思議な石 その3",,
 1E093,1E054,"Flower that cures fever,[N]found on remote island.",はなれ島で手に入れた 赤い花[N]熱病に 効果があるらしい,"Flower that cures fever,
 found on remote island.","はなれ島で手に入れた 赤い花
 熱病に 効果があるらしい",,
@@ -550,7 +550,7 @@ of Robots.","戦闘中の ロボットいれかえ順番を
 1E762,1E6F0,Lv9,ŁⅨ,Lv9,ŁⅨ,,
 1E766,1E6F5,"[PAL:4][BOX:9,2,96] [TBL:@string_list_01E878,0672][FIL:2A,0B7A]","[PAL:4][BOX:7,2,98] [TBL:@string_list_01E9C6,0672][FIL:F9,0B78]", , ,,
 1E779,1E708,"[PAL:4][BOX:7,2,98][TBL:7E4040,0BA4][FIL:2A,0B7A]","[PAL:4][BOX:7,2,98][TBL:7E4040,0BA2][FIL:F9,0B78]",,,,
-1E78B,1E8CE,"[PAL:4][STR:@consolestring_01E834][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] & ! : + - / .[N]","[PAL:4][STR:@consolestring_01E97B][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] ー & ! · : + - / .[N]"," A B C D E F G H I J
+1E78B,1E8CE,"[PAL:4][STR:@consolestring_01E834][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] & ! : + - / .[N]","[PAL:4][STR:@consolestring_01E97B][BOX:15,13,190] A B C D E F G H I J[N] K L M N O P Q R S T[N] U V W X Y Z[N] a b c d e f g h i j[N] k l m n o p q r s t[N] u v w x y z[N][N] 0 1 2 3 4 5 6 7 8 9[N] ー & ! ・ : + - / .[N]"," A B C D E F G H I J
  K L M N O P Q R S T
  U V W X Y Z
  a b c d e f g h i j
@@ -567,21 +567,21 @@ of Robots.","戦闘中の ロボットいれかえ順番を
  u v w x y z
 
  0 1 2 3 4 5 6 7 8 9
- ー & ! · : + - / .
+ ー & ! ・ : + - / .
 ",,
-1E82A,1E971,[CLR:190][CLR:96][CLR:182],[08:190][08:98][08:182],,,,
+1E82A,1E971,[CLR:190][CLR:96][CLR:182],[CLR:190][CLR:98][CLR:182],,,,
 1E834,1E97B,"[BOX:5,13,182][POS:504] WIPE[N] BACK[N] END","[BOX:5,13,182][POS:484] はじめ[N] ページ[N] もどる[N] おわり"," WIPE
  BACK
  END"," はじめ
  ページ
  もどる
  おわり",,
-1E84D,1E99B,"[BOR:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:50,&word_01E88A+2][FIL:41,&word_01E88A+2][FIL:55,&word_01E88A+2][FIL:53,&word_01E88A+2][FIL:45,&word_01E88A+2][BOR:8]","[0B:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:30,&word_01E9D6+2][FIL:21,&word_01E9D6+2][FIL:35,&word_01E9D6+2][FIL:33,&word_01E9D6+2][FIL:25,&word_01E9D6+2][0B:8]",,,,
-1E870,1E9BE,[BOR:0][CLR:21A][BOR:8],[0B:0][08:21A][0B:8],,,,
+1E84D,1E99B,"[BOR:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:50,&word_01E88A+2][FIL:41,&word_01E88A+2][FIL:55,&word_01E88A+2][FIL:53,&word_01E88A+2][FIL:45,&word_01E88A+2][BOR:8]","[BOR:0][BOX:5,1,21A][POS:25C][PAL:0][FIL:30,&word_01E9D6+2][FIL:21,&word_01E9D6+2][FIL:35,&word_01E9D6+2][FIL:33,&word_01E9D6+2][FIL:25,&word_01E9D6+2][BOR:8]",,,,
+1E870,1E9BE,[BOR:0][CLR:21A][BOR:8],[BOR:0][CLR:21A][BOR:8],,,,
 1E882,1E9D0,       ,     ,       ,     ,,
 1E89E,1E9EA,"[PAL:4][BOX:1A,3,84] Message  FAST  STD  SLOW","[PAL:4][BOX:1A,3,84] メッセージ   はやい   ふつう   おそい", Message  FAST  STD  SLOW, メッセージ   はやい   ふつう   おそい,,
 1E8BF,1EA0B,"[PAL:4][BOX:1A,3,1C4] Sound   STEREO  MONAURAL","[PAL:4][BOX:1A,3,1C4] サウンド    ステレオ  モノラル", Sound   STEREO  MONAURAL, サウンド    ステレオ  モノラル,,
-1E8E0,1EA27,"[PAL:4][BOX:1A,D,304] Button Setting[N][POS:40A]Enter,Talk,Look[N]Cancel,Dash[N]Window[N]Use Item[N]End[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y","[PAL:4][BOX:1A,D,304] ボタンせってい[N][POS:40C]けってい·はなす·しらべる[N]とりけし·ダッシュ[N]ウィンドウ[N]アイテムをつかう[N]おわり[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y"," Button Setting
+1E8E0,1EA27,"[PAL:4][BOX:1A,D,304] Button Setting[N][POS:40A]Enter,Talk,Look[N]Cancel,Dash[N]Window[N]Use Item[N]End[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y","[PAL:4][BOX:1A,D,304] ボタンせってい[N][POS:40C]けってい・はなす・しらべる[N]とりけし・ダッシュ[N]ウィンドウ[N]アイテムをつかう[N]おわり[POS:42A]A B X Y[N]A B X Y[N]A B X Y[N]A B X Y"," Button Setting
 Enter,Talk,Look
 Cancel,Dash
 Window
@@ -590,8 +590,8 @@ EndA B X Y
 A B X Y
 A B X Y
 A B X Y"," ボタンせってい
-けってい·はなす·しらべる
-とりけし·ダッシュ
+けってい・はなす・しらべる
+とりけし・ダッシュ
 ウィンドウ
 アイテムをつかう
 おわりA B X Y
@@ -599,7 +599,7 @@ A B X Y
 A B X Y
 A B X Y",,
 1E94C,1EA8B,"[PAL:4][BOX:1A,1,604][POS:646]Set up one for each button","[PAL:4][BOX:18,2,608]1つのボタンにかならず1つせっていをしてください",Set up one for each button,1つのボタンにかならず1つせっていをしてください,,
-1E971,1EAAE,[CLR:4][CLR:184][CLR:304],[08:4][08:184][08:304],,,,
+1E971,1EAAE,[CLR:4][CLR:184][CLR:304],[CLR:4][CLR:184][CLR:304],,,,
 1E97B,1EAB8,"[PAL:4][BOX:E,2,4][POS:46][FIL:0,&word_01E88A+12][POS:86][FIL:0,&word_01E88A+12][BOX:8,2,328] [NUM:5,06E6]GP","[PAL:4][BOX:E,2,4][POS:46][FIL:0,&word_01E9D6+12][POS:86][FIL:0,&word_01E9D6+12][BOX:8,2,328][NUM:5,06E6]トロン", GP,トロン,,
 1E99D,1EADA,"[PAL:4][BOX:E,2,4]","[PAL:4][BOX:E,2,4]",,,,
 1E9A5,1EAE2,"[PAL:4][BOX:1A,4,104]     [TBL:@string_list_01E878,&word_01E88A]   LV[PAL:8][NUM:2,0B14][PAL:4][POS:20E] [DEC:1,5,06DE]MԘՖ[N]","[PAL:4][BOX:1A,4,104]     [TBL:@string_list_01E9C6,&word_01E9D6]  LV[PAL:8][NUM:2,0B12][PAL:4] [DEC:1,5,06DE]メガ[N]     [NUM:5,06E6]トロン","        LV MԘՖ
@@ -1212,12 +1212,12 @@ IJKLMNOP",,,No JP counterpart: US-only character grid (JP has no matching string
 1FE04,1FE28,Quickbird,パーチク,Quickbird,パーチク,,
 1FE0E,1FE2E,Mole,もぐらおとこ,Mole,もぐらおとこ,,
 1FE13,1FE36,Powermole,ヒネもぐらおとこ,Powermole,ヒネもぐらおとこ,,
-1FE1D,1FE40,Tackler,タックル·ゴリー,Tackler,タックル·ゴリー,,
+1FE1D,1FE40,Tackler,タックル・ゴリー,Tackler,タックル・ゴリー,,
 1FE25,1FE4A,Plasmoke,スモーカー,Plasmoke,スモーカー,,
 1FE2E,1FE50,Elesmoke,ヘビースモーカー,Elesmoke,ヘビースモーカー,,
 1FE37,1FE5A,Monk,ひのたまボーズ,Monk,ひのたまボーズ,,
 1FE3C,1FE64,Mummy,ミイラおとこ,Mummy,ミイラおとこ,,
-1FE42,1FE6B,Franken,フラン·けん,Franken,フラン·けん,,
+1FE42,1FE6B,Franken,フラン・けん,Franken,フラン・けん,,
 1FE4A,1FE72,Ho Ho,ホーホー,Ho Ho,ホーホー,,
 1FE50,1FE77,Gator,たまワニ,Gator,たまワニ,,
 1FE56,1FE7C,Gunrobot,ペッパーロボ,Gunrobot,ペッパーロボ,,
@@ -1232,9 +1232,9 @@ IJKLMNOP",,,No JP counterpart: US-only character grid (JP has no matching string
 1FE9A,1FEC7,Bumpy,スーパーバンペー,Bumpy,スーパーバンペー,,
 1FEA0,1FED3,Faceman,まじんロボ,Faceman,まじんロボ,,
 1FEA8,1FEDB,Bigface,だいまじんロボ,Bigface,だいまじんロボ,,
-1FEB0,1FEE6,Redpixy,どう·エンゼル,Redpixy,どう·エンゼル,,
-1FEB8,1FEF0,Whitepixy,ぎん·エンゼル,Whitepixy,ぎん·エンゼル,,
-1FEC2,1FEFA,Goldpixy,きん·エンゼル,Goldpixy,きん·エンゼル,,
+1FEB0,1FEE6,Redpixy,どう・エンゼル,Redpixy,どう・エンゼル,,
+1FEB8,1FEF0,Whitepixy,ぎん・エンゼル,Whitepixy,ぎん・エンゼル,,
+1FEC2,1FEFA,Goldpixy,きん・エンゼル,Goldpixy,きん・エンゼル,,
 1FECB,1FF03,Knight,ガンバラナイト,Knight,ガンバラナイト,,
 1FED2,1FF0D,Master,フンバラナイト,Master,フンバラナイト,,
 1FED9,1FF16,Gagarian,ガーガリアン,Gagarian,ガーガリアン,,
@@ -1251,7 +1251,7 @@ IJKLMNOP",,,No JP counterpart: US-only character grid (JP has no matching string
 1FF31,1FF73,Gateau,ガトー,Gateau,ガトー,,
 1FF38,1FF78,Soldier,へいし,Soldier,へいし,,
 1FF40,1FF7C,Gateau,ガトー,Gateau,ガトー,,
-1FF47,1FF81,De Rose,メカ·デ·ローズ,De Rose,メカ·デ·ローズ,,
+1FF47,1FF81,De Rose,メカ・デ・ローズ,De Rose,メカ・デ・ローズ,,
 1FF4F,1FF8C,Papamecha,パパメカ,Papamecha,パパメカ,,
 1FF59,1FF93,Bugbug,バグバグ,Bugbug,バグバグ,,
 1FF60,1FF9C,Cmdr.,せんとういん,Cmdr.,せんとういん,,

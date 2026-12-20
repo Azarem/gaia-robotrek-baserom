@@ -1,35 +1,35 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-896EE,89652,"[DEF]Someone called you here[N]for the execution?[N]You'd better take a seat,[N]it's about to start.[END]",[DEF]君も しょけいに呼ばれたの?[N]じゃあ 早く席に[N]ついた方がいいよ[N]もうすぐしょけいが 始まるよ˳[END],"Someone called you here
+896EE,89652,"[DEF]Someone called you here[N]for the execution?[N]You'd better take a seat,[N]it's about to start.[END]",[DEF]君も しょけいに呼ばれたの?[N]じゃあ 早く席に[N]ついた方がいいよ[N]もうすぐしょけいが 始まるよ。[END],"Someone called you here
 for the execution?
 You'd better take a seat,
 it's about to start.","君も しょけいに呼ばれたの?
 じゃあ 早く席に
 ついた方がいいよ
-もうすぐしょけいが 始まるよ˳",,
-89737,8968A,"[DEF]Today we execute our[N]original leader, the crab.[FIN]Everybody's looking[N]forward to eating crab.[END]",[DEF]今日のしょけいは[N]元幹部の カニなんだってさ[N]みんな カニが食べられるって[N]おおよろこびだよ˳[END],"Today we execute our
+もうすぐしょけいが 始まるよ。",,
+89737,8968A,"[DEF]Today we execute our[N]original leader, the crab.[FIN]Everybody's looking[N]forward to eating crab.[END]",[DEF]今日のしょけいは[N]元幹部の カニなんだってさ[N]みんな カニが食べられるって[N]おおよろこびだよ。[END],"Today we execute our
 original leader, the crab.
 
 Everybody's looking
 forward to eating crab.","今日のしょけいは
 元幹部の カニなんだってさ
 みんな カニが食べられるって
-おおよろこびだよ˳",,
+おおよろこびだよ。",,
 8978C,896C5,[DEF]We don't have anything[N]for you! Go away![END],[DEF]おまえの分なんかないよ[N]しっしっ![END],"We don't have anything
 for you! Go away!","おまえの分なんかないよ
 しっしっ!",,
-89805,89731,"[DEF]Wow, it's been a[N]long time since I've[N]eaten crab.[END]",[DEF]ああ うれしいなあ[N]カニを食べるのなんか[N]久しぶりだよ うるうる˳[END],"Wow, it's been a
+89805,89731,"[DEF]Wow, it's been a[N]long time since I've[N]eaten crab.[END]",[DEF]ああ うれしいなあ[N]カニを食べるのなんか[N]久しぶりだよ うるうる。[END],"Wow, it's been a
 long time since I've
 eaten crab.","ああ うれしいなあ
 カニを食べるのなんか
-久しぶりだよ うるうる˳",,
-8982C,89758,[DEF]Crab and hot tea when[N]it snows... sigh...[END],[DEF]やっぱり 雪には[N]カニと 日本酒があうよね˳[END],"Crab and hot tea when
+久しぶりだよ うるうる。",,
+8982C,89758,[DEF]Crab and hot tea when[N]it snows... sigh...[END],[DEF]やっぱり 雪には[N]カニと 日本酒があうよね。[END],"Crab and hot tea when
 it snows... sigh...","やっぱり 雪には
-カニと 日本酒があうよね˳",,
-898FC,8981D,"[DEF]I know you want to[N]eat, but you'll have to[N]go back to your seat.[END]",[DEF]早く食べたいのはわかるが[N]まだ おとなしく[N]席にすわっててくれよな˳[END],"I know you want to
+カニと 日本酒があうよね。",,
+898FC,8981D,"[DEF]I know you want to[N]eat, but you'll have to[N]go back to your seat.[END]",[DEF]早く食べたいのはわかるが[N]まだ おとなしく[N]席にすわっててくれよな。[END],"I know you want to
 eat, but you'll have to
 go back to your seat.","早く食べたいのはわかるが
 まだ おとなしく
-席にすわっててくれよな˳",,
+席にすわっててくれよな。",,
 8992B,89844,[DEF][TPL:8]You are the Hackers'[N]greatest soldiers![FIN]I've[N]gathered you all together[N]to tell you something.[FIN]This former leader[N]divulged confidential[N]information and[N]betrayed us.[NXT],[DEF][TPL:8]ハッカーの ゆうしゅうなる[N]戦闘員のしょくん![N]集まってもらったのは 他でもない[FIN]ハッカーの 元幹部でありながら[N]内部の情報を 外にもらしていた[N]うらぎりものの カニを[N]しょけいするためである[NXT],"Soldier:
 You are the Hackers'
 greatest soldiers!
@@ -50,7 +50,7 @@ betrayed us.","戦闘員:
 内部の情報を 外にもらしていた
 うらぎりものの カニを
 しょけいするためである",,
-899C0,898BB,"[DEF]So we'll boil him.[N]And, after it's over,[N]we'll all have[N]a little taste.[FIN][PAL:2]Crab:[N][PAL:0]Oh, please forgive me![N]My kind doesn't[N]taste very good![FIN][DLY:9]Ahhh............[N][DLY:0]You are my master[N]Aren't you!?[N]Save me![NXT]",[DEF]ついては このカニをかまゆでにし[N]しょけい後は 我々が[N]おいしくいただくことに[N]しようと思う˳[FIN][PAL:2]さわガニ:[N][PAL:0]ひーっ かんべんしてくださいよ[N]さわガニなんかくったって[N]うまくないですよおっ![FIN][DLY:9]あっ············[N][DLY:0]そ·そこに いらっしゃるのは[N]だんなじゃないですかいっ![N]だんなー!助けてくださいよっ![NXT],"So we'll boil him.
+899C0,898BB,"[DEF]So we'll boil him.[N]And, after it's over,[N]we'll all have[N]a little taste.[FIN][PAL:2]Crab:[N][PAL:0]Oh, please forgive me![N]My kind doesn't[N]taste very good![FIN][DLY:9]Ahhh............[N][DLY:0]You are my master[N]Aren't you!?[N]Save me![NXT]",[DEF]ついては このカニをかまゆでにし[N]しょけい後は 我々が[N]おいしくいただくことに[N]しようと思う。[FIN][PAL:2]さわガニ:[N][PAL:0]ひーっ かんべんしてくださいよ[N]さわガニなんかくったって[N]うまくないですよおっ![FIN][DLY:9]あっ・・・・・・・・・・・・[N][DLY:0]そ・そこに いらっしゃるのは[N]だんなじゃないですかいっ![N]だんなー!助けてくださいよっ![NXT],"So we'll boil him.
 And, after it's over,
 we'll all have
 a little taste.
@@ -66,18 +66,18 @@ Aren't you!?
 Save me!","ついては このカニをかまゆでにし
 しょけい後は 我々が
 おいしくいただくことに
-しようと思う˳
+しようと思う。
 
 さわガニ:
 ひーっ かんべんしてくださいよ
 さわガニなんかくったって
 うまくないですよおっ!
 
-あっ············
-そ·そこに いらっしゃるのは
+あっ・・・・・・・・・・・・
+そ・そこに いらっしゃるのは
 だんなじゃないですかいっ!
 だんなー!助けてくださいよっ!",,
-89A6F,8996E,"[DEF][TPL:8]Hey, you![N]... Aren't you the[N]fugitive inventor!?[FIN]Just like a moth to[N]a flame! Everyone!![N]Before we eat we'll[N]do our exercises! Get him![END]",[DEF][TPL:8]むむむっ なんだおまえは[N]···さては お前が[N]おたずねものの 発明家か!?[FIN]こりゃあ とんで火にいる[N]夏の虫だ!戦闘員のみなさーん![N]食前の準備運動ですよーっ![N]こいつを つかまえちゃいましょう![END],"Soldier:
+89A6F,8996E,"[DEF][TPL:8]Hey, you![N]... Aren't you the[N]fugitive inventor!?[FIN]Just like a moth to[N]a flame! Everyone!![N]Before we eat we'll[N]do our exercises! Get him![END]",[DEF][TPL:8]むむむっ なんだおまえは[N]・・・さては お前が[N]おたずねものの 発明家か!?[FIN]こりゃあ とんで火にいる[N]夏の虫だ!戦闘員のみなさーん![N]食前の準備運動ですよーっ![N]こいつを つかまえちゃいましょう![END],"Soldier:
 Hey, you!
 ... Aren't you the
 fugitive inventor!?
@@ -87,7 +87,7 @@ a flame! Everyone!!
 Before we eat we'll
 do our exercises! Get him!","戦闘員:
 むむむっ なんだおまえは
-···さては お前が
+・・・さては お前が
 おたずねものの 発明家か!?
 
 こりゃあ とんで火にいる
@@ -101,17 +101,17 @@ Back into formation!","戦闘員:
 そうかんたんには にがさないよ
 戦闘員のみなさーん!
 もう一回出番ですよーっ!",,
-89B24,89A1F,[DEF]Hey! Don't talk to the[N]prisoners! Go back[N]to your seat![END],[DEF]こらこら 罪人に[N]かってに 話しかけちゃいかん![N]おとなしく 席についていなさい˳[END],"Hey! Don't talk to the
+89B24,89A1F,[DEF]Hey! Don't talk to the[N]prisoners! Go back[N]to your seat![END],[DEF]こらこら 罪人に[N]かってに 話しかけちゃいかん![N]おとなしく 席についていなさい。[END],"Hey! Don't talk to the
 prisoners! Go back
 to your seat!","こらこら 罪人に
 かってに 話しかけちゃいかん!
-おとなしく 席についていなさい˳",,
-89BBA,89AB5,[DEF]No one can come in[N]here except soldiers![N]Get out! Get out![END],[DEF]あ·こらっ 今ここは[N]戦闘員以外 立入り禁止だよ[N]帰った 帰った![END],"No one can come in
+おとなしく 席についていなさい。",,
+89BBA,89AB5,[DEF]No one can come in[N]here except soldiers![N]Get out! Get out![END],[DEF]あ・こらっ 今ここは[N]戦闘員以外 立入り禁止だよ[N]帰った 帰った![END],"No one can come in
 here except soldiers!
-Get out! Get out!","あ·こらっ 今ここは
+Get out! Get out!","あ・こらっ 今ここは
 戦闘員以外 立入り禁止だよ
 帰った 帰った!",,
-89CA8,89BA4,"[DEF]I'm sorry, master.[N]I worry about you[N]so much. And I've[N]been a burden to you.[FIN]I thought I'd give[N]this to you... I used[N]to use it when I was the[N]leader of the Hackers.[NXT]",[DEF]すみません だんな[N]あっしは だんなのことが[N]心配で心配で···でも かえって[N]足手まといになっちまいましたね[FIN]そうそう これを[N]さしあげようと思いまして···[N]あっしが 幹部時代に[N]使っていたもんなんですけどね[NXT],"I'm sorry, master.
+89CA8,89BA4,"[DEF]I'm sorry, master.[N]I worry about you[N]so much. And I've[N]been a burden to you.[FIN]I thought I'd give[N]this to you... I used[N]to use it when I was the[N]leader of the Hackers.[NXT]",[DEF]すみません だんな[N]あっしは だんなのことが[N]心配で心配で・・・でも かえって[N]足手まといになっちまいましたね[FIN]そうそう これを[N]さしあげようと思いまして・・・[N]あっしが 幹部時代に[N]使っていたもんなんですけどね[NXT],"I'm sorry, master.
 I worry about you
 so much. And I've
 been a burden to you.
@@ -121,20 +121,20 @@ this to you... I used
 to use it when I was the
 leader of the Hackers.","すみません だんな
 あっしは だんなのことが
-心配で心配で···でも かえって
+心配で心配で・・・でも かえって
 足手まといになっちまいましたね
 
 そうそう これを
-さしあげようと思いまして···
+さしあげようと思いまして・・・
 あっしが 幹部時代に
 使っていたもんなんですけどね",,
-89D34,89C1C,[DEF]...But your[N]inventory is full.[N]You'll have to[N]have to rearrange it.[END],[DEF]···と 思ったら[N]にもつが いっぱいのようですね[N]にもつは つねひごろから[N]片づけないと いけませんぜ˳[END],"...But your
+89D34,89C1C,[DEF]...But your[N]inventory is full.[N]You'll have to[N]have to rearrange it.[END],[DEF]・・・と 思ったら[N]にもつが いっぱいのようですね[N]にもつは つねひごろから[N]片づけないと いけませんぜ。[END],"...But your
 inventory is full.
 You'll have to
-have to rearrange it.","···と 思ったら
+have to rearrange it.","・・・と 思ったら
 にもつが いっぱいのようですね
 にもつは つねひごろから
-片づけないと いけませんぜ˳",,
+片づけないと いけませんぜ。",,
 89D5C,89C55,[DEF] [NAM:0] received [N][PAL:2] Leader's Badge[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] かんぶバッチ[PAL:0]を 手に入れた!," HERONAM received 
  Leader's Badge!"," HERONAMは
  かんぶバッチを 手に入れた!",,

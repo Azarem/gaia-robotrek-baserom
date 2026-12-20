@@ -4,7 +4,7 @@ I found the intruder!
 Stay put! Don't move!","
 見つけたぞ!しんにゅう者め!
 おとなしくしろ!そこを動くなっ!",,
-CB6C7,AC4EE,"[DEF]To the Ruler![N][PAU:3C]...How about that.[N][PAU:1E]Don't you know me!?[N]It's me, [PAU:1E][PAL:2]Kotetsu[PAL:0].[FIN]Did you find[N][PAL:3]Mint[PAL:0]?[N][PAU:1E]She's [PAU:14]on board this ship![FIN]If she hangs around[N]my business will drop off![N]If you see her tell her[N]to go back to the ship![FIN][PAU:14]The Princess is in[N]the [PAL:2]next-floor Prison[PAL:0].[N]You saw the [PAL:2]red door[PAL:0]?[FIN][PAL:2]There are red,[N]yellow, and blue doors.[N]Each has a Password.[FIN][PAL:0]I know the red Password.[N][PAU:1E]I'll tell you.[FIN][N] [NAM:0] learned the[N][PAL:2] Red Password[PAL:0].[FIN]Well, do your best![N][PAU:1E]I have to find her![N][PAU:28]What a bother![END]",[DEF]こいつめ!総統につき出してやる![N][PAU:3C]···なーんてな[N][PAU:1E]わからねえのかよっ!?[N]おれだよ [PAU:1E][PAL:2]コテツ[PAL:0]さんだよ[FIN]それより おまえ[N][PAL:3]ミント[PAL:0]を見なかったか?[N][PAU:1E]あの女 [PAU:14]船の中にいねえんだよ![FIN]あんなやつに ここをうろつかれたら[N]おれの商売 あがったりだ![N]お前も あの女を見つけたら[N]とっとと船に もどるよう言ってくれ[FIN]ところでよ [PAU:14]おれの聞いた話だと[N]お姫さんは [PAL:2]この上にある[N]ろうや[PAL:0]に つかまってるらしいぜ[N]この手前に [PAL:2]赤いドア[PAL:0]があったろう?[FIN]この要塞の [PAL:2]赤·黄·青のドアは[N]それぞれ パスワードが必要[PAL:0]でな[N]レッドパスワードは おれも知ってる[N][PAU:1E]おまえに 教えておいてやるよ˳[FIN][N] [NAM:0]は[N][PAL:2] レッドパスワード[PAL:0]を 教わった[FIN]じゃあ あとはうまくやんな![N][PAU:1E]おれは あの女をさがさんとな[N][PAU:28]まったく 世話のやけるやつだよ![END],"To the Ruler!
+CB6C7,AC4EE,"[DEF]To the Ruler![N][PAU:3C]...How about that.[N][PAU:1E]Don't you know me!?[N]It's me, [PAU:1E][PAL:2]Kotetsu[PAL:0].[FIN]Did you find[N][PAL:3]Mint[PAL:0]?[N][PAU:1E]She's [PAU:14]on board this ship![FIN]If she hangs around[N]my business will drop off![N]If you see her tell her[N]to go back to the ship![FIN][PAU:14]The Princess is in[N]the [PAL:2]next-floor Prison[PAL:0].[N]You saw the [PAL:2]red door[PAL:0]?[FIN][PAL:2]There are red,[N]yellow, and blue doors.[N]Each has a Password.[FIN][PAL:0]I know the red Password.[N][PAU:1E]I'll tell you.[FIN][N] [NAM:0] learned the[N][PAL:2] Red Password[PAL:0].[FIN]Well, do your best![N][PAU:1E]I have to find her![N][PAU:28]What a bother![END]",[DEF]こいつめ!総統につき出してやる![N][PAU:3C]・・・なーんてな[N][PAU:1E]わからねえのかよっ!?[N]おれだよ [PAU:1E][PAL:2]コテツ[PAL:0]さんだよ[FIN]それより おまえ[N][PAL:3]ミント[PAL:0]を見なかったか?[N][PAU:1E]あの女 [PAU:14]船の中にいねえんだよ![FIN]あんなやつに ここをうろつかれたら[N]おれの商売 あがったりだ![N]お前も あの女を見つけたら[N]とっとと船に もどるよう言ってくれ[FIN]ところでよ [PAU:14]おれの聞いた話だと[N]お姫さんは [PAL:2]この上にある[N]ろうや[PAL:0]に つかまってるらしいぜ[N]この手前に [PAL:2]赤いドア[PAL:0]があったろう?[FIN]この要塞の [PAL:2]赤・黄・青のドアは[N]それぞれ パスワードが必要[PAL:0]でな[N]レッドパスワードは おれも知ってる[N][PAU:1E]おまえに 教えておいてやるよ。[FIN][N] [NAM:0]は[N][PAL:2] レッドパスワード[PAL:0]を 教わった[FIN]じゃあ あとはうまくやんな![N][PAU:1E]おれは あの女をさがさんとな[N][PAU:28]まったく 世話のやけるやつだよ![END],"To the Ruler!
 ...How about that.
 Don't you know me!?
 It's me, Kotetsu.
@@ -36,7 +36,7 @@ I'll tell you.
 Well, do your best!
 I have to find her!
 What a bother!","こいつめ!総統につき出してやる!
-···なーんてな
+・・・なーんてな
 わからねえのかよっ!?
 おれだよ コテツさんだよ
 
@@ -54,10 +54,10 @@ What a bother!","こいつめ!総統につき出してやる!
 ろうやに つかまってるらしいぜ
 この手前に 赤いドアがあったろう?
 
-この要塞の 赤·黄·青のドアは
+この要塞の 赤・黄・青のドアは
 それぞれ パスワードが必要でな
 レッドパスワードは おれも知ってる
-おまえに 教えておいてやるよ˳
+おまえに 教えておいてやるよ。
 
 
  HERONAMは

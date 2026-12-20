@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-5EF09,5EAB9,"[DEF][TPL:7]Oh, it's you.[FIN][PAU:1E]Because of you my[N]mother said I can't play[N]outside anymore...[FIN]I hate being cooped up[N]inside all the time.[N][PAU:14]I'm thinking of[N]sneaking out.[END]",[DEF][TPL:7]なんだ お前か[N][PAU:1E]あれから かあちゃんに[N]外に遊びに行っちゃいけないって[N]言われてさ···[FIN]ちえっ 家の中ばかりいたら[N]くさっちゃうよな[N][PAU:14]そのうち こっそり[N]ぬけだそうと思ってるんだ˳[END],"Carl:
+5EF09,5EAB9,"[DEF][TPL:7]Oh, it's you.[FIN][PAU:1E]Because of you my[N]mother said I can't play[N]outside anymore...[FIN]I hate being cooped up[N]inside all the time.[N][PAU:14]I'm thinking of[N]sneaking out.[END]",[DEF][TPL:7]なんだ お前か[N][PAU:1E]あれから かあちゃんに[N]外に遊びに行っちゃいけないって[N]言われてさ・・・[FIN]ちえっ 家の中ばかりいたら[N]くさっちゃうよな[N][PAU:14]そのうち こっそり[N]ぬけだそうと思ってるんだ。[END],"Carl:
 Oh, it's you.
 
 Because of you my
@@ -13,12 +13,12 @@ sneaking out.","カール:
 なんだ お前か
 あれから かあちゃんに
 外に遊びに行っちゃいけないって
-言われてさ···
+言われてさ・・・
 
 ちえっ 家の中ばかりいたら
 くさっちゃうよな
 そのうち こっそり
-ぬけだそうと思ってるんだ˳",,
+ぬけだそうと思ってるんだ。",,
 5EF87,5EB24,"[DEF][TPL:7]Oh, it's you.[N]I've got no time to[N]play, I'm studying.[FIN]My father's coming back[N]soon. By then I'll get a[N]perfect score on my test,[N]and impress him![END]",[DEF][TPL:7]なんだ お前か[N]お前と遊んでいる ひまはないぞ[N]おれは今 お勉強中なんだよ[FIN]おやじが もう少ししたら[N]帰ってくるんだろう?それまでに[N]テストで100点とって[N]おやじを おどろかせてやるんだ![END],"Carl:
 Oh, it's you.
 I've got no time to
@@ -36,7 +36,7 @@ and impress him!","カール:
 帰ってくるんだろう?それまでに
 テストで100点とって
 おやじを おどろかせてやるんだ!",,
-5EFFF,5EB93,[DEF][TPL:7]What is it?[N][DLY:9]...[DLY:0]What? You met my father?[N]Don't play games with me.[FIN]My father left my[N]mother and me a long[N]time ago. What are[N]you talking about![END],[DEF][TPL:7]なんだ おまえか[N][DLY:9]···[DLY:0]なに?おやじに会ったって?[N]じょうだんなら やめてくれよな[FIN]おやじは おれとかあちゃんを[N]おいて とつぜん[N]いなくなっちまったんだぞ[N]それを今さら なんだい![END],"Carl:
+5EFFF,5EB93,[DEF][TPL:7]What is it?[N][DLY:9]...[DLY:0]What? You met my father?[N]Don't play games with me.[FIN]My father left my[N]mother and me a long[N]time ago. What are[N]you talking about![END],[DEF][TPL:7]なんだ おまえか[N][DLY:9]・・・[DLY:0]なに?おやじに会ったって?[N]じょうだんなら やめてくれよな[FIN]おやじは おれとかあちゃんを[N]おいて とつぜん[N]いなくなっちまったんだぞ[N]それを今さら なんだい![END],"Carl:
 What is it?
 ...What? You met my father?
 Don't play games with me.
@@ -46,14 +46,14 @@ mother and me a long
 time ago. What are
 you talking about!","カール:
 なんだ おまえか
-···なに?おやじに会ったって?
+・・・なに?おやじに会ったって?
 じょうだんなら やめてくれよな
 
 おやじは おれとかあちゃんを
 おいて とつぜん
 いなくなっちまったんだぞ
 それを今さら なんだい!",,
-5F068,5EBF8,[DEF][TPL:7]... What?[N]A letter from my father?[N][DLY:9]... Sh..[DLY:0]Show it to me.[FIN] [NAM:0] gave the [PAL:2]Letter[N][PAL:0] to Carl![FIN][DLY:9].........[DLY:0]Whew.[N]Kidnapped or not[N]he just disappeared![END],[DEF][TPL:7]···なに?[N]おやじが おれに手紙を?[N][DLY:9]···み·[DLY:0]見てやろうじゃねえか[FIN][N] カールに [PAL:2]てがみ[PAL:0]を わたした![FIN][DLY:9]·········[DLY:0]ふんっ[N]さらわれたかなんだか知らないけど[N]いきなり いなくなっておいて[N]調子いいこと言ってるよ![END],"Carl:
+5F068,5EBF8,[DEF][TPL:7]... What?[N]A letter from my father?[N][DLY:9]... Sh..[DLY:0]Show it to me.[FIN] [NAM:0] gave the [PAL:2]Letter[N][PAL:0] to Carl![FIN][DLY:9].........[DLY:0]Whew.[N]Kidnapped or not[N]he just disappeared![END],[DEF][TPL:7]・・・なに?[N]おやじが おれに手紙を?[N][DLY:9]・・・み・[DLY:0]見てやろうじゃねえか[FIN][N] カールに [PAL:2]てがみ[PAL:0]を わたした![FIN][DLY:9]・・・・・・・・・[DLY:0]ふんっ[N]さらわれたかなんだか知らないけど[N]いきなり いなくなっておいて[N]調子いいこと言ってるよ![END],"Carl:
 ... What?
 A letter from my father?
 ... Sh..Show it to me.
@@ -64,18 +64,18 @@ A letter from my father?
 .........Whew.
 Kidnapped or not
 he just disappeared!","カール:
-···なに?
+・・・なに?
 おやじが おれに手紙を?
-···み·見てやろうじゃねえか
+・・・み・見てやろうじゃねえか
 
 
  カールに てがみを わたした!
 
-·········ふんっ
+・・・・・・・・・ふんっ
 さらわれたかなんだか知らないけど
 いきなり いなくなっておいて
 調子いいこと言ってるよ!",,
-5F0FC,5EC80,[DEF][TPL:7]You came back just[N]to give me the letter?[FIN]People like you are[N][PAL:3]very kind[PAL:0]. Thank you.[END],[DEF][TPL:7]おまえ わざわざてがみを[N]とどけるため もどってきたのか?[FIN]おまえのようなやつを[N][PAL:3]おひとよし [PAL:0]って言うんだぜ˳[END],"Carl:
+5F0FC,5EC80,[DEF][TPL:7]You came back just[N]to give me the letter?[FIN]People like you are[N][PAL:3]very kind[PAL:0]. Thank you.[END],[DEF][TPL:7]おまえ わざわざてがみを[N]とどけるため もどってきたのか?[FIN]おまえのようなやつを[N][PAL:3]おひとよし [PAL:0]って言うんだぜ。[END],"Carl:
 You came back just
 to give me the letter?
 
@@ -85,21 +85,21 @@ very kind. Thank you.","カール:
 とどけるため もどってきたのか?
 
 おまえのようなやつを
-おひとよし って言うんだぜ˳",,
-5F139,5ECC0,[DEF][TPL:7]What do you want?[N]You can't just barge[N]into people's houses.[END],[DEF][TPL:7]なんだよ お前[N]勝手に 人の家の中に[N]入ってくるなよ˳[END],"Carl:
+おひとよし って言うんだぜ。",,
+5F139,5ECC0,[DEF][TPL:7]What do you want?[N]You can't just barge[N]into people's houses.[END],[DEF][TPL:7]なんだよ お前[N]勝手に 人の家の中に[N]入ってくるなよ。[END],"Carl:
 What do you want?
 You can't just barge
 into people's houses.","カール:
 なんだよ お前
 勝手に 人の家の中に
-入ってくるなよ˳",,
-5F16B,5ECE6,"[DEF][TPL:7]My mother is the Mayor's[N]receptionist. If you have[N]business, go there.[END]",[DEF][TPL:7]うちの かあちゃんなら[N]町長會の 受付にいるよ[N]用があるならむこうに行けよ˳[END],"Carl:
+入ってくるなよ。",,
+5F16B,5ECE6,"[DEF][TPL:7]My mother is the Mayor's[N]receptionist. If you have[N]business, go there.[END]",[DEF][TPL:7]うちの かあちゃんなら[N]町長舎の 受付にいるよ[N]用があるならむこうに行けよ。[END],"Carl:
 My mother is the Mayor's
 receptionist. If you have
 business, go there.","カール:
 うちの かあちゃんなら
-町長會の 受付にいるよ
-用があるならむこうに行けよ˳",,
+町長舎の 受付にいるよ
+用があるならむこうに行けよ。",,
 5F1AC,5ED17,"[DEF][TPL:7]Hey, wait![END]",[DEF][TPL:7]おいっ!ちょっとまてよ![END],"Carl:
 Hey, wait!","カール:
 おいっ!ちょっとまてよ!",,
@@ -115,7 +115,7 @@ Please give it to him!
 
  HERONAMは
  石版を 受け取った!",,
-5F205,5ED6D,"[DEF][TPL:7]I have something for you,[FIN]but your inventory's[N]full. Please[N]rearrange it.[END]",[DEF][TPL:7]わたしたいものが あるんだけど[N]おまえ 持ち物がいっぱいだな[N]ちょっと 片づけてくれよ˳[END],"Carl:
+5F205,5ED6D,"[DEF][TPL:7]I have something for you,[FIN]but your inventory's[N]full. Please[N]rearrange it.[END]",[DEF][TPL:7]わたしたいものが あるんだけど[N]おまえ 持ち物がいっぱいだな[N]ちょっと 片づけてくれよ。[END],"Carl:
 I have something for you,
 
 but your inventory's
@@ -123,4 +123,4 @@ full. Please
 rearrange it.","カール:
 わたしたいものが あるんだけど
 おまえ 持ち物がいっぱいだな
-ちょっと 片づけてくれよ˳",,
+ちょっと 片づけてくれよ。",,

@@ -6,7 +6,7 @@ look around the forest!","ここ おまえのねるとこ
 でも 今ねるのはなまけもの
 村の中 ぐるぐるまわる
 つかれてねむる これ最高!",,
-7BBA0,7B95F,"[DEF]Did you see the whole[N]forest? Get some rest[N]today, tomorrow you'll[N]go to the Volcano![FIN]Your bed is over there ←.[N]Well, get some sleep.[N]Good night.[END]",[DEF]いっぱい 村まわったか?[N]おまえ 明日は火山に行く[N]今日ねると 明日元気いっぱい![FIN]おまえのベッド ←の方![N]さあ ねるねる[N]おやすみ おやすみ˳[END],"Did you see the whole
+7BBA0,7B95F,"[DEF]Did you see the whole[N]forest? Get some rest[N]today, tomorrow you'll[N]go to the Volcano![FIN]Your bed is over there ←.[N]Well, get some sleep.[N]Good night.[END]",[DEF]いっぱい 村まわったか?[N]おまえ 明日は火山に行く[N]今日ねると 明日元気いっぱい![FIN]おまえのベッド ←の方![N]さあ ねるねる[N]おやすみ おやすみ。[END],"Did you see the whole
 forest? Get some rest
 today, tomorrow you'll
 go to the Volcano!
@@ -19,7 +19,7 @@ Good night.","いっぱい 村まわったか?
 
 おまえのベッド ←の方!
 さあ ねるねる
-おやすみ おやすみ˳",,
+おやすみ おやすみ。",,
 7BC11,7B9BB,[DEF]Great weather again today![N]Today you'll go to the[N]Volcano. Your guide is[N]at the village gate.[END],[DEF]今日も とてもいい天気![N]おまえ 今日火山に行く[N]案内する奴 村の出口にいる[N]行ってこい 行ってこい![END],"Great weather again today!
 Today you'll go to the
 Volcano. Your guide is
@@ -34,18 +34,18 @@ Business has fallen off!","おれもねずみ みんなもねずみ
 村中 ねずみだらけ
 みんな きとう師のしわざ!
 おれの商売 あがったり!",,
-7BCB7,7BA3B,[DEF]It was the Shaman's orders[N]that you be sent to the[N]Volcano! I had nothing to[N]do with it![END],[DEF]お·おまえを 火山に送ったの[N]きとう師の め·命令![N]お·おれ 悪くない![END],"It was the Shaman's orders
+7BCB7,7BA3B,[DEF]It was the Shaman's orders[N]that you be sent to the[N]Volcano! I had nothing to[N]do with it![END],[DEF]お・おまえを 火山に送ったの[N]きとう師の め・命令![N]お・おれ 悪くない![END],"It was the Shaman's orders
 that you be sent to the
 Volcano! I had nothing to
-do with it!","お·おまえを 火山に送ったの
-きとう師の め·命令!
-お·おれ 悪くない!",,
+do with it!","お・おまえを 火山に送ったの
+きとう師の め・命令!
+お・おれ 悪くない!",,
 7BCFF,7BA69,[DEF]Thank you! We'll treat[N]you well! Sleep[N]as much as you want![END],[DEF]おまえ 村の恩人![N]村の恩人は あつくもてなす![N]好きなだけ ねるといい![END],"Thank you! We'll treat
 you well! Sleep
 as much as you want!","おまえ 村の恩人!
 村の恩人は あつくもてなす!
 好きなだけ ねるといい!",,
-7BE30,7BB93,"[DEF]Oh, [NAM:0]. Did you[N]get an invitation too?[N]Me? This is one of my[N]jobs. Ha ha ha.[FIN]Did [PAL:3]Rose[PAL:0] turn up?[N]We're to go to the ocean.[N][PAU:14]... I mean,[N]on a guided tour.[END]",[DEF]おや [NAM:0]くん[N]君も 招待をうけたのかね?[N]わたしかね?わたしはこれも[N]仕事のうちでな はっはっはっ[FIN]ところできみ [PAL:3]ローズ[PAL:0]君を[N]見かけなかったかね?[N]これからいっしょに海[PAU:14]···いや[N]視察に出ようと思ったんだがな˳[END],"Oh, HERONAM. Did you
+7BE30,7BB93,"[DEF]Oh, [NAM:0]. Did you[N]get an invitation too?[N]Me? This is one of my[N]jobs. Ha ha ha.[FIN]Did [PAL:3]Rose[PAL:0] turn up?[N]We're to go to the ocean.[N][PAU:14]... I mean,[N]on a guided tour.[END]",[DEF]おや [NAM:0]くん[N]君も 招待をうけたのかね?[N]わたしかね?わたしはこれも[N]仕事のうちでな はっはっはっ[FIN]ところできみ [PAL:3]ローズ[PAL:0]君を[N]見かけなかったかね?[N]これからいっしょに海[PAU:14]・・・いや[N]視察に出ようと思ったんだがな。[END],"Oh, HERONAM. Did you
 get an invitation too?
 Me? This is one of my
 jobs. Ha ha ha.
@@ -60,8 +60,8 @@ on a guided tour.","おや HERONAMくん
 
 ところできみ ローズ君を
 見かけなかったかね?
-これからいっしょに海···いや
-視察に出ようと思ったんだがな˳",,
+これからいっしょに海・・・いや
+視察に出ようと思ったんだがな。",,
 7BEBB,7BC13,"[DEF]If you find Rose, tell[N]her to come back here.[N]It's a good day for[N]inspection, but...[END]",[DEF]ローズ君を見かけたら[N]すぐもどるように伝えてくれ[N]せっかく 視察にいい天気なのに[N]まったく![END],"If you find Rose, tell
 her to come back here.
 It's a good day for

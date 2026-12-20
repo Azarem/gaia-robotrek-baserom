@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-9DF55,9DBE0,"[DEF][TPL:8]I'm stunned! A tough [TPL:1A].[N]I hurt you so much[N]but you're still moving?[FIN][TPL:C]...Of course.[FIN]I was made by Rask[N]and Gateau, [TPL:1A]...[N][PAU:1E]I'm hard to destroy.[FIN][TPL:8]This [PAL:2]Gateau[PAL:0][N]asked me to kill you,[N]but I'll help you.[FIN][TPL:C]Gateau!?[N][PAU:28]... First...[FIN][TPL:8]I have to finish you off[N]before I go, or Rose[N]will get hysterical.[END]",[DEF][TPL:8]あきれた!タフな[TPL:1A]だね[N]こんなに 痛めつけても[N]まだ 動いているの?[FIN][TPL:C]···あたりまえだ ワタシは[N]ラスク樣と ガトー樣に[N]設計された [TPL:1A]···[N][PAU:1E]そうかんたんには やられぬ˳[FIN][TPL:8]でもね その[PAL:2]ガトー[PAL:0]っていう人が[N]キミを始末しろって言ったんだよ[N]そのかわりに 協力するからってね˳[FIN][TPL:C]ガトー樣が!?[N][PAU:28]···まさか···˳[FIN][TPL:8]さて とどめをさして帰らないと[N]ヒステリーぎみの ローズ樣に[N]おこられちゃう˳[END],"Soldier:
+9DF55,9DBE0,"[DEF][TPL:8]I'm stunned! A tough [TPL:1A].[N]I hurt you so much[N]but you're still moving?[FIN][TPL:C]...Of course.[FIN]I was made by Rask[N]and Gateau, [TPL:1A]...[N][PAU:1E]I'm hard to destroy.[FIN][TPL:8]This [PAL:2]Gateau[PAL:0][N]asked me to kill you,[N]but I'll help you.[FIN][TPL:C]Gateau!?[N][PAU:28]... First...[FIN][TPL:8]I have to finish you off[N]before I go, or Rose[N]will get hysterical.[END]",[DEF][TPL:8]あきれた!タフな[TPL:1A]だね[N]こんなに 痛めつけても[N]まだ 動いているの?[FIN][TPL:C]・・・あたりまえだ ワタシは[N]ラスク様と ガトー様に[N]設計された [TPL:1A]・・・[N][PAU:1E]そうかんたんには やられぬ。[FIN][TPL:8]でもね その[PAL:2]ガトー[PAL:0]っていう人が[N]キミを始末しろって言ったんだよ[N]そのかわりに 協力するからってね。[FIN][TPL:C]ガトー様が!?[N][PAU:28]・・・まさか・・・。[FIN][TPL:8]さて とどめをさして帰らないと[N]ヒステリーぎみの ローズ様に[N]おこられちゃう。[END],"Soldier:
 I'm stunned! A tough Robot.
 I hurt you so much
 but you're still moving?
@@ -29,24 +29,24 @@ will get hysterical.","戦闘員:
 まだ 動いているの?
 
 ナポレオン:
-···あたりまえだ ワタシは
-ラスク樣と ガトー樣に
-設計された ロボット···
-そうかんたんには やられぬ˳
+・・・あたりまえだ ワタシは
+ラスク様と ガトー様に
+設計された ロボット・・・
+そうかんたんには やられぬ。
 
 戦闘員:
 でもね そのガトーっていう人が
 キミを始末しろって言ったんだよ
-そのかわりに 協力するからってね˳
+そのかわりに 協力するからってね。
 
 ナポレオン:
-ガトー樣が!?
-···まさか···˳
+ガトー様が!?
+・・・まさか・・・。
 
 戦闘員:
 さて とどめをさして帰らないと
-ヒステリーぎみの ローズ樣に
-おこられちゃう˳",,
+ヒステリーぎみの ローズ様に
+おこられちゃう。",,
 9E051,9DCDB,"[DEF][TPL:8]What? Who!?[N][PAU:28]Oh, Eavesdropper![N]I remember what you did![FIN]I will win this time.[N]Prepare yourself![END]",[DEF][TPL:8]ん?だれだ!?[N][PAU:28]あーっ でばがめやろうっ![N]あの時は よくもーっ![FIN]今度こそ まけないからなっ![N]かくごしろよ![END],"Soldier:
 What? Who!?
 Oh, Eavesdropper!
@@ -73,8 +73,8 @@ you first!","戦闘員:
 今 ボクちゃんは
 きげんが悪いんだからね!
 先に お前からしまつしちゃうぞ!",,
-9E0D9,9DD6A,[DEF][TPL:8][DLY:4]I... I just wanted to walk[N]hand in hand with a girl![DLY:0][END],[DEF][TPL:8][DLY:4]お·女の子と 手をつないで[N]步きたかっただけなんだよおーっ![DLY:0][END],"Soldier:
+9E0D9,9DD6A,[DEF][TPL:8][DLY:4]I... I just wanted to walk[N]hand in hand with a girl![DLY:0][END],[DEF][TPL:8][DLY:4]お・女の子と 手をつないで[N]歩きたかっただけなんだよおーっ![DLY:0][END],"Soldier:
 I... I just wanted to walk
 hand in hand with a girl!","戦闘員:
-お·女の子と 手をつないで
-步きたかっただけなんだよおーっ!",,
+お・女の子と 手をつないで
+歩きたかっただけなんだよおーっ!",,

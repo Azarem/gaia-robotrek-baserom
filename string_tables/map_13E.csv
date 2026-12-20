@@ -2,7 +2,7 @@ Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
 8E53F,6FDC5,[DEF] [NAM:0] found a[N][PAL:2] Small hole[PAL:0]![WAI][DES],[DEF] [NAM:0]は[N][PAL:2] 小さな穴[PAL:0]を みつけた![WAI][DES]," HERONAM found a
  Small hole!"," HERONAMは
  小さな穴を みつけた!",,
-AA97D,AA8CF,"[DEF]You came here looking[N]for my treasure, too?[N]Ha ha ha.[FIN]What do you think? These[N]are my family heirlooms.[N]I don't like to bring them[N]out, but everyone asks.[END]",[DEF]いやあ 君も我が家じまんの[N]宝石を見にきたのかね?[N]はっはっはっはっ[FIN]どうだ?りっぱなものだろう?[N]これは 我が家の家宝でね[N]あまり 人には見せたくないのだが[N]町の人が どうしてもと言うのでね˳[END],"You came here looking
+AA97D,AA8CF,"[DEF]You came here looking[N]for my treasure, too?[N]Ha ha ha.[FIN]What do you think? These[N]are my family heirlooms.[N]I don't like to bring them[N]out, but everyone asks.[END]",[DEF]いやあ 君も我が家じまんの[N]宝石を見にきたのかね?[N]はっはっはっはっ[FIN]どうだ?りっぱなものだろう?[N]これは 我が家の家宝でね[N]あまり 人には見せたくないのだが[N]町の人が どうしてもと言うのでね。[END],"You came here looking
 for my treasure, too?
 Ha ha ha.
 
@@ -16,7 +16,7 @@ out, but everyone asks.","いやあ 君も我が家じまんの
 どうだ?りっぱなものだろう?
 これは 我が家の家宝でね
 あまり 人には見せたくないのだが
-町の人が どうしてもと言うのでね˳",,
+町の人が どうしてもと言うのでね。",,
 AA9F9,AA941,[DEF][TPL:18]Don't be silly![N]Who could be here[N]besides you!?[FIN][PAL:3]Woman:[N][PAL:0]I don't know![N]Really![N]Please believe me!![END],[DEF][TPL:18]じょうだんじゃない![N]あんた以外に[N]だれが ここにいたというんです!?[FIN][PAL:3]おばさん:[N][PAL:0]私は 本当に知りません![N]本当です![N]信じてください![END],"Old Man:
 Don't be silly!
 Who could be here
@@ -60,7 +60,7 @@ No one else was here!","おじさん:
 あの女でなければ
 だれが 宝石をぬすんだと言うのだ?
 他に だれも来なかったんだぞ!?",,
-AAB0F,AAA47,[DEF][TPL:18]...[PAU:1E]Yeah![N]Those are my Jewels![N]Where were they?![FIN]What? [PAU:14]The mouse did it?![N][PAU:14]I wonder...[N]I wronged Coker.[N]I must apologize to her![END],[DEF][TPL:18]···[PAU:1E]ややっ![N]それは 私の宝石っ!![N]一体 どこで?![FIN]なに?[PAU:14]ネズミのしわざ?![N][PAU:14]そうだったのか···[N]コッカーさんに 悪いことをした[N]早速 あやまりに行かなければ![END],"Old Man:
+AAB0F,AAA47,[DEF][TPL:18]...[PAU:1E]Yeah![N]Those are my Jewels![N]Where were they?![FIN]What? [PAU:14]The mouse did it?![N][PAU:14]I wonder...[N]I wronged Coker.[N]I must apologize to her![END],[DEF][TPL:18]・・・[PAU:1E]ややっ![N]それは 私の宝石っ!![N]一体 どこで?![FIN]なに?[PAU:14]ネズミのしわざ?![N][PAU:14]そうだったのか・・・[N]コッカーさんに 悪いことをした[N]早速 あやまりに行かなければ![END],"Old Man:
 ...Yeah!
 Those are my Jewels!
 Where were they?!
@@ -69,15 +69,15 @@ What? The mouse did it?!
 I wonder...
 I wronged Coker.
 I must apologize to her!","おじさん:
-···ややっ!
+・・・ややっ!
 それは 私の宝石っ!!
 一体 どこで?!
 
 なに?ネズミのしわざ?!
-そうだったのか···
+そうだったのか・・・
 コッカーさんに 悪いことをした
 早速 あやまりに行かなければ!",,
-AAB7F,AAAB2,[DEF][TPL:18]Thanks for what you did.[N]I almost did something[N]really foolish.[FIN]I doubted you because[N]I didn't know the truth...[N]I'm really ashamed[N]Please forgive me.[END],[DEF][TPL:18]さっきは どうもありがとう[N]やれやれ とんでもないことを[N]しでかす所だったよ[FIN]本当のことを知りもしないで[N]相手をうたがうなんて···[N]まったく はずかしいことだ[N]おおいに 反省しているよ˳[END],"Old Man:
+AAB7F,AAAB2,[DEF][TPL:18]Thanks for what you did.[N]I almost did something[N]really foolish.[FIN]I doubted you because[N]I didn't know the truth...[N]I'm really ashamed[N]Please forgive me.[END],[DEF][TPL:18]さっきは どうもありがとう[N]やれやれ とんでもないことを[N]しでかす所だったよ[FIN]本当のことを知りもしないで[N]相手をうたがうなんて・・・[N]まったく はずかしいことだ[N]おおいに 反省しているよ。[END],"Old Man:
 Thanks for what you did.
 I almost did something
 really foolish.
@@ -91,9 +91,9 @@ Please forgive me.","おじさん:
 しでかす所だったよ
 
 本当のことを知りもしないで
-相手をうたがうなんて···
+相手をうたがうなんて・・・
 まったく はずかしいことだ
-おおいに 反省しているよ˳",,
+おおいに 反省しているよ。",,
 AABEB,AAB1C,[DEF][TPL:18][DLY:1]Hmmm![N][PAU:1E][DLY:0]You've come looking[N]for my jewelry again!?[END],[DEF][TPL:18][DLY:1]むむっ![N][PAU:1E][DLY:0]また わしの宝石を[N]ねらいにきたのかっ!?[END],"Old Man:
 Hmmm!
 You've come looking
@@ -101,7 +101,7 @@ for my jewelry again!?","おじさん:
 むむっ!
 また わしの宝石を
 ねらいにきたのかっ!?",,
-AACB5,AABDC,"[DEF][PAL:3]Woman:[N][PAL:0]I don't know anything.[N][PAU:1E]I wanted to see them, but[N]Pops wasn't here...[FIN]I just wanted to wait here[N]for a while. [PAU:1E]That's all.[N]As for the jewels...[N][PAU:1E]I couldn't![END]",[DEF][PAL:3]おばさん:[N][PAL:0]わたしは 本当に何も知らないんです[N][PAU:1E]宝石を 見せていただこうと思ったら[N]ペプシさんは おるすで···[FIN]少しの間だけ ここで[N]待たせていただいただけなんです[N][PAU:1E]本当にそれだけなんです[N]宝石を取るなんて···[PAU:1E]そんな![END],"Woman:
+AACB5,AABDC,"[DEF][PAL:3]Woman:[N][PAL:0]I don't know anything.[N][PAU:1E]I wanted to see them, but[N]Pops wasn't here...[FIN]I just wanted to wait here[N]for a while. [PAU:1E]That's all.[N]As for the jewels...[N][PAU:1E]I couldn't![END]",[DEF][PAL:3]おばさん:[N][PAL:0]わたしは 本当に何も知らないんです[N][PAU:1E]宝石を 見せていただこうと思ったら[N]ペプシさんは おるすで・・・[FIN]少しの間だけ ここで[N]待たせていただいただけなんです[N][PAU:1E]本当にそれだけなんです[N]宝石を取るなんて・・・[PAU:1E]そんな![END],"Woman:
 I don't know anything.
 I wanted to see them, but
 Pops wasn't here...
@@ -112,12 +112,12 @@ As for the jewels...
 I couldn't!","おばさん:
 わたしは 本当に何も知らないんです
 宝石を 見せていただこうと思ったら
-ペプシさんは おるすで···
+ペプシさんは おるすで・・・
 
 少しの間だけ ここで
 待たせていただいただけなんです
 本当にそれだけなんです
-宝石を取るなんて···そんな!",,
-AAD4A,AAC69,"[DEF]Oh, mouse![N]What should I do?[END]",[DEF]ああ ネズミさん![N]私 どうしたらいいんでしょう˳[END],"Oh, mouse!
+宝石を取るなんて・・・そんな!",,
+AAD4A,AAC69,"[DEF]Oh, mouse![N]What should I do?[END]",[DEF]ああ ネズミさん![N]私 どうしたらいいんでしょう。[END],"Oh, mouse!
 What should I do?","ああ ネズミさん!
-私 どうしたらいいんでしょう˳",,
+私 どうしたらいいんでしょう。",,

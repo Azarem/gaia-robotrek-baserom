@@ -502,7 +502,7 @@ mapmeta_list [
 mapmeta_0000 [
   state < #00, #12 >   ;00
   music < #00, #00, !bgm_reset >   ;01
-  bitmap < #00, #08, #40, !bitmap_13873D >   ;02
+  bitmap < #00, #08, #40, !console_font >   ;02
   palette < #00, #20, #00, !palette_032D4E >   ;03
   tileset < #00, #20, #00, #04, !tileset_014D94 >   ;04
   bgm < #00 >   ;05

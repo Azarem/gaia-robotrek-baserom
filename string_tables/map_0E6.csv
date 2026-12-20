@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-C9CEA,159B8C,"[DEF][TPL:B]Well, kid.[N]Come to see me off?[N]What a cute kid.[FIN]Thanks to you [N]my plan will succeed.[N][PAU:14]Well, kid.[N]Maybe we'll meet again.[END]",[DEF][TPL:B]あら ぼうや[N]見送りにきてくれたの?[N]本当に かわいい子ね[FIN]あなたのおかげで[N]私の計画も うまくいきそうだわ[N][PAU:14]じゃあね ぼうや[N]また会えると いいわね˳[END],"Rose:
+C9CEA,159B8C,"[DEF][TPL:B]Well, kid.[N]Come to see me off?[N]What a cute kid.[FIN]Thanks to you [N]my plan will succeed.[N][PAU:14]Well, kid.[N]Maybe we'll meet again.[END]",[DEF][TPL:B]あら ぼうや[N]見送りにきてくれたの?[N]本当に かわいい子ね[FIN]あなたのおかげで[N]私の計画も うまくいきそうだわ[N][PAU:14]じゃあね ぼうや[N]また会えると いいわね。[END],"Rose:
 Well, kid.
 Come to see me off?
 What a cute kid.
@@ -15,4 +15,4 @@ Maybe we'll meet again.","ローズ:
 あなたのおかげで
 私の計画も うまくいきそうだわ
 じゃあね ぼうや
-また会えると いいわね˳",,
+また会えると いいわね。",,

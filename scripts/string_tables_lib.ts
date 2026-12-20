@@ -157,9 +157,13 @@ export function walk(dir: string, ext: string, out: string[] = []): string[] {
   return out;
 }
 
+/** Compression dictionary. Its `string_` rows are word fragments, not strings to translate. */
+const SKIP_ASM = new Set(['string_table_0FB654.asm']);
+
 export function readAsmStrings(root: string): AsmString[] {
   const out: AsmString[] = [];
   for (const file of walk(root, '.asm')) {
+    if (SKIP_ASM.has(file.split(/[\\/]/).pop() ?? '')) continue;
     const rel = relative(root, file).split(sep).join('/');
     const lines = readFileSync(file, 'utf8').split(/\r?\n/);
     lines.forEach((line, i) => {

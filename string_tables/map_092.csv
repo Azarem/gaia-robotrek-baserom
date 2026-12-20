@@ -1,10 +1,10 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-9A51C,9A30B,[DEF][TPL:5]Ha ha ha! This is what[N]happens to people who[N]oppose me![END],[DEF][TPL:5]はっはっはっ いいかっこうだ[N]天才発明家ペッパー樣にさからうと[N]こういう目にあうのだ![END],"Dr.Einst:
+9A51C,9A30B,[DEF][TPL:5]Ha ha ha! This is what[N]happens to people who[N]oppose me![END],[DEF][TPL:5]はっはっはっ いいかっこうだ[N]天才発明家ペッパー様にさからうと[N]こういう目にあうのだ![END],"Dr.Einst:
 Ha ha ha! This is what
 happens to people who
 oppose me!","ペッパー:
 はっはっはっ いいかっこうだ
-天才発明家ペッパー樣にさからうと
+天才発明家ペッパー様にさからうと
 こういう目にあうのだ!",,
 9A54F,9A343,[DEF][TPL:5]Filthy mouse![N]Get out! Use the mouse[N]hole in the corner![END],[DEF][TPL:5]けがらわしい ねずみめっ![N]さっさと その部屋のすみの[N]ねずみ穴から 出て行け![END],"Dr.Einst:
 Filthy mouse!
@@ -24,7 +24,7 @@ This is what happens to
 impudent guys like you!","ペッパー:
 お前のような ふとどき者は
 こうしてくれる!",,
-9A63C,9A415,"[DEF][N][PAL:2] Einst Diary[FIN] X Month, X Day[N] Scouted the Hackers.[N] This is no factory![N] More like a cruel joke![FIN] X Month, X Day[N] I'm impressed![N] I found an awful thing[N] in the Volcano![FIN] Some kind of [N][PAL:3] Eruption Machine[PAL:2]![N] We have to use it.[N] I took it to the Lab.[FIN] X Month, X Day[N] The machine was effective[N] in controlling the[N] villagers. Let's use it.[FIN] X Month, X Day[N] The Hacker soldiers[N] won't work... So we'll[N] use the Rococo people.[FIN] I sent out invitations,[N] and the idiots came![N] This is my revenge[N] for making a fool of me![FIN] If the machine worries[N] you, check the Volcano.[N] Maybe I can find[N] an invention...[PAL:0][END]",[DEF][N][PAL:2] 天才発明家 ペッパーの日記[FIN] *月*日[N] ハッカーにスカウトされ[N] ここへ来たが ただの[N] 工場ではないか!バカにしとる![FIN] *月*日[N] 今私は もうれつに感動してる![N] 火山の中で とんでもないものを[N] 発見したのだ![FIN] 一体 どれぐらい昔のものか[N][PAL:3] 火山のふん火を操作する機械[PAL:2]だ![N] これを利用しない手はない[N] 早速 研究所に持ち帰ってきた˳[FIN] *月*日[N] あの機械は 思わぬ効果があった[N] これで島の村人を操ることができる[N] 大いに利用しよう˳[FIN] *月*日[N] ハッカーの戦闘員どもが[N] やる気のない奴らばかりなので[N] ロココ町から 人を連れてきた[FIN] タダで南の島に招待すると言ったら[N] だまされたバカどもがやってきた[N] いつぞや このペッパー樣を[N] バカにした仕返しだ ざまみろ[FIN] あの機械のことが気になるので[N] 火山を 色々調べることにした[N] 他にも 先人の作った発明品が[N] 見つかるかもしれん···˳[PAL:0][END],"
+9A63C,9A415,"[DEF][N][PAL:2] Einst Diary[FIN] X Month, X Day[N] Scouted the Hackers.[N] This is no factory![N] More like a cruel joke![FIN] X Month, X Day[N] I'm impressed![N] I found an awful thing[N] in the Volcano![FIN] Some kind of [N][PAL:3] Eruption Machine[PAL:2]![N] We have to use it.[N] I took it to the Lab.[FIN] X Month, X Day[N] The machine was effective[N] in controlling the[N] villagers. Let's use it.[FIN] X Month, X Day[N] The Hacker soldiers[N] won't work... So we'll[N] use the Rococo people.[FIN] I sent out invitations,[N] and the idiots came![N] This is my revenge[N] for making a fool of me![FIN] If the machine worries[N] you, check the Volcano.[N] Maybe I can find[N] an invention...[PAL:0][END]",[DEF][N][PAL:2] 天才発明家 ペッパーの日記[FIN] *月*日[N] ハッカーにスカウトされ[N] ここへ来たが ただの[N] 工場ではないか!バカにしとる![FIN] *月*日[N] 今私は もうれつに感動してる![N] 火山の中で とんでもないものを[N] 発見したのだ![FIN] 一体 どれぐらい昔のものか[N][PAL:3] 火山のふん火を操作する機械[PAL:2]だ![N] これを利用しない手はない[N] 早速 研究所に持ち帰ってきた。[FIN] *月*日[N] あの機械は 思わぬ効果があった[N] これで島の村人を操ることができる[N] 大いに利用しよう。[FIN] *月*日[N] ハッカーの戦闘員どもが[N] やる気のない奴らばかりなので[N] ロココ町から 人を連れてきた[FIN] タダで南の島に招待すると言ったら[N] だまされたバカどもがやってきた[N] いつぞや このペッパー様を[N] バカにした仕返しだ ざまみろ[FIN] あの機械のことが気になるので[N] 火山を 色々調べることにした[N] 他にも 先人の作った発明品が[N] 見つかるかもしれん・・・。[PAL:0][END],"
  Einst Diary
 
  X Month, X Day
@@ -76,12 +76,12 @@ impudent guys like you!","ペッパー:
  一体 どれぐらい昔のものか
  火山のふん火を操作する機械だ!
  これを利用しない手はない
- 早速 研究所に持ち帰ってきた˳
+ 早速 研究所に持ち帰ってきた。
 
  *月*日
  あの機械は 思わぬ効果があった
  これで島の村人を操ることができる
- 大いに利用しよう˳
+ 大いに利用しよう。
 
  *月*日
  ハッカーの戦闘員どもが
@@ -90,15 +90,15 @@ impudent guys like you!","ペッパー:
 
  タダで南の島に招待すると言ったら
  だまされたバカどもがやってきた
- いつぞや このペッパー樣を
+ いつぞや このペッパー様を
  バカにした仕返しだ ざまみろ
 
  あの機械のことが気になるので
  火山を 色々調べることにした
  他にも 先人の作った発明品が
- 見つかるかもしれん···˳",,
-9A832,9A62D,"[DEF] ...[PAU:28]It's in red,[N] hard to read.[END]",[DEF] ···[PAU:28]赤くて読みずらい˳[END]," ...It's in red,
- hard to read.", ···赤くて読みずらい˳,,
+ 見つかるかもしれん・・・。",,
+9A832,9A62D,"[DEF] ...[PAU:28]It's in red,[N] hard to read.[END]",[DEF] ・・・[PAU:28]赤くて読みずらい。[END]," ...It's in red,
+ hard to read.", ・・・赤くて読みずらい。,,
 9A90E,9A6FF,"[DEF][TPL:3]Ah, you've come. We'll[N]use this Machine to make[N]you human again. [PAU:14]OK?[END]",[DEF][TPL:3]よう来たな ネズ公[N]今すぐ この機械で人間に[N]もどしてやるからな [PAU:14]いいか?[END],"Kotetsu:
 Ah, you've come. We'll
 use this Machine to make
@@ -106,16 +106,16 @@ you human again. OK?","コテツ:
 よう来たな ネズ公
 今すぐ この機械で人間に
 もどしてやるからな いいか?",,
-9A94C,9A733,"[DEF][TPL:3]Hey, little mouse.[N]Don't be shy.[N]Come here.[END]",[DEF][TPL:3]おいおい ネズ公[N]そんなはじっこにいないで[N]前に来な˳[END],"Kotetsu:
+9A94C,9A733,"[DEF][TPL:3]Hey, little mouse.[N]Don't be shy.[N]Come here.[END]",[DEF][TPL:3]おいおい ネズ公[N]そんなはじっこにいないで[N]前に来な。[END],"Kotetsu:
 Hey, little mouse.
 Don't be shy.
 Come here.","コテツ:
 おいおい ネズ公
 そんなはじっこにいないで
-前に来な˳",,
+前に来な。",,
 9A96C,9A757,[DEF] [NAM:0][N] became human again![END],[DEF] [NAM:0]は 人間にもどった![END]," HERONAM
  became human again!", HERONAMは 人間にもどった!,,
-9A983,9A768,"[DEF][TPL:3][DLY:9]...Hmmm... Are you[N][DLY:0][NAM:0]?[N]You look a little green.[FIN]Why did you come back?[N][PAU:1E]What?[PAU:1E][N]To stop the earthquake?[FIN]Idiot. The [PAL:2]Quake Machine[PAL:0][N]can be stopped.[FIN]The Director and the[N][PAL:2]Head Soldier[PAL:0] know how.[FIN][PAL:2]Head soldiers are turned[N]to mice[PAL:0]...[N]Don't tell anyone.[FIN]I'm going now. If that[N]tomboy comes back, don't[N]let her bug you.[FIN][N]Well, don't make[N]a mess of it![END]",[DEF][TPL:3][DLY:9]···なんだよ···お前[N][DLY:0][NAM:0]じゃねえかよ[N]かーっ お前も青いねえ[FIN]だいたい 何でもどってきたんだ?[N][PAU:1E]え?[PAU:1E]地震を止めにきた?[N]バカだねえ [PAL:2]地震発生裝置[PAL:0]を[N]止めるには やり方があるんだぞ[FIN]知っているのは 研究所長と[N][PAL:2]管理してた戦闘員[PAL:0]ぐらいだろうな[N][PAU:1E]もっとも 戦闘員の方は[N][PAL:2]ネズミにされた[PAL:0]って話だしな[FIN]さてひと仕事終ったし 帰るかな[N]あの はねっかえり女が来たら[N]かなわんしな[FIN][N]じゃ あばよ![N]もう ドジふむんじゃねえぞ![END],"Kotetsu:
+9A983,9A768,"[DEF][TPL:3][DLY:9]...Hmmm... Are you[N][DLY:0][NAM:0]?[N]You look a little green.[FIN]Why did you come back?[N][PAU:1E]What?[PAU:1E][N]To stop the earthquake?[FIN]Idiot. The [PAL:2]Quake Machine[PAL:0][N]can be stopped.[FIN]The Director and the[N][PAL:2]Head Soldier[PAL:0] know how.[FIN][PAL:2]Head soldiers are turned[N]to mice[PAL:0]...[N]Don't tell anyone.[FIN]I'm going now. If that[N]tomboy comes back, don't[N]let her bug you.[FIN][N]Well, don't make[N]a mess of it![END]",[DEF][TPL:3][DLY:9]・・・なんだよ・・・お前[N][DLY:0][NAM:0]じゃねえかよ[N]かーっ お前も青いねえ[FIN]だいたい 何でもどってきたんだ?[N][PAU:1E]え?[PAU:1E]地震を止めにきた?[N]バカだねえ [PAL:2]地震発生装置[PAL:0]を[N]止めるには やり方があるんだぞ[FIN]知っているのは 研究所長と[N][PAL:2]管理してた戦闘員[PAL:0]ぐらいだろうな[N][PAU:1E]もっとも 戦闘員の方は[N][PAL:2]ネズミにされた[PAL:0]って話だしな[FIN]さてひと仕事終ったし 帰るかな[N]あの はねっかえり女が来たら[N]かなわんしな[FIN][N]じゃ あばよ![N]もう ドジふむんじゃねえぞ![END],"Kotetsu:
 ...Hmmm... Are you
 HERONAM?
 You look a little green.
@@ -141,13 +141,13 @@ let her bug you.
 
 Well, don't make
 a mess of it!","コテツ:
-···なんだよ···お前
+・・・なんだよ・・・お前
 HERONAMじゃねえかよ
 かーっ お前も青いねえ
 
 だいたい 何でもどってきたんだ?
 え?地震を止めにきた?
-バカだねえ 地震発生裝置を
+バカだねえ 地震発生装置を
 止めるには やり方があるんだぞ
 
 知っているのは 研究所長と

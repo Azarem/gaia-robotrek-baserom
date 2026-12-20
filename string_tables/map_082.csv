@@ -1,9 +1,9 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-988E6,98878,[DEF]Mice can use this [N][PAL:2]Mouse Hole[PAL:0] to come and[N]go. Handy. Squeak![END],[DEF]ネズミは この後ろにある[N][PAL:2]ねずみ穴[PAL:0]から出入りできて[N]いろいろと 便利なんだチュウ˳[END],"Mice can use this 
+988E6,98878,[DEF]Mice can use this [N][PAL:2]Mouse Hole[PAL:0] to come and[N]go. Handy. Squeak![END],[DEF]ネズミは この後ろにある[N][PAL:2]ねずみ穴[PAL:0]から出入りできて[N]いろいろと 便利なんだチュウ。[END],"Mice can use this 
 Mouse Hole to come and
 go. Handy. Squeak!","ネズミは この後ろにある
 ねずみ穴から出入りできて
-いろいろと 便利なんだチュウ˳",,
+いろいろと 便利なんだチュウ。",,
 9A293,9A08D,"[DEF]Hey, hey![N]You can't be in here![N]Go back to your post![END]",[DEF]あっ!こらっ![N]勝手に 出てきちゃダメだよっ![N]ほら!持ち場にもどって![END],"Hey, hey!
 You can't be in here!
 Go back to your post!","あっ!こらっ!
@@ -16,23 +16,23 @@ Don't get lost!!","こらあっ!何をうろうろしてるんだ!
 トイレにでも行きたいのか?
 トイレなら この下だ
 その辺で もらすんじゃないぞ!",,
-9B9F6,9B700,"[DEF]Where are you going?![N]A [PAU:1E][PAL:2]Stamp[PAL:0] on your hand?[N]OK, you can pass.[END]",[DEF]こらあっ!何をうろうろしてるんだ![N]ん?[PAU:1E][PAL:2]スタンプ[PAL:0]をおしてあるのか[N]じゃあ 通してもいいということか˳[END],"Where are you going?!
+9B9F6,9B700,"[DEF]Where are you going?![N]A [PAU:1E][PAL:2]Stamp[PAL:0] on your hand?[N]OK, you can pass.[END]",[DEF]こらあっ!何をうろうろしてるんだ![N]ん?[PAU:1E][PAL:2]スタンプ[PAL:0]をおしてあるのか[N]じゃあ 通してもいいということか。[END],"Where are you going?!
 A Stamp on your hand?
 OK, you can pass.","こらあっ!何をうろうろしてるんだ!
 ん?スタンプをおしてあるのか
-じゃあ 通してもいいということか˳",,
+じゃあ 通してもいいということか。",,
 9BA2C,9B73E,"[DEF]When you're finished, go[N]back to your post. We're[N]shorthanded around here![END]",[DEF]用が終ったら[N]さっさと 持ち場にもどれよ![N]人手不足でいそがしいんだから![END],"When you're finished, go
 back to your post. We're
 shorthanded around here!","用が終ったら
 さっさと 持ち場にもどれよ!
 人手不足でいそがしいんだから!",,
-9BA65,9B76D,"[DEF]The Chief was being,[N]chased, and ran into the[N][PAL:2]Toilet[PAL:0] to get away.[N][DLY:9]... [PAU:1E][DLY:0]And?[END]",[DEF]さっき所長が 女の子に[N]追いかけられながら[PAL:2]トイレ[PAL:0]に[N]入っていったけど[DLY:9]···[N][PAU:1E][DLY:0]一体 何かんがえてるんだろ˳[END],"The Chief was being,
+9BA65,9B76D,"[DEF]The Chief was being,[N]chased, and ran into the[N][PAL:2]Toilet[PAL:0] to get away.[N][DLY:9]... [PAU:1E][DLY:0]And?[END]",[DEF]さっき所長が 女の子に[N]追いかけられながら[PAL:2]トイレ[PAL:0]に[N]入っていったけど[DLY:9]・・・[N][PAU:1E][DLY:0]一体 何かんがえてるんだろ。[END],"The Chief was being,
 chased, and ran into the
 Toilet to get away.
 ... And?","さっき所長が 女の子に
 追いかけられながらトイレに
-入っていったけど···
-一体 何かんがえてるんだろ˳",,
+入っていったけど・・・
+一体 何かんがえてるんだろ。",,
 9BBAE,9B8AF,"[DEF][PAL:2] This is Work Build-up[N] Month in the Hacker Lab.[N] Work hard, everyone![PAL:0][END]",[DEF][PAL:2] 今月は ハッカー直営研究所の[N] 作業強化月間です[N] みなさん がんばりましょう[PAL:0][END]," This is Work Build-up
  Month in the Hacker Lab.
  Work hard, everyone!"," 今月は ハッカー直営研究所の

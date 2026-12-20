@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-4DFD5,4E25D,"[POS:5,13][BOX:C,4,FF][DLY:5][SFX:0][TPL:3][NAM:0]![N]What are you doing?[PAU:78][CLR][DLY:5][SFX:0]What?[PAU:28] Did you get the[N]Hacker's boss?![N][PAU:50]I'm impressed![PAU:78][CLR][DLY:5][SFX:0]You can do anything[N]if you try. I thought[N]you were unreliable.[PAU:B4][ESC]","[POS:5,13][BOX:C,3,FF][DLY:6][SFX:0][TPL:3][NAM:0]![N]こんな所で 何やってんだよ?[PAU:78][CLR][DLY:6][SFX:0]なに?[PAU:28]ハッカーの親玉を[N]やっつけただと?![N][PAU:50]こいつぁ おどろいたぜ![PAU:78][CLR][DLY:6][SFX:0]やるときゃあ やるもんだなあ[N]ただの たよりねえ子供だと[N]今まで 思っていたけどよ˳[PAU:B4][ESC]","Kotetsu:
+4DFD5,4E25D,"[POS:5,13][BOX:C,4,FF][DLY:5][SFX:0][TPL:3][NAM:0]![N]What are you doing?[PAU:78][CLR][DLY:5][SFX:0]What?[PAU:28] Did you get the[N]Hacker's boss?![N][PAU:50]I'm impressed![PAU:78][CLR][DLY:5][SFX:0]You can do anything[N]if you try. I thought[N]you were unreliable.[PAU:B4][ESC]","[POS:5,13][BOX:C,3,FF][DLY:6][SFX:0][TPL:3][NAM:0]![N]こんな所で 何やってんだよ?[PAU:78][CLR][DLY:6][SFX:0]なに?[PAU:28]ハッカーの親玉を[N]やっつけただと?![N][PAU:50]こいつぁ おどろいたぜ![PAU:78][CLR][DLY:6][SFX:0]やるときゃあ やるもんだなあ[N]ただの たよりねえ子供だと[N]今まで 思っていたけどよ。[PAU:B4][ESC]","Kotetsu:
 HERONAM!
 What are you doing?What? Did you get the
 Hacker's boss?!
@@ -11,13 +11,13 @@ HERONAM!
 やっつけただと?!
 こいつぁ おどろいたぜ!やるときゃあ やるもんだなあ
 ただの たよりねえ子供だと
-今まで 思っていたけどよ˳",,
-4E092,4E313,"[CLR][DLY:5][SFX:0][TPL:1][NAM:0], you're safe.[N]I'm so glad...[PAU:B4][ESC]",[CLR][DLY:6][SFX:0][TPL:1][NAM:0] 無事で よかった[N]本当に···よかったわ˳[PAU:B4][ESC],"Nagisa:
+今まで 思っていたけどよ。",,
+4E092,4E313,"[CLR][DLY:5][SFX:0][TPL:1][NAM:0], you're safe.[N]I'm so glad...[PAU:B4][ESC]",[CLR][DLY:6][SFX:0][TPL:1][NAM:0] 無事で よかった[N]本当に・・・よかったわ。[PAU:B4][ESC],"Nagisa:
 HERONAM, you're safe.
 I'm so glad...","ナギサ:
 HERONAM 無事で よかった
-本当に···よかったわ˳",,
-4E11E,4E3A3,[CLR][DLY:5][SFX:0][TPL:4]Good job! I'm happy[N][NAM:0].[N]A great scoop![PAU:64][CLR][DLY:5][SFX:0]Headline![N][PAL:2]Rococo Boy Saves World![N][PAL:0][PAU:3C]How about that?[PAU:78][CLR][DLY:5][SFX:0][TPL:3]...Are you really[N][PAU:3C]a reporter?[PAU:B4][ESC],[CLR][DLY:6][SFX:0][TPL:4]やったじゃないの![NAM:0]![N]トップニュースになるわ![PAU:64][CLR][DLY:6][SFX:0]見出しは こうよ![N][PAL:2]ロココ町の少年 世界をすくう[N][PAL:0][PAU:3C]どう?!いいでしょう![PAU:78][CLR][DLY:6][SFX:0][TPL:3]···なんだ それ[N][PAU:3C]お前 本当に記者なの?[PAU:B4][ESC],"Mint:
+本当に・・・よかったわ。",,
+4E11E,4E3A3,[CLR][DLY:5][SFX:0][TPL:4]Good job! I'm happy[N][NAM:0].[N]A great scoop![PAU:64][CLR][DLY:5][SFX:0]Headline![N][PAL:2]Rococo Boy Saves World![N][PAL:0][PAU:3C]How about that?[PAU:78][CLR][DLY:5][SFX:0][TPL:3]...Are you really[N][PAU:3C]a reporter?[PAU:B4][ESC],[CLR][DLY:6][SFX:0][TPL:4]やったじゃないの![NAM:0]![N]トップニュースになるわ![PAU:64][CLR][DLY:6][SFX:0]見出しは こうよ![N][PAL:2]ロココ町の少年 世界をすくう[N][PAL:0][PAU:3C]どう?!いいでしょう![PAU:78][CLR][DLY:6][SFX:0][TPL:3]・・・なんだ それ[N][PAU:3C]お前 本当に記者なの?[PAU:B4][ESC],"Mint:
 Good job! I'm happy
 HERONAM.
 A great scoop!Headline!
@@ -29,18 +29,18 @@ a reporter?","ミント:
 トップニュースになるわ!見出しは こうよ!
 ロココ町の少年 世界をすくう
 どう?!いいでしょう!コテツ:
-···なんだ それ
+・・・なんだ それ
 お前 本当に記者なの?",,
-4E1A1,4E427,[CLR][DLY:5][SFX:0][TPL:4]Wait! What are you[N]doing! Just hurry!![PAU:78][CLR][DLY:5][SFX:0][TPL:3]But ...the ...[N]that ...Tetron?[PAU:B4][ESC],[CLR][DLY:6][SFX:0][TPL:4]ちょっと!なにやってんのよ![N]早くにげないと あぶないのよ![PAU:78][CLR][DLY:6][SFX:0][TPL:3]いや···その···[N]あの テ···ティアトロンは?[PAU:B4][ESC],"Mint:
+4E1A1,4E427,[CLR][DLY:5][SFX:0][TPL:4]Wait! What are you[N]doing! Just hurry!![PAU:78][CLR][DLY:5][SFX:0][TPL:3]But ...the ...[N]that ...Tetron?[PAU:B4][ESC],[CLR][DLY:6][SFX:0][TPL:4]ちょっと!なにやってんのよ![N]早くにげないと あぶないのよ![PAU:78][CLR][DLY:6][SFX:0][TPL:3]いや・・・その・・・[N]あの テ・・・ティアトロンは?[PAU:B4][ESC],"Mint:
 Wait! What are you
 doing! Just hurry!!Kotetsu:
 But ...the ...
 that ...Tetron?","ミント:
 ちょっと!なにやってんのよ!
 早くにげないと あぶないのよ!コテツ:
-いや···その···
-あの テ···ティアトロンは?",,
-4E234,4E4C2,"[CLR][DLY:5][SFX:0][TPL:2][NAM:0], good job.[N]Your ancestors are[N]happy too![PAU:78][CLR][DLY:5][SFX:0]Gateau got a power that[N]people can't handle...[PAU:78][CLR][DLY:5][SFX:0]The user gives life[N]to an invention...[PAU:50][CLR][DLY:5][SFX:0]Used well,[N]it does good.[N]Misused,it does evil..[PAU:78][CLR][DLY:5][SFX:0]Tetron is a puzzle[N]between the mind of[N]the maker and[N]the mind of the user.[PAU:B4][ESC]",[CLR][DLY:6][SFX:0][TPL:2][NAM:0] よくがんばったな[N]ご先祖樣も よろこんでいるだろう[PAU:78][CLR][DLY:6][SFX:0]ガトーは 人には手におえぬ力を[N]持ってしまったようだな···[PAU:78][CLR][DLY:6][SFX:0]発明に 命をあたえるのは[N]それを 使う人たちだ[PAU:50][CLR][DLY:6][SFX:0]よく使ってやれば よく働き[N]悪く使えば 悪い方へと働く···[PAU:78][CLR][DLY:6][SFX:0]ティアトロンは 作った者の心と[N]使う者の心の はざまで[N]迷ってしまったのかもしれんな˳[PAU:B4][ESC],"Akihabara:
+いや・・・その・・・
+あの テ・・・ティアトロンは?",,
+4E234,4E4C2,"[CLR][DLY:5][SFX:0][TPL:2][NAM:0], good job.[N]Your ancestors are[N]happy too![PAU:78][CLR][DLY:5][SFX:0]Gateau got a power that[N]people can't handle...[PAU:78][CLR][DLY:5][SFX:0]The user gives life[N]to an invention...[PAU:50][CLR][DLY:5][SFX:0]Used well,[N]it does good.[N]Misused,it does evil..[PAU:78][CLR][DLY:5][SFX:0]Tetron is a puzzle[N]between the mind of[N]the maker and[N]the mind of the user.[PAU:B4][ESC]",[CLR][DLY:6][SFX:0][TPL:2][NAM:0] よくがんばったな[N]ご先祖様も よろこんでいるだろう[PAU:78][CLR][DLY:6][SFX:0]ガトーは 人には手におえぬ力を[N]持ってしまったようだな・・・[PAU:78][CLR][DLY:6][SFX:0]発明に 命をあたえるのは[N]それを 使う人たちだ[PAU:50][CLR][DLY:6][SFX:0]よく使ってやれば よく働き[N]悪く使えば 悪い方へと働く・・・[PAU:78][CLR][DLY:6][SFX:0]ティアトロンは 作った者の心と[N]使う者の心の はざまで[N]迷ってしまったのかもしれんな。[PAU:B4][ESC],"Akihabara:
 HERONAM, good job.
 Your ancestors are
 happy too!Gateau got a power that
@@ -52,12 +52,12 @@ between the mind of
 the maker and
 the mind of the user.","アキハバラ:
 HERONAM よくがんばったな
-ご先祖樣も よろこんでいるだろうガトーは 人には手におえぬ力を
-持ってしまったようだな···発明に 命をあたえるのは
+ご先祖様も よろこんでいるだろうガトーは 人には手におえぬ力を
+持ってしまったようだな・・・発明に 命をあたえるのは
 それを 使う人たちだよく使ってやれば よく働き
-悪く使えば 悪い方へと働く···ティアトロンは 作った者の心と
+悪く使えば 悪い方へと働く・・・ティアトロンは 作った者の心と
 使う者の心の はざまで
-迷ってしまったのかもしれんな˳",,
+迷ってしまったのかもしれんな。",,
 4E337,4E5A0,[CLR][DLY:5][SFX:0][TPL:2]The flow of time will[N]cover us.[N]We must escape![PAU:B4][ESC],[CLR][DLY:6][SFX:0][TPL:2]いかん 時空の波にのまれるぞ[N]とにかく ここから出るんだ![PAU:B4][ESC],"Akihabara:
 The flow of time will
 cover us.

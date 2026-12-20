@@ -54,8 +54,8 @@ code_07B223 {
     BRA loc_07B1EB
 }
 
-string_07B22F `[DEF] [NAM:0]  reads[N][PAL:2]"Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[FIN] But it's hard[N] to understand.[END]`
+string_07B22F `[DEF] [NAM:0]  reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[FIN] But it's hard[N] to understand.[END]`
 
-string_07B27A `[DEF] [NAM:0] reads[N][PAL:2]"Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[END]`
+string_07B27A `[DEF] [NAM:0] reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[END]`
 
-string_07B2AA `[DEF] [NAM:0] reads[N][PAL:2]"Inventor's Friend[N] Level [NUM:2,5F0]ˮ[PAL:0].[FIN][STR:@chunk_018000.string_01DA28][END]`
+string_07B2AA `[DEF] [NAM:0] reads[N][PAL:2]“Inventor's Friend[N] Level [NUM:2,5F0]”[PAL:0].[FIN][STR:@chunk_018000.string_01DA28][END]`

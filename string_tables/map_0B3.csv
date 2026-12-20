@@ -1,23 +1,23 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-7E1EB,7DB38,[DEF]We dedicate this dance to[N]the Deity! An ancient[N]traditional dance![END],[DEF]これから 神樣にささげる[N]おどりおどる![N]ゆいしょ正しき[N]伝統ある おどり!![END],"We dedicate this dance to
+7E1EB,7DB38,[DEF]We dedicate this dance to[N]the Deity! An ancient[N]traditional dance![END],[DEF]これから 神様にささげる[N]おどりおどる![N]ゆいしょ正しき[N]伝統ある おどり!![END],"We dedicate this dance to
 the Deity! An ancient
-traditional dance!","これから 神樣にささげる
+traditional dance!","これから 神様にささげる
 おどりおどる!
 ゆいしょ正しき
 伝統ある おどり!!",,
-7E22A,7DB66,"[DEF]The road to the Deity is[N]open, and his messenger[N]can go on. Our job[N]is finished.[END]",[DEF]神樣のいる場所への 道開いた[N]神樣の使い この先に行く[N]おれたち仕事おしまい 帰る[N]神樣に よろしく!![END],"The road to the Deity is
+7E22A,7DB66,"[DEF]The road to the Deity is[N]open, and his messenger[N]can go on. Our job[N]is finished.[END]",[DEF]神様のいる場所への 道開いた[N]神様の使い この先に行く[N]おれたち仕事おしまい 帰る[N]神様に よろしく!![END],"The road to the Deity is
 open, and his messenger
 can go on. Our job
-is finished.","神樣のいる場所への 道開いた
-神樣の使い この先に行く
+is finished.","神様のいる場所への 道開いた
+神様の使い この先に行く
 おれたち仕事おしまい 帰る
-神樣に よろしく!!",,
+神様に よろしく!!",,
 7E33B,7DC75,[DEF]Ha ha ha.[N]At long last.[N]You've made progress![END],[DEF]はっはっはっはっ[N]これで ようやく[N]先へ 進めるというわけだな![END],"Ha ha ha.
 At long last.
 You've made progress!","はっはっはっはっ
 これで ようやく
 先へ 進めるというわけだな!",,
-7E362,7DC99,"[DEF][TPL:5]Tough, wasn't it?[N][PAU:14]Oh, yeah, it's called[N]the inventor's egg.[FIN]Well, you're looking[N]for a fabulous[N]ancient invention?[FIN]How could a youngster[N]like you find it?[N]Give up![FIN]I'll study the scientific[N]power, and brush up on[N]my great inventing skill![N]Nobody bother me![FIN]Got it? Now[N]get out![N]You're bothering me![END]",[DEF][TPL:5]ごくろうだったな ぼうず[N][PAU:14]そうだ 思い出したぞ[N]たしか 発明家の卵とか言ってたな[FIN]さてはお前も 大むかしの[N]すんばらしい発明品を[N]さがすのが目的なのか?[FIN]だがな お前のような若造が[N]それを調べて 何になる?[N]ムダだムダだ やめておけ![FIN]あの科学力を調べぬいて[N]このペッパー樣は 天才的発明に[N]さらに みがきをかけるのだ![N]だれにも じゃまはさせんぞ![FIN]わかったら さっさと[N]そこをどけ![N]えーい じゃまだじゃまだ![END],"Dr.Einst:
+7E362,7DC99,"[DEF][TPL:5]Tough, wasn't it?[N][PAU:14]Oh, yeah, it's called[N]the inventor's egg.[FIN]Well, you're looking[N]for a fabulous[N]ancient invention?[FIN]How could a youngster[N]like you find it?[N]Give up![FIN]I'll study the scientific[N]power, and brush up on[N]my great inventing skill![N]Nobody bother me![FIN]Got it? Now[N]get out![N]You're bothering me![END]",[DEF][TPL:5]ごくろうだったな ぼうず[N][PAU:14]そうだ 思い出したぞ[N]たしか 発明家の卵とか言ってたな[FIN]さてはお前も 大むかしの[N]すんばらしい発明品を[N]さがすのが目的なのか?[FIN]だがな お前のような若造が[N]それを調べて 何になる?[N]ムダだムダだ やめておけ![FIN]あの科学力を調べぬいて[N]このペッパー様は 天才的発明に[N]さらに みがきをかけるのだ![N]だれにも じゃまはさせんぞ![FIN]わかったら さっさと[N]そこをどけ![N]えーい じゃまだじゃまだ![END],"Dr.Einst:
 Tough, wasn't it?
 Oh, yeah, it's called
 the inventor's egg.
@@ -51,7 +51,7 @@ You're bothering me!","ペッパー:
 ムダだムダだ やめておけ!
 
 あの科学力を調べぬいて
-このペッパー樣は 天才的発明に
+このペッパー様は 天才的発明に
 さらに みがきをかけるのだ!
 だれにも じゃまはさせんぞ!
 

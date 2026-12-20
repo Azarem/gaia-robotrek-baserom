@@ -21,7 +21,7 @@ it's all in vain!","なんだ?!まだ この私に
 たてつくというのかっ?!
 はっはっはっ 何度戦っても
 ムダだということを 教えてやる!",,
-7E7EC,7E122,[DEF][DLY:9]...Wha..[DLY:0][PAU:14]what is this![N]My [TPL:1A] and a [N]baby [TPL:1A] - [N]and he lost...?[FIN]But this is not[N][PAU:14]the end of it![N]I'll pay you back[N]double! Remember that![END],[DEF][DLY:9]····な·[DLY:0][PAU:14]なんということだ![N]この 天才発明家の[TPL:1A]が[N]こんな青二才めの[TPL:1A]に[N]負けるとは···[FIN]だがっ![N][PAU:14]これで終ったわけではないぞ[N]この借りは 倍にして返してやる![N]おぼえておけっ![END],"...Wha..what is this!
+7E7EC,7E122,[DEF][DLY:9]...Wha..[DLY:0][PAU:14]what is this![N]My [TPL:1A] and a [N]baby [TPL:1A] - [N]and he lost...?[FIN]But this is not[N][PAU:14]the end of it![N]I'll pay you back[N]double! Remember that![END],[DEF][DLY:9]・・・・な・[DLY:0][PAU:14]なんということだ![N]この 天才発明家の[TPL:1A]が[N]こんな青二才めの[TPL:1A]に[N]負けるとは・・・[FIN]だがっ![N][PAU:14]これで終ったわけではないぞ[N]この借りは 倍にして返してやる![N]おぼえておけっ![END],"...Wha..what is this!
 My Robot and a 
 baby Robot - 
 and he lost...?
@@ -29,10 +29,10 @@ and he lost...?
 But this is not
 the end of it!
 I'll pay you back
-double! Remember that!","····な·なんということだ!
+double! Remember that!","・・・・な・なんということだ!
 この 天才発明家のロボットが
 こんな青二才めのロボットに
-負けるとは···
+負けるとは・・・
 
 だがっ!
 これで終ったわけではないぞ
@@ -43,7 +43,7 @@ Ready?! You can't
 escape from here!!","
 いいか?!別に
 にげだすわけでは ないからなっ!!",,
-7E8A8,7E1D2,[DEF]I've never seen this metal[N]before! And the stone in[N]this chest! It's the[N]source of the Energy![FIN]Ah...[PAU:A]But...[PAU:A]But[N]this [TPL:1A] - how can it[N]be moved!? I want to[N]see it move![END],[DEF]これは すごいぞ![N]見たこともない 金属だ![N]おまけに この胸の石![N]これがエネルギー源にちがいない![FIN]ああ···[PAU:A]だが···[PAU:A]しかし[N]この[TPL:1A]は どうやったら[N]動くというのだ!?[N]うぉおおお 動く所が見たいぞ![END],"I've never seen this metal
+7E8A8,7E1D2,[DEF]I've never seen this metal[N]before! And the stone in[N]this chest! It's the[N]source of the Energy![FIN]Ah...[PAU:A]But...[PAU:A]But[N]this [TPL:1A] - how can it[N]be moved!? I want to[N]see it move![END],[DEF]これは すごいぞ![N]見たこともない 金属だ![N]おまけに この胸の石![N]これがエネルギー源にちがいない![FIN]ああ・・・[PAU:A]だが・・・[PAU:A]しかし[N]この[TPL:1A]は どうやったら[N]動くというのだ!?[N]うぉおおお 動く所が見たいぞ![END],"I've never seen this metal
 before! And the stone in
 this chest! It's the
 source of the Energy!
@@ -56,33 +56,33 @@ see it move!","これは すごいぞ!
 おまけに この胸の石!
 これがエネルギー源にちがいない!
 
-ああ···だが···しかし
+ああ・・・だが・・・しかし
 このロボットは どうやったら
 動くというのだ!?
 うぉおおお 動く所が見たいぞ!",,
-7EA2E,7E344,[DEF][N][DLY:9]........[DLY:0][END],[DEF][N][DLY:9]············[DLY:0][END],"
+7EA2E,7E344,[DEF][N][DLY:9]........[DLY:0][END],[DEF][N][DLY:9]・・・・・・・・・・・・[DLY:0][END],"
 ........","
-············",,
-7EA3D,7E357,"[DEF][DLY:9]...[DLY:0][PAU:1E][NAM:0]?[PAU:A] Is that you?[N]It's me, [PAL:2]Napoleon[PAL:0].[N][PAU:1E][DLY:9]...Oh,[PAU:14][DLY:0] you don't[N][PAU:A]know me yet...[FIN]... And[PAU:14] those stones?![N][PAU:14][TPL:0] gathering?[N]Hmmm...[PAU:14] Good...[NXT]",[DEF][DLY:9]···[DLY:0][PAU:1E][NAM:0]?[PAU:A] オマエか?[N]ワタシだ [PAL:2]ナポレオン[PAL:0]だ[N][PAU:1E][DLY:9]···そうか[PAU:14][DLY:0] オマエはまだ[N][PAU:A]ワタシを 知らないのか···[FIN]···オマエ[PAU:14] その石は?![N][PAU:14][TPL:0]を 集めていたのか[N]そうか···[PAU:14]よかった···[NXT],"...HERONAM? Is that you?
+・・・・・・・・・・・・",,
+7EA3D,7E357,"[DEF][DLY:9]...[DLY:0][PAU:1E][NAM:0]?[PAU:A] Is that you?[N]It's me, [PAL:2]Napoleon[PAL:0].[N][PAU:1E][DLY:9]...Oh,[PAU:14][DLY:0] you don't[N][PAU:A]know me yet...[FIN]... And[PAU:14] those stones?![N][PAU:14][TPL:0] gathering?[N]Hmmm...[PAU:14] Good...[NXT]",[DEF][DLY:9]・・・[DLY:0][PAU:1E][NAM:0]?[PAU:A] オマエか?[N]ワタシだ [PAL:2]ナポレオン[PAL:0]だ[N][PAU:1E][DLY:9]・・・そうか[PAU:14][DLY:0] オマエはまだ[N][PAU:A]ワタシを 知らないのか・・・[FIN]・・・オマエ[PAU:14] その石は?![N][PAU:14][TPL:0]を 集めていたのか[N]そうか・・・[PAU:14]よかった・・・[NXT],"...HERONAM? Is that you?
 It's me, Napoleon.
 ...Oh, you don't
 know me yet...
 
 ... And those stones?!
 Tetron gathering?
-Hmmm... Good...","···HERONAM? オマエか?
+Hmmm... Good...","・・・HERONAM? オマエか?
 ワタシだ ナポレオンだ
-···そうか オマエはまだ
-ワタシを 知らないのか···
+・・・そうか オマエはまだ
+ワタシを 知らないのか・・・
 
-···オマエ その石は?!
+・・・オマエ その石は?!
 ティアトロンを 集めていたのか
-そうか···よかった···",,
-7EACB,7E3E1,[DEF]There's something I'd like[N]to give you but...[N]Your inventory is full.[N]Please rearrange it.[END],[DEF]オマエに たくしたいものが[N]あるのだが···[N]もちものが いっぱいのようだな[N]すまないが かたづけてくれないか?[END],"There's something I'd like
+そうか・・・よかった・・・",,
+7EACB,7E3E1,[DEF]There's something I'd like[N]to give you but...[N]Your inventory is full.[N]Please rearrange it.[END],[DEF]オマエに たくしたいものが[N]あるのだが・・・[N]もちものが いっぱいのようだな[N]すまないが かたづけてくれないか?[END],"There's something I'd like
 to give you but...
 Your inventory is full.
 Please rearrange it.","オマエに たくしたいものが
-あるのだが···
+あるのだが・・・
 もちものが いっぱいのようだな
 すまないが かたづけてくれないか?",,
 7EAFC,7E41D,"[DEF]I found the [TPL:0] here,[N]and have kept it for you[N]all this time.[N][PAU:1E][NAM:0][PAU:A], take it.[FIN] [NAM:0] received [PAL:2]Stone 3[PAL:0]!",[DEF]この地で[TPL:0]を見つけ[N]長い間 これを守ってきた[N]いつか オマエにわたせると信じてな[N][PAU:1E][NAM:0][PAU:A] うけとってくれ[FIN] [NAM:0]は[N][PAL:2] 石3[PAL:0]を 手に入れた!,"I found the Tetron here,

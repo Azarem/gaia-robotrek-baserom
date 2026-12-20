@@ -1,11 +1,11 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6C6B8,6C3BE,[DEF][TPL:4]Ever since I saw him.[N][PAL:2]You must look for his dog![N][PAL:0]The dog has his medicine.[END],[DEF][TPL:4]あたしは この人を見てるから[N][PAL:2]この人の 犬をさがしてきて![N][PAL:0]犬が 藥を持っているんですって˳[END],"Mint:
+6C6B8,6C3BE,[DEF][TPL:4]Ever since I saw him.[N][PAL:2]You must look for his dog![N][PAL:0]The dog has his medicine.[END],[DEF][TPL:4]あたしは この人を見てるから[N][PAL:2]この人の 犬をさがしてきて![N][PAL:0]犬が 薬を持っているんですって。[END],"Mint:
 Ever since I saw him.
 You must look for his dog!
 The dog has his medicine.","ミント:
 あたしは この人を見てるから
 この人の 犬をさがしてきて!
-犬が 藥を持っているんですって˳",,
+犬が 薬を持っているんですって。",,
 6C6F6,6C3FB,"[DEF][TPL:4]You're terrific![N]Thanks to you he,[N]too, is saved![END]",[DEF][TPL:4]えらいじゃないの 君![N]よかったわ これでこの人も[N]動けるようになるわね![END],"Mint:
 You're terrific!
 Thanks to you he,
@@ -13,7 +13,7 @@ too, is saved!","ミント:
 えらいじゃないの 君!
 よかったわ これでこの人も
 動けるようになるわね!",,
-6C71F,6C427,"[DF2][TPL:4]You!! Still here!?[N][PAU:28]...I mean, good timing![FIN]He is wounded.[N][PAL:2]Will you help us[N]look for his dog?[N][PAL:0]The dog has his medicine.[END]",[DF2][TPL:4]君!!まだいたの!?[N][PAU:28]···と 言いたい所だけど[N]ちょうどいい所に 来たわ[FIN]この人 ケガをしてるのよ[N][PAL:2]この人の 犬を[N]さがしてきてくれない?[N][PAL:0]犬が 藥を持っているんですって˳[END],"Mint:
+6C71F,6C427,"[DF2][TPL:4]You!! Still here!?[N][PAU:28]...I mean, good timing![FIN]He is wounded.[N][PAL:2]Will you help us[N]look for his dog?[N][PAL:0]The dog has his medicine.[END]",[DF2][TPL:4]君!!まだいたの!?[N][PAU:28]・・・と 言いたい所だけど[N]ちょうどいい所に 来たわ[FIN]この人 ケガをしてるのよ[N][PAL:2]この人の 犬を[N]さがしてきてくれない?[N][PAL:0]犬が 薬を持っているんですって。[END],"Mint:
 You!! Still here!?
 ...I mean, good timing!
 
@@ -22,13 +22,13 @@ Will you help us
 look for his dog?
 The dog has his medicine.","ミント:
 君!!まだいたの!?
-···と 言いたい所だけど
+・・・と 言いたい所だけど
 ちょうどいい所に 来たわ
 
 この人 ケガをしてるのよ
 この人の 犬を
 さがしてきてくれない?
-犬が 藥を持っているんですって˳",,
+犬が 薬を持っているんですって。",,
 6C788,6C495,[DEF][TPL:4]Wait!? Would you desert[N]a wounded man? Listen[N]to my story first![END],[DEF][TPL:4]ちょっと きみぃ!?[N]ケガ人を 見捨てていくの?[N]話ぐらい 聞いて行きなさいよ![END],"Mint:
 Wait!? Would you desert
 a wounded man? Listen
@@ -58,7 +58,7 @@ HERONAM, hurry up! Go!!","ミント:
 じゃあフラボノさん おだいじに
 HERONAMくんは 早く帰るのよ!",,
 6C958,6C64A,[DEF]Bow wow wow![END],[DEF]わん!わん!わん![END],Bow wow wow!,わん!わん!わん!,,
-6C966,6C655,"[DEF]Haven't we met before?[N][PAU:1E]Are you [NAM:0]?[N][PAU:1E]You look like your father.[FIN]I'm [PAL:2]Flavon[PAU:1E][PAL:0].[N]I know your father.[N]I went part-way[N]with him...[FIN]Ouch![N][PAU:1E]I was being chased by[N]the Hackers, and bumped[N]my hip.[FIN][PAL:2]Would you help me look[N]for my bag? [N][PAL:0]My dog probably has it.[FIN]A white dog[N]named Parsley.[FIN][JMP:&string_06CA52+M]",[DEF]はて?どこかで会ったような···[N][PAU:1E]え?君が [NAM:0]くんか?[N][PAU:1E]なるほど おとうさんによく似てる[FIN]わしは [PAL:2]フラボノ[N][PAU:1E][PAL:0]君のとうさんの 知人でな[N]とちゅうまで 君のとうさんと[N]いっしょだったのだが···[FIN]アタタ···[N][PAU:1E]ハッカーとかいうやつらに[N]おいかけられて この中へ[N]にげこんだ時に こしをうってな[FIN][PAL:2]すまんが わしのかばんを[N]さがしてきてくれんか?[N][PAL:0]わしの犬が 持っているはずだ[N]白い犬で パセリというんだ[FIN][JMP:&string_06C746+M],"Haven't we met before?
+6C966,6C655,"[DEF]Haven't we met before?[N][PAU:1E]Are you [NAM:0]?[N][PAU:1E]You look like your father.[FIN]I'm [PAL:2]Flavon[PAU:1E][PAL:0].[N]I know your father.[N]I went part-way[N]with him...[FIN]Ouch![N][PAU:1E]I was being chased by[N]the Hackers, and bumped[N]my hip.[FIN][PAL:2]Would you help me look[N]for my bag? [N][PAL:0]My dog probably has it.[FIN]A white dog[N]named Parsley.[FIN][JMP:&string_06CA52+M]",[DEF]はて?どこかで会ったような・・・[N][PAU:1E]え?君が [NAM:0]くんか?[N][PAU:1E]なるほど おとうさんによく似てる[FIN]わしは [PAL:2]フラボノ[N][PAU:1E][PAL:0]君のとうさんの 知人でな[N]とちゅうまで 君のとうさんと[N]いっしょだったのだが・・・[FIN]アタタ・・・[N][PAU:1E]ハッカーとかいうやつらに[N]おいかけられて この中へ[N]にげこんだ時に こしをうってな[FIN][PAL:2]すまんが わしのかばんを[N]さがしてきてくれんか?[N][PAL:0]わしの犬が 持っているはずだ[N]白い犬で パセリというんだ[FIN][JMP:&string_06C746+M],"Haven't we met before?
 Are you HERONAM?
 You look like your father.
 
@@ -79,16 +79,16 @@ My dog probably has it.
 A white dog
 named Parsley.
 
-","はて?どこかで会ったような···
+","はて?どこかで会ったような・・・
 え?君が HERONAMくんか?
 なるほど おとうさんによく似てる
 
 わしは フラボノ
 君のとうさんの 知人でな
 とちゅうまで 君のとうさんと
-いっしょだったのだが···
+いっしょだったのだが・・・
 
-アタタ···
+アタタ・・・
 ハッカーとかいうやつらに
 おいかけられて この中へ
 にげこんだ時に こしをうってな
@@ -99,7 +99,7 @@ named Parsley.
 白い犬で パセリというんだ
 
 ",,
-6CA52,6C746,[DEF][TPL:F][::]Parsley is a little[N]white dog with[N]a pack on his back.[FIN]He [PAL:2]likes shiny things[PAL:0].[N]He'll come to you[N]if you show him[N]something bright.[END],[DEF][TPL:F][::]パセリは 白い小さな犬だよ[N]背中に ふろしきをしょっている[FIN]あと [PAL:2]光るものが好き[PAL:0]でな[N]光るものを 見せると[N]喜んで 近寄ってくるんだ˳[END],"Flavon:
+6CA52,6C746,[DEF][TPL:F][::]Parsley is a little[N]white dog with[N]a pack on his back.[FIN]He [PAL:2]likes shiny things[PAL:0].[N]He'll come to you[N]if you show him[N]something bright.[END],[DEF][TPL:F][::]パセリは 白い小さな犬だよ[N]背中に ふろしきをしょっている[FIN]あと [PAL:2]光るものが好き[PAL:0]でな[N]光るものを 見せると[N]喜んで 近寄ってくるんだ。[END],"Flavon:
 Parsley is a little
 white dog with
 a pack on his back.
@@ -113,7 +113,7 @@ something bright.","フラボノ:
 
 あと 光るものが好きでな
 光るものを 見せると
-喜んで 近寄ってくるんだ˳",,
+喜んで 近寄ってくるんだ。",,
 6CAC7,6C79F,[DEF][TPL:F]Oh![N]You've brought Parsley![N]I'm saved![END],[DEF][TPL:F]おお[N]パセリを連れてきてくれたか![N]これで助かった![END],"Flavon:
 Oh!
 You've brought Parsley!
@@ -121,7 +121,7 @@ I'm saved!","フラボノ:
 おお
 パセリを連れてきてくれたか!
 これで助かった!",,
-6CAEA,6C7C1,"[DEF][TPL:F][DLY:9]...[DLY:0][PAU:1E]Is she gone?[N][PAU:1E]Good. At last we can[N]talk calmly.[FIN][NAM:0], do you know of the[N][TPL:0] Stone? Did[N]your father tell you?[FIN]Your father was looking[N]for the stone,[FIN]but somehow the Hackers[N]found out he was looking[N]for it.[FIN]We'll talk more later.[N]Now [TPL:0] has to[N]be found, before the[N]Hackers do. Quickly...[NXT]",[DEF][TPL:F][DLY:9]···[DLY:0][PAU:1E]あの娘さんは 行ったかね?[N][PAU:1E]やれやれ これでようやく[N]おちついて話すことができる[FIN][NAM:0]くんは おとうさんに[N][TPL:0]という 石のことを[N]聞いたことがあるかね?[FIN]以前から 君のとうさんは[N]それを さがしていたらしいのだが[N]どうもハッカーの奴らも それを[N]さがしているいう話を 聞いてな[FIN]君のとうさんの話は また後だ[N]今は [TPL:0]をさがさねば[N]ハッカーに 先をこされてしまう[N]さあ 早く···[NXT],"Flavon:
+6CAEA,6C7C1,"[DEF][TPL:F][DLY:9]...[DLY:0][PAU:1E]Is she gone?[N][PAU:1E]Good. At last we can[N]talk calmly.[FIN][NAM:0], do you know of the[N][TPL:0] Stone? Did[N]your father tell you?[FIN]Your father was looking[N]for the stone,[FIN]but somehow the Hackers[N]found out he was looking[N]for it.[FIN]We'll talk more later.[N]Now [TPL:0] has to[N]be found, before the[N]Hackers do. Quickly...[NXT]",[DEF][TPL:F][DLY:9]・・・[DLY:0][PAU:1E]あの娘さんは 行ったかね?[N][PAU:1E]やれやれ これでようやく[N]おちついて話すことができる[FIN][NAM:0]くんは おとうさんに[N][TPL:0]という 石のことを[N]聞いたことがあるかね?[FIN]以前から 君のとうさんは[N]それを さがしていたらしいのだが[N]どうもハッカーの奴らも それを[N]さがしているいう話を 聞いてな[FIN]君のとうさんの話は また後だ[N]今は [TPL:0]をさがさねば[N]ハッカーに 先をこされてしまう[N]さあ 早く・・・[NXT],"Flavon:
 ...Is she gone?
 Good. At last we can
 talk calmly.
@@ -141,7 +141,7 @@ We'll talk more later.
 Now Tetron has to
 be found, before the
 Hackers do. Quickly...","フラボノ:
-···あの娘さんは 行ったかね?
+・・・あの娘さんは 行ったかね?
 やれやれ これでようやく
 おちついて話すことができる
 
@@ -157,34 +157,34 @@ HERONAMくんは おとうさんに
 君のとうさんの話は また後だ
 今は ティアトロンをさがさねば
 ハッカーに 先をこされてしまう
-さあ 早く···",,
-6CBCF,6C8A4,[DEF][N]Ouch![END],[DEF][N]あ···いたたた···˳[END],"
+さあ 早く・・・",,
+6CBCF,6C8A4,[DEF][N]Ouch![END],[DEF][N]あ・・・いたたた・・・。[END],"
 Ouch!","
-あ···いたたた···˳",,
-6CBD7,6C8B3,"[DEF][TPL:F]My hip is still......[N][PAU:28][NAM:0], [N]you go on without me.[NXT]",[DEF][TPL:F]ど·どうもまだ こしが···[N][PAU:28][NAM:0]くん[N]わしにかまわず 先に行ってくれ[NXT],"Flavon:
+あ・・・いたたた・・・。",,
+6CBD7,6C8B3,"[DEF][TPL:F]My hip is still......[N][PAU:28][NAM:0], [N]you go on without me.[NXT]",[DEF][TPL:F]ど・どうもまだ こしが・・・[N][PAU:28][NAM:0]くん[N]わしにかまわず 先に行ってくれ[NXT],"Flavon:
 My hip is still......
 HERONAM, 
 you go on without me.","フラボノ:
-ど·どうもまだ こしが···
+ど・どうもまだ こしが・・・
 HERONAMくん
 わしにかまわず 先に行ってくれ",,
-6CC05,6C8DE,"[DEF]I'll give you this [PAL:2]Light[PAL:0],[N]so you can find your way.[N]Take it easy.[NXT]",[DEF]そうだ これをわたしておこう[N][PAL:2]ライト[PAL:0]だ[N]これがあれば 暗い所を步くのも[N]楽になるだろう˳[NXT],"I'll give you this Light,
+6CC05,6C8DE,"[DEF]I'll give you this [PAL:2]Light[PAL:0],[N]so you can find your way.[N]Take it easy.[NXT]",[DEF]そうだ これをわたしておこう[N][PAL:2]ライト[PAL:0]だ[N]これがあれば 暗い所を歩くのも[N]楽になるだろう。[NXT],"I'll give you this Light,
 so you can find your way.
 Take it easy.","そうだ これをわたしておこう
 ライトだ
-これがあれば 暗い所を步くのも
-楽になるだろう˳",,
+これがあれば 暗い所を歩くのも
+楽になるだろう。",,
 6CC34,6C916,[DEF] [NAM:0] received[N] the [PAL:2]Light[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] ライト[PAL:0]を 手に入れた!," HERONAM received
  the Light!"," HERONAMは
  ライトを 手に入れた!",,
-6CC50,6C931,"[DEF]There's something I'd[N]like to give you, but[N]your inventory's full.[N]Get rid of something.[END]",[DEF]君に わたしたいものが[N]あるのだが···[N]どうも 荷物がいっぱいのようだな[N]はて どうしたものか···˳[END],"There's something I'd
+6CC50,6C931,"[DEF]There's something I'd[N]like to give you, but[N]your inventory's full.[N]Get rid of something.[END]",[DEF]君に わたしたいものが[N]あるのだが・・・[N]どうも 荷物がいっぱいのようだな[N]はて どうしたものか・・・。[END],"There's something I'd
 like to give you, but
 your inventory's full.
 Get rid of something.","君に わたしたいものが
-あるのだが···
+あるのだが・・・
 どうも 荷物がいっぱいのようだな
-はて どうしたものか···˳",,
-6CC87,6C96A,[DEF][TPL:F]I'm going to the[N][PAL:2]Room near the West Hall[PAL:0][N]to take a little break.[FIN]You can find me there.[N][PAU:1E]I am so ashamed.[END],[DEF][TPL:F]もうしわけないが わしは[N][PAL:2]西館の空き部屋[PAL:0]あたりで[N]少し 休ませてもらうよ[FIN]用がある時は さがしてくれ[N][PAU:1E][N]やれやれ まったく[N]めんぼくない˳[END],"Flavon:
+はて どうしたものか・・・。",,
+6CC87,6C96A,[DEF][TPL:F]I'm going to the[N][PAL:2]Room near the West Hall[PAL:0][N]to take a little break.[FIN]You can find me there.[N][PAU:1E]I am so ashamed.[END],[DEF][TPL:F]もうしわけないが わしは[N][PAL:2]西館の空き部屋[PAL:0]あたりで[N]少し 休ませてもらうよ[FIN]用がある時は さがしてくれ[N][PAU:1E][N]やれやれ まったく[N]めんぼくない。[END],"Flavon:
 I'm going to the
 Room near the West Hall
 to take a little break.
@@ -198,4 +198,4 @@ I am so ashamed.","フラボノ:
 用がある時は さがしてくれ
 
 やれやれ まったく
-めんぼくない˳",,
+めんぼくない。",,

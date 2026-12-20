@@ -11,7 +11,7 @@ it's nothing! Forget it!","旅の人 すまない
 とても はずかしい所見せた
 でも あれ なんでもない
 忘れる 忘れる!",,
-7C804,7C418,"[DEF]The sacrifice returns![N]You are truly a messenger![N]Please, save our village![N]Listen to the Elder![FIN]The Deity is kind, but the[N]Shaman says if there's no[N]sacrifice he'll get mad,[N]and so will the Volcano![FIN]The Deity is demanding the[N]sacrifice of a [PAL:3]Pretty Girl[PAL:0].[N]But there are no pretty[N]girls in the village![END]",[DEF]神のいけにえ 帰ってきた![N]きっとおまえ 本当の神の使い![N]神の使い 村を救う![N]神の使い 村長の話聞く![FIN]村の神樣 本当はやさしい神樣[N]でもきとう師 こう言った[N]いけにえないと 神樣おこる![N]神樣おこると 火山がおこる![FIN]島にきた人たち いけにえになった[N]神樣 今度は[PAL:3]美しい娘[PAL:0]ほしがってる[N]でも 村に美しい娘いない[N]村長 とてもこまった こまった[END],"The sacrifice returns!
+7C804,7C418,"[DEF]The sacrifice returns![N]You are truly a messenger![N]Please, save our village![N]Listen to the Elder![FIN]The Deity is kind, but the[N]Shaman says if there's no[N]sacrifice he'll get mad,[N]and so will the Volcano![FIN]The Deity is demanding the[N]sacrifice of a [PAL:3]Pretty Girl[PAL:0].[N]But there are no pretty[N]girls in the village![END]",[DEF]神のいけにえ 帰ってきた![N]きっとおまえ 本当の神の使い![N]神の使い 村を救う![N]神の使い 村長の話聞く![FIN]村の神様 本当はやさしい神様[N]でもきとう師 こう言った[N]いけにえないと 神様おこる![N]神様おこると 火山がおこる![FIN]島にきた人たち いけにえになった[N]神様 今度は[PAL:3]美しい娘[PAL:0]ほしがってる[N]でも 村に美しい娘いない[N]村長 とてもこまった こまった[END],"The sacrifice returns!
 You are truly a messenger!
 Please, save our village!
 Listen to the Elder!
@@ -29,16 +29,16 @@ girls in the village!","神のいけにえ 帰ってきた!
 神の使い 村を救う!
 神の使い 村長の話聞く!
 
-村の神樣 本当はやさしい神樣
+村の神様 本当はやさしい神様
 でもきとう師 こう言った
-いけにえないと 神樣おこる!
-神樣おこると 火山がおこる!
+いけにえないと 神様おこる!
+神様おこると 火山がおこる!
 
 島にきた人たち いけにえになった
-神樣 今度は美しい娘ほしがってる
+神様 今度は美しい娘ほしがってる
 でも 村に美しい娘いない
 村長 とてもこまった こまった",,
-7C90F,7C4F8,"[DEF]You saved the village! You[N]are the Messenger! The [N]legend has been in the[N]Elder's family for ages![FIN]The Deity's messenger has[N]come. Take him to the[N]shrine where the treasure[N]is. The treasure is his![FIN]These two who serve[N]the Elder can open a[N]path to the shrine.[FIN]These two will take[N]you to the shrine. Please[N]go with them,[N]and accept the treasure.[END]",[DEF]おまえ 村を救った![N]おまえ 神樣の使い![N]村長の家には むかしから[N]こんな 言い伝えがある[FIN]村を救う 神樣の使いくる[N]神樣の使いを しんでんに連れてく[N]しんでんに 神樣の宝ある[N]神樣の宝 そいつのもの![FIN]このふたり 村長に使える者[N]しんでんの中への[N]道を開けることできる[FIN]こいつらに しんでんの案内させる[N]このふたりと しんでんに行って[N]神の宝 うけとってほしい˳[END],"You saved the village! You
+7C90F,7C4F8,"[DEF]You saved the village! You[N]are the Messenger! The [N]legend has been in the[N]Elder's family for ages![FIN]The Deity's messenger has[N]come. Take him to the[N]shrine where the treasure[N]is. The treasure is his![FIN]These two who serve[N]the Elder can open a[N]path to the shrine.[FIN]These two will take[N]you to the shrine. Please[N]go with them,[N]and accept the treasure.[END]",[DEF]おまえ 村を救った![N]おまえ 神様の使い![N]村長の家には むかしから[N]こんな 言い伝えがある[FIN]村を救う 神様の使いくる[N]神様の使いを しんでんに連れてく[N]しんでんに 神様の宝ある[N]神様の宝 そいつのもの![FIN]このふたり 村長に使える者[N]しんでんの中への[N]道を開けることできる[FIN]こいつらに しんでんの案内させる[N]このふたりと しんでんに行って[N]神の宝 うけとってほしい。[END],"You saved the village! You
 are the Messenger! The 
 legend has been in the
 Elder's family for ages!
@@ -56,14 +56,14 @@ These two will take
 you to the shrine. Please
 go with them,
 and accept the treasure.","おまえ 村を救った!
-おまえ 神樣の使い!
+おまえ 神様の使い!
 村長の家には むかしから
 こんな 言い伝えがある
 
-村を救う 神樣の使いくる
-神樣の使いを しんでんに連れてく
-しんでんに 神樣の宝ある
-神樣の宝 そいつのもの!
+村を救う 神様の使いくる
+神様の使いを しんでんに連れてく
+しんでんに 神様の宝ある
+神様の宝 そいつのもの!
 
 このふたり 村長に使える者
 しんでんの中への
@@ -71,15 +71,15 @@ and accept the treasure.","おまえ 村を救った!
 
 こいつらに しんでんの案内させる
 このふたりと しんでんに行って
-神の宝 うけとってほしい˳",,
-7CA2B,7C5D6,[DEF]You are both brave!![N]But you'll be fine![N]You are a messenger![N]The Deity protects you![END],[DEF]おまえと あの娘 男気がある![N]でも おまえ 平気![N]おまえ 神の使い![N]きっと 本当の神樣 守ってくれる![END],"You are both brave!!
+神の宝 うけとってほしい。",,
+7CA2B,7C5D6,[DEF]You are both brave!![N]But you'll be fine![N]You are a messenger![N]The Deity protects you![END],[DEF]おまえと あの娘 勇気がある![N]でも おまえ 平気![N]おまえ 神の使い![N]きっと 本当の神様 守ってくれる![END],"You are both brave!!
 But you'll be fine!
 You are a messenger!
-The Deity protects you!","おまえと あの娘 男気がある!
+The Deity protects you!","おまえと あの娘 勇気がある!
 でも おまえ 平気!
 おまえ 神の使い!
-きっと 本当の神樣 守ってくれる!",,
-7CA76,7C61A,[DEF]You found the treasure![N]You've earned the greatest[N]name in the village![N]The name is[PAL:2] Baibai[PAL:0]![FIN][::]That lying Shaman is[N]headed for the ocean.[N][PAL:2]A Man at the Inn[N][PAL:0]says he saw him.[FIN]But now the village is[N]safe![N]And it's all[N]thanks to you!![END],[DEF]おまえ 神の宝手に入れたか![N]これからおまえを 村一番の[N]えいゆうにあたえる 名前でよぶ![N]その名前[PAL:2] ホンジャラヘノヘ![FIN][PAL:0][::]神樣の名前かたる 悪者[N]海の方へ にげたらしい[N][PAL:2]宿屋の前にいる 村の男[N][PAL:0]変な男 海に行くのを見たらしい[FIN]でも これで 村は安心![N]これ みんな[N]ホンジャラヘノヘの おかげ!![END],"You found the treasure!
+きっと 本当の神様 守ってくれる!",,
+7CA76,7C61A,[DEF]You found the treasure![N]You've earned the greatest[N]name in the village![N]The name is[PAL:2] Baibai[PAL:0]![FIN][::]That lying Shaman is[N]headed for the ocean.[N][PAL:2]A Man at the Inn[N][PAL:0]says he saw him.[FIN]But now the village is[N]safe![N]And it's all[N]thanks to you!![END],[DEF]おまえ 神の宝手に入れたか![N]これからおまえを 村一番の[N]えいゆうにあたえる 名前でよぶ![N]その名前[PAL:2] ホンジャラヘノヘ![FIN][PAL:0][::]神様の名前かたる 悪者[N]海の方へ にげたらしい[N][PAL:2]宿屋の前にいる 村の男[N][PAL:0]変な男 海に行くのを見たらしい[FIN]でも これで 村は安心![N]これ みんな[N]ホンジャラヘノヘの おかげ!![END],"You found the treasure!
 You've earned the greatest
 name in the village!
 The name is Baibai!
@@ -97,7 +97,7 @@ thanks to you!!","おまえ 神の宝手に入れたか!
 えいゆうにあたえる 名前でよぶ!
 その名前 ホンジャラヘノヘ!
 
-神樣の名前かたる 悪者
+神様の名前かたる 悪者
 海の方へ にげたらしい
 宿屋の前にいる 村の男
 変な男 海に行くのを見たらしい
@@ -111,7 +111,7 @@ Your name will live
 on this island!","村のえいゆう ホンジャラヘノへ!
 おまえのことは これからずっと
 この島で かたりつがれる!",,
-7CB60,7C703,"[DEF][TPL:1B][N]Welcome! The village is[N]in turmoil![FIN]It hasn't rained for so[N]long. The village is dry,[N]the people are thirsty.[FIN]Can't you use your[N]power to make it rain?[N]You're the Deity's[N]messenger, make it rain![END]",[DEF][TPL:1B][N]よくきた よくきた![N]今 この村とても困っている![FIN]ここ数日 雨がぜんぜんふらない[N]村の中 からから[N]村の人も からから[FIN]ホンジャラヘノヘの力で[N]雨 ふらすことできないか?[N]おまえ 神樣の使い[N]きっと 雨ふらせる![END],"Elder Baibai!
+7CB60,7C703,"[DEF][TPL:1B][N]Welcome! The village is[N]in turmoil![FIN]It hasn't rained for so[N]long. The village is dry,[N]the people are thirsty.[FIN]Can't you use your[N]power to make it rain?[N]You're the Deity's[N]messenger, make it rain![END]",[DEF][TPL:1B][N]よくきた よくきた![N]今 この村とても困っている![FIN]ここ数日 雨がぜんぜんふらない[N]村の中 からから[N]村の人も からから[FIN]ホンジャラヘノヘの力で[N]雨 ふらすことできないか?[N]おまえ 神様の使い[N]きっと 雨ふらせる![END],"Elder Baibai!
 Welcome! The village is
 in turmoil!
 
@@ -132,7 +132,7 @@ messenger, make it rain!","村のえいゆう ホンジャラヘノへ!
 
 ホンジャラヘノヘの力で
 雨 ふらすことできないか?
-おまえ 神樣の使い
+おまえ 神様の使い
 きっと 雨ふらせる!",,
 7CC08,7C785,"[DEF][TPL:1B][N]You chanted,[N]and it rained![N]The villagers are happy![FIN]You're the hero of the[N]village! I thank you![N]Check out the two[N]boxes in the corner!![END]",[DEF][TPL:1B][N]おまえ いのったら 雨ふった![N]村人 とてもよろこんでる![FIN]お前 やっぱり村のえいゆう![N]村長の 感謝のしるし![N]すみにある ふたつの箱[N]しらべてみるといい!![END],"Elder Baibai!
 You chanted,
@@ -160,11 +160,11 @@ has been catching up!","この人 村長!
 村長 本当は 村で一番えらい!
 でも最近 きとう師の方がえらい!
 だけど とてもやさしい いい人!",,
-7CDAF,7C909,[DEF]The sacrifice has come[N]back! The Elder says that[N]you're a messenger[N]from the Deity![END],[DEF]いけにえ 帰ってきた![N]きっとおまえ 神樣の使い![N]えらい村長 そう言ってる![END],"The sacrifice has come
+7CDAF,7C909,[DEF]The sacrifice has come[N]back! The Elder says that[N]you're a messenger[N]from the Deity![END],[DEF]いけにえ 帰ってきた![N]きっとおまえ 神様の使い![N]えらい村長 そう言ってる![END],"The sacrifice has come
 back! The Elder says that
 you're a messenger
 from the Deity!","いけにえ 帰ってきた!
-きっとおまえ 神樣の使い!
+きっとおまえ 神様の使い!
 えらい村長 そう言ってる!",,
 7CDF4,7C939,[DEF]You saved the village![N]You are the Messenger![N]The Elder said so![END],[DEF]おまえ 村を救った![N]おまえ やっぱり神の使い![N]えらい村長 そう言ってる![END],"You saved the village!
 You are the Messenger!
@@ -178,28 +178,28 @@ we'll dance it for you.","おれたち 秘密のおどり知ってる
 おどりおどると しんでんの道開く
 おまえのために おどりおどる
 おれたちに ついてくる!",,
-7CE72,7C9AB,[DEF]You found the treasure?[N]I'll test you. If you're[N]his messenger you [N]can get his treasure![END],[DEF]宝 見つかったか?[N]神樣 人をためす[N]でも 本当に神樣の使いなら[N]きっと 神樣の宝手に入れる![END],"You found the treasure?
+7CE72,7C9AB,[DEF]You found the treasure?[N]I'll test you. If you're[N]his messenger you [N]can get his treasure![END],[DEF]宝 見つかったか?[N]神様 人をためす[N]でも 本当に神様の使いなら[N]きっと 神様の宝手に入れる![END],"You found the treasure?
 I'll test you. If you're
 his messenger you 
 can get his treasure!","宝 見つかったか?
-神樣 人をためす
-でも 本当に神樣の使いなら
-きっと 神樣の宝手に入れる!",,
+神様 人をためす
+でも 本当に神様の使いなら
+きっと 神様の宝手に入れる!",,
 7CEB5,7C9EB,[DEF]You've saved the village![N]Your name will be[N]famous here forever![END],[DEF]おまえ 村の恩人!村の恩人![N]おまえのこと これからずっと[N]村で 言い伝えられる![END],"You've saved the village!
 Your name will be
 famous here forever!","おまえ 村の恩人!村の恩人!
 おまえのこと これからずっと
 村で 言い伝えられる!",,
-7CEE3,7CA1F,[DEF]A guy at the inn [PAL:2][N]saw a strange man[N]running to the bay[PAL:0].[N]A bad man![END],[DEF]宿屋の前にいる男 [PAL:2]いりえで[N]変な男 にげたの見たらしい[N]変な男きっと 神樣の名前かたる[N]悪いやつ![END],"A guy at the inn 
+7CEE3,7CA1F,[DEF]A guy at the inn [PAL:2][N]saw a strange man[N]running to the bay[PAL:0].[N]A bad man![END],[DEF]宿屋の前にいる男 [PAL:2]いりえで[N]変な男 にげたの見たらしい[N]変な男きっと 神様の名前かたる[N]悪いやつ![END],"A guy at the inn 
 saw a strange man
 running to the bay.
 A bad man!","宿屋の前にいる男 いりえで
 変な男 にげたの見たらしい
-変な男きっと 神樣の名前かたる
+変な男きっと 神様の名前かたる
 悪いやつ!",,
-7CF27,7CA62,[DEF]The village has had[N]no rain for a long time.[N]The village is parched.[N]We are all thirsty.[END],[DEF]村ずっと 雨ふらない[N]村 からから[N]おれたちも からから˳[END],"The village has had
+7CF27,7CA62,[DEF]The village has had[N]no rain for a long time.[N]The village is parched.[N]We are all thirsty.[END],[DEF]村ずっと 雨ふらない[N]村 からから[N]おれたちも からから。[END],"The village has had
 no rain for a long time.
 The village is parched.
 We are all thirsty.","村ずっと 雨ふらない
 村 からから
-おれたちも からから˳",,
+おれたちも からから。",,

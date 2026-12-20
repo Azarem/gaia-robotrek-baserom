@@ -4,7 +4,7 @@ HERONAM, this way.
 Hurry!","おとうさん:
 HERONAM こっちだ
 いそいでくれ!",,
-ADEE9,8BDF9,"[DEF][TPL:2][NAM:0], are you OK?[N][PAU:1E]I will destroy the[N]Laser in this room.[FIN]You push the[N][PAL:2]Waterway Drain Switch[PAL:0][N]in the ↓ room.[FIN]The path to the[N][PAL:2]Tower[PAL:0] where Blackmore[N]is lies there.[END]",[DEF][PAL:2]おとうさん:[N][PAL:0][NAM:0] いいか[N][PAU:1E]とうさんは この部屋にある[N]レーザーを はかいする[FIN]おまえは この↓の部屋にある[N][PAL:2]水路の水をぬくスイッチ[PAL:0]を[N]おすんだ[FIN]ブラックモアたちがいる[N][PAL:2]司令塔[PAL:0]への道は[N]その 水路の下にあるんだ˳[END],"Akihabara:
+ADEE9,8BDF9,"[DEF][TPL:2][NAM:0], are you OK?[N][PAU:1E]I will destroy the[N]Laser in this room.[FIN]You push the[N][PAL:2]Waterway Drain Switch[PAL:0][N]in the ↓ room.[FIN]The path to the[N][PAL:2]Tower[PAL:0] where Blackmore[N]is lies there.[END]",[DEF][PAL:2]おとうさん:[N][PAL:0][NAM:0] いいか[N][PAU:1E]とうさんは この部屋にある[N]レーザーを はかいする[FIN]おまえは この↓の部屋にある[N][PAL:2]水路の水をぬくスイッチ[PAL:0]を[N]おすんだ[FIN]ブラックモアたちがいる[N][PAL:2]司令塔[PAL:0]への道は[N]その 水路の下にあるんだ。[END],"Akihabara:
 HERONAM, are you OK?
 I will destroy the
 Laser in this room.
@@ -26,9 +26,9 @@ HERONAM いいか
 
 ブラックモアたちがいる
 司令塔への道は
-その 水路の下にあるんだ˳",,
-ADF7E,8BE89,[DEF][TPL:2][NAM:0].[N][PAU:3C]I'm counting on you.[END],[DEF][PAL:2]おとうさん:[N][PAL:0][NAM:0][N][PAU:3C]しっかり たのんだぞ˳[END],"Akihabara:
+その 水路の下にあるんだ。",,
+ADF7E,8BE89,[DEF][TPL:2][NAM:0].[N][PAU:3C]I'm counting on you.[END],[DEF][PAL:2]おとうさん:[N][PAL:0][NAM:0][N][PAU:3C]しっかり たのんだぞ。[END],"Akihabara:
 HERONAM.
 I'm counting on you.","おとうさん:
 HERONAM
-しっかり たのんだぞ˳",,
+しっかり たのんだぞ。",,

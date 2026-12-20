@@ -1,8 +1,8 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-AB98C,AB8A7,"[DEF][TPL:C]Hey[PAU:1E], where are you going?[N][PAU:14]Rask would be in a house![N]Take me there![END]",[DEF][TPL:C]おい[PAU:1E] どこへ行くのか?[N][PAU:14]ラスク樣は 民家にいるはずだろう[N]しっかり 案内しろ![END],"Napoleon:
+AB98C,AB8A7,"[DEF][TPL:C]Hey[PAU:1E], where are you going?[N][PAU:14]Rask would be in a house![N]Take me there![END]",[DEF][TPL:C]おい[PAU:1E] どこへ行くのか?[N][PAU:14]ラスク様は 民家にいるはずだろう[N]しっかり 案内しろ![END],"Napoleon:
 Hey, where are you going?
 Rask would be in a house!
 Take me there!","ナポレオン:
 おい どこへ行くのか?
-ラスク樣は 民家にいるはずだろう
+ラスク様は 民家にいるはずだろう
 しっかり 案内しろ!",,

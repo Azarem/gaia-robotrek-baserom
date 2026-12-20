@@ -1,49 +1,49 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-5DE7A,5DB10,"[DEF][TPL:B]The Mayor is a busy man.[N]If you want to talk[N]to him, keep it short.[END]",[DEF][TPL:B]町長は いそがしい方なの[N]お話があるのなら[N]かんたんにね ぼうや˳[END],"Rose:
+5DE7A,5DB10,"[DEF][TPL:B]The Mayor is a busy man.[N]If you want to talk[N]to him, keep it short.[END]",[DEF][TPL:B]町長は いそがしい方なの[N]お話があるのなら[N]かんたんにね ぼうや。[END],"Rose:
 The Mayor is a busy man.
 If you want to talk
 to him, keep it short.","ローズ:
 町長は いそがしい方なの
 お話があるのなら
-かんたんにね ぼうや˳",,
-5DEB3,5DB39,"[DEF][TPL:B]Don't be naughty.[N]The Mayor hates dogs,[N]put the dog outside.[END]",[DEF][TPL:B]いたずらはだめよ ぼうや[N]町長は 犬が おきらいなの[N]犬を 外へ出してらっしゃいな˳[END],"Rose:
+かんたんにね ぼうや。",,
+5DEB3,5DB39,"[DEF][TPL:B]Don't be naughty.[N]The Mayor hates dogs,[N]put the dog outside.[END]",[DEF][TPL:B]いたずらはだめよ ぼうや[N]町長は 犬が おきらいなの[N]犬を 外へ出してらっしゃいな。[END],"Rose:
 Don't be naughty.
 The Mayor hates dogs,
 put the dog outside.","ローズ:
 いたずらはだめよ ぼうや
 町長は 犬が おきらいなの
-犬を 外へ出してらっしゃいな˳",,
-5DEE5,5DB6D,[DEF][TPL:B]You again?[N]Don't bother people when[N]they're trying to work.[END],[DEF][TPL:B]また あなたなの?[N]あまり 大人の仕事の[N]じゃまをしてはいけなくてよ˳[END],"Rose:
+犬を 外へ出してらっしゃいな。",,
+5DEE5,5DB6D,[DEF][TPL:B]You again?[N]Don't bother people when[N]they're trying to work.[END],[DEF][TPL:B]また あなたなの?[N]あまり 大人の仕事の[N]じゃまをしてはいけなくてよ。[END],"Rose:
 You again?
 Don't bother people when
 they're trying to work.","ローズ:
 また あなたなの?
 あまり 大人の仕事の
-じゃまをしてはいけなくてよ˳",,
-5DF0C,5DB98,"[DEF][TPL:B]What have you been doing?[N][PAU:1E]Oh...[N][PAU:1E]That's great, [PAU:1E]kid.[END]",[DEF][TPL:B]何をしてたのかですって?[N][PAU:1E]ふふふ···[N][PAU:1E]とってもいいことよ [PAU:1E]ぼうや˳[END],"Rose:
+じゃまをしてはいけなくてよ。",,
+5DF0C,5DB98,"[DEF][TPL:B]What have you been doing?[N][PAU:1E]Oh...[N][PAU:1E]That's great, [PAU:1E]kid.[END]",[DEF][TPL:B]何をしてたのかですって?[N][PAU:1E]ふふふ・・・[N][PAU:1E]とってもいいことよ [PAU:1E]ぼうや。[END],"Rose:
 What have you been doing?
 Oh...
 That's great, kid.","ローズ:
 何をしてたのかですって?
-ふふふ···
-とってもいいことよ ぼうや˳",,
-5DF38,5DBC5,[DEF][TPL:B]Hmmm... A goofy-faced[N]little mouse[END],[DEF][TPL:B]ふんっ まぬけな顔をした[N]ネズミだこと˳[END],"Rose:
+ふふふ・・・
+とってもいいことよ ぼうや。",,
+5DF38,5DBC5,[DEF][TPL:B]Hmmm... A goofy-faced[N]little mouse[END],[DEF][TPL:B]ふんっ まぬけな顔をした[N]ネズミだこと。[END],"Rose:
 Hmmm... A goofy-faced
 little mouse","ローズ:
 ふんっ まぬけな顔をした
-ネズミだこと˳",,
-5E0D2,5DD5A,[DF2][DLY:4][TPL:9]..........[DLY:0][END],[DF2][DLY:4][TPL:9]················[DLY:0][END],"Mayor:
+ネズミだこと。",,
+5E0D2,5DD5A,[DF2][DLY:4][TPL:9]..........[DLY:0][END],[DF2][DLY:4][TPL:9]・・・・・・・・・・・・・・・・[DLY:0][END],"Mayor:
 ..........","町長:
-················",,
-5E0E4,5DD72,[DF2][DLY:1][TPL:9]What...[PAU:1E]What is it...[N][PAU:1E]Uhmmm...[DLY:0][END],[DF2][DLY:1][TPL:9]いや···[PAU:1E]これは [PAU:1E]あの···[DLY:0][END],"Mayor:
+・・・・・・・・・・・・・・・・",,
+5E0E4,5DD72,[DF2][DLY:1][TPL:9]What...[PAU:1E]What is it...[N][PAU:1E]Uhmmm...[DLY:0][END],[DF2][DLY:1][TPL:9]いや・・・[PAU:1E]これは [PAU:1E]あの・・・[DLY:0][END],"Mayor:
 What...What is it...
 Uhmmm...","町長:
-いや···これは あの···",,
-5E10A,5DD8C,"[DF2][DLY:1][TPL:9]Sure is hot today,[N]isn't it... Ha ha ha...[END]",[DF2][DLY:1][TPL:9]いやあ 今日はとっても[N]あついねえ わはははは˳[END],"Mayor:
+いや・・・これは あの・・・",,
+5E10A,5DD8C,"[DF2][DLY:1][TPL:9]Sure is hot today,[N]isn't it... Ha ha ha...[END]",[DF2][DLY:1][TPL:9]いやあ 今日はとっても[N]あついねえ わはははは。[END],"Mayor:
 Sure is hot today,
 isn't it... Ha ha ha...","町長:
 いやあ 今日はとっても
-あついねえ わはははは˳",,
+あついねえ わはははは。",,
 5E13A,5DDAC,[DF2][TPL:9]You did a really[N]good job this time.[N]Keep it up.[FIN]This is a token of[N]gratitude from the[N]town. Please accept it.[FIN] [NAM:0] received[N][PAL:2] 1000 GP[PAL:0]!,[DF2][TPL:9]いやあ このたびは[N]大変なかつやくだったね[N]今後も よろしくたのむよ[FIN]これは 町からの[N]感謝の 気持ちだ[N]うけとってくれたまえ[FIN] [NAM:0]は[N][PAL:2] 1000トロン[PAL:0]を もらった!,"Mayor:
 You did a really
 good job this time.
@@ -65,13 +65,13 @@ town. Please accept it.
 
  HERONAMは
  1000トロンを もらった!",,
-5E1B2,5DE13,[DF2][TPL:9]I've been expecting you[N]for a long time now.[N]Wah hah hah.[END],[DF2][TPL:9]いや 私は最初から君に[N]期待しておったよ[N]わっはっはっ˳[END],"Mayor:
+5E1B2,5DE13,[DF2][TPL:9]I've been expecting you[N]for a long time now.[N]Wah hah hah.[END],[DF2][TPL:9]いや 私は最初から君に[N]期待しておったよ[N]わっはっはっ。[END],"Mayor:
 I've been expecting you
 for a long time now.
 Wah hah hah.","町長:
 いや 私は最初から君に
 期待しておったよ
-わっはっはっ˳",,
+わっはっはっ。",,
 5E1E1,5DE39,"[DF2][TPL:9]I'm taking care[N]of communications with[N]the townspeople.[FIN]I'm trying to find the[N]time to talk to young[N]people like you.[N]Cough! Cough![FIN]Now you're a resident[N]of Rococo. Use your youth[N]for the world, humanity,[N]and the town.[FIN]This man here,[PAL:2] Dr.Einst[PAL:0],[N]is a famous inventor.[FIN]Rumors of Hackers[N]continue, so he's come[N]to help out.[FIN][JMP:&string_05E2EF+M]",[DF2][TPL:9]いやあ 私は町民との[N]コミュニケーションを[N]大切にしているからね[FIN]ぼうやのような小さな町民とも[N]スケジュールの間をぬって[N]話す機会を もうけているんだよ[N]わははははは[FIN]君も 今日からこのロココ町の[N]住人というわけだ[N]世のため 人のため 町のために[N]若い力を 使ってくれたまえ[FIN]こちらにいる[PAL:2]ペッパーさん[PAL:0]は[N]有名な発明家なんだそうだ[N]ハッカーのうわさを聞きつけて[N]力を貸しに きてくださったんだ[FIN][JMP:&string_05DF31+M],"Mayor:
 I'm taking care
 of communications with
@@ -115,14 +115,14 @@ to help out.
 力を貸しに きてくださったんだ
 
 ",,
-5E2EF,5DF31,[DF2][TPL:9][::]I hope you grow up to be[N]as great as Dr.Einst.[N]Ha ha ha.[END],[DF2][TPL:9][::]ぼうやも ペッパーさんのような[N]りっぱな おとなになりなさいよ[N]はっはっはっはっ˳[END],"Mayor:
+5E2EF,5DF31,[DF2][TPL:9][::]I hope you grow up to be[N]as great as Dr.Einst.[N]Ha ha ha.[END],[DF2][TPL:9][::]ぼうやも ペッパーさんのような[N]りっぱな おとなになりなさいよ[N]はっはっはっはっ。[END],"Mayor:
 I hope you grow up to be
 as great as Dr.Einst.
 Ha ha ha.","町長:
 ぼうやも ペッパーさんのような
 りっぱな おとなになりなさいよ
-はっはっはっはっ˳",,
-5E325,5DF60,[DF2][TPL:9]Talk to[N][PAL:2]Dr.Einst[PAL:0] over there.[N]He's a famous inventor.[FIN]Hacker rumors continue.[N]He said he'd help[N]against the Hackers.[N]We're very thankful.[END],[DF2][TPL:9]こちらの方は[N][PAL:2]ペッパー[PAL:0]さんとおっしゃって[N]有名な 発明家だそうだ[FIN]ハッカーのうわさを聞きつけて[N]ハッカー退治に[N]協力してくださると言うんだ[N]いやー ありがたいことだねえ˳[END],"Mayor:
+はっはっはっはっ。",,
+5E325,5DF60,[DF2][TPL:9]Talk to[N][PAL:2]Dr.Einst[PAL:0] over there.[N]He's a famous inventor.[FIN]Hacker rumors continue.[N]He said he'd help[N]against the Hackers.[N]We're very thankful.[END],[DF2][TPL:9]こちらの方は[N][PAL:2]ペッパー[PAL:0]さんとおっしゃって[N]有名な 発明家だそうだ[FIN]ハッカーのうわさを聞きつけて[N]ハッカー退治に[N]協力してくださると言うんだ[N]いやー ありがたいことだねえ。[END],"Mayor:
 Talk to
 Dr.Einst over there.
 He's a famous inventor.
@@ -138,14 +138,14 @@ We're very thankful.","町長:
 ハッカーのうわさを聞きつけて
 ハッカー退治に
 協力してくださると言うんだ
-いやー ありがたいことだねえ˳",,
-5E393,5DFD1,[DF2][TPL:9]You should grow up[N]to be a great inventor[N]like Dr.Einst.[END],[DF2][TPL:9]君も ペッパーさんのような[N]りっぱな 発明家に[N]なれるといいもんだねえ˳[END],"Mayor:
+いやー ありがたいことだねえ。",,
+5E393,5DFD1,[DF2][TPL:9]You should grow up[N]to be a great inventor[N]like Dr.Einst.[END],[DF2][TPL:9]君も ペッパーさんのような[N]りっぱな 発明家に[N]なれるといいもんだねえ。[END],"Mayor:
 You should grow up
 to be a great inventor
 like Dr.Einst.","町長:
 君も ペッパーさんのような
 りっぱな 発明家に
-なれるといいもんだねえ˳",,
+なれるといいもんだねえ。",,
 5E3C1,5DFFF,"[DF2][TPL:9]Einst isn't here any more,[N]kid.[FIN]He heard some kids[N]were trapped in a cave,[N]he went to see if[N]he could help.[FIN][JMP:&string_05E41B+M]",[DF2][TPL:9]ペッパーさんなら[N]もう ここにはいないよ[N]ぼうや[FIN]あの方は 河原のどうくつに[N]子供が とじこめられたと聞いて[N]ご自分の発明品で 救出に[N]協力してくださると言うんだ[FIN][JMP:&string_05E069+M],"Mayor:
 Einst isn't here any more,
 kid.
@@ -166,12 +166,12 @@ he could help.
 協力してくださると言うんだ
 
 ",,
-5E41B,5E069,[DF2][TPL:9][::]He really is as great an[N]inventor as they say he is.[END],[DF2][TPL:9][::]いやあ まったく[N]あの方は うわさどおりの[N]りっぱな 発明家だよ˳[END],"Mayor:
+5E41B,5E069,[DF2][TPL:9][::]He really is as great an[N]inventor as they say he is.[END],[DF2][TPL:9][::]いやあ まったく[N]あの方は うわさどおりの[N]りっぱな 発明家だよ。[END],"Mayor:
 He really is as great an
 inventor as they say he is.","町長:
 いやあ まったく
 あの方は うわさどおりの
-りっぱな 発明家だよ˳",,
+りっぱな 発明家だよ。",,
 5E440,5E092,"[DEF][TPL:9]What is it, kid?[N][PAU:1E]Einst?[N][PAU:1E]I don't know him![FIN]I paid him a high salary,[N]but he didn't work![N][PAU:1E]I was against relying on[N]him from the beginning![END]",[DEF][TPL:9]なんだね ぼうや[N][PAU:1E]ペッパー?[N][PAU:1E]あんな男のことは 知らん![FIN]高い仕事料をはらったのに[N]ロクに はたらきもせんで![N][PAU:1E]私は あんな男にまかせるのは[N]はじめから 反対だったんだ![END],"Mayor:
 What is it, kid?
 Einst?
@@ -189,18 +189,18 @@ him from the beginning!","町長:
 ロクに はたらきもせんで!
 私は あんな男にまかせるのは
 はじめから 反対だったんだ!",,
-5E4B0,5E0FF,"[DF2][TPL:9][DLY:9]...D..d..[PAU:1E][DLY:1]Dog![N][PAU:1E]Hey, you![N]Put that animal outside![END]",[DF2][TPL:9][DLY:9]···いっ·[PAU:1E][DLY:1]いぬっ![N][PAU:1E]きっ·きっ·きみっ![N]その生き物を 外に出してくれっ![END],"Mayor:
+5E4B0,5E0FF,"[DF2][TPL:9][DLY:9]...D..d..[PAU:1E][DLY:1]Dog![N][PAU:1E]Hey, you![N]Put that animal outside![END]",[DF2][TPL:9][DLY:9]・・・いっ・[PAU:1E][DLY:1]いぬっ![N][PAU:1E]きっ・きっ・きみっ![N]その生き物を 外に出してくれっ![END],"Mayor:
 ...D..d..Dog!
 Hey, you!
 Put that animal outside!","町長:
-···いっ·いぬっ!
-きっ·きっ·きみっ!
+・・・いっ・いぬっ!
+きっ・きっ・きみっ!
 その生き物を 外に出してくれっ!",,
-5E4E6,5E135,[DEF][TPL:9]...What? A mouse in a[N]place like this? My image[N]is destroyed![END],[DEF][TPL:9]···なんで こんな所に[N]ネズミがいるんだっ?![N]クリーンなイメージがだいなしだっ![END],"Mayor:
+5E4E6,5E135,[DEF][TPL:9]...What? A mouse in a[N]place like this? My image[N]is destroyed![END],[DEF][TPL:9]・・・なんで こんな所に[N]ネズミがいるんだっ?![N]クリーンなイメージがだいなしだっ![END],"Mayor:
 ...What? A mouse in a
 place like this? My image
 is destroyed!","町長:
-···なんで こんな所に
+・・・なんで こんな所に
 ネズミがいるんだっ?!
 クリーンなイメージがだいなしだっ!",,
 5E518,5E16A,[DEF][TPL:9]What? Where is Rose?[N]I don't know! She[N]disappeared somewhere![END],[DEF][TPL:9]え?ローズはどこにいるかだと?[N]知らん![N]どこかに消えてしまったよ![END],"Mayor:
@@ -210,14 +210,14 @@ disappeared somewhere!","町長:
 え?ローズはどこにいるかだと?
 知らん!
 どこかに消えてしまったよ!",,
-5E54D,5E194,"[DEF][TPL:9]When a woman likes a[N]man, it can be a scary[N]thing! Remember that![END]",[DEF][TPL:9]まったく 女は男をまどわせる[N]おそろしい 生き物だよ[N]君も よくおぼえておきたまえよ˳[END],"Mayor:
+5E54D,5E194,"[DEF][TPL:9]When a woman likes a[N]man, it can be a scary[N]thing! Remember that![END]",[DEF][TPL:9]まったく 女は男をまどわせる[N]おそろしい 生き物だよ[N]君も よくおぼえておきたまえよ。[END],"Mayor:
 When a woman likes a
 man, it can be a scary
 thing! Remember that!","町長:
 まったく 女は男をまどわせる
 おそろしい 生き物だよ
-君も よくおぼえておきたまえよ˳",,
-5E60B,5E246,"[DEF][TPL:9]Oh, it's you.[N]Stone?[PAU:1E] What stone?[FIN]Listen, I'm busy.[N]If you have business,[N]come again.[END]",[DEF][TPL:9]なんだね 君は[N]石?[PAU:1E]なんのことかね?[FIN]すまんが 今いそがしいんでね[N]用があるなら またにしてくれ˳[END],"Mayor:
+君も よくおぼえておきたまえよ。",,
+5E60B,5E246,"[DEF][TPL:9]Oh, it's you.[N]Stone?[PAU:1E] What stone?[FIN]Listen, I'm busy.[N]If you have business,[N]come again.[END]",[DEF][TPL:9]なんだね 君は[N]石?[PAU:1E]なんのことかね?[FIN]すまんが 今いそがしいんでね[N]用があるなら またにしてくれ。[END],"Mayor:
 Oh, it's you.
 Stone? What stone?
 
@@ -228,7 +228,7 @@ come again.","町長:
 石?なんのことかね?
 
 すまんが 今いそがしいんでね
-用があるなら またにしてくれ˳",,
+用があるなら またにしてくれ。",,
 5E653,5E281,"[DEF][TPL:9]I'm busy too, but if it's[N]an investigation...[N][PAU:1E]What do you want to know?[END]",[DEF][TPL:9]私もいそがしい身なのだが[N]取材とあれば 仕方ない[N][PAU:1E]さて 何が聞きたいのかな?[END],"Mayor:
 I'm busy too, but if it's
 an investigation...
@@ -236,7 +236,7 @@ What do you want to know?","町長:
 私もいそがしい身なのだが
 取材とあれば 仕方ない
 さて 何が聞きたいのかな?",,
-5E694,5E2B5,"[DEF][TPL:9]Well,[FIN]what a cute dog.[N]But you shouldn't bring[N]a dog in where people[N]are trying to work.[FIN][TPL:4]Wa-a-a-it![N][PAU:3C]Mayor! When did you get[N]over hating dogs?![FIN]Before, if you were even[N]close to a dog, you would[N]let out a shriek! So[N]what's going on now?![FIN][TPL:9]Well... [PAU:1E]I... [PAU:1E]Uhmmm...[N][DLY:9]See...[FIN]......[DLY:1]Hmmm...[N][DLY:0]I guess I might as well[N]come clean. I'm not[N]really the Mayor.[FIN]I'm actually [N][PAL:3]Hacker Vice-Commander[N]and Rose's biggest fan[PAL:0]![FIN]Since you know who I[N]am, I'm afraid I can't[N]let you go.[FIN][N]I'll take your life,[N]in the name of Rose![END]",[DEF][TPL:9]おや[PAU:1E] かわいい犬だね[N]でも君 大人の仕事場に[N]犬を 持ってきてはいけないよ[FIN][TPL:4]ちょっと まったーっ![N][PAU:3C]町長っ!いつから犬ぎらいが[N]なおったんですかっ!?[FIN]前は 犬がそばにいるだけでも[N]ひめいをあげてましたよね![N]これは いったい[N]どういうことなんですかっ!![FIN][TPL:9]いや···[PAU:1E]あの···[PAU:1E]その···[N][DLY:9]これは········[FIN]······[DLY:1]ふんっ[N][DLY:0]ばれたとあっちゃあ 仕方ない[N]いかにも おれさまは[N]にせの町長さ[FIN]その正体は [PAL:3]ハッカー副司令官[N]ローズ樣の しんえい隊[PAL:0]さ![N]正体を知られたからにゃあ[N]だまって帰すわけには いかないな[FIN][N]我らの心のささえ ローズ樣のため[N]お命ちょうだいするぜ![END],"Mayor:
+5E694,5E2B5,"[DEF][TPL:9]Well,[FIN]what a cute dog.[N]But you shouldn't bring[N]a dog in where people[N]are trying to work.[FIN][TPL:4]Wa-a-a-it![N][PAU:3C]Mayor! When did you get[N]over hating dogs?![FIN]Before, if you were even[N]close to a dog, you would[N]let out a shriek! So[N]what's going on now?![FIN][TPL:9]Well... [PAU:1E]I... [PAU:1E]Uhmmm...[N][DLY:9]See...[FIN]......[DLY:1]Hmmm...[N][DLY:0]I guess I might as well[N]come clean. I'm not[N]really the Mayor.[FIN]I'm actually [N][PAL:3]Hacker Vice-Commander[N]and Rose's biggest fan[PAL:0]![FIN]Since you know who I[N]am, I'm afraid I can't[N]let you go.[FIN][N]I'll take your life,[N]in the name of Rose![END]",[DEF][TPL:9]おや[PAU:1E] かわいい犬だね[N]でも君 大人の仕事場に[N]犬を 持ってきてはいけないよ[FIN][TPL:4]ちょっと まったーっ![N][PAU:3C]町長っ!いつから犬ぎらいが[N]なおったんですかっ!?[FIN]前は 犬がそばにいるだけでも[N]ひめいをあげてましたよね![N]これは いったい[N]どういうことなんですかっ!![FIN][TPL:9]いや・・・[PAU:1E]あの・・・[PAU:1E]その・・・[N][DLY:9]これは・・・・・・・・[FIN]・・・・・・[DLY:1]ふんっ[N][DLY:0]ばれたとあっちゃあ 仕方ない[N]いかにも おれさまは[N]にせの町長さ[FIN]その正体は [PAL:3]ハッカー副司令官[N]ローズ様の しんえい隊[PAL:0]さ![N]正体を知られたからにゃあ[N]だまって帰すわけには いかないな[FIN][N]我らの心のささえ ローズ様のため[N]お命ちょうだいするぜ![END],"Mayor:
 Well,
 
 what a cute dog.
@@ -289,30 +289,30 @@ in the name of Rose!","町長:
 どういうことなんですかっ!!
 
 町長:
-いや···あの···その···
-これは········
+いや・・・あの・・・その・・・
+これは・・・・・・・・
 
-······ふんっ
+・・・・・・ふんっ
 ばれたとあっちゃあ 仕方ない
 いかにも おれさまは
 にせの町長さ
 
 その正体は ハッカー副司令官
-ローズ樣の しんえい隊さ!
+ローズ様の しんえい隊さ!
 正体を知られたからにゃあ
 だまって帰すわけには いかないな
 
 
-我らの心のささえ ローズ樣のため
+我らの心のささえ ローズ様のため
 お命ちょうだいするぜ!",,
-5E83E,5E419,[DEF][TPL:9]If you'd gone quietly[N]I'd have let you go...[FIN]As you wish. This is[N]your last breath![END],[DEF][TPL:9]おとなしく このまま帰れば[N]命は 助けてやったものを···[FIN]ならば おのぞみどおり[N]その 息の根をとめてやる![END],"Mayor:
+5E83E,5E419,[DEF][TPL:9]If you'd gone quietly[N]I'd have let you go...[FIN]As you wish. This is[N]your last breath![END],[DEF][TPL:9]おとなしく このまま帰れば[N]命は 助けてやったものを・・・[FIN]ならば おのぞみどおり[N]その 息の根をとめてやる![END],"Mayor:
 If you'd gone quietly
 I'd have let you go...
 
 As you wish. This is
 your last breath!","町長:
 おとなしく このまま帰れば
-命は 助けてやったものを···
+命は 助けてやったものを・・・
 
 ならば おのぞみどおり
 その 息の根をとめてやる!",,
@@ -323,7 +323,7 @@ your last breath!","町長:
  あさ:ローズくんと朝食
  ひる:接待ゴルフ
  よる:クラブで接待",,
-5E931,5E4FF,[DEF][PAL:2][N] Mayor's Schedule Today[FIN]AM    : Rococo Social[N]        Meeting[N]Lunch : Development Conf.[N]PM    : Mufufu Club[PAL:0][END],[DEF][PAL:2]町長の 本日のスケジュール[N] あさ:ロココ町親ぼく会出席[N] ひる:ロココ町発展会誄出席[N] よる:ムフフクラブ出席[PAL:0][END],"
+5E931,5E4FF,[DEF][PAL:2][N] Mayor's Schedule Today[FIN]AM    : Rococo Social[N]        Meeting[N]Lunch : Development Conf.[N]PM    : Mufufu Club[PAL:0][END],[DEF][PAL:2]町長の 本日のスケジュール[N] あさ:ロココ町親ぼく会出席[N] ひる:ロココ町発展会議出席[N] よる:ムフフクラブ出席[PAL:0][END],"
  Mayor's Schedule Today
 
 AM    : Rococo Social
@@ -331,16 +331,16 @@ AM    : Rococo Social
 Lunch : Development Conf.
 PM    : Mufufu Club","町長の 本日のスケジュール
  あさ:ロココ町親ぼく会出席
- ひる:ロココ町発展会誄出席
+ ひる:ロココ町発展会議出席
  よる:ムフフクラブ出席",,
 5E998,5E557,[DEF] [NAM:0] found the [PAL:2]Key[PAL:0]![N],[DEF] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 見つけた!," HERONAM found the Key!
 "," HERONAMは
  カギを 見つけた!",,
-5E9AB,5E56F,[DEF] [NAM:0] found the [PAL:2]Key[PAL:0]![N] Your inventory's full.[END],[DEF] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 見つけた![N] だが もちものがいっぱいだ˳[END]," HERONAM found the Key!
+5E9AB,5E56F,[DEF] [NAM:0] found the [PAL:2]Key[PAL:0]![N] Your inventory's full.[END],[DEF] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 見つけた![N] だが もちものがいっぱいだ。[END]," HERONAM found the Key!
  Your inventory's full."," HERONAMは
  カギを 見つけた!
- だが もちものがいっぱいだ˳",,
-5E9FF,5E5CE,"[DEF][TPL:5]Yes, [FIN][PAU:1E]I'm the greatest inventor[N]in the world.[N][PAL:2]Dr.Einst[PAL:0], at your service![FIN]You're an inventor, too?[N]Our age and interests[N]are so different, we[N]can't even talk.[FIN]You want me to teach you?[N][PAU:14]That's pointless. There's[N]nothing I can teach[N]a kid like you.[END]",[DEF][TPL:5]そう [PAU:1E]この私こそが[N]今世紀が生んだ 天才発明家[N][PAL:2]ペッパー博士[PAL:0]だ[FIN]お前も 発明家だと?[N]かっかっ お前と私では[N]格も 品位も ちがうのだよ[N]話にならんな[FIN]私に 教えをこいたいのか?[N][PAU:14]かっかっかっ 無理だ無理だ[N]お前のような 子供に[N]教えることなど 何もないっ˳[END],"Dr.Einst:
+ だが もちものがいっぱいだ。",,
+5E9FF,5E5CE,"[DEF][TPL:5]Yes, [FIN][PAU:1E]I'm the greatest inventor[N]in the world.[N][PAL:2]Dr.Einst[PAL:0], at your service![FIN]You're an inventor, too?[N]Our age and interests[N]are so different, we[N]can't even talk.[FIN]You want me to teach you?[N][PAU:14]That's pointless. There's[N]nothing I can teach[N]a kid like you.[END]",[DEF][TPL:5]そう [PAU:1E]この私こそが[N]今世紀が生んだ 天才発明家[N][PAL:2]ペッパー博士[PAL:0]だ[FIN]お前も 発明家だと?[N]かっかっ お前と私では[N]格も 品位も ちがうのだよ[N]話にならんな[FIN]私に 教えをこいたいのか?[N][PAU:14]かっかっかっ 無理だ無理だ[N]お前のような 子供に[N]教えることなど 何もないっ。[END],"Dr.Einst:
 Yes, 
 
 I'm the greatest inventor
@@ -368,14 +368,14 @@ a kid like you.","ペッパー:
 私に 教えをこいたいのか?
 かっかっかっ 無理だ無理だ
 お前のような 子供に
-教えることなど 何もないっ˳",,
-5EACD,5E67E,[DEF][TPL:5]Your invention is a[N]waste of materials.[N]I have a better way.[END],[DEF][TPL:5]お前の発明など[N]資源のムダ使いがせきの山だ[N]しょせんは 才能のちがいだよ˳[END],"Dr.Einst:
+教えることなど 何もないっ。",,
+5EACD,5E67E,[DEF][TPL:5]Your invention is a[N]waste of materials.[N]I have a better way.[END],[DEF][TPL:5]お前の発明など[N]資源のムダ使いがせきの山だ[N]しょせんは 才能のちがいだよ。[END],"Dr.Einst:
 Your invention is a
 waste of materials.
 I have a better way.","ペッパー:
 お前の発明など
 資源のムダ使いがせきの山だ
-しょせんは 才能のちがいだよ˳",,
+しょせんは 才能のちがいだよ。",,
 5EB7C,5E72F,"[DEF][TPL:4][NAM:0], ready?[N]Let's take the dog in[N]and talk to the Mayor.[FIN]If he's the real Mayor[N]he'll make quite[N]a fuss when the dog[N]comes near![END]",[DEF][TPL:4][NAM:0] いい?[N]犬をつれて 町長に[N]話しかけるのよ[FIN]いつもの 町長なら[N]犬が ちかづいただけで[N]大さわぎするはずよ[N]しっかり たのんだわねっ!![END],"Mint:
 HERONAM, ready?
 Let's take the dog in
@@ -400,11 +400,11 @@ Go for it, HERONAM!","ミント:
 もうっ どうしたのよ?!
 男の子でしょ?!
 がんばってよ HERONAM!",,
-5EC05,5E7A8,[DEF][TPL:4]Wait... What's[N]happened to the dog?![N]Don't tell me he's gone![END],[DEF][TPL:4]ち·ちょっとぉ···[N]犬はどうしたの!?犬よっ![N]犬がいないと話にならないでしょ![END],"Mint:
+5EC05,5E7A8,[DEF][TPL:4]Wait... What's[N]happened to the dog?![N]Don't tell me he's gone![END],[DEF][TPL:4]ち・ちょっとぉ・・・[N]犬はどうしたの!?犬よっ![N]犬がいないと話にならないでしょ![END],"Mint:
 Wait... What's
 happened to the dog?!
 Don't tell me he's gone!","ミント:
-ち·ちょっとぉ···
+ち・ちょっとぉ・・・
 犬はどうしたの!?犬よっ!
 犬がいないと話にならないでしょ!",,
 5EC33,5E7D9,[DFT][TPL:4][DLY:1]We did it!! A scoop![N][DLY:0]This won't do![N]I must write an article![END],[DFT][TPL:4][DLY:1]やったわ!特ダネよっ![N][DLY:0]こうしちゃいられないわっ![N]すぐに 記事を書かなくっちゃ![END],"Mint:
@@ -414,14 +414,14 @@ I must write an article!","ミント:
 やったわ!特ダネよっ!
 こうしちゃいられないわっ!
 すぐに 記事を書かなくっちゃ!",,
-5EC6B,5E810,"[DEF]Wha...What's a mouse[N]doing here!![N]This is important,[N]get out!![END]",[DEF]な·なんでこんな所に[N]ネズミがいるのよぉっ!![N]今 大事な所なんだから[N]あ·あっちに行ってよぉっ!![END],"Wha...What's a mouse
+5EC6B,5E810,"[DEF]Wha...What's a mouse[N]doing here!![N]This is important,[N]get out!![END]",[DEF]な・なんでこんな所に[N]ネズミがいるのよぉっ!![N]今 大事な所なんだから[N]あ・あっちに行ってよぉっ!![END],"Wha...What's a mouse
 doing here!!
 This is important,
-get out!!","な·なんでこんな所に
+get out!!","な・なんでこんな所に
 ネズミがいるのよぉっ!!
 今 大事な所なんだから
-あ·あっちに行ってよぉっ!!",,
-5ECEB,5E896,[DEF] [NAM:0] has found the[N][PAL:2] Old Album[PAL:0] in the drawer.[END],[DEF] [NAM:0]は[N] ひきだしの中から[N][PAL:2] 古びたアルバム[PAL:0]を 見つけた˳[END]," HERONAM has found the
+あ・あっちに行ってよぉっ!!",,
+5ECEB,5E896,[DEF] [NAM:0] has found the[N][PAL:2] Old Album[PAL:0] in the drawer.[END],[DEF] [NAM:0]は[N] ひきだしの中から[N][PAL:2] 古びたアルバム[PAL:0]を 見つけた。[END]," HERONAM has found the
  Old Album in the drawer."," HERONAMは
  ひきだしの中から
- 古びたアルバムを 見つけた˳",,
+ 古びたアルバムを 見つけた。",,

@@ -1,15 +1,15 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-783B7,78386,[DEF] [NAM:0] looks in the[N] mailbox.[N] There's nothing there.[END],[DEF] [NAM:0]は[N] ポストの中を のぞいた[N] だが何も入っていなかった˳[END]," HERONAM looks in the
+783B7,78386,[DEF] [NAM:0] looks in the[N] mailbox.[N] There's nothing there.[END],[DEF] [NAM:0]は[N] ポストの中を のぞいた[N] だが何も入っていなかった。[END]," HERONAM looks in the
  mailbox.
  There's nothing there."," HERONAMは
  ポストの中を のぞいた
- だが何も入っていなかった˳",,
+ だが何も入っていなかった。",,
 7853C,7850E,[DEF][TPL:6]Meow!![END],[DEF][TPL:6]にゃうっ!![END],"Kurogane:
 Meow!!","クロガネ:
 にゃうっ!!",,
-786C8,7869A,"[DEF][TPL:8]Hey, kid, wait![END]",[DEF][TPL:8]あ·そこの ぼうや[N]ちょっと まってよ![END],"Soldier:
+786C8,7869A,"[DEF][TPL:8]Hey, kid, wait![END]",[DEF][TPL:8]あ・そこの ぼうや[N]ちょっと まってよ![END],"Soldier:
 Hey, kid, wait!","戦闘員:
-あ·そこの ぼうや
+あ・そこの ぼうや
 ちょっと まってよ!",,
 786D8,786B2,"[DEF][TPL:8]Hey, kid. Are you the son[N]of Dr.Akihabara?[N]Come with me.[FIN]The Hacker boss said to[N]take you as a hostage[N]if the Doctor doesn't[N]cooperate.[PAU:3C] Grunt!![END]",[DEF][TPL:8]ねねね ぼうやさあ[N]アキハバラ博士の子でしょ?[N]いっしょに きてくれないかなあ?[FIN]博士が 協力してくれないなら[N]君を 人質にしろって[N]ハッカーの えらい人に言われてさ[N]悪く思わないでね [PAU:3C]せえのっ![END],"Soldier:
 Hey, kid. Are you the son
@@ -34,11 +34,11 @@ can't let you escape!","戦闘員:
 ざんねんだけど
 にがすわけには いかないよ
 おこられるの いやだもん!",,
-7876B,78753,[DEF][TPL:8]Oh [PAU:1E]great! Beaten by a kid![N]What will I tell the guys?[N]I'll never live this down![END],[DEF][TPL:8]ひ·[PAU:1E]ひーっ!子供だと思って[N]あまく見てましたあっ![N]でなおしてきまーーーーーすっ![END],"Soldier:
+7876B,78753,[DEF][TPL:8]Oh [PAU:1E]great! Beaten by a kid![N]What will I tell the guys?[N]I'll never live this down![END],[DEF][TPL:8]ひ・[PAU:1E]ひーっ!子供だと思って[N]あまく見てましたあっ![N]でなおしてきまーーーーーすっ![END],"Soldier:
 Oh great! Beaten by a kid!
 What will I tell the guys?
 I'll never live this down!","戦闘員:
-ひ·ひーっ!子供だと思って
+ひ・ひーっ!子供だと思って
 あまく見てましたあっ!
 でなおしてきまーーーーーすっ!",,
 787EB,787C5,[DEF] On the stone[N][PAL:2] Akihabara Family Tomb[N][PAL:0] is carved.[FIN] [NAM:0][N] tells the stone[N] all that's happened.[END],[DEF] お墓には[N][PAL:2] アキハバラ家先祖代々の墓[N][PAL:0] と 書かれている[FIN] [NAM:0]は[N] お墓に 今までのことを[N] 報告した[END]," On the stone
@@ -54,30 +54,30 @@ I'll never live this down!","戦闘員:
  HERONAMは
  お墓に 今までのことを
  報告した",,
-78839,7880E,[DEF] [NAM:0][N] inspected the[N] stone.[FIN][PAU:1E] There's a gap in the stone![END],[DEF] [NAM:0]は[N] お墓を よく調べてみた···[N][PAU:1E] よく見ると 石の間に[N] すきまがある![END]," HERONAM
+78839,7880E,[DEF] [NAM:0][N] inspected the[N] stone.[FIN][PAU:1E] There's a gap in the stone![END],[DEF] [NAM:0]は[N] お墓を よく調べてみた・・・[N][PAU:1E] よく見ると 石の間に[N] すきまがある![END]," HERONAM
  inspected the
  stone.
 
  There's a gap in the stone!"," HERONAMは
- お墓を よく調べてみた···
+ お墓を よく調べてみた・・・
  よく見ると 石の間に
  すきまがある!",,
-79759,796B9,[DEF][N] In the nest is[N] a small egg.[END],[DEF][N] す箱の中に[N] 小さな 卵が入っている˳[END],"
+79759,796B9,[DEF][N] In the nest is[N] a small egg.[END],[DEF][N] す箱の中に[N] 小さな 卵が入っている。[END],"
  In the nest is
  a small egg.","
  す箱の中に
- 小さな 卵が入っている˳",,
-79775,796D5,[DEF][N] A young bird is hatching.[END],[DEF][N] すの中に かわいいヒナが[N] かえっている˳[END],"
+ 小さな 卵が入っている。",,
+79775,796D5,[DEF][N] A young bird is hatching.[END],[DEF][N] すの中に かわいいヒナが[N] かえっている。[END],"
  A young bird is hatching.","
  すの中に かわいいヒナが
- かえっている˳",,
-7978E,796F1,[DEF][N] The baby bird[N] spreads its wings.[END],[DEF][N] ずいぶん大きくなったヒナが[N] つばさを パタパタさせている˳[END],"
+ かえっている。",,
+7978E,796F1,[DEF][N] The baby bird[N] spreads its wings.[END],[DEF][N] ずいぶん大きくなったヒナが[N] つばさを パタパタさせている。[END],"
  The baby bird
  spreads its wings.","
  ずいぶん大きくなったヒナが
- つばさを パタパタさせている˳",,
-797B1,79718,[DEF][N] Looks like the little[N] bird has left the nest.[END],[DEF][N] ヒナは もう[N] すだってしまったらしい˳[END],"
+ つばさを パタパタさせている。",,
+797B1,79718,[DEF][N] Looks like the little[N] bird has left the nest.[END],[DEF][N] ヒナは もう[N] すだってしまったらしい。[END],"
  Looks like the little
  bird has left the nest.","
  ヒナは もう
- すだってしまったらしい˳",,
+ すだってしまったらしい。",,

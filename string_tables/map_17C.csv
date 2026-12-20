@@ -6,7 +6,7 @@ Do it yourself!","コテツ:
 え?あとは どうするのかだと?
 知るかよっ
 自分で なんとかしろよ!",,
-CAF4A,ABDA1,"[DEF][TPL:8]Well, Kotetsu.[FIN]Haven't seen you in a[N]while.[N]Business must be bad.[FIN][TPL:3]You must be joking.[N]I was collecting lots[N]of stuff for you.[NXT]",[DEF][TPL:8]なんだ コテツか[N][PAU:1E]しばらく 顔を見なかったな[N]どこかで悪い商売していたんだろう˳[FIN][TPL:3]じょーだんじゃないですよ だんな[N]だんなのために いろいろと[N]いいものを 仕入れてたんですよ˳[NXT],"Soldier:
+CAF4A,ABDA1,"[DEF][TPL:8]Well, Kotetsu.[FIN]Haven't seen you in a[N]while.[N]Business must be bad.[FIN][TPL:3]You must be joking.[N]I was collecting lots[N]of stuff for you.[NXT]",[DEF][TPL:8]なんだ コテツか[N][PAU:1E]しばらく 顔を見なかったな[N]どこかで悪い商売していたんだろう。[FIN][TPL:3]じょーだんじゃないですよ だんな[N]だんなのために いろいろと[N]いいものを 仕入れてたんですよ。[NXT],"Soldier:
 Well, Kotetsu.
 
 Haven't seen you in a
@@ -19,13 +19,13 @@ I was collecting lots
 of stuff for you.","戦闘員:
 なんだ コテツか
 しばらく 顔を見なかったな
-どこかで悪い商売していたんだろう˳
+どこかで悪い商売していたんだろう。
 
 コテツ:
 じょーだんじゃないですよ だんな
 だんなのために いろいろと
-いいものを 仕入れてたんですよ˳",,
-CAFBB,ABE0C,"[DEF][TPL:8]...Huh?[N][PAU:1E]Who is it?[FIN][TPL:3]Oh...[PAU:14] Oh, no.[N][PAU:14]My protege...[N][PAU:14]Remember him well.[FIN]Anyway, [N]I brought good stuff![N]Your favorites.[N][PAL:3][PAU:14]Mu[PAU:14]fu[PAU:14]fu[PAU:14][PAL:0] too.[NXT]",[DEF][TPL:8]···ん?[N][PAU:1E]なんだ こいつは?[FIN][TPL:3]あ···[PAU:14]いや[N][PAU:14]そいつは オレの子分でして···[N][PAU:14]お見知りおきください[FIN]それより だんな![N]いい品が いろいろあるんですよ![N]だんなのお好きな[N][PAL:3][PAU:14]ム[PAU:14]フ[PAU:14]フ[PAU:14][PAL:0]もありますよ˳[NXT],"Soldier:
+いいものを 仕入れてたんですよ。",,
+CAFBB,ABE0C,"[DEF][TPL:8]...Huh?[N][PAU:1E]Who is it?[FIN][TPL:3]Oh...[PAU:14] Oh, no.[N][PAU:14]My protege...[N][PAU:14]Remember him well.[FIN]Anyway, [N]I brought good stuff![N]Your favorites.[N][PAL:3][PAU:14]Mu[PAU:14]fu[PAU:14]fu[PAU:14][PAL:0] too.[NXT]",[DEF][TPL:8]・・・ん?[N][PAU:1E]なんだ こいつは?[FIN][TPL:3]あ・・・[PAU:14]いや[N][PAU:14]そいつは オレの子分でして・・・[N][PAU:14]お見知りおきください[FIN]それより だんな![N]いい品が いろいろあるんですよ![N]だんなのお好きな[N][PAL:3][PAU:14]ム[PAU:14]フ[PAU:14]フ[PAU:14][PAL:0]もありますよ。[NXT],"Soldier:
 ...Huh?
 Who is it?
 
@@ -38,31 +38,31 @@ Anyway,
 I brought good stuff!
 Your favorites.
 Mufufu too.","戦闘員:
-···ん?
+・・・ん?
 なんだ こいつは?
 
 コテツ:
-あ···いや
-そいつは オレの子分でして···
+あ・・・いや
+そいつは オレの子分でして・・・
 お見知りおきください
 
 それより だんな!
 いい品が いろいろあるんですよ!
 だんなのお好きな
-ムフフもありますよ˳",,
-CB047,ABE95,[DEF][TPL:8]What!? [N][PAU:1E][PAL:3]Mufufu[PAL:0]![N][PAU:1E]Show me.[END],[DEF][TPL:8]なに!?[N][PAU:1E][PAL:3]ムフフ[PAL:0]かっ![N][PAU:1E]ど·どれどれ···見せてみろ˳[END],"Soldier:
+ムフフもありますよ。",,
+CB047,ABE95,[DEF][TPL:8]What!? [N][PAU:1E][PAL:3]Mufufu[PAL:0]![N][PAU:1E]Show me.[END],[DEF][TPL:8]なに!?[N][PAU:1E][PAL:3]ムフフ[PAL:0]かっ![N][PAU:1E]ど・どれどれ・・・見せてみろ。[END],"Soldier:
 What!? 
 Mufufu!
 Show me.","戦闘員:
 なに!?
 ムフフかっ!
-ど·どれどれ···見せてみろ˳",,
+ど・どれどれ・・・見せてみろ。",,
 CB0C0,ABF14,[DEF]It's hard to work under [N]a guy like that. Why don't[N]you join the Hackers?[END],[DEF]こんな男の下ではたらくのでは[N]苦労するだろう[N]どうだ ハッカーに入らんか?[END],"It's hard to work under 
 a guy like that. Why don't
 you join the Hackers?","こんな男の下ではたらくのでは
 苦労するだろう
 どうだ ハッカーに入らんか?",,
-CB0FC,ABF42,"[DEF]What? Kotetsu's protege?[N][PAU:1E]We're under martial law,[N]I can't let you go out.[FIN]What? Kotetsu?[N][PAU:14]She ran into there with[N]a desperate look on her[N]face.[FIN]Where have you been?[END]",[DEF]なんだ コテツの手下か[N][PAU:1E]悪いが 今警かい体制中でな[N]外に 出すわけにはいかないんだよ[FIN]え?コテツか?[N][PAU:14]さっき 中の方へ[N]血相変えて 走っていったがな[N][PAU:14]どこかで 油売ってるんだろうよ˳[END],"What? Kotetsu's protege?
+CB0FC,ABF42,"[DEF]What? Kotetsu's protege?[N][PAU:1E]We're under martial law,[N]I can't let you go out.[FIN]What? Kotetsu?[N][PAU:14]She ran into there with[N]a desperate look on her[N]face.[FIN]Where have you been?[END]",[DEF]なんだ コテツの手下か[N][PAU:1E]悪いが 今警かい体制中でな[N]外に 出すわけにはいかないんだよ[FIN]え?コテツか?[N][PAU:14]さっき 中の方へ[N]血相変えて 走っていったがな[N][PAU:14]どこかで 油売ってるんだろうよ。[END],"What? Kotetsu's protege?
 We're under martial law,
 I can't let you go out.
 
@@ -78,7 +78,7 @@ Where have you been?","なんだ コテツの手下か
 え?コテツか?
 さっき 中の方へ
 血相変えて 走っていったがな
-どこかで 油売ってるんだろうよ˳",,
+どこかで 油売ってるんだろうよ。",,
 CB1A8,ABFE0,[DEF]Authorized Personnel[N]Only![END],[DEF]この先は 民間人は[N]立入り禁止だよ![END],"Authorized Personnel
 Only!","この先は 民間人は
 立入り禁止だよ!",,

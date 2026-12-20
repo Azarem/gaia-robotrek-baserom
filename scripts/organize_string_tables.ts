@@ -188,6 +188,7 @@ function collectStringScenes(
 ): Map<string, Set<number>> {
   const out = new Map<string, Set<number>>();
   for (const file of walk(EXTRACTED_DIR, '.asm')) {
+    if (file.split(/[\\/]/).pop() === 'string_table_0FB654.asm') continue;
     const rel = file.slice(EXTRACTED_DIR.length + 1).split(/[\\/]/).join('/');
     const scenes = scenesForExtractedPath(rel, actorScenes, sceneNameToIds, groupScenes);
     const text = readFileSync(file, 'utf8');

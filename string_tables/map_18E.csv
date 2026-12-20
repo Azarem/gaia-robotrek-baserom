@@ -10,7 +10,7 @@ CBC49,ACAA7,[DEF][TPL:4]What?[N][PAU:1E]There's a mouse hole!?[END],[DEF][TPL:4]
 What?
 There's a mouse hole!?","ミント:
 え?ここにネズミ穴があるの!?",,
-CBC61,ACABF,"[DEF][TPL:4]By a mouse hole...[FIN]Where am I?[N]It smells bad in here,[N]and there are mice...[PAU:1E][N]This is not the time![FIN]I heard![N][PAU:1E]The next target of the[N]Fortress is Quintenix...[N]my planet![FIN]We have to get out![N][PAU:1E]But [PAU:1E]what to do?![PAU:1E][N]That's an elevator,[N]but it's not moving![END]",[DEF][TPL:4]ネズミ穴の前に立ってたなんて···[N][PAU:32]ま·[PAU:14]まあ [PAU:14]いいわ[FIN]でも ここはどこなのかしらね[N]なんだか ひどいにおいだし[N]ネズミはいるし···[PAU:1E]って[N]そんなこと言ってる場合じゃないわ![FIN]あたし 聞いたのよ![N][PAU:1E]この宇宙要塞はね 次は[N]極楽星···あたしたちの星を[N]攻擊目標にしているらしいの![FIN]とにかく ここから出なくちゃ![N][PAU:1E]ああ [PAU:1E]でも [PAU:1E]どうしたらいいのよっ![PAU:1E]むこうに エレベーターらしいものが[N]あったんだけど 動いてないし![END],"Mint:
+CBC61,ACABF,"[DEF][TPL:4]By a mouse hole...[FIN]Where am I?[N]It smells bad in here,[N]and there are mice...[PAU:1E][N]This is not the time![FIN]I heard![N][PAU:1E]The next target of the[N]Fortress is Quintenix...[N]my planet![FIN]We have to get out![N][PAU:1E]But [PAU:1E]what to do?![PAU:1E][N]That's an elevator,[N]but it's not moving![END]",[DEF][TPL:4]ネズミ穴の前に立ってたなんて・・・[N][PAU:32]ま・[PAU:14]まあ [PAU:14]いいわ[FIN]でも ここはどこなのかしらね[N]なんだか ひどいにおいだし[N]ネズミはいるし・・・[PAU:1E]って[N]そんなこと言ってる場合じゃないわ![FIN]あたし 聞いたのよ![N][PAU:1E]この宇宙要塞はね 次は[N]極楽星・・・あたしたちの星を[N]攻撃目標にしているらしいの![FIN]とにかく ここから出なくちゃ![N][PAU:1E]ああ [PAU:1E]でも [PAU:1E]どうしたらいいのよっ![PAU:1E]むこうに エレベーターらしいものが[N]あったんだけど 動いてないし![END],"Mint:
 By a mouse hole...
 
 Where am I?
@@ -27,18 +27,18 @@ We have to get out!
 But what to do?!
 That's an elevator,
 but it's not moving!","ミント:
-ネズミ穴の前に立ってたなんて···
-ま·まあ いいわ
+ネズミ穴の前に立ってたなんて・・・
+ま・まあ いいわ
 
 でも ここはどこなのかしらね
 なんだか ひどいにおいだし
-ネズミはいるし···って
+ネズミはいるし・・・って
 そんなこと言ってる場合じゃないわ!
 
 あたし 聞いたのよ!
 この宇宙要塞はね 次は
-極楽星···あたしたちの星を
-攻擊目標にしているらしいの!
+極楽星・・・あたしたちの星を
+攻撃目標にしているらしいの!
 
 とにかく ここから出なくちゃ!
 ああ でも どうしたらいいのよっ!むこうに エレベーターらしいものが
@@ -51,10 +51,10 @@ Don't come near me!!","ミント:
 CBEA2,ACD39,[DEF][N]Squeak! Squeak![END],[DEF][N]チュウ!チュウ![END],"
 Squeak! Squeak!","
 チュウ!チュウ!",,
-CBEB4,ACD48,[DEF]Take care of this woman?[N]I should say that to you![N]I can't get in my nest[N]if she's there. Squeak![END],[DEF]なになに?この女をどうにかしろ?[N]それは こっちのセリフだチュウ[N]こいつが ここにいると[N]すの中に入れないチュウ˳[END],"Take care of this woman?
+CBEB4,ACD48,[DEF]Take care of this woman?[N]I should say that to you![N]I can't get in my nest[N]if she's there. Squeak![END],[DEF]なになに?この女をどうにかしろ?[N]それは こっちのセリフだチュウ[N]こいつが ここにいると[N]すの中に入れないチュウ。[END],"Take care of this woman?
 I should say that to you!
 I can't get in my nest
 if she's there. Squeak!","なになに?この女をどうにかしろ?
 それは こっちのセリフだチュウ
 こいつが ここにいると
-すの中に入れないチュウ˳",,
+すの中に入れないチュウ。",,

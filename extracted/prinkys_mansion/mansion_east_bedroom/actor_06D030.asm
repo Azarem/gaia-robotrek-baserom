@@ -22,4 +22,4 @@ code_06D042 {
     BRA loc_06D039
 }
 
-string_06D048 `[DEF] The book said...[N][PAU:28][PAL:2]"She will guide you to[N] what you seek.ˮ[PAL:0][END]`
+string_06D048 `[DEF] The book said...[N][PAU:28][PAL:2]“She will guide you to[N] what you seek.”[PAL:0][END]`

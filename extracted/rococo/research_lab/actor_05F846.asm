@@ -99,7 +99,7 @@ string_05F910 `[DEF][TPL:1]This is an [N][PAL:2]Invention Machine[PAL:0].[FIN]In
 
 string_05F9E3 `[DEF][::][PAL:2][TPL:1][PAL:0]First [NAM:0], Create a[N]Robot.[N][END]`
 
-string_05FA01 `[DEF][TPL:1] Then you might become[N] an "Inventor in training.ˮ[END]`
+string_05FA01 `[DEF][TPL:1] Then you might become[N] an “Inventor in training.”[END]`
 
 string_05FA31 `[DEF][TPL:1]Cool! A [TPL:1C].[N]Now do the maintenance[N]and Power Ups.[FIN]With the Invention[N]Machine, A [PAL:2][TPL:1C]'s strength[N]can be programmed.[N][PAL:0]Test it later.[FIN]Now I'll give you a[N]little transceiver.[N]You can communicate[N]with me anywhere.[FIN]Use it when you need me.[N]When you want to use it,[N][PAL:2]equip, it first.[N]Then use the [E2:4000] Button.[FIN][PAL:0] [NAM:0] received the[N][PAL:2] Transceiver[PAL:0]!`
 

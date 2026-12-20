@@ -192,7 +192,7 @@ code_08C867 {
     RTL 
 }
 
-string_08C86C `[DEF][TPL:3]How do you like the ship?[N]It's the "Metal Ironˮ,[N]and it's all mine![FIN]It's a long story. My[N]business failed, and I[N]put it up as collateral[N]on a loan.[FIN]Then I was told if I spied[N]on a certain kid from a[N]certain planet, they[N]would give it back.[FIN]So [PAU:28]I watched you.[N][PAU:1E]What? Common thief?[N][PAU:1E]Well, That's just a [N]side business.[END]`
+string_08C86C `[DEF][TPL:3]How do you like the ship?[N]It's the “Metal Iron”,[N]and it's all mine![FIN]It's a long story. My[N]business failed, and I[N]put it up as collateral[N]on a loan.[FIN]Then I was told if I spied[N]on a certain kid from a[N]certain planet, they[N]would give it back.[FIN]So [PAU:28]I watched you.[N][PAU:1E]What? Common thief?[N][PAU:1E]Well, That's just a [N]side business.[END]`
 
 string_08C975 `[DEF][TPL:3]Why were you in a place[N]like that?[FIN][PAU:3C]...[PAU:3C]What!?[N]Going to the Fortress!?[FIN]You might save her, but[N][PAU:1E]if you make enemies of[N]them, 1000 lives won't[N]be enough![END]`
 

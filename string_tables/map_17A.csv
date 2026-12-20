@@ -1,58 +1,58 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-8C32C,8F1E4,[DEF]Our scientists are proud[N]of this spaceship. It[N]will be hard to destroy.[END],[DEF]この宇宙船は ショコラ星の[N]科学者たち ごじまんの船だからね[N]かんたんに やられたりしないさ˳[END],"Our scientists are proud
+8C32C,8F1E4,[DEF]Our scientists are proud[N]of this spaceship. It[N]will be hard to destroy.[END],[DEF]この宇宙船は ショコラ星の[N]科学者たち ごじまんの船だからね[N]かんたんに やられたりしないさ。[END],"Our scientists are proud
 of this spaceship. It
 will be hard to destroy.","この宇宙船は ショコラ星の
 科学者たち ごじまんの船だからね
-かんたんに やられたりしないさ˳",,
-8C36A,8F21F,[DEF]No one from Choco[N]has ever been inside[N]the Fortress before...[N]I'm excited...[END],[DEF]まだ ショコラ星の者で[N]要塞の中に[N]入った者はいないんだ···[N]ドキドキするな···˳[END],"No one from Choco
+かんたんに やられたりしないさ。",,
+8C36A,8F21F,[DEF]No one from Choco[N]has ever been inside[N]the Fortress before...[N]I'm excited...[END],[DEF]まだ ショコラ星の者で[N]要塞の中に[N]入った者はいないんだ・・・[N]ドキドキするな・・・。[END],"No one from Choco
 has ever been inside
 the Fortress before...
 I'm excited...","まだ ショコラ星の者で
 要塞の中に
-入った者はいないんだ···
-ドキドキするな···˳",,
-8C400,8F2AD,[DEF]I lost the draw[N]so I have to go...[N][PAU:1E]Too bad...[END],[DEF]クジではずれちゃって[N]行くことになっちゃったけど···[N][PAU:1E]やだなあ···˳[END],"I lost the draw
+入った者はいないんだ・・・
+ドキドキするな・・・。",,
+8C400,8F2AD,[DEF]I lost the draw[N]so I have to go...[N][PAU:1E]Too bad...[END],[DEF]クジではずれちゃって[N]行くことになっちゃったけど・・・[N][PAU:1E]やだなあ・・・。[END],"I lost the draw
 so I have to go...
 Too bad...","クジではずれちゃって
-行くことになっちゃったけど···
-やだなあ···˳",,
-8C429,8F2D8,[DEF]Is Tira safe?[N]I hope nothing[N]happens to her.[END],[DEF]ティラミス樣は ご無事だろうか?[N]ひどい目にあってなければ[N]いいんだけど˳[END],"Is Tira safe?
+行くことになっちゃったけど・・・
+やだなあ・・・。",,
+8C429,8F2D8,[DEF]Is Tira safe?[N]I hope nothing[N]happens to her.[END],[DEF]ティラミス様は ご無事だろうか?[N]ひどい目にあってなければ[N]いいんだけど。[END],"Is Tira safe?
 I hope nothing
-happens to her.","ティラミス樣は ご無事だろうか?
+happens to her.","ティラミス様は ご無事だろうか?
 ひどい目にあってなければ
-いいんだけど˳",,
-8C4A8,8F356,[DEF]We'll close in on the[N]Fortress in high-speed[N]Warp. You can't use the[N]bathroom in Warp.[END],[DEF]本船は まもなく高速ワープで[N]要塞の近くへ 移動します[N]ワープ中は トイレに行けませんから[N]気をつけてくださいね˳[END],"We'll close in on the
+いいんだけど。",,
+8C4A8,8F356,[DEF]We'll close in on the[N]Fortress in high-speed[N]Warp. You can't use the[N]bathroom in Warp.[END],[DEF]本船は まもなく高速ワープで[N]要塞の近くへ 移動します[N]ワープ中は トイレに行けませんから[N]気をつけてくださいね。[END],"We'll close in on the
 Fortress in high-speed
 Warp. You can't use the
 bathroom in Warp.","本船は まもなく高速ワープで
 要塞の近くへ 移動します
 ワープ中は トイレに行けませんから
-気をつけてくださいね˳",,
+気をつけてくださいね。",,
 8C5A9,8F454,[DEF][N]What was that?[END],[DEF][N]なんだ いったい?[END],"
 What was that?","
 なんだ いったい?",,
-8C5B5,8F460,[DEF]The Hackers[N]are attacking![FIN]What!?[N][PAU:1E]Battle stations![N]Launch a counterattack![END],[DEF]大変です![N]ハッカーの 攻擊です![FIN]なにっ!?[N][PAU:1E]応戦だ!応戦しろ![N]このままでは やられるぞ![END],"The Hackers
+8C5B5,8F460,[DEF]The Hackers[N]are attacking![FIN]What!?[N][PAU:1E]Battle stations![N]Launch a counterattack![END],[DEF]大変です![N]ハッカーの 攻撃です![FIN]なにっ!?[N][PAU:1E]応戦だ!応戦しろ![N]このままでは やられるぞ![END],"The Hackers
 are attacking!
 
 What!?
 Battle stations!
 Launch a counterattack!","大変です!
-ハッカーの 攻擊です!
+ハッカーの 攻撃です!
 
 なにっ!?
 応戦だ!応戦しろ!
 このままでは やられるぞ!",,
-8C5FF,8F49D,[DEF]Captain![N]The Battery's been hit![N]We can't fight back![END],[DEF]船長![N]砲台が 攻擊をうけました![N]応戦することができませんっ![END],"Captain!
+8C5FF,8F49D,[DEF]Captain![N]The Battery's been hit![N]We can't fight back![END],[DEF]船長![N]砲台が 攻撃をうけました![N]応戦することができませんっ![END],"Captain!
 The Battery's been hit!
 We can't fight back!","船長!
-砲台が 攻擊をうけました!
+砲台が 攻撃をうけました!
 応戦することができませんっ!",,
-8C62D,8F4C7,[DEF]Captain! The Engine Room's[N]under attack![N]Condition Red![END],[DEF]船長!エンジンルームが[N]攻擊をうけました![N]このままでは 危険です![END],"Captain! The Engine Room's
+8C62D,8F4C7,[DEF]Captain! The Engine Room's[N]under attack![N]Condition Red![END],[DEF]船長!エンジンルームが[N]攻撃をうけました![N]このままでは 危険です![END],"Captain! The Engine Room's
 under attack!
 Condition Red!","船長!エンジンルームが
-攻擊をうけました!
+攻撃をうけました!
 このままでは 危険です!",,
-8C664,8F4F3,"[DEF]Captain![N]An Energy Reflection[N]is headed our way![N]It's huge![FIN][N]Oh, no![PAU:1E] No escape![N][PAU:1E]We're done for!!!![END]",[DEF]船長![N]エネルギー反応があります![N]こちらに ちかづいてきます![N]かなり 巨大です![FIN][N]だ·だめです![PAU:1E]よけられません![N][PAU:1E]や·やられるーーーーーっ![DES],"Captain!
+8C664,8F4F3,"[DEF]Captain![N]An Energy Reflection[N]is headed our way![N]It's huge![FIN][N]Oh, no![PAU:1E] No escape![N][PAU:1E]We're done for!!!![END]",[DEF]船長![N]エネルギー反応があります![N]こちらに ちかづいてきます![N]かなり 巨大です![FIN][N]だ・だめです![PAU:1E]よけられません![N][PAU:1E]や・やられるーーーーーっ![DES],"Captain!
 An Energy Reflection
 is headed our way!
 It's huge!
@@ -65,5 +65,5 @@ We're done for!!!!","船長!
 かなり 巨大です!
 
 
-だ·だめです!よけられません!
-や·やられるーーーーーっ!",,
+だ・だめです!よけられません!
+や・やられるーーーーーっ!",,

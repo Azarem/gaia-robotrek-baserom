@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-6D206,6CED6,"[DF2]Welcome to my hall.[N][PAU:1E]I am the master here.[N][PAL:2]John Paul Belmont[N]Prinky, Count[PAL:0] is my name.[FIN]I wrote this as a[N]guide to people who[N]visit this hall.[FIN]Long ago,[N][PAL:2]100 years to be exact[PAL:0][FIN]Igor planned and built[N]the Main Hall and the[N]West Hall.[END]",[DF2]ようこそ 我が館へ[N][PAU:1E]私は この館のあるじ[N][PAL:2]ジャン·ポール·ベルモント[N]ポリンキーはくしゃく[PAL:0]と言う者[FIN]この館をおとずれた 客人のため[N]我が館を 案内しようと思い[N]この書物を 残すことにした[FIN]我が館は 今より[PAL:2]百年前[PAL:0]に[N]忠実なるしもべ イゴールが[N]設計·建造したもので[N]本館と西館に わかれている˳[END],"Welcome to my hall.
+6D206,6CED6,"[DF2]Welcome to my hall.[N][PAU:1E]I am the master here.[N][PAL:2]John Paul Belmont[N]Prinky, Count[PAL:0] is my name.[FIN]I wrote this as a[N]guide to people who[N]visit this hall.[FIN]Long ago,[N][PAL:2]100 years to be exact[PAL:0][FIN]Igor planned and built[N]the Main Hall and the[N]West Hall.[END]",[DF2]ようこそ 我が館へ[N][PAU:1E]私は この館のあるじ[N][PAL:2]ジャン・ポール・ベルモント[N]ポリンキーはくしゃく[PAL:0]と言う者[FIN]この館をおとずれた 客人のため[N]我が館を 案内しようと思い[N]この書物を 残すことにした[FIN]我が館は 今より[PAL:2]百年前[PAL:0]に[N]忠実なるしもべ イゴールが[N]設計・建造したもので[N]本館と西館に わかれている。[END],"Welcome to my hall.
 I am the master here.
 John Paul Belmont
 Prinky, Count is my name.
@@ -15,7 +15,7 @@ Igor planned and built
 the Main Hall and the
 West Hall.","ようこそ 我が館へ
 私は この館のあるじ
-ジャン·ポール·ベルモント
+ジャン・ポール・ベルモント
 ポリンキーはくしゃくと言う者
 
 この館をおとずれた 客人のため
@@ -24,9 +24,9 @@ West Hall.","ようこそ 我が館へ
 
 我が館は 今より百年前に
 忠実なるしもべ イゴールが
-設計·建造したもので
-本館と西館に わかれている˳",,
-6D2D6,6CF9F,"[DF2]There's no water in this[N]well, but there's an[N]underground passage[N]there.[FIN]It's connected[N]to this hall.[N][PAU:1E]See, [PAU:1E]this [PAU:1E]is my hobby.[END]",[DF2]この井戸の中には 水はない[N]中には 地下通路があり[N]館のいたる所と つながっている[N][PAU:1E]まあ [PAU:1E]これは [PAU:1E]私のしゅみだ˳[END],"There's no water in this
+設計・建造したもので
+本館と西館に わかれている。",,
+6D2D6,6CF9F,"[DF2]There's no water in this[N]well, but there's an[N]underground passage[N]there.[FIN]It's connected[N]to this hall.[N][PAU:1E]See, [PAU:1E]this [PAU:1E]is my hobby.[END]",[DF2]この井戸の中には 水はない[N]中には 地下通路があり[N]館のいたる所と つながっている[N][PAU:1E]まあ [PAU:1E]これは [PAU:1E]私のしゅみだ。[END],"There's no water in this
 well, but there's an
 underground passage
 there.
@@ -36,8 +36,8 @@ to this hall.
 See, this is my hobby.","この井戸の中には 水はない
 中には 地下通路があり
 館のいたる所と つながっている
-まあ これは 私のしゅみだ˳",,
-6D343,6CFEB,[DF2]You can go from inside[N]the West Hall to the Main[N]Hall. You can also get[N]there from this entrance.[FIN]In the West Hall[N]a [PAL:2]Library[PAL:0] is kept.[FIN]I'm writing my[N]autobiography. Some of[N]it is stored there.[END],[DF2]本館と 西館には[N]館の中からも 行くことができるが[N]この入口から わたりろうかを通り[N]行くこともできるのだ[FIN]西館には [PAL:2]書庫[PAL:0]がある[N]実は 私も自伝のようなものを[N]したためており[N]その一部が そこにもおさめてある˳[END],"You can go from inside
+まあ これは 私のしゅみだ。",,
+6D343,6CFEB,[DF2]You can go from inside[N]the West Hall to the Main[N]Hall. You can also get[N]there from this entrance.[FIN]In the West Hall[N]a [PAL:2]Library[PAL:0] is kept.[FIN]I'm writing my[N]autobiography. Some of[N]it is stored there.[END],[DF2]本館と 西館には[N]館の中からも 行くことができるが[N]この入口から わたりろうかを通り[N]行くこともできるのだ[FIN]西館には [PAL:2]書庫[PAL:0]がある[N]実は 私も自伝のようなものを[N]したためており[N]その一部が そこにもおさめてある。[END],"You can go from inside
 the West Hall to the Main
 Hall. You can also get
 there from this entrance.
@@ -55,8 +55,8 @@ it is stored there.","本館と 西館には
 西館には 書庫がある
 実は 私も自伝のようなものを
 したためており
-その一部が そこにもおさめてある˳",,
-6D3E9,6D06F,"[DF2]This is the Clock Tower.[N][PAU:3C][PAL:2]Rask[PAL:0], a young man,[N]designed and built it.[FIN]Sir, [PAU:28]if you want to look[N]around the house, I'll[N]make a path for you.[N][PAU:3C]Well,[PAU:1E] stop reading now.[END]",[DF2]そしてここが[PAL:2] 時計塔[N][PAU:3C]ラスク[PAL:0]という青年が[N]設計·建造してくれたものだ[FIN]客人よ [PAU:28]君が なにごとも恐れずに[N]この館を たんさくすると言うなら[N]私は 君のために道を開こう[N][PAU:3C]さあ [PAU:1E]書物から顔をあげるがいい˳[END],"This is the Clock Tower.
+その一部が そこにもおさめてある。",,
+6D3E9,6D06F,"[DF2]This is the Clock Tower.[N][PAU:3C][PAL:2]Rask[PAL:0], a young man,[N]designed and built it.[FIN]Sir, [PAU:28]if you want to look[N]around the house, I'll[N]make a path for you.[N][PAU:3C]Well,[PAU:1E] stop reading now.[END]",[DF2]そしてここが[PAL:2] 時計塔[N][PAU:3C]ラスク[PAL:0]という青年が[N]設計・建造してくれたものだ[FIN]客人よ [PAU:28]君が なにごとも恐れずに[N]この館を たんさくすると言うなら[N]私は 君のために道を開こう[N][PAU:3C]さあ [PAU:1E]書物から顔をあげるがいい。[END],"This is the Clock Tower.
 Rask, a young man,
 designed and built it.
 
@@ -65,14 +65,14 @@ around the house, I'll
 make a path for you.
 Well, stop reading now.","そしてここが 時計塔
 ラスクという青年が
-設計·建造してくれたものだ
+設計・建造してくれたものだ
 
 客人よ 君が なにごとも恐れずに
 この館を たんさくすると言うなら
 私は 君のために道を開こう
-さあ 書物から顔をあげるがいい˳",,
+さあ 書物から顔をあげるがいい。",,
 6E532,6E0CF,[DEF]Woof! Woof![END],[DEF]きゃんきゃん[END],Woof! Woof!,きゃんきゃん,,
-6E53F,6E0D7,"[DEF]What???[N]You can understand[N]what I'm saying? Woof?[FIN]What? Key?[N]... Since you saved my[N]master, I'll tell you[N]something special. Woof![FIN][::]Take a good look[N]around this well. Woof!![END]",[DEF]むむむむ???[N]お前[N]オレのことばがわかるのキャン?[FIN]え?カギ?[N]···お前は ご主人樣を[N]助けてくれたから[N]特別に おしえてやるワン[FIN][::]この 井戸のまわりを[N]よおっく 調べてみるんだワン![END],"What???
+6E53F,6E0D7,"[DEF]What???[N]You can understand[N]what I'm saying? Woof?[FIN]What? Key?[N]... Since you saved my[N]master, I'll tell you[N]something special. Woof![FIN][::]Take a good look[N]around this well. Woof!![END]",[DEF]むむむむ???[N]お前[N]オレのことばがわかるのキャン?[FIN]え?カギ?[N]・・・お前は ご主人様を[N]助けてくれたから[N]特別に おしえてやるワン[FIN][::]この 井戸のまわりを[N]よおっく 調べてみるんだワン![END],"What???
 You can understand
 what I'm saying? Woof?
 
@@ -87,14 +87,14 @@ around this well. Woof!!","むむむむ???
 オレのことばがわかるのキャン?
 
 え?カギ?
-···お前は ご主人樣を
+・・・お前は ご主人様を
 助けてくれたから
 特別に おしえてやるワン
 
 この 井戸のまわりを
 よおっく 調べてみるんだワン!",,
 6E5BE,6E14C,[DEF][JMP:&string_06E53F+M],[DEF][JMP:&string_06E0D7+M],,,,
-6E5C2,6E150,[DEF]The one with the key[N]fell into the well.[N]I'll make trouble[N]for him! Woof!![FIN]The [PAL:2]Clock Tower[PAL:0] was[N]what he was looking for.[N]The Key was to the[N]Clock Tower. Woof![END],[DEF]あの カギを持っていたやつらが[N]ご主人樣を 井戸に落としたワン[N]しかえしに 困らせて[N]やったんだワンワン![FIN]あいつらは [PAL:2]時計塔[PAL:0]に[N]さがしものがあると 言ってたワン[N]このカギは きっと[N]時計塔のものに ちがいないワン˳[END],"The one with the key
+6E5C2,6E150,[DEF]The one with the key[N]fell into the well.[N]I'll make trouble[N]for him! Woof!![FIN]The [PAL:2]Clock Tower[PAL:0] was[N]what he was looking for.[N]The Key was to the[N]Clock Tower. Woof![END],[DEF]あの カギを持っていたやつらが[N]ご主人様を 井戸に落としたワン[N]しかえしに 困らせて[N]やったんだワンワン![FIN]あいつらは [PAL:2]時計塔[PAL:0]に[N]さがしものがあると 言ってたワン[N]このカギは きっと[N]時計塔のものに ちがいないワン。[END],"The one with the key
 fell into the well.
 I'll make trouble
 for him! Woof!!
@@ -103,17 +103,17 @@ The Clock Tower was
 what he was looking for.
 The Key was to the
 Clock Tower. Woof!","あの カギを持っていたやつらが
-ご主人樣を 井戸に落としたワン
+ご主人様を 井戸に落としたワン
 しかえしに 困らせて
 やったんだワンワン!
 
 あいつらは 時計塔に
 さがしものがあると 言ってたワン
 このカギは きっと
-時計塔のものに ちがいないワン˳",,
+時計塔のものに ちがいないワン。",,
 6E6A1,6E23D,[DEF] [NAM:0] found [PAL:2]Key[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] カギ[PAL:0]を 手に入れた!, HERONAM found Key!," HERONAMは
  カギを 手に入れた!",,
-6E6B1,6E257,[DEF] [NAM:0] found the [PAL:2]Key[PAL:0]![N][PAU:3C] Your inventory's full.[END],[DEF] [NAM:0]は [N][PAL:2] カギ[PAL:0]を みつけた![N][PAU:3C] だが 持ち物がいっぱいだった˳[END]," HERONAM found the Key!
+6E6B1,6E257,[DEF] [NAM:0] found the [PAL:2]Key[PAL:0]![N][PAU:3C] Your inventory's full.[END],[DEF] [NAM:0]は [N][PAL:2] カギ[PAL:0]を みつけた![N][PAU:3C] だが 持ち物がいっぱいだった。[END]," HERONAM found the Key!
  Your inventory's full."," HERONAMは 
  カギを みつけた!
- だが 持ち物がいっぱいだった˳",,
+ だが 持ち物がいっぱいだった。",,

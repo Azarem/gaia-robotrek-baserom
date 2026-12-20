@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-9E975,9E5FB,[DEF][TPL:B]Really? If I give you the [N][TPL:0].[N]I can return to my time.[FIN][TPL:D]You don't know anything.[N][TPL:0] is like a [PAL:2]Prism[N]that shows time.[PAL:0][FIN]As an experiment I'll[N]show you your past[N]through this prism.[END],[DEF][TPL:B]本当に [TPL:0]を[N]あなたにわたせば[N]元の時代にもどれるんでしょうね˳[FIN][TPL:D]本当に 何もしらんのだな[N][TPL:0]は[PAL:2]時を見せる[N]プリズム[PAL:0]のようなものだ[FIN]ためしに おまえの過去を[N]この プリズムの中に[N]写し出してやろう˳[END],"Rose:
+9E975,9E5FB,[DEF][TPL:B]Really? If I give you the [N][TPL:0].[N]I can return to my time.[FIN][TPL:D]You don't know anything.[N][TPL:0] is like a [PAL:2]Prism[N]that shows time.[PAL:0][FIN]As an experiment I'll[N]show you your past[N]through this prism.[END],[DEF][TPL:B]本当に [TPL:0]を[N]あなたにわたせば[N]元の時代にもどれるんでしょうね。[FIN][TPL:D]本当に 何もしらんのだな[N][TPL:0]は[PAL:2]時を見せる[N]プリズム[PAL:0]のようなものだ[FIN]ためしに おまえの過去を[N]この プリズムの中に[N]写し出してやろう。[END],"Rose:
 Really? If I give you the 
 Tetron.
 I can return to my time.
@@ -14,7 +14,7 @@ show you your past
 through this prism.","ローズ:
 本当に ティアトロンを
 あなたにわたせば
-元の時代にもどれるんでしょうね˳
+元の時代にもどれるんでしょうね。
 
 ガトー:
 本当に 何もしらんのだな
@@ -23,8 +23,8 @@ through this prism.","ローズ:
 
 ためしに おまえの過去を
 この プリズムの中に
-写し出してやろう˳",,
-9EA0D,9E67D,"[DEF][TPL:B]...[PAU:1E]I was surprised.[N][PAU:1E]It had never[N]responded before...[FIN][TPL:D]People who don't know[N]its power can't do it.[FIN][PAU:1E]Well,[N][PAU:1E]what are you going to do?[FIN][TPL:B]Well,[PAU:1E] you finished [N][PAL:2]that machine[PAL:0], so I think[N][PAU:1E]I can trust you.[END]",[DEF][TPL:B]···[PAU:1E]おどろいたわね[N][PAU:1E]前は まったく[N]反応しなかったのに···˳[FIN][TPL:D]本当の力を 知らない者が[N]持っていた所で 何もできまい[N][PAU:1E]さあ [PAU:1E]どうするんだ?[FIN][TPL:B]そうね[PAU:1E] あなたには[N][PAL:2]あのマシン[PAL:0]を完成させてもらったし[N][PAU:1E]信用しても よさそうね[END],"Rose:
+写し出してやろう。",,
+9EA0D,9E67D,"[DEF][TPL:B]...[PAU:1E]I was surprised.[N][PAU:1E]It had never[N]responded before...[FIN][TPL:D]People who don't know[N]its power can't do it.[FIN][PAU:1E]Well,[N][PAU:1E]what are you going to do?[FIN][TPL:B]Well,[PAU:1E] you finished [N][PAL:2]that machine[PAL:0], so I think[N][PAU:1E]I can trust you.[END]",[DEF][TPL:B]・・・[PAU:1E]おどろいたわね[N][PAU:1E]前は まったく[N]反応しなかったのに・・・。[FIN][TPL:D]本当の力を 知らない者が[N]持っていた所で 何もできまい[N][PAU:1E]さあ [PAU:1E]どうするんだ?[FIN][TPL:B]そうね[PAU:1E] あなたには[N][PAL:2]あのマシン[PAL:0]を完成させてもらったし[N][PAU:1E]信用しても よさそうね[END],"Rose:
 ...I was surprised.
 It had never
 responded before...
@@ -40,9 +40,9 @@ Rose:
 Well, you finished 
 that machine, so I think
 I can trust you.","ローズ:
-···おどろいたわね
+・・・おどろいたわね
 前は まったく
-反応しなかったのに···˳
+反応しなかったのに・・・。
 
 ガトー:
 本当の力を 知らない者が
@@ -53,20 +53,20 @@ I can trust you.","ローズ:
 そうね あなたには
 あのマシンを完成させてもらったし
 信用しても よさそうね",,
-9EAC1,9E714,[DEF][TPL:B][DLY:1]Who is that?[N][PAU:1E]I said no one can get in...[N][PAU:1E][DLY:0]You! [PAU:14][NAM:0]![END],[DEF][TPL:B][DLY:1]だれっ!?[N][PAU:1E]いまは だれも入ってくるなと···[N][PAU:1E][DLY:0]おまえ···[PAU:14][NAM:0]![END],"Rose:
+9EAC1,9E714,[DEF][TPL:B][DLY:1]Who is that?[N][PAU:1E]I said no one can get in...[N][PAU:1E][DLY:0]You! [PAU:14][NAM:0]![END],[DEF][TPL:B][DLY:1]だれっ!?[N][PAU:1E]いまは だれも入ってくるなと・・・[N][PAU:1E][DLY:0]おまえ・・・[PAU:14][NAM:0]![END],"Rose:
 Who is that?
 I said no one can get in...
 You! HERONAM!","ローズ:
 だれっ!?
-いまは だれも入ってくるなと···
-おまえ···HERONAM!",,
-9EAF7,9E744,[DEF][TPL:B][DLY:1]Who is that?[N][PAU:1E]I said no one can get in...[N][PAU:1E][DLY:0]You![PAU:14][NAM:0] right!?[END],[DEF][TPL:B][DLY:1]だれっ!?[N][PAU:1E]いまは だれも入ってくるなと···[N][PAU:1E][DLY:0]おまえ···[PAU:14][NAM:0]ね!?[END],"Rose:
+いまは だれも入ってくるなと・・・
+おまえ・・・HERONAM!",,
+9EAF7,9E744,[DEF][TPL:B][DLY:1]Who is that?[N][PAU:1E]I said no one can get in...[N][PAU:1E][DLY:0]You![PAU:14][NAM:0] right!?[END],[DEF][TPL:B][DLY:1]だれっ!?[N][PAU:1E]いまは だれも入ってくるなと・・・[N][PAU:1E][DLY:0]おまえ・・・[PAU:14][NAM:0]ね!?[END],"Rose:
 Who is that?
 I said no one can get in...
 You!HERONAM right!?","ローズ:
 だれっ!?
-いまは だれも入ってくるなと···
-おまえ···HERONAMね!?",,
+いまは だれも入ってくるなと・・・
+おまえ・・・HERONAMね!?",,
 9EB33,9E776,"[DEF][TPL:B]You're stubborn, but this [N]is the end. This time I[N]have a strong machine.[FIN]You know what[N]happens when[N]she gets mad![END]",[DEF][TPL:B]しぶといわね ぼうや[N]でも 今度こそおしまいよ[N]今度は私にも 強力なメカがあるわ[FIN]大人の女を おこらすと[N]どういうことになるか[N]思い知らせてあげるわ![END],"Rose:
 You're stubborn, but this 
 is the end. This time I
@@ -82,14 +82,14 @@ she gets mad!","ローズ:
 大人の女を おこらすと
 どういうことになるか
 思い知らせてあげるわ!",,
-9EB8A,9E7D3,[DEF]I didn't expect...[N][PAU:28]Right... [PAU:1E]Everyone said it[N]was Gateau's fault![FIN]I can't forgive that![N]Give back my [TPL:0]!![END],[DEF][TPL:B]こ·こんなはずでは···[N][PAU:28]そうよ···[PAU:1E]ガトーとか言ったわ[N]みんな あいつのせいよ![FIN]きーっ!ゆるせないわ![N]私の[TPL:0]を[N]返しなさいよっ!![END],"I didn't expect...
+9EB8A,9E7D3,[DEF]I didn't expect...[N][PAU:28]Right... [PAU:1E]Everyone said it[N]was Gateau's fault![FIN]I can't forgive that![N]Give back my [TPL:0]!![END],[DEF][TPL:B]こ・こんなはずでは・・・[N][PAU:28]そうよ・・・[PAU:1E]ガトーとか言ったわ[N]みんな あいつのせいよ![FIN]きーっ!ゆるせないわ![N]私の[TPL:0]を[N]返しなさいよっ!![END],"I didn't expect...
 Right... Everyone said it
 was Gateau's fault!
 
 I can't forgive that!
 Give back my Tetron!!","ローズ:
-こ·こんなはずでは···
-そうよ···ガトーとか言ったわ
+こ・こんなはずでは・・・
+そうよ・・・ガトーとか言ったわ
 みんな あいつのせいよ!
 
 きーっ!ゆるせないわ!
@@ -110,7 +110,7 @@ This is the end.
 Get ready, kid!","ローズ:
 さあ 今度こそおしまいよ
 かくごなさい!ぼうや!",,
-9ECA5,9E8E5,"[DEF][TPL:D]This guy [TPL:0] is[N]collecting in the future...[FIN]If I eliminate you, [N]you can't bother me[N]in the future.[FIN][TPL:C]Ga... Gateau![N]Please, wait!![END]",[DEF][TPL:D]未来で[TPL:0]を[N]集めていたというのは[N]やはり こいつだったか···[FIN]おまえの息の根を 止めておけば[N]のちのち[N]めんどうもなくなるわけだ˳[FIN][TPL:C]ガ···ガトー樣っ![N]お待ちくださいっ!![END],"Gateau:
+9ECA5,9E8E5,"[DEF][TPL:D]This guy [TPL:0] is[N]collecting in the future...[FIN]If I eliminate you, [N]you can't bother me[N]in the future.[FIN][TPL:C]Ga... Gateau![N]Please, wait!![END]",[DEF][TPL:D]未来で[TPL:0]を[N]集めていたというのは[N]やはり こいつだったか・・・[FIN]おまえの息の根を 止めておけば[N]のちのち[N]めんどうもなくなるわけだ。[FIN][TPL:C]ガ・・・ガトー様っ![N]お待ちくださいっ!![END],"Gateau:
 This guy Tetron is
 collecting in the future...
 
@@ -123,16 +123,16 @@ Ga... Gateau!
 Please, wait!!","ガトー:
 未来でティアトロンを
 集めていたというのは
-やはり こいつだったか···
+やはり こいつだったか・・・
 
 おまえの息の根を 止めておけば
 のちのち
-めんどうもなくなるわけだ˳
+めんどうもなくなるわけだ。
 
 ナポレオン:
-ガ···ガトー樣っ!
+ガ・・・ガトー様っ!
 お待ちくださいっ!!",,
-9ED6F,9E9A4,"[DEF][TPL:C]What are you thinking!?[N][TPL:0] was one[N]of Rask's inventions...[FIN]I... I know.[FIN][PAU:1E]Rask deeply regrets[N]having made this...[N][PAU:14]You shouldn't know about[N]the passage of time.[FIN]So he left Choco, looking[N]for a place where he[N]could bury it...[FIN][TPL:D]Hmmm...[N][PAU:1E]After all you're only a[N][TPL:1A], Napoleon.[FIN]You will never be able to[N]understand people's minds.[NXT]",[DEF][TPL:C]いったい 何をお考えなんです!?[N][TPL:0]は ラスク樣が[N]発明なさったものなのに···[FIN]わ·ワタシは 知っています···[N][PAU:1E]ラスク樣は それを作ったことを[N]ひどく こうかいなさってた···[N][PAU:14]時の流れなど 知るものではないと[FIN]だからおひとりで ショコラ星を出て[N]それを ほうむる場所を[N]さがしておられたのに···˳[FIN][TPL:D]ふん[PAU:1E] しょせんおまえは[N][TPL:1A]だな [PAU:14]ナポレオン[N][PAU:1E]人の心など おまえにわかるものか[NXT],"Napoleon:
+9ED6F,9E9A4,"[DEF][TPL:C]What are you thinking!?[N][TPL:0] was one[N]of Rask's inventions...[FIN]I... I know.[FIN][PAU:1E]Rask deeply regrets[N]having made this...[N][PAU:14]You shouldn't know about[N]the passage of time.[FIN]So he left Choco, looking[N]for a place where he[N]could bury it...[FIN][TPL:D]Hmmm...[N][PAU:1E]After all you're only a[N][TPL:1A], Napoleon.[FIN]You will never be able to[N]understand people's minds.[NXT]",[DEF][TPL:C]いったい 何をお考えなんです!?[N][TPL:0]は ラスク様が[N]発明なさったものなのに・・・[FIN]わ・ワタシは 知っています・・・[N][PAU:1E]ラスク様は それを作ったことを[N]ひどく こうかいなさってた・・・[N][PAU:14]時の流れなど 知るものではないと[FIN]だからおひとりで ショコラ星を出て[N]それを ほうむる場所を[N]さがしておられたのに・・・。[FIN][TPL:D]ふん[PAU:1E] しょせんおまえは[N][TPL:1A]だな [PAU:14]ナポレオン[N][PAU:1E]人の心など おまえにわかるものか[NXT],"Napoleon:
 What are you thinking!?
 Tetron was one
 of Rask's inventions...
@@ -156,29 +156,29 @@ Robot, Napoleon.
 You will never be able to
 understand people's minds.","ナポレオン:
 いったい 何をお考えなんです!?
-ティアトロンは ラスク樣が
-発明なさったものなのに···
+ティアトロンは ラスク様が
+発明なさったものなのに・・・
 
-わ·ワタシは 知っています···
-ラスク樣は それを作ったことを
-ひどく こうかいなさってた···
+わ・ワタシは 知っています・・・
+ラスク様は それを作ったことを
+ひどく こうかいなさってた・・・
 時の流れなど 知るものではないと
 
 だからおひとりで ショコラ星を出て
 それを ほうむる場所を
-さがしておられたのに···˳
+さがしておられたのに・・・。
 
 ガトー:
 ふん しょせんおまえは
 ロボットだな ナポレオン
 人の心など おまえにわかるものか",,
-9EE7A,9EA90,[DEF]Rose? After I finish this[N]guy off you can continue[N]testing the machine.[N][PAU:1E]I will take the [TPL:0].[END],[DEF]ローズ···とか言ったな[N]続きは こいつを始末した後だ[N]あのマシンを ためしてみるといい[N][PAU:1E][TPL:0]は いただいていくぞ˳[END],"Rose? After I finish this
+9EE7A,9EA90,[DEF]Rose? After I finish this[N]guy off you can continue[N]testing the machine.[N][PAU:1E]I will take the [TPL:0].[END],[DEF]ローズ・・・とか言ったな[N]続きは こいつを始末した後だ[N]あのマシンを ためしてみるといい[N][PAU:1E][TPL:0]は いただいていくぞ。[END],"Rose? After I finish this
 guy off you can continue
 testing the machine.
-I will take the Tetron.","ローズ···とか言ったな
+I will take the Tetron.","ローズ・・・とか言ったな
 続きは こいつを始末した後だ
 あのマシンを ためしてみるといい
-ティアトロンは いただいていくぞ˳",,
-9EECB,9EAD7,[DEF][TPL:C]...Gateau![END],[DEF][TPL:C]ガ···ガトー樣っ![END],"Napoleon:
+ティアトロンは いただいていくぞ。",,
+9EECB,9EAD7,[DEF][TPL:C]...Gateau![END],[DEF][TPL:C]ガ・・・ガトー様っ![END],"Napoleon:
 ...Gateau!","ナポレオン:
-ガ···ガトー樣っ!",,
+ガ・・・ガトー様っ!",,

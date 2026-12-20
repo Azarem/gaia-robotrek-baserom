@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-8A0B7,8CF37,[DEF][TPL:15]What! [PAU:1E][NAM:0][N]picked a Red Straw![FIN]But you're supposed to[N]guide Cookie...[N][PAU:1E]Take care of her.[FIN]We can't bother you with[N]this. You must prepare.[N]The tool shop is in the[N]residential area.[FIN] [NAM:0] received [PAL:2]5000 GP[PAL:0]![FIN]The [PAL:2]Lab Warehouse[PAL:0][N]will have to be opened.[N]Feel free to take[N]whatever you need.[END],[DEF][TPL:15]なんと![PAU:1E][NAM:0]樣が[N]赤いクジを 引いてしまわれたとは![FIN]しかし これもきっと[N]ミルフィ樣の おみちびき···[N][PAU:1E]なにとぞ 姫のことをたのみます[FIN]不自由なさいますと いけません[N]これで おしたくをととのえください[N]道具屋でしたら[N]居住区の 與の方にございます[FIN][N] [NAM:0]は[N][PAL:2] 5000トロン[PAL:0]を もらった![FIN]それと [PAL:2]研究所の倉庫[PAL:0]を[N]開けさせましょう[N]必要なものが ございましたら[N]ご自由に お使いください˳[END],"Valet:
+8A0B7,8CF37,[DEF][TPL:15]What! [PAU:1E][NAM:0][N]picked a Red Straw![FIN]But you're supposed to[N]guide Cookie...[N][PAU:1E]Take care of her.[FIN]We can't bother you with[N]this. You must prepare.[N]The tool shop is in the[N]residential area.[FIN] [NAM:0] received [PAL:2]5000 GP[PAL:0]![FIN]The [PAL:2]Lab Warehouse[PAL:0][N]will have to be opened.[N]Feel free to take[N]whatever you need.[END],[DEF][TPL:15]なんと![PAU:1E][NAM:0]様が[N]赤いクジを 引いてしまわれたとは![FIN]しかし これもきっと[N]ミルフィ様の おみちびき・・・[N][PAU:1E]なにとぞ 姫のことをたのみます[FIN]不自由なさいますと いけません[N]これで おしたくをととのえください[N]道具屋でしたら[N]居住区の 奥の方にございます[FIN][N] [NAM:0]は[N][PAL:2] 5000トロン[PAL:0]を もらった![FIN]それと [PAL:2]研究所の倉庫[PAL:0]を[N]開けさせましょう[N]必要なものが ございましたら[N]ご自由に お使いください。[END],"Valet:
 What! HERONAM
 picked a Red Straw!
 
@@ -18,17 +18,17 @@ The Lab Warehouse
 will have to be opened.
 Feel free to take
 whatever you need.","じいや:
-なんと!HERONAM樣が
+なんと!HERONAM様が
 赤いクジを 引いてしまわれたとは!
 
 しかし これもきっと
-ミルフィ樣の おみちびき···
+ミルフィ様の おみちびき・・・
 なにとぞ 姫のことをたのみます
 
 不自由なさいますと いけません
 これで おしたくをととのえください
 道具屋でしたら
-居住区の 與の方にございます
+居住区の 奥の方にございます
 
 
  HERONAMは
@@ -37,15 +37,15 @@ whatever you need.","じいや:
 それと 研究所の倉庫を
 開けさせましょう
 必要なものが ございましたら
-ご自由に お使いください˳",,
-8A1B6,8D02E,[DEF][TPL:15]Please take care[N]of Tira. I'm[N]counting on you.[END],[DEF][TPL:15]どうか ティラミス樣のことを[N]おたのみいたします[N]たよりにしておりますぞ˳[END],"Valet:
+ご自由に お使いください。",,
+8A1B6,8D02E,[DEF][TPL:15]Please take care[N]of Tira. I'm[N]counting on you.[END],[DEF][TPL:15]どうか ティラミス様のことを[N]おたのみいたします[N]たよりにしておりますぞ。[END],"Valet:
 Please take care
 of Tira. I'm
 counting on you.","じいや:
-どうか ティラミス樣のことを
+どうか ティラミス様のことを
 おたのみいたします
-たよりにしておりますぞ˳",,
-8A1E0,8D05A,[DEF][TPL:15]Tira and the Tetron[N]have fallen into the[N]hands of the Hackers.[FIN]Will someone volunteer to[N]go to the Fortress and[N]rescue Tira?[END],[DEF][TPL:15]みなの者も すでに承知の通り[N]ティラミス樣とティアトロンが[N]ハッカーの手に 落ちてしまった[FIN]だれか あの宇宙要塞にのりこみ[N]ティラミス樣を[N]お助けしようという者は いないか?[END],"Valet:
+たよりにしておりますぞ。",,
+8A1E0,8D05A,[DEF][TPL:15]Tira and the Tetron[N]have fallen into the[N]hands of the Hackers.[FIN]Will someone volunteer to[N]go to the Fortress and[N]rescue Tira?[END],[DEF][TPL:15]みなの者も すでに承知の通り[N]ティラミス様とティアトロンが[N]ハッカーの手に 落ちてしまった[FIN]だれか あの宇宙要塞にのりこみ[N]ティラミス様を[N]お助けしようという者は いないか?[END],"Valet:
 Tira and the Tetron
 have fallen into the
 hands of the Hackers.
@@ -54,13 +54,13 @@ Will someone volunteer to
 go to the Fortress and
 rescue Tira?","じいや:
 みなの者も すでに承知の通り
-ティラミス樣とティアトロンが
+ティラミス様とティアトロンが
 ハッカーの手に 落ちてしまった
 
 だれか あの宇宙要塞にのりこみ
-ティラミス樣を
+ティラミス様を
 お助けしようという者は いないか?",,
-8A253,8D0CB,"[DEF]This is shameful! There's[N]no other way. Gather[N]around, we'll draw[N][PAL:2]Straws[PAL:0].[FIN][PAL:2]Red Straw [PAL:0]- that's it.[N]Whoever draws one will[N]join the rescue team.[N]OK?[END]",[DEF]なんという 情けないことだ![N]ならば やむをえない[N]これより 各人の席にまわり[N][PAL:2]クジ[PAL:0]をわたす[FIN][PAL:2]赤いクジ[PAL:0]を ひいた者は[N]ティラミス樣 救出隊として[N]参加してもらうこととする[N]よろしいか?[END],"This is shameful! There's
+8A253,8D0CB,"[DEF]This is shameful! There's[N]no other way. Gather[N]around, we'll draw[N][PAL:2]Straws[PAL:0].[FIN][PAL:2]Red Straw [PAL:0]- that's it.[N]Whoever draws one will[N]join the rescue team.[N]OK?[END]",[DEF]なんという 情けないことだ![N]ならば やむをえない[N]これより 各人の席にまわり[N][PAL:2]クジ[PAL:0]をわたす[FIN][PAL:2]赤いクジ[PAL:0]を ひいた者は[N]ティラミス様 救出隊として[N]参加してもらうこととする[N]よろしいか?[END],"This is shameful! There's
 no other way. Gather
 around, we'll draw
 Straws.
@@ -74,10 +74,10 @@ OK?","なんという 情けないことだ!
 クジをわたす
 
 赤いクジを ひいた者は
-ティラミス樣 救出隊として
+ティラミス様 救出隊として
 参加してもらうこととする
 よろしいか?",,
-8A2E0,8D143,"[DEF][TPL:15][NAM:0],[N]please take one.[FIN]There's only two left...[N]Which one do you want?[N] Right one.[N] Left one.",[DEF][TPL:15][NAM:0]樣も[N]ひとつ お引きください[FIN]ふたつしか残っておりませんが···[N]右と左 どちらがよろしいですか?[N] 右をひく[N] 左をひく,"Valet:
+8A2E0,8D143,"[DEF][TPL:15][NAM:0],[N]please take one.[FIN]There's only two left...[N]Which one do you want?[N] Right one.[N] Left one.",[DEF][TPL:15][NAM:0]様も[N]ひとつ お引きください[FIN]ふたつしか残っておりませんが・・・[N]右と左 どちらがよろしいですか?[N] 右をひく[N] 左をひく,"Valet:
 HERONAM,
 please take one.
 
@@ -85,10 +85,10 @@ There's only two left...
 Which one do you want?
  Right one.
  Left one.","じいや:
-HERONAM樣も
+HERONAM様も
 ひとつ お引きください
 
-ふたつしか残っておりませんが···
+ふたつしか残っておりませんが・・・
 右と左 どちらがよろしいですか?
  右をひく
  左をひく",,
@@ -97,7 +97,7 @@ HERONAM樣も
  Red Straw!","
  HERONAMは
  赤いクジを 引いてしまった!",,
-8A34E,8D1AC,"[DEF][TPL:15]Those of you with Red[N]Straws, get to the [PAL:2]Dock[PAL:0].[FIN]It's up to you whether[N]or not Choco is taken over[N]by the Hackers.[N][PAU:1E]I'm counting on you.[END]",[DEF][TPL:15]では 赤いクジを引いたものは[N]用意ができしだい[N][PAL:2]ドッグ[PAL:0]に 集合してほしい[FIN]ショコラ星が ハッカーに[N]のっとられてしまうかどうかは[N]君たちに かかっているのだ[N][PAU:1E]よろしく たのむぞ˳[END],"Valet:
+8A34E,8D1AC,"[DEF][TPL:15]Those of you with Red[N]Straws, get to the [PAL:2]Dock[PAL:0].[FIN]It's up to you whether[N]or not Choco is taken over[N]by the Hackers.[N][PAU:1E]I'm counting on you.[END]",[DEF][TPL:15]では 赤いクジを引いたものは[N]用意ができしだい[N][PAL:2]ドッグ[PAL:0]に 集合してほしい[FIN]ショコラ星が ハッカーに[N]のっとられてしまうかどうかは[N]君たちに かかっているのだ[N][PAU:1E]よろしく たのむぞ。[END],"Valet:
 Those of you with Red
 Straws, get to the Dock.
 
@@ -112,14 +112,14 @@ I'm counting on you.","じいや:
 ショコラ星が ハッカーに
 のっとられてしまうかどうかは
 君たちに かかっているのだ
-よろしく たのむぞ˳",,
-8A3EC,8D242,"[DEF]You're very brave.[N]This is my planet, but I[N]have feet of clay.[END]",[DEF]あなたは 男気のある方ですね[N]自分の星の こととはいえ[N]私など 足がすくんでしまって˳[END],"You're very brave.
+よろしく たのむぞ。",,
+8A3EC,8D242,"[DEF]You're very brave.[N]This is my planet, but I[N]have feet of clay.[END]",[DEF]あなたは 勇気のある方ですね[N]自分の星の こととはいえ[N]私など 足がすくんでしまって。[END],"You're very brave.
 This is my planet, but I
-have feet of clay.","あなたは 男気のある方ですね
+have feet of clay.","あなたは 勇気のある方ですね
 自分の星の こととはいえ
-私など 足がすくんでしまって˳",,
-8ADC4,8DC2A,[DEF][NAM:0].[N]Princess Tira is waiting.[N]Please go in.[END],[DEF][NAM:0]樣ですね[N]ティラミス樣が お待ちです[N]どうぞ 中にお入りください˳[END],"HERONAM.
+私など 足がすくんでしまって。",,
+8ADC4,8DC2A,[DEF][NAM:0].[N]Princess Tira is waiting.[N]Please go in.[END],[DEF][NAM:0]様ですね[N]ティラミス様が お待ちです[N]どうぞ 中にお入りください。[END],"HERONAM.
 Princess Tira is waiting.
-Please go in.","HERONAM樣ですね
-ティラミス樣が お待ちです
-どうぞ 中にお入りください˳",,
+Please go in.","HERONAM様ですね
+ティラミス様が お待ちです
+どうぞ 中にお入りください。",,

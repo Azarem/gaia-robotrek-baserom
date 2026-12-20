@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-7E0FF,7DA56,"[DEF][TPL:4]...Wow, a narrow escape![N]If we'd waited[N]any longer....![FIN]There's something I want[N]to check out. I'm going[N]into the forest.[N]OK?[PAU:1E] Don't get lost![END]",[DEF][TPL:4]···ふうっ かんいっぱつ![N]もう少し おそかったら[N]まきこまれていた所じゃないの![FIN]あたしは ちょっと[N]気になることがあるから[N]先に 村に行ってるわよ[N]いい?[PAU:1E]寄り道しないでもどるのよ![END],"Mint:
+7E0FF,7DA56,"[DEF][TPL:4]...Wow, a narrow escape![N]If we'd waited[N]any longer....![FIN]There's something I want[N]to check out. I'm going[N]into the forest.[N]OK?[PAU:1E] Don't get lost![END]",[DEF][TPL:4]・・・ふうっ かんいっぱつ![N]もう少し おそかったら[N]まきこまれていた所じゃないの![FIN]あたしは ちょっと[N]気になることがあるから[N]先に 村に行ってるわよ[N]いい?[PAU:1E]寄り道しないでもどるのよ![END],"Mint:
 ...Wow, a narrow escape!
 If we'd waited
 any longer....!
@@ -8,7 +8,7 @@ There's something I want
 to check out. I'm going
 into the forest.
 OK? Don't get lost!","ミント:
-···ふうっ かんいっぱつ!
+・・・ふうっ かんいっぱつ!
 もう少し おそかったら
 まきこまれていた所じゃないの!
 

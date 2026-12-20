@@ -1,23 +1,23 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-AC2D6,8A359,"[DEF]Now,[FIN][PAL:2]Quintenix Branch Commander[N]Blackmore[PAL:0] will[N]explain the strategy.[N]I can hardly wait![END]",[DEF]今から[N][PAL:2]ハッカ-極楽星支部司令官[N]ブラックモア[PAL:0]樣から[N]今後の作戦の 説明があるそうだ[N]わく わく わく˳[END],"Now,
+AC2D6,8A359,"[DEF]Now,[FIN][PAL:2]Quintenix Branch Commander[N]Blackmore[PAL:0] will[N]explain the strategy.[N]I can hardly wait![END]",[DEF]今から[N][PAL:2]ハッカ-極楽星支部司令官[N]ブラックモア[PAL:0]様から[N]今後の作戦の 説明があるそうだ[N]わく わく わく。[END],"Now,
 
 Quintenix Branch Commander
 Blackmore will
 explain the strategy.
 I can hardly wait!","今から
 ハッカ-極楽星支部司令官
-ブラックモア樣から
+ブラックモア様から
 今後の作戦の 説明があるそうだ
-わく わく わく˳",,
-AC373,8A3EB,[DEF]Blackmore will be[N]speaking soon.[N]Line up quietly![END],[DEF]こら もうすぐ[N]ブラックモア樣から お話がある[N]おとなしく 整列してろ![END],"Blackmore will be
+わく わく わく。",,
+AC373,8A3EB,[DEF]Blackmore will be[N]speaking soon.[N]Line up quietly![END],[DEF]こら もうすぐ[N]ブラックモア様から お話がある[N]おとなしく 整列してろ![END],"Blackmore will be
 speaking soon.
 Line up quietly!","こら もうすぐ
-ブラックモア樣から お話がある
+ブラックモア様から お話がある
 おとなしく 整列してろ!",,
-AC430,8A4A7,"[DEF][DLY:9]...[DLY:1]What?[PAU:1E] ""Fatherˮ!?[N][DLY:0]I'm footloose and[N]fancy-free! I don't know[N]guys like you![END]",[DEF][DLY:9]···[DLY:1]なに?[PAU:1E]おとうさんだと!?[N][DLY:0]失礼な!私は 花の独身だぞ![N]それに お前のような奴は知らん![END],"...What? ""Fatherˮ!?
+AC430,8A4A7,[DEF][DLY:9]...[DLY:1]What?[PAU:1E] “Father”!?[N][DLY:0]I'm footloose and[N]fancy-free! I don't know[N]guys like you![END],[DEF][DLY:9]・・・[DLY:1]なに?[PAU:1E]おとうさんだと!?[N][DLY:0]失礼な!私は 花の独身だぞ![N]それに お前のような奴は知らん![END],"...What? “Father”!?
 I'm footloose and
 fancy-free! I don't know
-guys like you!","···なに?おとうさんだと!?
+guys like you!","・・・なに?おとうさんだと!?
 失礼な!私は 花の独身だぞ!
 それに お前のような奴は知らん!",,
 AC47E,8A4E9,"[DEF]Go away, kid, ya bother[N]me. I'm one of the[N]Hacker scientists, [N][PAL:2]Dr.Akihabara[PAL:0]![FIN]If I say I don't know[N]you, I don't know you![END]",[DEF]しつこい奴だな[N]私は ハッカーの科学者のひとり[N][PAL:2]アキハバラ[PAL:0]だっ![FIN]お前のような奴は[N]知らんと言ったら知らん![END],"Go away, kid, ya bother
@@ -32,7 +32,7 @@ you, I don't know you!","しつこい奴だな
 
 お前のような奴は
 知らんと言ったら知らん!",,
-AC4E9,8A533,[DEF]... A mouse?[END],[DEF]····ネズミ?[END],... A mouse?,····ネズミ?,,
+AC4E9,8A533,[DEF]... A mouse?[END],[DEF]・・・・ネズミ?[END],... A mouse?,・・・・ネズミ?,,
 AC538,8A580,"[DF2][TPL:A]Hey, guys. Listen! Thanks[N]to you we've gathered[N]3 [TPL:0]![NXT]",[DF2][TPL:A]やろうども よく聞きやがれ![N]おめえらの おかげで[N]3つの[TPL:0]が そろったぜ[NXT],"Blackmore:
 Hey, guys. Listen! Thanks
 to you we've gathered

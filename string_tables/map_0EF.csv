@@ -1,5 +1,5 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-88C6D,88BF8,"[DEF]I was a Blimp repairman,[N]but the Hackers kidnapped[N]me and brought[N]me here.[FIN][PAL:2]If you oppose them,[N]they erase your memory.[PAL:0][N]That's what I've heard,[N]so I just do my job.[END]",[DEF]わたしは 飛行船の整備士[N]だったのですが[N]ハッカーとかいうやつらに[N]さらわれて ここにきたのです[FIN][PAL:2]やつらにさからうと[N]きおくを消されてしまう[PAL:0]という[N]話を聞いたもので おとなしく[N]仕事をしてるんですよ はい˳[END],"I was a Blimp repairman,
+88C6D,88BF8,"[DEF]I was a Blimp repairman,[N]but the Hackers kidnapped[N]me and brought[N]me here.[FIN][PAL:2]If you oppose them,[N]they erase your memory.[PAL:0][N]That's what I've heard,[N]so I just do my job.[END]",[DEF]わたしは 飛行船の整備士[N]だったのですが[N]ハッカーとかいうやつらに[N]さらわれて ここにきたのです[FIN][PAL:2]やつらにさからうと[N]きおくを消されてしまう[PAL:0]という[N]話を聞いたもので おとなしく[N]仕事をしてるんですよ はい。[END],"I was a Blimp repairman,
 but the Hackers kidnapped
 me and brought
 me here.
@@ -15,15 +15,15 @@ so I just do my job.","わたしは 飛行船の整備士
 やつらにさからうと
 きおくを消されてしまうという
 話を聞いたもので おとなしく
-仕事をしてるんですよ はい˳",,
-88CF2,88C72,[DEF][PAL:2]Memory loss[PAL:0][N]would be awful. There[N]are people I don't[N]want to forget.[END],[DEF][PAL:2]きおくを消される[PAL:0]のなんか[N]いやでしょう?私には[N]忘れたくない人が いるんですから[N][PAU:1E][DLY:9]···[DLY:0]と 言ってみたいもんです˳[END],"Memory loss
+仕事をしてるんですよ はい。",,
+88CF2,88C72,[DEF][PAL:2]Memory loss[PAL:0][N]would be awful. There[N]are people I don't[N]want to forget.[END],[DEF][PAL:2]きおくを消される[PAL:0]のなんか[N]いやでしょう?私には[N]忘れたくない人が いるんですから[N][PAU:1E][DLY:9]・・・[DLY:0]と 言ってみたいもんです。[END],"Memory loss
 would be awful. There
 are people I don't
 want to forget.","きおくを消されるのなんか
 いやでしょう?私には
 忘れたくない人が いるんですから
-···と 言ってみたいもんです˳",,
-88D60,88CEE,[DEF]Lots of blimps are made[N]in this factory too.[FIN]Everyone went to the [PAL:2]Tower[PAL:0][N]to plan strategy.[END],[DEF]この飛行場にも[N]飛行船が たくさんあったのだが[FIN]なにやら作戦があるとかで[N]すべて [PAL:2]司令塔[PAL:0]へと[N]飛び立ってしまったよ˳[END],"Lots of blimps are made
+・・・と 言ってみたいもんです。",,
+88D60,88CEE,[DEF]Lots of blimps are made[N]in this factory too.[FIN]Everyone went to the [PAL:2]Tower[PAL:0][N]to plan strategy.[END],[DEF]この飛行場にも[N]飛行船が たくさんあったのだが[FIN]なにやら作戦があるとかで[N]すべて [PAL:2]司令塔[PAL:0]へと[N]飛び立ってしまったよ。[END],"Lots of blimps are made
 in this factory too.
 
 Everyone went to the Tower
@@ -32,23 +32,23 @@ to plan strategy.","この飛行場にも
 
 なにやら作戦があるとかで
 すべて 司令塔へと
-飛び立ってしまったよ˳",,
-88DAE,88D3B,[DEF]The [PAL:2]Tower [PAL:0]is on an[N]island far from here.[N]Because of the cliffs[N]ships can't dock there.[END],[DEF][PAL:2]司令塔[PAL:0]というのは ここから[N]さらに はなれた島にあって[N]だんがいぜっぺきのため[N]船では 上陸できないらしいぞ˳[END],"The Tower is on an
+飛び立ってしまったよ。",,
+88DAE,88D3B,[DEF]The [PAL:2]Tower [PAL:0]is on an[N]island far from here.[N]Because of the cliffs[N]ships can't dock there.[END],[DEF][PAL:2]司令塔[PAL:0]というのは ここから[N]さらに はなれた島にあって[N]だんがいぜっぺきのため[N]船では 上陸できないらしいぞ。[END],"The Tower is on an
 island far from here.
 Because of the cliffs
 ships can't dock there.","司令塔というのは ここから
 さらに はなれた島にあって
 だんがいぜっぺきのため
-船では 上陸できないらしいぞ˳",,
-88E26,88DB1,"[DEF]Do you know Dr.Akihabara?[N]Maybe it's him, maybe not.[N][PAL:2]The Blimp designer[PAL:0] is[N]around somewhere.[END]",[DEF]アキハバラ博士を知ってるかって?[N]その人かどうか わからないけど[N][PAL:2]飛行船の設計をやっている人[PAL:0]が[N]他の場所に いるらしいが···˳[END],"Do you know Dr.Akihabara?
+船では 上陸できないらしいぞ。",,
+88E26,88DB1,"[DEF]Do you know Dr.Akihabara?[N]Maybe it's him, maybe not.[N][PAL:2]The Blimp designer[PAL:0] is[N]around somewhere.[END]",[DEF]アキハバラ博士を知ってるかって?[N]その人かどうか わからないけど[N][PAL:2]飛行船の設計をやっている人[PAL:0]が[N]他の場所に いるらしいが・・・。[END],"Do you know Dr.Akihabara?
 Maybe it's him, maybe not.
 The Blimp designer is
 around somewhere.","アキハバラ博士を知ってるかって?
 その人かどうか わからないけど
 飛行船の設計をやっている人が
-他の場所に いるらしいが···˳",,
-88E75,88E06,[DEF]Where is he?[N]Hmmm... Maybe inside[N]the factory.[END],[DEF]その人のいる場所?[N]うーん この工場の與の方って[N]ことしか 知らないなあ˳[END],"Where is he?
+他の場所に いるらしいが・・・。",,
+88E75,88E06,[DEF]Where is he?[N]Hmmm... Maybe inside[N]the factory.[END],[DEF]その人のいる場所?[N]うーん この工場の奥の方って[N]ことしか 知らないなあ。[END],"Where is he?
 Hmmm... Maybe inside
 the factory.","その人のいる場所?
-うーん この工場の與の方って
-ことしか 知らないなあ˳",,
+うーん この工場の奥の方って
+ことしか 知らないなあ。",,

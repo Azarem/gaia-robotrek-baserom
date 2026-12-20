@@ -226,7 +226,7 @@
             "spritemap_137222": { "start": 1274402, "end": 1275664, "type": "Spritemap" },
             "spritemap_137710": { "start": 1275664, "end": 1276914, "type": "Spritemap" },
             "spritemap_138000": { "start": 1277952, "end": 1279805, "type": "RawSpritemap2" },
-            "bitmap_13873D": { "start": 1279805, "end": 1281943, "type": "Bitmap" },
+            "console_font": { "start": 1279805, "end": 1281943, "type": "Bitmap" },
             "spritemap_138F97": { "start": 1281943, "end": 1282048, "type": "Spritemap" },
             "spritemap_139000": { "start": 1282048, "end": 1286031, "type": "RawSpritemap2" },
             "spritemap_139F8F": { "start": 1286031, "end": 1286144, "type": "Spritemap" },

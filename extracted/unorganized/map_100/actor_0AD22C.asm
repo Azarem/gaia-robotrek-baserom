@@ -194,7 +194,7 @@ code_0AD3B9 {
 
 string_0AD3BE `[DEF]I am[N][PAL:2]Dr.G[PAL:0]'s Assistant[N]He says Doctor, but he's[N]a computer specialist.[FIN]He's trying to[N][PAL:2]save a person's memory in[N]the computer[PAL:0].[N]Results are good.[FIN]The subject had[N][PAL:2]memory loss[PAL:0], but...[END]`
 
-string_0AD46E `[DEF]"Assistantˮ sounds good,[N]but it's a hard job.[N]I even have to wash[N]Dr.G's pants.[END]`
+string_0AD46E `[DEF]“Assistant” sounds good,[N]but it's a hard job.[N]I even have to wash[N]Dr.G's pants.[END]`
 
 string_0AD4B4 `[DEF]A mouse...?[N]...What? [PAU:1E]A mouse!?[END]`
 

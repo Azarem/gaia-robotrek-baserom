@@ -11,7 +11,7 @@ I like your nerve!
 Come on!","まだ やるって言うのか?
 その根性 気に入った!
 かかってこい!",,
-CB9A9,AC7F4,"[DEF][TPL:E][NAM:0]![N][PAU:14][PAU:14]I thought you came[N]here to help me.[FIN]I was [PAU:14]scared, but[N][PAU:14]I waited for you[N][PAU:14]to come...[FIN][NAM:0]. [N][PAU:14]Come here.[N][PAU:14]I [PAU:14]know the way[N]out of here.[END]",[DEF][TPL:E][NAM:0]樣![N][PAU:14]きっと [PAU:14]助けに来てくださると[N]思っていましたわ[FIN]だから私 [PAU:14]こわかったけど[N][PAU:14]おとなしく 待っていました[N][PAU:14]あなたが いらっしゃるのを···[FIN][NAM:0]樣[N][PAU:14]こちらに いらしてください[N][PAU:14]私 [PAU:14]ここから出る道を[N]知っていますわ˳[END],"Tira:
+CB9A9,AC7F4,"[DEF][TPL:E][NAM:0]![N][PAU:14][PAU:14]I thought you came[N]here to help me.[FIN]I was [PAU:14]scared, but[N][PAU:14]I waited for you[N][PAU:14]to come...[FIN][NAM:0]. [N][PAU:14]Come here.[N][PAU:14]I [PAU:14]know the way[N]out of here.[END]",[DEF][TPL:E][NAM:0]様![N][PAU:14]きっと [PAU:14]助けに来てくださると[N]思っていましたわ[FIN]だから私 [PAU:14]こわかったけど[N][PAU:14]おとなしく 待っていました[N][PAU:14]あなたが いらっしゃるのを・・・[FIN][NAM:0]様[N][PAU:14]こちらに いらしてください[N][PAU:14]私 [PAU:14]ここから出る道を[N]知っていますわ。[END],"Tira:
 HERONAM!
 I thought you came
 here to help me.
@@ -24,15 +24,15 @@ HERONAM.
 Come here.
 I know the way
 out of here.","ティラミス:
-HERONAM樣!
+HERONAM様!
 きっと 助けに来てくださると
 思っていましたわ
 
 だから私 こわかったけど
 おとなしく 待っていました
-あなたが いらっしゃるのを···
+あなたが いらっしゃるのを・・・
 
-HERONAM樣
+HERONAM様
 こちらに いらしてください
 私 ここから出る道を
-知っていますわ˳",,
+知っていますわ。",,

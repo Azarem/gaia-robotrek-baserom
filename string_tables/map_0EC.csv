@@ -1,14 +1,14 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-88BCF,88B60,"[DEF]This is the Hacker Air[N]Base. But the planes are[N]all gone, so everyone's[N]got free time.[END]",[DEF]ここは ハッカーの航空幽地[N]だけど 飛行機は今[N]作戦で すべてではらっていて[N]残ってるやつらは ヒマなもんさ˳[END],"This is the Hacker Air
+88BCF,88B60,"[DEF]This is the Hacker Air[N]Base. But the planes are[N]all gone, so everyone's[N]got free time.[END]",[DEF]ここは ハッカーの航空基地[N]だけど 飛行機は今[N]作戦で すべてではらっていて[N]残ってるやつらは ヒマなもんさ。[END],"This is the Hacker Air
 Base. But the planes are
 all gone, so everyone's
-got free time.","ここは ハッカーの航空幽地
+got free time.","ここは ハッカーの航空基地
 だけど 飛行機は今
 作戦で すべてではらっていて
-残ってるやつらは ヒマなもんさ˳",,
-88C15,88BA8,[DEF]I've got lots of free time[N]so I made some more.[END],[DEF]あまりにも ヒマだったから[N]また 作っちゃったよ˳[END],"I've got lots of free time
+残ってるやつらは ヒマなもんさ。",,
+88C15,88BA8,[DEF]I've got lots of free time[N]so I made some more.[END],[DEF]あまりにも ヒマだったから[N]また 作っちゃったよ。[END],"I've got lots of free time
 so I made some more.","あまりにも ヒマだったから
-また 作っちゃったよ˳",,
+また 作っちゃったよ。",,
 89562,894C6,[DEF]At last the Blimp is done![N]I will give it to you.[N]Use it to help you find[N]your father quickly![NXT],[DEF]ようやく 飛行船がしあがったよ![N]これは 君にあげよう[N]これで早く おとうさんを[N]さがしに行きなさい[NXT],"At last the Blimp is done!
 I will give it to you.
 Use it to help you find
@@ -19,15 +19,15 @@ your father quickly!","ようやく 飛行船がしあがったよ!
 895AD,89500,[DEF] [NAM:0] received the[N][PAL:2] Blimp[PAL:0]!,[DEF] [NAM:0]は[N][PAL:2] 飛行船[PAL:0]を 手に入れた!," HERONAM received the
  Blimp!"," HERONAMは
  飛行船を 手に入れた!",,
-895CB,8951C,[DEF]To call the Blimp[N][PAL:2]equip it[N]and push [E2:4000] Button.[N][PAL:0]Go ahead... Try it out.[END],[DEF]飛行船を呼ぶには[N][PAL:2]飛行船を 裝備して[N][E2:4000]ボタンをおすんだ[N][PAL:0]さあ ためしてごらん˳[END],"To call the Blimp
+895CB,8951C,[DEF]To call the Blimp[N][PAL:2]equip it[N]and push [E2:4000] Button.[N][PAL:0]Go ahead... Try it out.[END],[DEF]飛行船を呼ぶには[N][PAL:2]飛行船を 装備して[N][E2:4000]ボタンをおすんだ[N][PAL:0]さあ ためしてごらん。[END],"To call the Blimp
 equip it
 and push  Button.
 Go ahead... Try it out.","飛行船を呼ぶには
-飛行船を 裝備して
+飛行船を 装備して
 ボタンをおすんだ
-さあ ためしてごらん˳",,
-89612,89557,[DEF]But...[N][PAU:1E]You must rearrange your[N]inventory a little.[END],[DEF]しかし···[N][PAU:1E]どうも 荷物がいっぱいのようだね[N]少し 片づけてもらえないか?[END],"But...
+さあ ためしてごらん。",,
+89612,89557,[DEF]But...[N][PAU:1E]You must rearrange your[N]inventory a little.[END],[DEF]しかし・・・[N][PAU:1E]どうも 荷物がいっぱいのようだね[N]少し 片づけてもらえないか?[END],"But...
 You must rearrange your
-inventory a little.","しかし···
+inventory a little.","しかし・・・
 どうも 荷物がいっぱいのようだね
 少し 片づけてもらえないか?",,

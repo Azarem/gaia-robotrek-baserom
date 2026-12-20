@@ -4,26 +4,26 @@ Hey! Get rid of
 this mouse!","ミント:
 わあん!ちょっとぉ
 このネズミ どうにかしてよ!",,
-6B19C,6AF59,[DEF][TPL:4]... What?[N]There's a[N]mouse in my bag?![END],[DEF][TPL:4]···え?[N]あたしのかばんに[N]ねずみが いるですって!?[END],"Mint:
+6B19C,6AF59,[DEF][TPL:4]... What?[N]There's a[N]mouse in my bag?![END],[DEF][TPL:4]・・・え?[N]あたしのかばんに[N]ねずみが いるですって!?[END],"Mint:
 ... What?
 There's a
 mouse in my bag?!","ミント:
-···え?
+・・・え?
 あたしのかばんに
 ねずみが いるですって!?",,
-6B1BB,6AF79,[DEF][TPL:4]... You say there was[N]a mouse in my bag...[NXT],[DEF][TPL:4]···かばんの中に[N]ねずみがいたなんて···[NXT],"Mint:
+6B1BB,6AF79,[DEF][TPL:4]... You say there was[N]a mouse in my bag...[NXT],[DEF][TPL:4]・・・かばんの中に[N]ねずみがいたなんて・・・[NXT],"Mint:
 ... You say there was
 a mouse in my bag...","ミント:
-···かばんの中に
-ねずみがいたなんて···",,
-6B1DF,6AF94,"[DEF]... Anyway, have you[N]seen the strange dolls?[N]There's a suspicious man[N]following them around.[FIN]Where could a mouse go[N]in a confined space?[N]I don't need this![END]",[DEF]···それより[N]君 変な人形を見なかった?[N]人形の後を あやしい男が[N]追いかけて行ったのよ[FIN]ねずみに 足止めされていた間に[N]どこかに行っちゃったかしら?[N]こうしちゃいられないわ![END],"... Anyway, have you
+・・・かばんの中に
+ねずみがいたなんて・・・",,
+6B1DF,6AF94,"[DEF]... Anyway, have you[N]seen the strange dolls?[N]There's a suspicious man[N]following them around.[FIN]Where could a mouse go[N]in a confined space?[N]I don't need this![END]",[DEF]・・・それより[N]君 変な人形を見なかった?[N]人形の後を あやしい男が[N]追いかけて行ったのよ[FIN]ねずみに 足止めされていた間に[N]どこかに行っちゃったかしら?[N]こうしちゃいられないわ![END],"... Anyway, have you
 seen the strange dolls?
 There's a suspicious man
 following them around.
 
 Where could a mouse go
 in a confined space?
-I don't need this!","···それより
+I don't need this!","・・・それより
 君 変な人形を見なかった?
 人形の後を あやしい男が
 追いかけて行ったのよ
@@ -32,14 +32,14 @@ I don't need this!","···それより
 どこかに行っちゃったかしら?
 こうしちゃいられないわ!",,
 6B2A8,6B054,[DEF]Squeak![END],[DEF]チュウッ[END],Squeak!,チュウッ,,
-6B2B1,6B05C,"[DEF][DLY:1]You... You speak Mouse,[N]don't you? Squeak?[N][PAU:1E]Well, I want to speak to[N]her. Squeak![FIN]My little one is trapped[N]in her bag. I'm so[N]upset! Squeak![END]",[DEF][DLY:1]あ·あなた ネズミのことばが[N]わかるんでチュウか?[N][PAU:1E]だったら この女の人に[N]話してほしいチュウ[FIN]うちの子が この人のかばんに[N]入りこんで 出られなくなって[N]困ってるんでチュウ![END],"You... You speak Mouse,
+6B2B1,6B05C,"[DEF][DLY:1]You... You speak Mouse,[N]don't you? Squeak?[N][PAU:1E]Well, I want to speak to[N]her. Squeak![FIN]My little one is trapped[N]in her bag. I'm so[N]upset! Squeak![END]",[DEF][DLY:1]あ・あなた ネズミのことばが[N]わかるんでチュウか?[N][PAU:1E]だったら この女の人に[N]話してほしいチュウ[FIN]うちの子が この人のかばんに[N]入りこんで 出られなくなって[N]困ってるんでチュウ![END],"You... You speak Mouse,
 don't you? Squeak?
 Well, I want to speak to
 her. Squeak!
 
 My little one is trapped
 in her bag. I'm so
-upset! Squeak!","あ·あなた ネズミのことばが
+upset! Squeak!","あ・あなた ネズミのことばが
 わかるんでチュウか?
 だったら この女の人に
 話してほしいチュウ
@@ -48,7 +48,7 @@ upset! Squeak!","あ·あなた ネズミのことばが
 入りこんで 出られなくなって
 困ってるんでチュウ!",,
 6B3AE,6B14E,[DEF]Squeak! Squeak![END],[DEF]チュウチュウッ[END],Squeak! Squeak!,チュウチュウッ,,
-6B3BF,6B159,"[DEF]Thank you! Squeak! In[N]exchange, I'll tell you[N]something. Squeak![FIN]Take a good look at the[N]left-hand wall. Squeak![END]",[DEF]さっきは どうもありがチュウ[N]お礼に いいことを[N]教えてあげまチュウ[FIN]そこの 左がわのかべを[N]調べてみるといいでチュウ˳[END],"Thank you! Squeak! In
+6B3BF,6B159,"[DEF]Thank you! Squeak! In[N]exchange, I'll tell you[N]something. Squeak![FIN]Take a good look at the[N]left-hand wall. Squeak![END]",[DEF]さっきは どうもありがチュウ[N]お礼に いいことを[N]教えてあげまチュウ[FIN]そこの 左がわのかべを[N]調べてみるといいでチュウ。[END],"Thank you! Squeak! In
 exchange, I'll tell you
 something. Squeak!
 
@@ -58,8 +58,8 @@ left-hand wall. Squeak!","さっきは どうもありがチュウ
 教えてあげまチュウ
 
 そこの 左がわのかべを
-調べてみるといいでチュウ˳",,
-6B41C,6B1A1,[DEF]These dolls can't[N][PAL:2]beat mice[PAL:0]. Squeak![N]But all of the humans have[N]turned into dolls! Squeak![FIN][PAL:2]Below the Clock Tower[N][PAL:0]the Prince of Dolls[N]is turning humans[N]into dolls.[FIN]Mama told me. Squeak![END],[DEF]ここの人形たちは[N][PAL:2]ネズミが苦手[PAL:0]なんでチュウ[N]でも ここの人形はみんな人間が[N]姿を 変えられたものでチュウ[FIN]この [PAL:2]時計塔の地下[PAL:0]には[N]人形たちの 親玉がいてそいつが[N]人間を 人形に変えるんだって[N]ママが 言ってたチュウ˳[END],"These dolls can't
+調べてみるといいでチュウ。",,
+6B41C,6B1A1,[DEF]These dolls can't[N][PAL:2]beat mice[PAL:0]. Squeak![N]But all of the humans have[N]turned into dolls! Squeak![FIN][PAL:2]Below the Clock Tower[N][PAL:0]the Prince of Dolls[N]is turning humans[N]into dolls.[FIN]Mama told me. Squeak![END],[DEF]ここの人形たちは[N][PAL:2]ネズミが苦手[PAL:0]なんでチュウ[N]でも ここの人形はみんな人間が[N]姿を 変えられたものでチュウ[FIN]この [PAL:2]時計塔の地下[PAL:0]には[N]人形たちの 親玉がいてそいつが[N]人間を 人形に変えるんだって[N]ママが 言ってたチュウ。[END],"These dolls can't
 beat mice. Squeak!
 But all of the humans have
 turned into dolls! Squeak!
@@ -77,7 +77,7 @@ Mama told me. Squeak!","ここの人形たちは
 この 時計塔の地下には
 人形たちの 親玉がいてそいつが
 人間を 人形に変えるんだって
-ママが 言ってたチュウ˳",,
+ママが 言ってたチュウ。",,
 6B50E,6B277,[DEF] [NAM:0] found the[N][PAL:2] Secret Passage![PAL:0][END],[DEF] [NAM:0]は[N][PAL:2] かくし通路[PAL:0]を みつけた![END]," HERONAM found the
  Secret Passage!"," HERONAMは
  かくし通路を みつけた!",,

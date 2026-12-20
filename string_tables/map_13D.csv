@@ -1,18 +1,18 @@
 Addr (US),Addr (JP),Raw (US),Raw (JP),English,Japanese,Retranslation,Notes
-A9A4F,A995E,"[DEF]Hey, can't you see?[N]My mother's really upset,[N]you should leave.[END]",[DEF]なんだよ お前[N]お前なんか 知らないぞ[N]かあちゃんが うるさいから[N]帰れよな˳[END],"Hey, can't you see?
+A9A4F,A995E,"[DEF]Hey, can't you see?[N]My mother's really upset,[N]you should leave.[END]",[DEF]なんだよ お前[N]お前なんか 知らないぞ[N]かあちゃんが うるさいから[N]帰れよな。[END],"Hey, can't you see?
 My mother's really upset,
 you should leave.","なんだよ お前
 お前なんか 知らないぞ
 かあちゃんが うるさいから
-帰れよな˳",,
-A9A7B,A998B,"[DEF]Little mouse,[N]you're lucky that you[N]can run away.[N][PAU:1E]Shoot![END]",[DEF]なんだよ ネズミかよ[N]おまえはいいよな いたずらしても[N]すぐに にげられるもんなあ[N][PAU:1E]ちえっ˳[END],"Little mouse,
+帰れよな。",,
+A9A7B,A998B,"[DEF]Little mouse,[N]you're lucky that you[N]can run away.[N][PAU:1E]Shoot![END]",[DEF]なんだよ ネズミかよ[N]おまえはいいよな いたずらしても[N]すぐに にげられるもんなあ[N][PAU:1E]ちえっ。[END],"Little mouse,
 you're lucky that you
 can run away.
 Shoot!","なんだよ ネズミかよ
 おまえはいいよな いたずらしても
 すぐに にげられるもんなあ
-ちえっ˳",,
-A9AF8,A9A0A,"[DEF]Are you Carl's friend?[N]Sorry, but he's studying[N]just now.[FIN]He's not behaving very[N]well, so I'm making[N]him study.[END]",[DEF]あら カールのおともだち?[N]ごめんなさいね 今あの子は[N]おべんきょう中なのよ[FIN]いたずらばかりするから[N]おしおきがわりなのよ[N]また今度 あそんでやってね˳[END],"Are you Carl's friend?
+ちえっ。",,
+A9AF8,A9A0A,"[DEF]Are you Carl's friend?[N]Sorry, but he's studying[N]just now.[FIN]He's not behaving very[N]well, so I'm making[N]him study.[END]",[DEF]あら カールのおともだち?[N]ごめんなさいね 今あの子は[N]おべんきょう中なのよ[FIN]いたずらばかりするから[N]おしおきがわりなのよ[N]また今度 あそんでやってね。[END],"Are you Carl's friend?
 Sorry, but he's studying
 just now.
 
@@ -24,7 +24,7 @@ him study.","あら カールのおともだち?
 
 いたずらばかりするから
 おしおきがわりなのよ
-また今度 あそんでやってね˳",,
+また今度 あそんでやってね。",,
 A9B54,A9A5F,[DEF][N]A mouse![END],[DEF][N]あらやだ ネズミだわ![END],"
 A mouse!","
 あらやだ ネズミだわ!",,
