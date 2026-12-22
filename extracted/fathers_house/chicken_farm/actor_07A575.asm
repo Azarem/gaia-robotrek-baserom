@@ -28,7 +28,7 @@ actor_07A575 [
     BRA loc_07A59C
 
   loc_07A5A7:
-    LDA $@2AEAA5
+    LDA $@EAEAA5
     COP [solid_on]
     BRA code_07A584
 } >

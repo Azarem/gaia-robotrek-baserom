@@ -13022,7 +13022,7 @@ code_0BFBC8 {
 code_0BFBC9 {
     NOP 
     NOP 
-    STA $@3F8000
+    STA $@FF8000
     RTI 
 }
 

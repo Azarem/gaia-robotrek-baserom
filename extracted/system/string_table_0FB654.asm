@@ -261,514 +261,514 @@ string_table_0FB654 [
   &string_0FBF9F   ;FF
 ]
 
-string_0FB854 `the `
+string_0FB854 `the `!
 
-string_0FB859 `you `
+string_0FB859 `you `!
 
-string_0FB85E `have `
+string_0FB85E `have `!
 
-string_0FB864 `I'm `
+string_0FB864 `I'm `!
 
-string_0FB869 `The `
+string_0FB869 `The `!
 
-string_0FB86E `your `
+string_0FB86E `your `!
 
-string_0FB874 `I'll `
+string_0FB874 `I'll `!
 
-string_0FB87A `don't `
+string_0FB87A `don't `!
 
-string_0FB881 `and `
+string_0FB881 `and `!
 
-string_0FB886 `You `
+string_0FB886 `You `!
 
-string_0FB88B `about `
+string_0FB88B `about `!
 
-string_0FB892 `You're `
+string_0FB892 `You're `!
 
-string_0FB89A `for `
+string_0FB89A `for `!
 
-string_0FB89F `It's `
+string_0FB89F `It's `!
 
-string_0FB8A5 `this `
+string_0FB8A5 `this `!
 
-string_0FB8AB `can't `
+string_0FB8AB `can't `!
 
-string_0FB8B2 `with `
+string_0FB8B2 `with `!
 
-string_0FB8B8 `Mayor `
+string_0FB8B8 `Mayor `!
 
-string_0FB8BF `will `
+string_0FB8BF `will `!
 
-string_0FB8C5 `you're `
+string_0FB8C5 `you're `!
 
-string_0FB8CD `can `
+string_0FB8CD `can `!
 
-string_0FB8D2 `that `
+string_0FB8D2 `that `!
 
-string_0FB8D8 `was `
+string_0FB8D8 `was `!
 
-string_0FB8DD `Don't `
+string_0FB8DD `Don't `!
 
-string_0FB8E4 `has `
+string_0FB8E4 `has `!
 
-string_0FB8E9 `What `
+string_0FB8E9 `What `!
 
-string_0FB8EF `He's `
+string_0FB8EF `He's `!
 
-string_0FB8F5 `it's `
+string_0FB8F5 `it's `!
 
-string_0FB8FB `are `
+string_0FB8FB `are `!
 
-string_0FB900 `father `
+string_0FB900 `father `!
 
-string_0FB908 `not `
+string_0FB908 `not `!
 
-string_0FB90D `from `
+string_0FB90D `from `!
 
-string_0FB913 `come `
+string_0FB913 `come `!
 
-string_0FB919 `something `
+string_0FB919 `something `!
 
-string_0FB924 `but `
+string_0FB924 `but `!
 
-string_0FB929 `what `
+string_0FB929 `what `!
 
-string_0FB92F `This `
+string_0FB92F `This `!
 
-string_0FB935 `going `
+string_0FB935 `going `!
 
-string_0FB93C `get `
+string_0FB93C `get `!
 
-string_0FB941 `Mayor's `
+string_0FB941 `Mayor's `!
 
-string_0FB94A `When `
+string_0FB94A `When `!
 
-string_0FB950 `want `
+string_0FB950 `want `!
 
-string_0FB956 `Oh, `
+string_0FB956 `Oh, `!
 
-string_0FB95B `would `
+string_0FB95B `would `!
 
-string_0FB962 `That's `
+string_0FB962 `That's `!
 
-string_0FB96A `like `
+string_0FB96A `like `!
 
-string_0FB970 `What? `
+string_0FB970 `What? `!
 
-string_0FB977 `found `
+string_0FB977 `found `!
 
-string_0FB97E `take `
+string_0FB97E `take `!
 
-string_0FB984 `Hey, `
+string_0FB984 `Hey, `!
 
-string_0FB98A `Akihabara's `
+string_0FB98A `Akihabara's `!
 
-string_0FB997 `Please `
+string_0FB997 `Please `!
 
-string_0FB99F `Well, `
+string_0FB99F `Well, `!
 
-string_0FB9A6 `just `
+string_0FB9A6 `just `!
 
-string_0FB9AC `But `
+string_0FB9AC `But `!
 
-string_0FB9B1 `give `
+string_0FB9B1 `give `!
 
-string_0FB9B7 `Hacker `
+string_0FB9B7 `Hacker `!
 
-string_0FB9BF `little `
+string_0FB9BF `little `!
 
-string_0FB9C7 `some `
+string_0FB9C7 `some `!
 
-string_0FB9CD `know `
+string_0FB9CD `know `!
 
-string_0FB9D3 `been `
+string_0FB9D3 `been `!
 
-string_0FB9D9 `talk `
+string_0FB9D9 `talk `!
 
-string_0FB9DF `back `
+string_0FB9DF `back `!
 
-string_0FB9E5 `really `
+string_0FB9E5 `really `!
 
-string_0FB9ED `Your `
+string_0FB9ED `Your `!
 
-string_0FB9F3 `he's `
+string_0FB9F3 `he's `!
 
-string_0FB9F9 `make `
+string_0FB9F9 `make `!
 
-string_0FB9FF `when `
+string_0FB9FF `when `!
 
-string_0FBA05 `his `
+string_0FBA05 `his `!
 
-string_0FBA0A `There's `
+string_0FBA0A `There's `!
 
-string_0FBA13 `Hackers `
+string_0FBA13 `Hackers `!
 
-string_0FBA1C `inventor `
+string_0FBA1C `inventor `!
 
-string_0FBA26 `There `
+string_0FBA26 `There `!
 
-string_0FBA2D `South `
+string_0FBA2D `South `!
 
-string_0FBA34 `out `
+string_0FBA34 `out `!
 
-string_0FBA39 `there `
+string_0FBA39 `there `!
 
-string_0FBA40 `inventory's `
+string_0FBA40 `inventory's `!
 
-string_0FBA4D `find `
+string_0FBA4D `find `!
 
-string_0FBA53 `must `
+string_0FBA53 `must `!
 
-string_0FBA59 `tell `
+string_0FBA59 `tell `!
 
-string_0FBA5F `should `
+string_0FBA5F `should `!
 
-string_0FBA67 `What's `
+string_0FBA67 `What's `!
 
-string_0FBA6F `Come `
+string_0FBA6F `Come `!
 
-string_0FBA75 `I've `
+string_0FBA75 `I've `!
 
-string_0FBA7B `time `
+string_0FBA7B `time `!
 
-string_0FBA81 `great `
+string_0FBA81 `great `!
 
-string_0FBA88 `need `
+string_0FBA88 `need `!
 
-string_0FBA8E `children `
+string_0FBA8E `children `!
 
-string_0FBA98 `heard `
+string_0FBA98 `heard `!
 
-string_0FBA9F `Stone `
+string_0FBA9F `Stone `!
 
-string_0FBAA6 `him `
+string_0FBAA6 `him `!
 
-string_0FBAAB `Just `
+string_0FBAAB `Just `!
 
-string_0FBAB1 `People `
+string_0FBAB1 `People `!
 
-string_0FBAB9 `good `
+string_0FBAB9 `good `!
 
-string_0FBABF `see `
+string_0FBABF `see `!
 
-string_0FBAC4 `shouldn't `
+string_0FBAC4 `shouldn't `!
 
-string_0FBACF `trying `
+string_0FBACF `trying `!
 
-string_0FBAD7 `mother `
+string_0FBAD7 `mother `!
 
-string_0FBADF `That `
+string_0FBADF `That `!
 
-string_0FBAE5 `were `
+string_0FBAE5 `were `!
 
-string_0FBAEB `Welcome `
+string_0FBAEB `Welcome `!
 
-string_0FBAF4 `looking `
+string_0FBAF4 `looking `!
 
-string_0FBAFD `nothing `
+string_0FBAFD `nothing `!
 
-string_0FBB06 `won't `
+string_0FBB06 `won't `!
 
-string_0FBB0D `they're `
+string_0FBB0D `they're `!
 
-string_0FBB16 `without `
+string_0FBB16 `without `!
 
-string_0FBB1F `thought `
+string_0FBB1F `thought `!
 
-string_0FBB28 `Are `
+string_0FBB28 `Are `!
 
-string_0FBB2D `got `
+string_0FBB2D `got `!
 
-string_0FBB32 `help `
+string_0FBB32 `help `!
 
-string_0FBB38 `went `
+string_0FBB38 `went `!
 
-string_0FBB3E `lost `
+string_0FBB3E `lost `!
 
-string_0FBB44 `around `
+string_0FBB44 `around `!
 
-string_0FBB4C `all `
+string_0FBB4C `all `!
 
-string_0FBB51 `understand `
+string_0FBB51 `understand `!
 
-string_0FBB5D `Maybe `
+string_0FBB5D `Maybe `!
 
-string_0FBB64 `suspicious `
+string_0FBB64 `suspicious `!
 
-string_0FBB70 `taking `
+string_0FBB70 `taking `!
 
-string_0FBB78 `Scrap `
+string_0FBB78 `Scrap `!
 
-string_0FBB7F `making `
+string_0FBB7F `making `!
 
-string_0FBB87 `one `
+string_0FBB87 `one `!
 
-string_0FBB8C `house `
+string_0FBB8C `house `!
 
-string_0FBB93 `secretary, `
+string_0FBB93 `secretary, `!
 
-string_0FBB9F `change `
+string_0FBB9F `change `!
 
-string_0FBBA7 `Thank `
+string_0FBBA7 `Thank `!
 
-string_0FBBAE `young `
+string_0FBBAE `young `!
 
-string_0FBBB5 `came `
+string_0FBBB5 `came `!
 
-string_0FBBBB `Because `
+string_0FBBBB `Because `!
 
-string_0FBBC4 `Count's `
+string_0FBBC4 `Count's `!
 
-string_0FBBCD `meet `
+string_0FBBCD `meet `!
 
-string_0FBBD3 `kind `
+string_0FBBD3 `kind `!
 
-string_0FBBD9 `combine `
+string_0FBBD9 `combine `!
 
-string_0FBBE2 `worried `
+string_0FBBE2 `worried `!
 
-string_0FBBEB `show `
+string_0FBBEB `show `!
 
-string_0FBBF1 `dangerous `
+string_0FBBF1 `dangerous `!
 
-string_0FBBFC `invention `
+string_0FBBFC `invention `!
 
-string_0FBC07 `Why `
+string_0FBC07 `Why `!
 
-string_0FBC0C `secretary `
+string_0FBC0C `secretary `!
 
-string_0FBC17 `Invention `
+string_0FBC17 `Invention `!
 
-string_0FBC22 `inventory `
+string_0FBC22 `inventory `!
 
-string_0FBC2D `Let's `
+string_0FBC2D `Let's `!
 
-string_0FBC34 `still `
+string_0FBC34 `still `!
 
-string_0FBC3B `might `
+string_0FBC3B `might `!
 
-string_0FBC42 `We're `
+string_0FBC42 `We're `!
 
-string_0FBC49 `mouse `
+string_0FBC49 `mouse `!
 
-string_0FBC50 `looks `
+string_0FBC50 `looks `!
 
-string_0FBC57 `she's `
+string_0FBC57 `she's `!
 
-string_0FBC5E `place `
+string_0FBC5E `place `!
 
-string_0FBC65 `could `
+string_0FBC65 `could `!
 
-string_0FBC6C `saved `
+string_0FBC6C `saved `!
 
-string_0FBC73 `very `
+string_0FBC73 `very `!
 
-string_0FBC79 `master `
+string_0FBC79 `master `!
 
-string_0FBC81 `Surprise `
+string_0FBC81 `Surprise `!
 
-string_0FBC8B `probably `
+string_0FBC8B `probably `!
 
-string_0FBC95 `gotten `
+string_0FBC95 `gotten `!
 
-string_0FBC9D `Rococo `
+string_0FBC9D `Rococo `!
 
-string_0FBCA5 `hard `
+string_0FBCA5 `hard `!
 
-string_0FBCAB `remember `
+string_0FBCAB `remember `!
 
-string_0FBCB5 `house. `
+string_0FBCB5 `house. `!
 
-string_0FBCBD `happened `
+string_0FBCBD `happened `!
 
-string_0FBCC7 `who `
+string_0FBCC7 `who `!
 
-string_0FBCCC `Month, `
+string_0FBCCC `Month, `!
 
-string_0FBCD4 `Thanks `
+string_0FBCD4 `Thanks `!
 
-string_0FBCDC `Now `
+string_0FBCDC `Now `!
 
-string_0FBCE1 `long `
+string_0FBCE1 `long `!
 
-string_0FBCE7 `Get `
+string_0FBCE7 `Get `!
 
-string_0FBCEC `here `
+string_0FBCEC `here `!
 
-string_0FBCF2 `now `
+string_0FBCF2 `now `!
 
-string_0FBCF7 `said `
+string_0FBCF7 `said `!
 
-string_0FBCFD `They `
+string_0FBCFD `They `!
 
-string_0FBD03 `caused `
+string_0FBD03 `caused `!
 
-string_0FBD0B `sure `
+string_0FBD0B `sure `!
 
-string_0FBD11 `care `
+string_0FBD11 `care `!
 
-string_0FBD17 `them `
+string_0FBD17 `them `!
 
-string_0FBD1D `straightened `
+string_0FBD1D `straightened `!
 
-string_0FBD2B `father's `
+string_0FBD2B `father's `!
 
-string_0FBD35 `things `
+string_0FBD35 `things `!
 
-string_0FBD3D `only `
+string_0FBD3D `only `!
 
-string_0FBD43 `anything `
+string_0FBD43 `anything `!
 
-string_0FBD4D `you've `
+string_0FBD4D `you've `!
 
-string_0FBD55 `You'll `
+string_0FBD55 `You'll `!
 
-string_0FBD5D `interesting `
+string_0FBD5D `interesting `!
 
-string_0FBD6A `talking `
+string_0FBD6A `talking `!
 
-string_0FBD73 `there's `
+string_0FBD73 `there's `!
 
-string_0FBD7C `forward `
+string_0FBD7C `forward `!
 
-string_0FBD85 `use `
+string_0FBD85 `use `!
 
-string_0FBD8A `No, `
+string_0FBD8A `No, `!
 
-string_0FBD8F `against `
+string_0FBD8F `against `!
 
-string_0FBD98 `did `
+string_0FBD98 `did `!
 
-string_0FBD9D `dog `
+string_0FBD9D `dog `!
 
-string_0FBDA2 `any `
+string_0FBDA2 `any `!
 
-string_0FBDA7 `First `
+string_0FBDA7 `First `!
 
-string_0FBDAE `moved `
+string_0FBDAE `moved `!
 
-string_0FBDB5 `more `
+string_0FBDB5 `more `!
 
-string_0FBDBB `Fever `
+string_0FBDBB `Fever `!
 
-string_0FBDC2 `over `
+string_0FBDC2 `over `!
 
-string_0FBDC8 `Inventions `
+string_0FBDC8 `Inventions `!
 
-string_0FBDD4 `lots `
+string_0FBDD4 `lots `!
 
-string_0FBDDA `look `
+string_0FBDDA `look `!
 
-string_0FBDE0 `Could `
+string_0FBDE0 `Could `!
 
-string_0FBDE7 `such `
+string_0FBDE7 `such `!
 
-string_0FBDED `than `
+string_0FBDED `than `!
 
-string_0FBDF3 `let's `
+string_0FBDF3 `let's `!
 
-string_0FBDFA `their `
+string_0FBDFA `their `!
 
-string_0FBE01 `these `
+string_0FBE01 `these `!
 
-string_0FBE08 `real `
+string_0FBE08 `real `!
 
-string_0FBE0E `Where `
+string_0FBE0E `Where `!
 
-string_0FBE15 `Especially `
+string_0FBE15 `Especially `!
 
-string_0FBE21 `Take `
+string_0FBE21 `Take `!
 
-string_0FBE27 `read `
+string_0FBE27 `read `!
 
-string_0FBE2D `where `
+string_0FBE2D `where `!
 
-string_0FBE34 `told `
+string_0FBE34 `told `!
 
-string_0FBE3A `Robot `
+string_0FBE3A `Robot `!
 
-string_0FBE41 `knows `
+string_0FBE41 `knows `!
 
-string_0FBE48 `left `
+string_0FBE48 `left `!
 
-string_0FBE4E `Everything `
+string_0FBE4E `Everything `!
 
-string_0FBE5A `check `
+string_0FBE5A `check `!
 
-string_0FBE61 `seems `
+string_0FBE61 `seems `!
 
-string_0FBE68 `keep `
+string_0FBE68 `keep `!
 
-string_0FBE6E `they `
+string_0FBE6E `they `!
 
-string_0FBE74 `bring `
+string_0FBE74 `bring `!
 
-string_0FBE7B `you. `
+string_0FBE7B `you. `!
 
-string_0FBE81 `happy, `
+string_0FBE81 `happy, `!
 
-string_0FBE89 `health `
+string_0FBE89 `health `!
 
-string_0FBE91 `matter `
+string_0FBE91 `matter `!
 
-string_0FBE99 `invent `
+string_0FBE99 `invent `!
 
-string_0FBEA1 `police `
+string_0FBEA1 `police `!
 
-string_0FBEA9 `Akihabara `
+string_0FBEA9 `Akihabara `!
 
-string_0FBEB4 `inventor, `
+string_0FBEB4 `inventor, `!
 
-string_0FBEBF `Everybody `
+string_0FBEBF `Everybody `!
 
-string_0FBECA `too `
+string_0FBECA `too `!
 
-string_0FBECF `people `
+string_0FBECF `people `!
 
-string_0FBED7 `strong `
+string_0FBED7 `strong `!
 
-string_0FBEDF `pretty `
+string_0FBEDF `pretty `!
 
-string_0FBEE7 `increases `
+string_0FBEE7 `increases `!
 
-string_0FBEF2 `island `
+string_0FBEF2 `island `!
 
-string_0FBEFA `combining `
+string_0FBEFA `combining `!
 
-string_0FBF05 `Did `
+string_0FBF05 `Did `!
 
-string_0FBF0A `rearrange `
+string_0FBF0A `rearrange `!
 
-string_0FBF15 `somewhere `
+string_0FBF15 `somewhere `!
 
-string_0FBF20 `didn't `
+string_0FBF20 `didn't `!
 
-string_0FBF28 `rumors `
+string_0FBF28 `rumors `!
 
-string_0FBF30 `before `
+string_0FBF30 `before `!
 
-string_0FBF38 `recovered `
+string_0FBF38 `recovered `!
 
-string_0FBF43 `that's `
+string_0FBF43 `that's `!
 
-string_0FBF4B `different `
+string_0FBF4B `different `!
 
-string_0FBF56 `her `
+string_0FBF56 `her `!
 
-string_0FBF5B `Nagisa `
+string_0FBF5B `Nagisa `!
 
-string_0FBF63 `looked `
+string_0FBF63 `looked `!
 
-string_0FBF6B `Office `
+string_0FBF6B `Office `!
 
-string_0FBF73 `You've `
+string_0FBF73 `You've `!
 
-string_0FBF7B `way `
+string_0FBF7B `way `!
 
-string_0FBF80 `important `
+string_0FBF80 `important `!
 
-string_0FBF8B `Father's `
+string_0FBF8B `Father's `!
 
-string_0FBF95 `invented `
+string_0FBF95 `invented `!
 
-string_0FBF9F `Everyone `
+string_0FBF9F `Everyone `!

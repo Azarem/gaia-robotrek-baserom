@@ -4545,13 +4545,24 @@ code_049D3F {
     RTS 
 }
 
-code_049DA8 {
-    SBC $@1FFFFF, X
-    STA $@unk17_table_018000.018387
-    STA ($83, X)
-    STA [$8F]
-    STA $@3FFFFF, X
-}
+byte_049DA8 [
+  #FF   ;00
+  #FF   ;01
+  #FF   ;02
+  #9F   ;03
+  #8F   ;04
+  #87   ;05
+  #83   ;06
+  #81   ;07
+  #81   ;08
+  #83   ;09
+  #87   ;0A
+  #8F   ;0B
+  #9F   ;0C
+  #FF   ;0D
+  #FF   ;0E
+  #FF   ;0F
+]
 
 code_049DB8 {
     LDX $0ED6

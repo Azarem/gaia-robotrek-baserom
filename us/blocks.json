@@ -260,7 +260,7 @@
         "actor_0CBA7F": { "start": 834175, "end": 834469, "type": "actor", "movable": true },
         "actor_0CCD3C": { "start": 838972, "end": 839083, "type": "actor", "movable": true },
         "unk13_list_0CEDA8": { "start": 847272, "end": 847596, "type": "&unk13", "movable": true },
-        "string_table_0FB654": { "start": 1029716, "end": 1032105, "type": "&String", "base": 0 },
+        "string_table_0FB654": { "start": 1029716, "end": 1032105, "type": "&String!", "base": 0 },
         "unk36_list_108000": { "start": 1081344, "end": 1101232, "type": "&unk36" },
         "unk36_list_10D000": { "start": 1101824, "end": 1112900, "type": "&unk36" }
     },
