@@ -110,9 +110,8 @@ code_02F902 {
     LDA #$0020
     TRB $06
     JMP $&code_02F8D9
-}
 
-code_02F9F7 {
+  code_02F9F7:
     LDA #$00C8
     STA $7F1012, X
     LDA #$0010

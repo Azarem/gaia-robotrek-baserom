@@ -664,15 +664,13 @@ code_00833F {
     SEP #$20
     JSR $&code_009C6F
     BCS code_0083F5
-}
 
-code_0083EB {
+  code_0083EB:
     LDX #$0002
     JSL $@code_008223
     INC $05D8
-}
 
-code_0083F5 {
+  code_0083F5:
     SEP #$20
 
   code_0083F7:
@@ -1143,9 +1141,8 @@ code_008775 {
     LDY #$&code_008775
     JSL $@code_008277
     RTS 
-}
 
-code_00882C {
+  code_00882C:
     JSL $@chunk_048000.code_0480E5
     JSL $@code_009E27
     JSL $@code_008244
@@ -1165,9 +1162,8 @@ code_00882C {
     LDX #$70FF
     STX $056A
     RTS 
-}
 
-code_008869 {
+  code_008869:
     JSL $@chunk_0B8000.code_0BD870
     JSL $@chunk_048000.code_0480E5
     JSL $@code_009E27
@@ -1671,9 +1667,8 @@ code_008A57 {
     LDA #$7E
     LDY #$3F42
     JSL $@actor_0AEECD.code_0AF257
-}
 
-code_008C48 {
+  code_008C48:
     RTS 
 }
 ---------------------------------------------
@@ -2325,9 +2320,8 @@ code_00900F {
     LDA #$01
     STA $3F74
     STA $3FA6
-}
 
-code_00913B {
+  code_00913B:
     CMP #$80
     BCC loc_00914A
     SEC 
@@ -2564,9 +2558,8 @@ code_00913B {
     LDA #$7E
     LDY #$3FA6
     JSL $@actor_0AEECD.code_0AF257
-}
 
-code_0092C5 {
+  code_0092C5:
     RTS 
 }
 ---------------------------------------------
@@ -3117,8 +3110,9 @@ code_0096C4 {
     DEC 
     BPL loc_0096F1
     RTS 
+}
 
-  code_0096FC:
+code_0096FC {
     LDA #$0F
 
   loc_0096FE:
@@ -3190,9 +3184,8 @@ code_0096C4 {
     LDA #$E0
     STA $COLDATA
     RTS 
-}
 
-code_00977A {
+  code_00977A:
     LDA #$00
     STA $0888
     LDA #$86
@@ -3226,9 +3219,8 @@ code_00977A {
     DEC 
     BPL loc_009796
     RTS 
-}
 
-code_0097C3 {
+  code_0097C3:
     LDA #$01
     STA $7F0E3A
     REP #$20
@@ -3294,8 +3286,9 @@ code_0097F8 {
     CMP #$10
     BCC loc_009825
     RTS 
+}
 
-  code_009832:
+code_009832 {
     LDA #$00
 
   loc_009834:
@@ -3383,9 +3376,8 @@ code_0097F8 {
     LDA #$FF
     STA $WH1
     RTS 
-}
 
-code_0098DB {
+  code_0098DB:
     LDA #$D2
     STA $0888
     LDA #$86
@@ -3426,9 +3418,8 @@ code_0098DB {
   loc_00992A:
     PLA 
     RTS 
-}
 
-code_00992C {
+  code_00992C:
     LDA #$01
     STA $7F0E3A
     JSL $@chunk_08D15C.code_08ECEA
@@ -5515,9 +5506,8 @@ code_00A7D0 {
     BCS loc_00A865
     STA $1E
     BRA loc_00A869
-}
 
-code_00A862 {
+  code_00A862:
     JSR $&code_00E420
 
   loc_00A865:
@@ -5784,9 +5774,8 @@ code_00A95E {
     AND #$00FF
     STA $12
     BRA loc_00AA4E
-}
 
-code_00AA37 {
+  code_00AA37:
     LDA $0C
     CLC 
     ADC $0006
@@ -5815,9 +5804,8 @@ code_00AA37 {
     STA $28
     STA $02, S
     RTI 
-}
 
-code_00AA6F {
+  code_00AA6F:
     LDA $7F1028, X
     TAY 
     LDA #$0001
@@ -5880,9 +5868,8 @@ code_00AAD6 {
     TYX 
     STZ $0004
     STZ $0006
-}
 
-code_00AADD {
+  code_00AADD:
     LDY $20
     LDA $00
     SEC 
@@ -5997,9 +5984,8 @@ code_00AADD {
     ORA #$02
     STA $0C
     BRA code_00AB31
-}
 
-code_00ABA1 {
+  code_00ABA1:
     ORA #$08
     STA $09E4, Y
 
@@ -6007,9 +5993,8 @@ code_00ABA1 {
     REP #$20
     PLX 
     JMP $&code_00AC9A
-}
 
-code_00ABAC {
+  code_00ABAC:
     BIT #$30
     BEQ loc_00ABB3
     JMP $&code_00AC37
@@ -6091,9 +6076,8 @@ code_00ABAC {
     AND #$01
     STA $0C
     BRA code_00ABC9
-}
 
-code_00AC37 {
+  code_00AC37:
     BIT #$C0
     BNE loc_00AC45
 
@@ -6160,9 +6144,8 @@ code_00AC37 {
     STA $09E4, Y
     PLX 
     BRA loc_00ACA2
-}
 
-code_00AC9A {
+  code_00AC9A:
     LDA $09E4, Y
     AND #$0003
     STA $0C
@@ -6171,9 +6154,8 @@ code_00AC9A {
     JSR $&code_00E420
     STZ $1C
     STZ $1E
-}
 
-code_00ACA9 {
+  code_00ACA9:
     STZ $10
     LDA $2C
     STA $02, S
@@ -7282,9 +7264,8 @@ code_00B341 {
     STA $28
     STA $02, S
     RTI 
-}
 
-code_00B428 {
+  code_00B428:
     INC $2C
     INC $2C
     INC $2C
@@ -11334,9 +11315,8 @@ code_00CEF0 {
     LDA $2C
     STA $02, S
     RTI 
-}
 
-code_00CF7E {
+  code_00CF7E:
     LDA $7F0008, X
     TAY 
     LDA $06
@@ -11590,9 +11570,8 @@ code_00D091 {
     PLA 
     PLA 
     RTL 
-}
 
-code_00D135 {
+  code_00D135:
     REP #$20
     LDA $7F0036, X
     BEQ loc_00D14E
@@ -12565,24 +12544,21 @@ code_00D68D {
     PLA 
     PLA 
     RTL 
-}
 
-code_00D76B {
+  code_00D76B:
     PLA 
     STA $36
     PLA 
     STA $34
     PLA 
-}
 
-code_00D772 {
+  code_00D772:
     PLX 
     LDA $7F2004, X
     STA $02, S
     RTI 
-}
 
-code_00D77A {
+  code_00D77A:
     PLX 
     PLA 
     PLA 
@@ -12884,9 +12860,8 @@ code_00D8EF {
     INC 
     STA $02, S
     RTI 
-}
 
-code_00D9B4 {
+  code_00D9B4:
     LDA $0000
     TRB $05C8
     LDA $2C
@@ -15264,9 +15239,8 @@ code_00E8D5 {
     TSB $06
     LDA $24
     JMP $&code_00E8E2
-}
 
-code_00E972 {
+  code_00E972:
     LDA #$FFFF
     STA $0402, Y
     TSC 
@@ -15437,9 +15411,8 @@ code_00EA2E {
     BNE loc_00EA43
     PLB 
     RTS 
-}
 
-code_00EA81 {
+  code_00EA81:
     ORA #$0080
     STA $0008, X
     LDA $0816
@@ -15456,9 +15429,8 @@ code_00EA81 {
     STA $06
     PLB 
     JMP $&code_00EB73
-}
 
-code_00EAA5 {
+  code_00EAA5:
     PLB 
     PLP 
     RTL 
@@ -15583,9 +15555,8 @@ code_00EAA8 {
 
   loc_00EB72:
     PLB 
-}
 
-code_00EB73 {
+  code_00EB73:
     LDY #$0000
 
   loc_00EB76:
@@ -15622,18 +15593,17 @@ code_00EB73 {
     BCC loc_00EB76
     JSR $&code_00ECFB
     BRA loc_00EB76
-}
 
-code_00EBC0 {
+  code_00EBC0:
     REP #$20
     PLB 
-
-  code_00EBC3:
-    PLY 
-    JMP $&code_00EAB4
 }
 
-code_00EBC7 {
+code_00EBC3 {
+    PLY 
+    JMP $&code_00EAB4
+
+  code_00EBC7:
     AND #$FFF7
     ORA #$0080
     STA $0008, X
@@ -15651,9 +15621,8 @@ code_00EBC7 {
     STA $06
     PLB 
     JMP $&code_00ECAB
-}
 
-code_00EBEE {
+  code_00EBEE:
     PLB 
     PLP 
     RTL 
@@ -15764,9 +15733,8 @@ code_00EBF1 {
 
   loc_00ECAA:
     PLB 
-}
 
-code_00ECAB {
+  code_00ECAB:
     LDY #$0000
 
   loc_00ECAE:
@@ -15801,9 +15769,8 @@ code_00ECAB {
     BCC loc_00ECAE
     JSR $&code_00EE7F
     BRA loc_00ECAE
-}
 
-code_00ECF4 {
+  code_00ECF4:
     REP #$20
     PLB 
 
@@ -16065,9 +16032,8 @@ code_00EE7F {
     STZ $000E, X
     PLY 
     RTS 
-}
 
-code_00EF15 {
+  code_00EF15:
     LDA #$0220
     STA $0006, X
     LDA #$0000
@@ -16578,9 +16544,8 @@ code_00F208 {
     LDA #$E080
     STA $0C00, Y
     BRA loc_00F2C5
-}
 
-code_00F2DA {
+  code_00F2DA:
     LDA $7F002E, X
     STA $4A
     LDA $7F0030, X
@@ -16685,9 +16650,8 @@ code_00F2DA {
   loc_00F38E:
     PLB 
     RTS 
-}
 
-code_00F390 {
+  code_00F390:
     PLP 
 
   loc_00F391:
@@ -17225,9 +17189,8 @@ code_00F68C {
 
   loc_00F74E:
     STY $0EF6
-}
 
-code_00F751 {
+  code_00F751:
     STZ $0544
     JSL $@chunk_048000.code_04FB85
     JSL $@chunk_048000.code_04FBFE
@@ -17363,16 +17326,14 @@ code_00F75E {
   loc_00F842:
     PLD 
     RTS 
-}
 
-code_00F844 {
+  code_00F844:
     INY 
     STZ $0000, X
     STZ $0002, X
     BRA loc_00F868
-}
 
-code_00F84D {
+  code_00F84D:
     INY 
     LDA [$4A], Y
     AND #$00FF
@@ -17514,9 +17475,8 @@ code_00F8EA {
 
   loc_00F94B:
     JMP $&code_00F874
-}
 
-code_00F94E {
+  code_00F94E:
     INY 
     LDA $5A
     STA $0004, X
@@ -17657,9 +17617,8 @@ code_00F9BD {
     LDA #$0000
     STA $05BA, Y
     STA $05BE, Y
-}
 
-code_00FA5E {
+  code_00FA5E:
     STX $0EEE
     LDA $0000, X
     SEC 
@@ -17859,9 +17818,8 @@ code_00FB55 {
     STA $3A
     CLC 
     RTS 
-}
 
-code_00FBE6 {
+  code_00FBE6:
     LDA #$007E
     STA $7F0002, X
     LDA #$7000
@@ -18113,9 +18071,8 @@ code_00FCE5 {
     AND #$FE00
     STA $02
     BRA loc_00FD56
-}
 
-code_00FD84 {
+  code_00FD84:
     INY 
     INY 
 

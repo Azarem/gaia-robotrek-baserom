@@ -12,20 +12,22 @@ actor_089DFB [
     COP [teleport_xy_facing] ( #07, #04, #00 )
     COP [solid_on]
     COP [set_interact] ( &code_089E61 )
+} >
+]
 
-  code_089E11:
+code_089E11 {
     COP [wait_facing] ( &code_089E11 )
     COP [set_anim] ( #04 )
     COP [wait_anim_done]
     BRA code_089E11
+}
 
-  code_089E1C:
+code_089E1C {
     COP [branch_if_in_rect] ( #FF, #$0308, #$0308, &code_089E2C )
     COP [set_anim] ( #03 )
     COP [wait_anim_done]
     BRA code_089E1C
-} >
-]
+}
 
 code_089E2C {
     COP [yield]
@@ -44,8 +46,9 @@ code_089E2C {
 code_089E4E {
     COP [solid_on]
     COP [set_interact] ( &code_089E7B )
+}
 
-  code_089E54:
+code_089E54 {
     COP [mark_resume]
     COP [wait_facing] ( &code_089E54 )
     COP [set_anim] ( #04 )

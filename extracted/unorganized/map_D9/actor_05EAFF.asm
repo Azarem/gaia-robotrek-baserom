@@ -20,8 +20,9 @@ actor_05EAFF [
 code_05EB23 {
     COP [solid_on]
     COP [set_interact] ( &code_05EB6D )
+}
 
-  code_05EB29:
+code_05EB29 {
     COP [wait_facing] ( &code_05EB29 )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]

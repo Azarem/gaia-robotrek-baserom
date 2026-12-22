@@ -41,8 +41,9 @@ code_06EA80 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [delay_frames] ( #$0010 )
+}
 
-  code_06EA9E:
+code_06EA9E {
     COP [walk_to_x] ( #1B, #01, #26 )
     COP [step_begin]
     COP [wait_anim_done]

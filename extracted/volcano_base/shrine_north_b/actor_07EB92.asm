@@ -7,16 +7,19 @@ actor_07EB92 [
     COP [gate_flag] ( #$809C )
     COP [solid_on]
     COP [set_interact] ( &code_07EBD4 )
+} >
+]
 
-  code_07EBA1:
+code_07EBA1 {
     COP [wait_facing] ( &code_07EBA1 )
     COP [wander_rect] ( #15, #19, #04, #04 )
     COP [step_begin]
     COP [wait_anim_frames]
     COP [step_end]
     BRA code_07EBA1
+}
 
-  code_07EBB3:
+code_07EBB3 {
     COP [walk_to_x] ( #06, #02, #17 )
     COP [step_begin]
     COP [wait_anim_done]
@@ -34,8 +37,7 @@ actor_07EB92 [
     COP [unmask_input] ( #$FFF0 )
     COP [destroy_self]
     RTL 
-} >
-]
+}
 
 code_07EBD4 {
     COP [show_dialog] ( &string_07EBE6 )

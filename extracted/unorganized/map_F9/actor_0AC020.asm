@@ -21,14 +21,16 @@ actor_0AC020 [
 code_0AC03C {
     COP [set_interact] ( &actor_0AC0CF.code_0AC0EB )
     COP [solid_on]
+}
 
-  code_0AC042:
+code_0AC042 {
     COP [wait_facing] ( &code_0AC042 )
     COP [set_anim] ( #05 )
     COP [wait_anim_done]
     BRA code_0AC042
+}
 
-  code_0AC04D:
+code_0AC04D {
     COP [set_flag] ( #$80E7 )
     COP [solid_off]
     STZ $30

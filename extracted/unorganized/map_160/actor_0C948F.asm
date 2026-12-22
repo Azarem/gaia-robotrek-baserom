@@ -15,8 +15,9 @@ actor_0C948F [
 
 code_0C94A8 {
     COP [set_interact] ( &code_0C94BE )
+}
 
-  code_0C94AC:
+code_0C94AC {
     COP [wait_facing] ( &code_0C94AC )
     COP [wander_rect] ( #00, #1B, #00, #1B )
     COP [step_begin]

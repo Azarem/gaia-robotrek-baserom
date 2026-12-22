@@ -8,8 +8,10 @@ actor_02E9AA [
   code_02E9AF:
     STX $0A0E
     STZ $20
+} >
+]
 
-  code_02E9B4:
+code_02E9B4 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02E9B4
@@ -27,8 +29,7 @@ actor_02E9AA [
     COP [wait_anim_frames]
     COP [step_end]
     COP [party_step_tick]
-} >
-]
+}
 
 code_02E9D5 {
     COP [face_toward]

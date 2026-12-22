@@ -87,9 +87,8 @@ code_0BF09F {
   loc_0BF0A0:
     LDY #$&chunk_018000.string_01D93C
     BRA loc_0BF0A8
-}
 
-code_0BF0A5 {
+  code_0BF0A5:
     LDY #$&chunk_018000.string_01D93C+M
 
   loc_0BF0A8:

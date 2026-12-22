@@ -5,18 +5,20 @@ actor_0CDE1B [
 
   code_0CDE20:
     COP [set_interact] ( &code_0CDE36 )
+} >
+]
 
-  code_0CDE24:
+code_0CDE24 {
     COP [yield]
     BRA code_0CDE24
+}
 
-  code_0CDE28:
+code_0CDE28 {
     COP [queue_sfx_2] ( #27 )
     COP [request_map] ( #$01A3, #08, #00, #1A, #07 )
     COP [mark_resume]
     RTL 
-} >
-]
+}
 
 code_0CDE36 {
     COP [branch_if_focus_id] ( #57, &code_0CDE41 )

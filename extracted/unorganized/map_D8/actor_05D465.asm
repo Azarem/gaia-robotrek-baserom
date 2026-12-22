@@ -7,8 +7,10 @@ actor_05D465 [
     COP [set_sprite_priority] ( #30 )
     COP [branch_if_flag] ( #$80BE, &code_05D4C8 )
     COP [set_interact] ( &code_05D520 )
+} >
+]
 
-  code_05D477:
+code_05D477 {
     COP [mark_resume]
     COP [branch_if_flag] ( #$8001, &code_05D497 )
     COP [branch_if_near] ( #7F, #FF, #03, #01, #04, &code_05D497 )
@@ -16,8 +18,7 @@ actor_05D465 [
     COP [wait_anim_done]
     COP [branch_if_flags] ( #$1034, #$0033, &code_05D4A6 )
     BRA code_05D477
-} >
-]
+}
 
 code_05D497 {
     COP [set_anim] ( #0C )
@@ -49,8 +50,9 @@ code_05D4C8 {
 code_05D4D2 {
     COP [solid_on]
     COP [set_interact] ( &code_05D552 )
+}
 
-  code_05D4D8:
+code_05D4D8 {
     COP [branch_if_near] ( #7F, #FF, #03, #01, #04, &code_05D4F5 )
     COP [set_anim] ( #0D )
     COP [wait_anim_done]

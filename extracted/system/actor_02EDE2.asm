@@ -16,8 +16,10 @@ actor_02EDE2 [
     LDA $0A10, Y
     ORA #$0080
     STA $0A10, Y
+} >
+]
 
-  code_02EE05:
+code_02EE05 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02EE05
@@ -63,8 +65,7 @@ actor_02EDE2 [
     LDA #$0080
     TRB $08
     JMP $&code_02EE05
-} >
-]
+}
 
 code_02EE61 {
     COP [branch_party_near] ( #$0100, &code_02EE69 )

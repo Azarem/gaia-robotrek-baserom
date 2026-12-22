@@ -36,14 +36,15 @@ actor_0CBF1E [
     LDA #$0100
     TSB $06
     COP [set_flag] ( #$8157 )
+} >
+]
 
-  code_0CBF76:
+code_0CBF76 {
     COP [wait_facing] ( &code_0CBF76 )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     BRA code_0CBF76
-} >
-]
+}
 
 code_0CBF81 {
     COP [wait_facing] ( &code_0CBF81 )
@@ -52,8 +53,9 @@ code_0CBF81 {
     COP [wait_anim_frames]
     COP [step_end]
     BRA code_0CBF81
+}
 
-  code_0CBF93:
+code_0CBF93 {
     COP [mask_input] ( #$FF50 )
     COP [set_anim_spd] ( #02, #1E )
     COP [wait_anim_frames]
@@ -68,8 +70,9 @@ code_0CBF81 {
     LDA #$0100
     TSB $06
     BRA code_0CBF81
+}
 
-  code_0CBFBE:
+code_0CBFBE {
     COP [walk_to_x] ( #07, #11, #17 )
     COP [step_begin]
     COP [wait_anim_done]

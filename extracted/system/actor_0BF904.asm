@@ -21,8 +21,9 @@ code_0BF91C {
     ASL 
     STA $20
     INC $09E2
+}
 
-  code_0BF92A:
+code_0BF92A {
     COP [combat_result_poll] ( #08 )
     COP [chase_step]
     COP [step_begin]

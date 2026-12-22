@@ -5,15 +5,16 @@ actor_098ABA [
 
   code_098ABF:
     COP [gate_flag_expr] ( #$1087, #$808B )
+} >
+]
 
-  code_098AC5:
+code_098AC5 {
     COP [yield]
     COP [solid_on_at] ( #00, #00 )
     COP [branch_if_at_xy_facing] ( #08, #15, #FF, &code_098ADA )
     COP [branch_if_flag] ( #$808B, &code_098AE6 )
     BRA code_098AC5
-} >
-]
+}
 
 code_098ADA {
     COP [branch_if_pad_clear] ( #$0800, &code_098AC5 )

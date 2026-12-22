@@ -38,8 +38,10 @@ actor_04D8A9 [
     COP [wait_anim_done]
     COP [set_anim_spd] ( #02, #40 )
     COP [wait_anim_frames]
+} >
+]
 
-  code_04D90D:
+code_04D90D {
     COP [walk_to_x] ( #07, #01, #1A )
     COP [step_begin]
     COP [wait_anim_done]
@@ -69,8 +71,7 @@ actor_04D8A9 [
 
   loc_04D941:
     BRA code_04D90D
-} >
-]
+}
 
 code_04D943 {
     COP [spawn_child] ( #42, #00 )

@@ -10,15 +10,16 @@ actor_089633 [
   code_089638:
     COP [solid_on]
     COP [set_interact] ( &code_089663 )
+} >
+]
 
-  code_08963E:
+code_08963E {
     COP [mark_resume]
     COP [branch_if_at_xy_facing] ( #0C, #0A, #01, &code_08964E )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     BRA code_08963E
-} >
-]
+}
 
 code_08964E {
     COP [set_anim] ( #13 )

@@ -1014,9 +1014,8 @@ code_0AF8FF {
   loc_0AF983:
     PLP 
     RTS 
-}
 
-code_0AF985 {
+  code_0AF985:
     PHP 
     REP #$20
     LDA $7EA000, X
@@ -1033,9 +1032,8 @@ code_0AF985 {
     STA $08A2, Y
     LDX $00
     JMP $&code_0AFA45
-}
 
-code_0AF9B5 {
+  code_0AF9B5:
     PHP 
     REP #$20
     LDA $7EA000, X
@@ -1052,9 +1050,8 @@ code_0AF9B5 {
     STA $08AA, Y
     LDX $00
     JMP $&code_0AFA45
-}
 
-code_0AF9E5 {
+  code_0AF9E5:
     PHP 
     REP #$20
     LDA $7EA000, X
@@ -1071,9 +1068,8 @@ code_0AF9E5 {
     STA $08A6, Y
     LDX $00
     JMP $&code_0AFA45
-}
 
-code_0AFA15 {
+  code_0AFA15:
     PHP 
     REP #$20
     LDA $7EA000, X
@@ -1090,9 +1086,8 @@ code_0AFA15 {
     STA $08AA, Y
     LDX $00
     JMP $&code_0AFA45
-}
 
-code_0AFA45 {
+  code_0AFA45:
     JSR $&code_0AFA72
     PHX 
     LDA $7EA000, X
@@ -1156,9 +1151,8 @@ code_0AFA72 {
     JSL $@chunk_008000.code_00804E
     DEC 
     BPL loc_0AFAC7
-}
 
-code_0AFACE {
+  code_0AFACE:
     REP #$20
     PLX 
     RTS 

@@ -14,15 +14,16 @@ actor_0AC32F [
     COP [solid_on_at] ( #FE, #00 )
     COP [solid_on_at] ( #FF, #00 )
     COP [solid_on_at] ( #01, #00 )
+} >
+]
 
-  code_0AC34A:
+code_0AC34A {
     COP [mark_resume]
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [branch_if_in_rect] ( #01, #$3612, #$361C, &code_0AC35C )
     BRA code_0AC34A
-} >
-]
+}
 
 code_0AC35C {
     COP [branch_if_pad_clear] ( #$0800, &code_0AC34A )

@@ -101,8 +101,9 @@ code_0B817E {
 code_0B81A0 {
     LDY #$0000
     BRA loc_0B81A8
+}
 
-  code_0B81A5:
+code_0B81A5 {
     LDY #$0002
 
   loc_0B81A8:
@@ -215,8 +216,9 @@ code_0B81A0 {
 code_0B8259 {
     LDY #$0000
     BRA loc_0B8261
+}
 
-  code_0B825E:
+code_0B825E {
     LDY #$0002
 
   loc_0B8261:
@@ -329,8 +331,9 @@ code_0B8259 {
 code_0B8312 {
     LDY #$0000
     BRA loc_0B831A
+}
 
-  code_0B8317:
+code_0B8317 {
     LDY #$0002
 
   loc_0B831A:
@@ -357,8 +360,9 @@ code_0B8312 {
 code_0B833F {
     LDY #$0000
     BRA loc_0B8347
+}
 
-  code_0B8344:
+code_0B8344 {
     LDY #$0002
 
   loc_0B8347:
@@ -393,8 +397,9 @@ code_0B836B {
     COP [set_focus_id] ( #64 )
     COP [spawn_render_child_flags] ( @code_0B860E, #$A000 )
     COP [spawn_render_child_flags] ( @code_0B861A, #$A000 )
+}
 
-  code_0B8391:
+code_0B8391 {
     COP [show_dialog_far] ( ^chunk_018000.string_01D75E, &chunk_018000.string_01D75E )
     LDA #$0003
     JSR $&code_0BD839
@@ -436,8 +441,9 @@ code_0B83D1 {
     COP [spawn_render_child_flags] ( @code_0B8647, #$A000 )
     COP [show_dialog_now] ( &chunk_018000.string_01CE1F )
     COP [goto_far] ( @actor_04B29E.code_04B2F8 )
+}
 
-  code_0B83F4:
+code_0B83F4 {
     COP [set_focus_id] ( #64 )
     COP [show_dialog_now] ( &chunk_018000.string_01CE1F )
     JMP $&code_0B8380
@@ -630,8 +636,9 @@ code_0B8583 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     BRA loc_0B85A3
+}
 
-  code_0B85AA:
+code_0B85AA {
     LDA $05DE
     DEC 
     CMP #$0001
@@ -642,8 +649,9 @@ code_0B8583 {
     STA $05DE
     JSR $&code_0B85DD
     BRA code_0B85D0
+}
 
-  code_0B85BE:
+code_0B85BE {
     LDA $05DE
     INC 
     CMP #$0004
@@ -653,9 +661,8 @@ code_0B8583 {
   loc_0B85CA:
     STA $05DE
     JSR $&code_0B85DD
-}
 
-code_0B85D0 {
+  code_0B85D0:
     LDA $0560
     ORA $056A
     STA $056A
@@ -968,14 +975,16 @@ code_0B87DA {
 
 code_0B8801 {
     STZ $20
+}
 
-  code_0B8803:
+code_0B8803 {
     JSR $&code_0BCD59
     JSR $&code_0BCDAA
     COP [set_focus_id] ( #C8 )
     COP [yield]
+}
 
-  code_0B880E:
+code_0B880E {
     COP [set_focus_id] ( #C8 )
     LDY #$&chunk_018000.unk34_01CC99
     STY $0B7E
@@ -1025,8 +1034,9 @@ code_0B8884 {
     JSR $&code_0BCD59
     COP [set_focus_id] ( #C9 )
     COP [yield]
+}
 
-  code_0B888C:
+code_0B888C {
     COP [set_focus_id] ( #C9 )
     COP [spawn_render_child] ( @code_0B8A5D )
 
@@ -1115,12 +1125,14 @@ code_0B8919 {
 code_0B8948 {
     JSR $&code_0B8BCE
     BRA loc_0B8932
+}
 
-  code_0B894D:
+code_0B894D {
     JSR $&code_0B8BE7
     BRA loc_0B8932
+}
 
-  code_0B8952:
+code_0B8952 {
     COP [set_focus_id] ( #CC )
     LDA #$0488
     STA $0B7C
@@ -1140,12 +1152,14 @@ code_0B8948 {
 code_0B8981 {
     JSR $&code_0B8BCE
     BRA loc_0B896B
+}
 
-  code_0B8986:
+code_0B8986 {
     JSR $&code_0B8BE7
     BRA loc_0B896B
+}
 
-  code_0B898B:
+code_0B898B {
     COP [set_focus_id] ( #CD )
     LDA #$0508
     STA $0B7C
@@ -1165,12 +1179,14 @@ code_0B8981 {
 code_0B89BA {
     JSR $&code_0B8BCE
     BRA loc_0B89A4
+}
 
-  code_0B89BF:
+code_0B89BF {
     JSR $&code_0B8BE7
     BRA loc_0B89A4
+}
 
-  code_0B89C4:
+code_0B89C4 {
     COP [set_focus_id] ( #CE )
     LDA #$0588
     STA $0B7C
@@ -1190,12 +1206,14 @@ code_0B89BA {
 code_0B89F3 {
     JSR $&code_0B8BCE
     BRA loc_0B89DD
+}
 
-  code_0B89F8:
+code_0B89F8 {
     JSR $&code_0B8BE7
     BRA loc_0B89DD
+}
 
-  code_0B89FD:
+code_0B89FD {
     COP [set_focus_id] ( #CF )
     LDA #$0608
     STA $0B7C
@@ -1545,8 +1563,9 @@ code_0B8C7A {
 code_0B8C85 {
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8C8B:
+code_0B8C8B {
     COP [set_focus_id] ( #D2 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1564,8 +1583,9 @@ code_0B8CBE {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8CCF:
+code_0B8CCF {
     COP [set_focus_id] ( #D3 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1583,8 +1603,9 @@ code_0B8D02 {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8D13:
+code_0B8D13 {
     COP [set_focus_id] ( #D4 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1701,8 +1722,9 @@ code_0B8F26 {
 code_0B8F31 {
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8F37:
+code_0B8F37 {
     COP [set_focus_id] ( #00 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBDFD, #$0028, #$0046 )
@@ -1720,8 +1742,9 @@ code_0B8F6A {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8F7B:
+code_0B8F7B {
     COP [set_focus_id] ( #01 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1739,8 +1762,9 @@ code_0B8FAE {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B8FBF:
+code_0B8FBF {
     COP [set_focus_id] ( #02 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1758,8 +1782,9 @@ code_0B8FF2 {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B9003:
+code_0B9003 {
     COP [set_focus_id] ( #03 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -1832,8 +1857,9 @@ code_0B90CE {
     STY $0B7E
     LDA $0000, Y
     STA $0B7A
+}
 
-  code_0B90E8:
+code_0B90E8 {
     COP [set_focus_id] ( #08 )
     JSR $&code_0BD5F1
     LDY #$&chunk_018000.consolestring_01ED62
@@ -1885,8 +1911,9 @@ code_0B9126 {
     COP [spawn_render_child_offset] ( @code_0BC16F, #$0040, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC1D8, #$0088, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC21B, #$00D0, #$006E )
+}
 
-  code_0B9197:
+code_0B9197 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB8B5 )
     COP [show_dialog_now] ( &chunk_018000.string_01D085 )
     JMP $&actor_0B80B9.code_0B80DF
@@ -1945,8 +1972,9 @@ code_0B9212 {
     COP [spawn_render_child_offset] ( @code_0BC195, #$0040, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC1B2, #$0088, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC21B, #$00D0, #$006E )
+}
 
-  code_0B9245:
+code_0B9245 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB8CF )
     COP [show_dialog_now] ( &chunk_018000.string_01D085 )
     JMP $&actor_0B80B9.code_0B80DF
@@ -2005,8 +2033,9 @@ code_0B92C0 {
     COP [spawn_render_child_offset] ( @code_0BC195, #$0040, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC1D8, #$0088, #$006E )
     COP [spawn_render_child_offset] ( @code_0BC1F5, #$00D0, #$006E )
+}
 
-  code_0B92F3:
+code_0B92F3 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB8E9 )
     COP [show_dialog_now] ( &chunk_018000.string_01D085 )
     JMP $&actor_0B80B9.code_0B80DF
@@ -2073,8 +2102,9 @@ code_0B936E {
     PLA 
     STA $04
     COP [return]
+}
 
-  code_0B9395:
+code_0B9395 {
     LDA $0B82
     STA $0B9E
     SEC 
@@ -2092,9 +2122,8 @@ code_0B936E {
   loc_0B93B1:
     COP [show_dialog_now] ( &chunk_018000.string_01D147 )
     JMP $&code_0B911B
-}
 
-code_0B93B8 {
+  code_0B93B8:
     COP [set_focus_id] ( #3F )
     LDY #$0000
     STY $0BA2
@@ -2214,8 +2243,9 @@ code_0B9508 {
 code_0B9513 {
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B9519:
+code_0B9519 {
     COP [set_focus_id] ( #32 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBDFD, #$0028, #$0046 )
@@ -2233,8 +2263,9 @@ code_0B954C {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B955D:
+code_0B955D {
     COP [set_focus_id] ( #33 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -2252,8 +2283,9 @@ code_0B9590 {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B95A1:
+code_0B95A1 {
     COP [set_focus_id] ( #34 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -2271,8 +2303,9 @@ code_0B95D4 {
     COP [yield]
     LDY #$&chunk_018000.consolestring_01E99D
     JSR $&code_0BCCF6
+}
 
-  code_0B95E5:
+code_0B95E5 {
     COP [set_focus_id] ( #35 )
     COP [spawn_render_child] ( @code_0BC3D8 )
     COP [spawn_render_child_offset] ( @code_0BBE0D, #$0028, #$0046 )
@@ -2301,8 +2334,9 @@ code_0B9618 {
     COP [spawn_render_child_flags] ( @code_0BC23B, #$8000 )
     COP [spawn_render_child] ( @code_0BC360 )
     COP [spawn_render_child] ( @code_0BC3F8 )
+}
 
-  code_0B964C:
+code_0B964C {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB9B9 )
     COP [show_dialog_now] ( &chunk_018000.string_01D0F3 )
     JMP $&actor_0B80B9.code_0B80DF
@@ -2336,8 +2370,9 @@ code_0B9684 {
     JSR $&code_0BD633
     JSR $&code_0BCF60
     BRA code_0B964C
+}
 
-  code_0B9692:
+code_0B9692 {
     COP [show_dialog_now] ( &chunk_018000.string_01D1DB )
     LDA #$0102
     JSR $&code_0BD839
@@ -2355,8 +2390,9 @@ code_0B96A2 {
     JSR $&code_0BD68D
     JSR $&code_0BCF60
     BRA code_0B964C
+}
 
-  code_0B96B0:
+code_0B96B0 {
     COP [set_focus_id] ( #37 )
     COP [yield]
     LDY #$&chunk_018000.unk34_01CC99+46
@@ -2555,12 +2591,14 @@ code_0B9838 {
     STA $0B7A
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
+}
 
-  code_0B9859:
+code_0B9859 {
     LDY #$&chunk_018000.consolestring_01EE54
     JSR $&code_0BCCB0
+}
 
-  code_0B985F:
+code_0B985F {
     COP [set_focus_id] ( #38 )
     COP [spawn_render_child_offset_flags] ( @code_0BC030, #$0040, #$00C0, #$8000 )
     COP [yield]
@@ -2613,12 +2651,14 @@ code_0B98BD {
     STA $0B7A
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
+}
 
-  code_0B98DE:
+code_0B98DE {
     LDY #$&chunk_018000.consolestring_01EE8A
     JSR $&code_0BCCB0
+}
 
-  code_0B98E4:
+code_0B98E4 {
     COP [set_focus_id] ( #39 )
     COP [spawn_render_child_offset_flags] ( @code_0BC03A, #$0040, #$00C0, #$8000 )
     COP [yield]
@@ -2671,12 +2711,14 @@ code_0B9942 {
     STA $0B7A
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
+}
 
-  code_0B9963:
+code_0B9963 {
     LDY #$&chunk_018000.consolestring_01EEC0
     JSR $&code_0BCCB0
+}
 
-  code_0B9969:
+code_0B9969 {
     COP [set_focus_id] ( #3A )
     COP [spawn_render_child_offset_flags] ( @code_0BC044, #$0040, #$00C0, #$8000 )
     COP [yield]
@@ -2715,9 +2757,8 @@ code_0B999C {
   loc_0B99C3:
     PLX 
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0B99C7 {
+  code_0B99C7:
     LDA $0B82
     JSR $&code_0BD5BC
     LDY #$&chunk_018000.unk34_01CC99+AA
@@ -2743,9 +2784,8 @@ code_0B99C7 {
     COP [spawn_render_child] ( @code_0BC41B )
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBA3B )
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0B9A17 {
+  code_0B9A17:
     LDA $0B7E
     STA $0B80
     LDA $0B7A
@@ -2909,9 +2949,8 @@ code_0B9B4C {
     PLX 
     COP [show_dialog_now] ( &chunk_018000.string_01CE1F )
     JMP ($0574)
-}
 
-code_0B9B8A {
+  code_0B9B8A:
     LDA $7E4190, X
     BNE loc_0B9B93
     JMP $&code_0B9AC1
@@ -2939,9 +2978,8 @@ code_0B9B8A {
 
   loc_0B9BB6:
     JMP $&code_0B9AC1
-}
 
-code_0B9BB9 {
+  code_0B9BB9:
     LDA $7E4190, X
     STA $30
     STA $0B84
@@ -2957,9 +2995,8 @@ code_0B9BB9 {
     LDA $30
     STA $06C6, Y
     JMP $&code_0B9AAE
-}
 
-code_0B9BDF {
+  code_0B9BDF:
     LDA $7E4190, X
     STA $30
     STA $0B84
@@ -2975,9 +3012,8 @@ code_0B9BDF {
     LDA $30
     STA $06CC, Y
     JMP $&code_0B9AAE
-}
 
-code_0B9C05 {
+  code_0B9C05:
     LDA $7E4190, X
     STA $30
     STA $0B84
@@ -2993,9 +3029,8 @@ code_0B9C05 {
     LDA $30
     STA $06D2, Y
     JMP $&code_0B9AAE
-}
 
-code_0B9C2B {
+  code_0B9C2B:
     LDA $7E4190, X
     STA $30
     STA $0B84
@@ -3064,9 +3099,8 @@ code_0B9C51 {
   loc_0B9CBC:
     COP [show_dialog_now] ( &chunk_018000.string_01D47D )
     COP [return]
-}
 
-code_0B9CC2 {
+  code_0B9CC2:
     COP [set_focus_id] ( #42 )
     COP [spawn_render_child] ( @code_0B9CD5 )
     COP [gosub] ( &code_0B9C51 )
@@ -3094,8 +3128,9 @@ code_0B9CD5 {
 
 code_0B9CF5 {
     STZ $20
+}
 
-  code_0B9CF7:
+code_0B9CF7 {
     JSR $&code_0BCD59
     JSR $&code_0BD070
     COP [set_focus_id] ( #0A )
@@ -3207,8 +3242,9 @@ code_0B9DBF {
     STA $0B7A
     COP [spawn_render_child_flags] ( @code_0BC23B, #$8000 )
     COP [spawn_render_child_counter] ( @code_0BC303, #$8001 )
+}
 
-  code_0B9DE7:
+code_0B9DE7 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBA6F )
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
@@ -3287,9 +3323,8 @@ code_0B9E77 {
   loc_0B9E8E:
     COP [show_dialog_now] ( &chunk_018000.string_01D147 )
     JMP $&code_0B9DE7
-}
 
-code_0B9E95 {
+  code_0B9E95:
     COP [show_dialog_now] ( &chunk_018000.string_01D388 )
     JMP $&code_0B9DE7
 }
@@ -3308,8 +3343,9 @@ code_0B9E9C {
     STA $0B7A
     COP [spawn_render_child_flags] ( @code_0BC23B, #$8000 )
     COP [spawn_render_child_counter] ( @code_0BC303, #$8002 )
+}
 
-  code_0B9EC4:
+code_0B9EC4 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBA89 )
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
@@ -3386,8 +3422,9 @@ code_0B9F62 {
     STZ $0B8C
     STZ $0B8E
     STZ $0B90
+}
 
-  code_0B9F7A:
+code_0B9F7A {
     JSR $&code_0BCD59
     JSR $&code_0BCF60
     JSR $&code_0BD058
@@ -3523,9 +3560,8 @@ code_0BA08C {
   loc_0BA0B0:
     COP [show_dialog_now] ( &chunk_018000.string_01D147 )
     JMP $&code_0B9FBB
-}
 
-code_0BA0B7 {
+  code_0BA0B7:
     LDA #$0017
     STA $0B7C
     STZ $0B86
@@ -3534,8 +3570,9 @@ code_0BA0B7 {
     STZ $0B8C
     STZ $0B8E
     STZ $0B90
+}
 
-  code_0BA0CF:
+code_0BA0CF {
     JSR $&code_0BCD59
     JSR $&code_0BCFDC
     JSR $&code_0BD058
@@ -3677,8 +3714,9 @@ code_0BA208 {
     STA $0B7A
     COP [spawn_render_child_flags] ( @code_0BC23B, #$8000 )
     COP [spawn_render_child_counter] ( @code_0BC303, #$0001 )
+}
 
-  code_0BA22D:
+code_0BA22D {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBAD7 )
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
@@ -3777,8 +3815,9 @@ code_0BA2D3 {
     STA $0B7A
     COP [spawn_render_child_flags] ( @code_0BC23B, #$8000 )
     COP [spawn_render_child_counter] ( @code_0BC303, #$0002 )
+}
 
-  code_0BA2F8:
+code_0BA2F8 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBAF1 )
     LDY #$&chunk_018000.consolestring_01ED2F
     JSR $&code_0BCCB0
@@ -3936,8 +3975,9 @@ code_0BA42A {
     DEC 
     BEQ loc_0BA49E
     STZ $0B70
+}
 
-  code_0BA449:
+code_0BA449 {
     COP [request_map] ( #$000C, #00, #01, #08, #08 )
     LDA #$000C
     STA $05E8
@@ -3992,9 +4032,8 @@ code_0BA4C5 {
     COP [set_anim] ( #06 )
     COP [wait_anim_done]
     BRA loc_0BA4CB
-}
 
-code_0BA4D2 {
+  code_0BA4D2:
     JSR $&code_0BCD59
     LDA #$0000
     STA $0BA2
@@ -4016,9 +4055,8 @@ code_0BA4D2 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBB0B )
     COP [show_dialog_now] ( &chunk_018000.string_01D6DF )
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0BA530 {
+  code_0BA530:
     JSR $&code_0BCD59
     LDA #$0002
     STA $0BA2
@@ -4040,9 +4078,8 @@ code_0BA530 {
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBB25 )
     COP [show_dialog_now] ( &chunk_018000.string_01D6DF )
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0BA58E {
+  code_0BA58E:
     JSR $&code_0BCD59
     LDA #$0004
     STA $0BA2
@@ -4534,8 +4571,9 @@ code_0BAB86 {
     SBC #$0080
     STA $0B7E
     BRA code_0BABB7
+}
 
-  code_0BAB9D:
+code_0BAB9D {
     LDA $0B7A
     CMP #$0004
     BCC loc_0BABA8
@@ -4636,16 +4674,14 @@ code_0BAC02 {
     INY 
     JSL $@code_0BF65C
     JMP $&code_0BABB7
-}
 
-code_0BAC47 {
+  code_0BAC47:
     LDA #$0366
     STA $0B7E
     STZ $0B7A
     BRA loc_0BAC5E
-}
 
-code_0BAC52 {
+  code_0BAC52:
     LDA #$0466
     STA $0B7E
     LDA #$0002
@@ -4775,9 +4811,8 @@ code_0BACE8 {
     JSL $@chunk_08D15C.code_08EBE0
     JSL $@chunk_08D15C.code_08F251
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0BAD63 {
+  code_0BAD63:
     LDA $06F8, X
     AND #$7FE0
     STA $30
@@ -4824,9 +4859,8 @@ code_0BAD63 {
     JSL $@chunk_08D15C.code_08EBE0
     JSL $@chunk_08D15C.code_08F251
     JMP $&actor_0B80B9.code_0B80DF
-}
 
-code_0BADC3 {
+  code_0BADC3:
     LDA $06F8, X
     AND #$7C1F
     STA $30
@@ -4911,9 +4945,8 @@ code_0BAE23 {
     ORA $30
     STA $06F8, X
     JMP $&code_0BAD24
-}
 
-code_0BAE5F {
+  code_0BAE5F:
     LDA $06F8, X
     AND #$7FE0
     STA $30
@@ -4929,9 +4962,8 @@ code_0BAE5F {
     ORA $30
     STA $06F8, X
     JMP $&code_0BAD84
-}
 
-code_0BAE80 {
+  code_0BAE80:
     LDA $06F8, X
     AND #$7C1F
     STA $30
@@ -5025,8 +5057,9 @@ code_0BAEF8 {
     COP [init_anim_spritemap] ( #1E, @spritemap_12A000 )
     COP [wait_anim_done]
     BRA code_0BAEF8
+}
 
-  code_0BAF22:
+code_0BAF22 {
     LDA #$0288
     STA $0B7E
     STZ $0B7A
@@ -5202,8 +5235,9 @@ code_0BB079 {
   loc_0BB0DD:
     PLX 
     BRA code_0BB12F
+}
 
-  code_0BB0E0:
+code_0BB0E0 {
     LDA $0B7A
     BEQ loc_0BB0F4
     DEC $0B7A
@@ -5221,8 +5255,9 @@ code_0BB079 {
     ADC #$0380
     STA $0B7E
     BRA code_0BB12F
+}
 
-  code_0BB106:
+code_0BB106 {
     LDA $0B7A
     CMP #$0007
     BCC loc_0BB111
@@ -5235,18 +5270,16 @@ code_0BB079 {
     ADC #$0080
     STA $0B7E
     BRA code_0BB12F
-}
 
-code_0BB120 {
+  code_0BB120:
     STZ $0B7A
     LDA $0B7E
     SEC 
     SBC #$0380
     STA $0B7E
     BRA code_0BB12F
-}
 
-code_0BB12F {
+  code_0BB12F:
     STZ $0E24
     JSR $&code_0BC896
     LDY $0B82
@@ -5621,8 +5654,9 @@ code_0BB492 {
     COP [spawn_render_child_flags] ( @code_0BC238, #$8000 )
     COP [spawn_render_child] ( @code_0BC388 )
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BBDE3 )
+}
 
-  code_0BB4C2:
+code_0BB4C2 {
     LDY #$&chunk_018000.consolestring_01E97B
     JSR $&code_0BCCB0
     COP [show_dialog_now] ( &chunk_018000.string_01CFC1 )
@@ -6101,9 +6135,8 @@ code_0BC063 {
     COP [set_anim] ( #03 )
     COP [wait_anim_done]
     BRA code_0BC063
-}
 
-code_0BC0BF {
+  code_0BC0BF:
     COP [paint_tile_attrs] ( #08, #$04DC, #06 )
     COP [paint_tile_attrs] ( #04, #$055C, #06 )
     COP [paint_tile_attrs] ( #04, #$05DC, #06 )
@@ -6113,9 +6146,8 @@ code_0BC0BF {
     COP [set_anim] ( #04 )
     COP [wait_anim_done]
     JMP $&code_0BC063
-}
 
-code_0BC0EB {
+  code_0BC0EB:
     COP [paint_tile_attrs] ( #04, #$04DC, #06 )
     COP [paint_tile_attrs] ( #08, #$055C, #06 )
     COP [paint_tile_attrs] ( #04, #$05DC, #06 )
@@ -6125,9 +6157,8 @@ code_0BC0EB {
     COP [set_anim] ( #05 )
     COP [wait_anim_done]
     JMP $&code_0BC063
-}
 
-code_0BC117 {
+  code_0BC117:
     COP [paint_tile_attrs] ( #04, #$04DC, #06 )
     COP [paint_tile_attrs] ( #04, #$055C, #06 )
     COP [paint_tile_attrs] ( #04, #$05DC, #06 )
@@ -6137,9 +6168,8 @@ code_0BC117 {
     COP [set_anim] ( #08 )
     COP [wait_anim_done]
     JMP $&code_0BC063
-}
 
-code_0BC143 {
+  code_0BC143:
     COP [paint_tile_attrs] ( #08, #$04DC, #06 )
     COP [paint_tile_attrs] ( #04, #$055C, #06 )
     COP [paint_tile_attrs] ( #08, #$05DC, #06 )
@@ -8731,9 +8761,8 @@ code_0BD3D2 {
     LDA #$0000
     CLC 
     RTS 
-}
 
-code_0BD483 {
+  code_0BD483:
     LDA $0B86
     AND #$00FF
     JSR $&code_0BD1B7
@@ -8812,9 +8841,8 @@ code_0BD483 {
     LDA #$0000
     SEC 
     RTS 
-}
 
-code_0BD52B {
+  code_0BD52B:
     PLX 
     LDA #$FFFF
     SEC 
@@ -9402,8 +9430,9 @@ code_0BD9BA {
     COP [mark_resume]
     COP [wait_anim_frames]
     COP [return]
+}
 
-  code_0BD9EA:
+code_0BD9EA {
     LDA #$0001
     STA $0C
     COP [check_tile_right]
@@ -9465,8 +9494,9 @@ code_0BD9BA {
     COP [mark_resume]
     COP [wait_anim_frames]
     COP [return]
+}
 
-  code_0BDA76:
+code_0BDA76 {
     STZ $0C
     COP [check_tile_left]
     COP [move_response_horiz] ( #FF, &actor_0BD8F4.code_0BD937 )
@@ -9509,8 +9539,9 @@ code_0BD9BA {
     COP [mark_resume]
     COP [wait_anim_frames]
     COP [return]
+}
 
-  code_0BDAD6:
+code_0BDAD6 {
     LDA #$0002
     STA $0C
     COP [check_tile_up]
@@ -9552,8 +9583,9 @@ code_0BD9BA {
     COP [mark_resume]
     COP [wait_anim_frames]
     COP [return]
+}
 
-  code_0BDB34:
+code_0BDB34 {
     LDA #$0003
     STA $0C
     COP [check_tile_down]
@@ -9578,8 +9610,9 @@ code_0BD9BA {
     COP [wait_anim_done]
     COP [solid_off_at] ( #FF, #00 )
     COP [return]
+}
 
-  code_0BDB72:
+code_0BDB72 {
     LDA $05AC
     CMP #$000A
     BEQ loc_0BDB8E
@@ -9642,9 +9675,8 @@ code_0BD9BA {
     COP [wait_pad] ( #$0F00 )
     STZ $05D8
     COP [return]
-}
 
-code_0BDC1C {
+  code_0BDC1C:
     LDA #$FFF0
     STA $056E
     INC $0ECE
@@ -9899,9 +9931,8 @@ code_0BDCE0 {
     LDA $@chunk_018000.unk29_list_01C3B9, X
     STA $0A00
     PLX 
-}
 
-code_0BDE07 {
+  code_0BDE07:
     REP #$20
     PLX 
     RTL 
@@ -10089,8 +10120,9 @@ code_0BDF3E {
     COP [set_anim] ( #13 )
     COP [wait_anim_done]
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB611 )
+}
 
-  code_0BDF69:
+code_0BDF69 {
     LDA $0C
     CLC 
     ADC #$0007
@@ -10100,8 +10132,9 @@ code_0BDF3E {
     STZ $1E
     COP [mark_resume]
     COP [dispatch_pad] ( &code_0BDF69 )
+}
 
-  code_0BDF7F:
+code_0BDF7F {
     JSL $@chunk_048000.code_04FC71
     BCS code_0BDF69
     RTL 
@@ -10113,32 +10146,36 @@ code_0BDF86 {
     COP [set_anim_vy] ( #07, #07 )
     COP [wait_anim_done]
     BRA code_0BDF69
+}
 
-  code_0BDF95:
+code_0BDF95 {
     LDA #$0001
     STA $0C
     COP [branch_screen_top] ( #20, &code_0BDF7F )
     COP [set_anim_vy] ( #08, #08 )
     COP [wait_anim_done]
     BRA code_0BDF69
+}
 
-  code_0BDFA7:
+code_0BDFA7 {
     LDA #$0002
     STA $0C
     COP [branch_screen_left] ( #00, &code_0BDF7F )
     COP [set_anim_vx] ( #09, #08 )
     COP [wait_anim_done]
     BRA code_0BDF69
+}
 
-  code_0BDFB9:
+code_0BDFB9 {
     LDA #$0003
     STA $0C
     COP [branch_screen_right] ( #00, &code_0BDF7F )
     COP [set_anim_vx] ( #0A, #07 )
     COP [wait_anim_done]
     BRA code_0BDF69
+}
 
-  code_0BDFCB:
+code_0BDFCB {
     LDA $05B2
     BEQ code_0BDF7F
     COP [set_anim] ( #12 )
@@ -10214,8 +10251,9 @@ code_0BE093 {
     STX $0EEE
     COP [spawn_render_child] ( @code_0BDE4C )
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB62B )
+}
 
-  code_0BE0A3:
+code_0BE0A3 {
     LDA $0C
     CLC 
     ADC #$000B
@@ -10225,8 +10263,9 @@ code_0BE093 {
     STZ $1E
     COP [mark_resume]
     COP [dispatch_pad] ( &code_0BE0A3 )
+}
 
-  code_0BE0B9:
+code_0BE0B9 {
     JSL $@chunk_048000.code_04FC71
     BCS code_0BE0A3
     RTL 
@@ -10238,32 +10277,36 @@ code_0BE0C0 {
     COP [set_anim_vy] ( #0B, #07 )
     COP [wait_anim_done]
     BRA code_0BE0A3
+}
 
-  code_0BE0CF:
+code_0BE0CF {
     LDA #$0001
     STA $0C
     COP [branch_screen_top] ( #10, &code_0BE0B9 )
     COP [set_anim_vy] ( #0C, #08 )
     COP [wait_anim_done]
     BRA code_0BE0A3
+}
 
-  code_0BE0E1:
+code_0BE0E1 {
     LDA #$0002
     STA $0C
     COP [branch_screen_left] ( #10, &code_0BE0B9 )
     COP [set_anim_vx] ( #0D, #08 )
     COP [wait_anim_done]
     BRA code_0BE0A3
+}
 
-  code_0BE0F3:
+code_0BE0F3 {
     LDA #$0003
     STA $0C
     COP [branch_screen_right] ( #10, &code_0BE0B9 )
     COP [set_anim_vx] ( #0E, #07 )
     COP [wait_anim_done]
     BRA code_0BE0A3
+}
 
-  code_0BE105:
+code_0BE105 {
     LDA $05B2
     BEQ code_0BE0B9
     LDA #$0080
@@ -10307,8 +10350,9 @@ code_0BE144 {
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB645 )
+}
 
-  code_0BE16C:
+code_0BE16C {
     LDA $0C
     STA $7F000C, X
     STZ $10
@@ -10316,8 +10360,9 @@ code_0BE144 {
     STZ $1E
     COP [mark_resume]
     COP [dispatch_pad] ( &code_0BE16C )
+}
 
-  code_0BE17E:
+code_0BE17E {
     JSL $@chunk_048000.code_04FC71
     BCS code_0BE16C
     RTL 
@@ -10329,24 +10374,27 @@ code_0BE185 {
     COP [set_anim] ( #04 )
     COP [wait_anim_done]
     BRA code_0BE16C
+}
 
-  code_0BE193:
+code_0BE193 {
     LDA #$0001
     STA $0C
     COP [branch_screen_top] ( #10, &code_0BE17E )
     COP [set_anim_vy] ( #05, #12 )
     COP [wait_anim_done]
     BRA code_0BE16C
+}
 
-  code_0BE1A5:
+code_0BE1A5 {
     LDA #$0002
     STA $0C
     COP [branch_screen_left] ( #00, &code_0BE17E )
     COP [set_anim] ( #06 )
     COP [wait_anim_done]
     BRA code_0BE16C
+}
 
-  code_0BE1B6:
+code_0BE1B6 {
     LDA #$0003
     STA $0C
     COP [branch_screen_right] ( #00, &code_0BE17E )
@@ -10514,9 +10562,8 @@ code_0BE278 {
     COP [set_anim] ( #0B )
     COP [wait_anim_done]
     COP [return]
-}
 
-code_0BE319 {
+  code_0BE319:
     LDA $00
     SEC 
     SBC #$0010
@@ -10567,9 +10614,8 @@ code_0BE319 {
     COP [set_anim] ( #0A )
     COP [wait_anim_done]
     COP [return]
-}
 
-code_0BE37F {
+  code_0BE37F:
     LDA $00
     STA $34
     LDA $02
@@ -10616,9 +10662,8 @@ code_0BE37F {
     COP [set_anim] ( #08 )
     COP [wait_anim_done]
     COP [return]
-}
 
-code_0BE3DD {
+  code_0BE3DD:
     LDA $00
     STA $34
     LDA $02
@@ -10689,9 +10734,8 @@ code_0BE46C {
 code_0BE472 {
     COP [show_dialog_bank8] ( &chunk_08D15C.string_08E58A )
     COP [return]
-}
 
-code_0BE478 {
+  code_0BE478:
     PHY 
     TXA 
     TCD 
@@ -10755,9 +10799,8 @@ code_0BE4BF {
     TCD 
     COP [show_dialog_now] ( &chunk_018000.string_01DA73 )
     COP [return]
-}
 
-code_0BE4D8 {
+  code_0BE4D8:
     LDA #$0000
     TCD 
     STY $05EC
@@ -10834,9 +10877,8 @@ code_0BE4D8 {
     LDY #$&chunk_018000.string_01D969
     JSL $@chunk_048000.code_049288
     JMP $&code_0BE63E
-}
 
-code_0BE570 {
+  code_0BE570:
     REP #$20
     TYX 
     LDA $0005, X
@@ -10890,9 +10932,8 @@ code_0BE570 {
     LDY #$&chunk_018000.string_01D953
     JSL $@chunk_048000.code_049288
     BRA code_0BE63E
-}
 
-code_0BE5F4 {
+  code_0BE5F4:
     LDY #$&chunk_018000.string_01D9A9
     JSL $@chunk_048000.code_049288
     LDA $0002, X
@@ -10904,18 +10945,16 @@ code_0BE5F4 {
     TXA 
     TCD 
     COP [return]
-}
 
-code_0BE60E {
+  code_0BE60E:
     LDY #$&chunk_018000.string_01D981
     JSL $@chunk_048000.code_049288
     PLX 
     TXA 
     TCD 
     COP [return]
-}
 
-code_0BE61A {
+  code_0BE61A:
     REP #$20
     LDA $05EA
     AND #$7FFF
@@ -10924,18 +10963,16 @@ code_0BE61A {
     LDY #$&chunk_018000.string_01D98B
     JSL $@chunk_048000.code_049288
     BRA code_0BE63E
-}
 
-code_0BE632 {
+  code_0BE632:
     LDY #$&chunk_018000.string_01D9BC
     JSL $@chunk_048000.code_049288
     PLX 
     TXA 
     TCD 
     COP [return]
-}
 
-code_0BE63E {
+  code_0BE63E:
     LDX $05EC
     LDA $0005, X
     BPL loc_0BE66A
@@ -11217,9 +11254,8 @@ code_0BE85B {
     COP [bitmap_render_wait]
     COP [destroy_self]
     RTL 
-}
 
-code_0BE867 {
+  code_0BE867:
     JMP $&actor_0BD8F4.code_0BD937
 }
 
@@ -11293,9 +11329,8 @@ code_0BE86A {
 
   loc_0BE8E8:
     JMP $&code_0BE930
-}
 
-code_0BE8EB {
+  code_0BE8EB:
     LDA $00
     STA $34
     LDA $02
@@ -11308,9 +11343,8 @@ code_0BE8EB {
 
   loc_0BE8FF:
     JMP $&code_0BE930
-}
 
-code_0BE902 {
+  code_0BE902:
     TXA 
     TCD 
     LDA $7F002C, X
@@ -11333,9 +11367,8 @@ code_0BE902 {
     LDA $7F002A, X
     STA $7F1036, X
     BRA loc_0BE920
-}
 
-code_0BE930 {
+  code_0BE930:
     LDA $0560
     AND #$F0FF
     STA $056A
@@ -11725,8 +11758,9 @@ code_0BEC5A {
     DEC 
     PHA 
     RTS 
+}
 
-  code_0BEC9F:
+code_0BEC9F {
     LDX $0EEE
     LDA #$0004
     STA $7F101C, X
@@ -11830,9 +11864,8 @@ code_0BED61 {
     LDA #$0325
     JSL $@chunk_008000.code_00DC18
     JMP $&code_0BEC9F
-}
 
-code_0BED72 {
+  code_0BED72:
     LDA $05B0
     BIT #$0004
     BNE loc_0BED7D
@@ -11846,9 +11879,8 @@ code_0BED72 {
     COP [spawn_actor_child_offset] ( @code_0BEA93, #$00A0, #$FF00 )
     PLD 
     JMP $&code_0BEC9F
-}
 
-code_0BED90 {
+  code_0BED90:
     LDA $05B0
     BIT #$0002
     BNE loc_0BED9B

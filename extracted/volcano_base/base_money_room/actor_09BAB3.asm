@@ -5,13 +5,14 @@ actor_09BAB3 [
 
   code_09BAB8:
     COP [solid_on]
+} >
+]
 
-  code_09BABA:
+code_09BABA {
     COP [yield]
     COP [branch_if_rel_xy_facing] ( #00, #FF, #FF, &code_09BAC5 )
     BRA code_09BABA
-} >
-]
+}
 
 code_09BAC5 {
     COP [branch_if_pad_clear] ( #$0400, &code_09BABA )

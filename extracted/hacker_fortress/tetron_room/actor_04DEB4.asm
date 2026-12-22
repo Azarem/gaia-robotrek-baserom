@@ -29,8 +29,10 @@ actor_04DEB4 [
     CMP #$0002
     BEQ code_04DEF0
     RTL 
+} >
+]
 
-  code_04DEF0:
+code_04DEF0 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [delay_frames] ( #$0080 )
@@ -41,8 +43,9 @@ actor_04DEB4 [
     CMP #$0003
     BEQ code_04DF09
     RTL 
+}
 
-  code_04DF09:
+code_04DF09 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [delay_frames] ( #$0030 )
@@ -53,8 +56,9 @@ actor_04DEB4 [
     CMP #$0004
     BEQ code_04DF22
     RTL 
+}
 
-  code_04DF22:
+code_04DF22 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [delay_frames] ( #$0080 )
@@ -79,8 +83,7 @@ actor_04DEB4 [
 
   loc_04DF51:
     COP [switch_param] ( #00, #08, &code_04DF5F, &code_04DF5F, &code_04DF5F, &actor_04E0B4.code_04E0E0, &actor_04DF6F.code_04DF9B )
-} >
-]
+}
 
 code_04DF5F {
     COP [walk_to_y] ( #04, #01, #1F )

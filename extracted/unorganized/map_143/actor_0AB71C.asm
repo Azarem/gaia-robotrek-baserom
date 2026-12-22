@@ -10,14 +10,17 @@ actor_0AB71C [
     COP [set_interact] ( &code_0AB750 )
     COP [solid_on]
     COP [set_flag] ( #$8001 )
+} >
+]
 
-  code_0AB731:
+code_0AB731 {
     COP [wait_facing] ( &code_0AB731 )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     BRA code_0AB731
+}
 
-  code_0AB73C:
+code_0AB73C {
     COP [walk_to_y] ( #04, #01, #30 )
     COP [step_begin]
     COP [wait_anim_done]
@@ -28,8 +31,7 @@ actor_0AB71C [
     COP [unmask_input] ( #$FFF0 )
     COP [destroy_self]
     RTL 
-} >
-]
+}
 
 code_0AB750 {
     COP [branch_if_companions] ( #$0002, &code_0AB7C5 )

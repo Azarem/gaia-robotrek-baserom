@@ -9,8 +9,10 @@ actor_0AA86A [
 
   loc_0AA879:
     COP [set_interact] ( &code_0AA920 )
+} >
+]
 
-  code_0AA87D:
+code_0AA87D {
     COP [mark_resume]
     COP [wait_facing] ( &code_0AA87D )
     COP [wander_rect] ( #11, #1C, #1A, #1A )
@@ -18,8 +20,7 @@ actor_0AA86A [
     COP [wait_anim_frames]
     COP [step_end]
     BRA code_0AA87D
-} >
-]
+}
 
 code_0AA891 {
     COP [set_flag] ( #$8000 )
@@ -30,8 +31,9 @@ code_0AA891 {
     COP [delay_frames] ( #$001E )
     COP [show_dialog] ( &string_0AA9F9 )
     COP [unmask_input] ( #$FF50 )
+}
 
-  code_0AA8AE:
+code_0AA8AE {
     COP [branch_if_flags] ( #$2001, #$0002, &code_0AA8C1 )
     COP [wait_facing] ( &code_0AA8AE )
     COP [set_anim] ( #03 )
@@ -53,8 +55,9 @@ code_0AA8C1 {
     LDA #$0100
     TSB $06
     BRA loc_0AA879
+}
 
-  code_0AA8E7:
+code_0AA8E7 {
     COP [walk_to_x] ( #0B, #01, #07 )
     COP [step_begin]
     COP [wait_anim_done]

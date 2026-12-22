@@ -48,14 +48,16 @@ actor_0A9ECF [
 code_0A9F38 {
     COP [solid_on]
     COP [set_interact] ( &code_0A9F73 )
+}
 
-  code_0A9F3E:
+code_0A9F3E {
     COP [wait_facing] ( &code_0A9F3E )
     COP [set_anim] ( #02 )
     COP [wait_anim_done]
     BRA code_0A9F3E
+}
 
-  code_0A9F49:
+code_0A9F49 {
     COP [branch_if_flag] ( #$810C, &code_0A9F56 )
     COP [set_anim] ( #02 )
     COP [wait_anim_done]

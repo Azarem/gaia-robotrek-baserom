@@ -11,8 +11,10 @@ actor_02F1F3 [
     STA $7F1012, X
     LDA #$0010
     STA $7F1018, X
+} >
+]
 
-  code_02F209:
+code_02F209 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02F209
@@ -36,8 +38,7 @@ actor_02F1F3 [
     COP [branch_party_near] ( #$0020, &code_02F28D )
     COP [branch_party_near] ( #$0100, &code_02F236 )
     JMP $&code_02F28D
-} >
-]
+}
 
 code_02F236 {
     LDA $00
@@ -85,8 +86,9 @@ code_02F29D {
     COP [swap_next_start] ( &code_02F2BA )
     COP [swap_next_exec]
     BRA code_02F2BA
+}
 
-  code_02F2A5:
+code_02F2A5 {
     COP [party_step_start] ( #82, &code_02F2D4 )
     COP [step_begin]
     COP [wait_anim_frames]
@@ -150,9 +152,8 @@ code_02F30D {
     COP [swap_prev_start] ( &code_02F209 )
     COP [swap_prev_exec]
     JMP $&code_02F209
-}
 
-code_02F320 {
+  code_02F320:
     COP [set_anim] ( #06 )
     COP [wait_anim_done]
     COP [spawn_render_child_offset] ( @code_02F381, #$0010, #$FFC0 )

@@ -14,8 +14,9 @@ actor_0CDF77 [
 
 code_0CDF88 {
     COP [set_flag] ( #$8001 )
+}
 
-  code_0CDF8C:
+code_0CDF8C {
     COP [mark_resume]
     RTL 
 }

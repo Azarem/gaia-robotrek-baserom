@@ -47,8 +47,9 @@ code_0AA0A1 {
 code_0AA0E0 {
     COP [set_interact] ( &code_0AA120 )
     COP [solid_on]
+}
 
-  code_0AA0E6:
+code_0AA0E6 {
     COP [mark_resume]
     COP [wait_facing] ( &code_0AA0E6 )
     COP [set_anim] ( #04 )
@@ -59,8 +60,9 @@ code_0AA0E0 {
 code_0AA0F3 {
     COP [set_interact] ( &code_0AA13A )
     COP [solid_on]
+}
 
-  code_0AA0F9:
+code_0AA0F9 {
     COP [mark_resume]
     COP [wait_facing] ( &code_0AA0F9 )
     COP [set_anim] ( #00 )

@@ -8,16 +8,17 @@ actor_02F429 [
   code_02F42E:
     STX $0A0E
     COP [spawn_render_child] ( @code_02F51F )
+} >
+]
 
-  code_02F436:
+code_02F436 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02F436
 
   loc_02F43C:
     COP [branch_party_slot] ( &code_02F444, &code_02F454, &code_02F44C )
-} >
-]
+}
 
 code_02F444 {
     COP [swap_prev_start] ( &code_02F454 )

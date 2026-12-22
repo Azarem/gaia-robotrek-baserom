@@ -7,12 +7,13 @@ actor_0AAC1B [
 
   code_0AAC20:
     COP [set_interact] ( &code_0AAC28 )
-
-  code_0AAC24:
-    COP [yield]
-    BRA code_0AAC24
 } >
 ]
+
+code_0AAC24 {
+    COP [yield]
+    BRA code_0AAC24
+}
 
 code_0AAC28 {
     COP [branch_if_flags] ( #$1114, #$035D, &code_0AAC36 )

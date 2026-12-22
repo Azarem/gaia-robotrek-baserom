@@ -10,13 +10,14 @@ actor_07D661 [
     COP [solid_on_at] ( #00, #00 )
     COP [solid_on_at] ( #01, #00 )
     COP [solid_on_at] ( #02, #00 )
+} >
+]
 
-  code_07D67E:
+code_07D67E {
     COP [yield]
     COP [branch_if_in_rect] ( #7F, #$0514, #$0519, &code_07D68B )
     BRA code_07D67E
-} >
-]
+}
 
 code_07D68B {
     COP [branch_if_pad_clear] ( #$0800, &code_07D67E )

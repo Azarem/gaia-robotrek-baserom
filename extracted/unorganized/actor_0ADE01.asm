@@ -17,8 +17,9 @@ code_0ADE20 {
     COP [gate_flag_expr] ( #$10F2, #$81C9 )
     COP [solid_on]
     COP [set_interact] ( &code_0ADEB7 )
+}
 
-  code_0ADE2C:
+code_0ADE2C {
     COP [wait_facing] ( &code_0ADE2C )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
@@ -29,8 +30,9 @@ code_0ADE37 {
     COP [gate_flag_expr] ( #$20F4, #$037C )
     COP [solid_on]
     COP [set_interact] ( &code_0ADEC9 )
+}
 
-  code_0ADE43:
+code_0ADE43 {
     COP [mark_resume]
     COP [wait_facing] ( &code_0ADE43 )
     COP [set_anim] ( #00 )
@@ -44,8 +46,9 @@ code_0ADE5C {
     COP [mask_input] ( #$FF50 )
     COP [show_dialog] ( &string_0ADF7E )
     COP [set_flag] ( #$837C )
+}
 
-  code_0ADE68:
+code_0ADE68 {
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     COP [queue_sfx_2] ( #10 )

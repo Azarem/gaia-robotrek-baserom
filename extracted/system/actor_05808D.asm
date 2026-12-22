@@ -27,8 +27,9 @@ code_0580B7 {
     COP [solid_on_at] ( #FD, #07 )
     COP [solid_on_at] ( #FC, #07 )
     COP [solid_on_at] ( #FB, #07 )
+}
 
-  code_0580D3:
+code_0580D3 {
     COP [yield]
     COP [branch_if_in_rect] ( #7F, #$2B14, #$2B1A, &code_0580E0 )
     BRA code_0580D3

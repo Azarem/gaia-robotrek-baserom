@@ -81,9 +81,8 @@ code_02EFD4 {
     COP [spawn_render_child_offset_counter] ( @code_02F132, #$0000, #$FFB8, #$000A )
     COP [repeat_yield]
     JMP $&code_02EFB1
-}
 
-code_02F08C {
+  code_02F08C:
     COP [set_anim] ( #06 )
     COP [wait_anim_done]
     COP [spawn_render_child_counter] ( @code_02F1C1, #$0004 )

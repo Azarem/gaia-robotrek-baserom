@@ -12,16 +12,17 @@ actor_02F55D [
     STA $7F1012, X
     LDA #$0014
     STA $7F1018, X
+} >
+]
 
-  code_02F578:
+code_02F578 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02F578
 
   loc_02F57E:
     COP [branch_party_slot] ( &code_02F586, &code_02F5B4, &code_02F59D )
-} >
-]
+}
 
 code_02F586 {
     COP [face_toward]

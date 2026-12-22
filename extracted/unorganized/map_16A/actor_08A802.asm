@@ -6,14 +6,15 @@ actor_08A802 [
   code_08A807:
     COP [gate_flag_expr] ( #$1154, #$812F )
     COP [solid_on_at] ( #00, #0C )
+} >
+]
 
-  code_08A811:
+code_08A811 {
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     COP [branch_if_at_xy_facing] ( #07, #1C, #FF, &code_08A81F )
     BRA code_08A811
-} >
-]
+}
 
 code_08A81F {
     COP [branch_if_pad_clear] ( #$0400, &code_08A811 )
@@ -40,8 +41,9 @@ code_08A81F {
     COP [unmask_input] ( #$FF50 )
     COP [solid_on]
     COP [set_interact] ( &code_08A871 )
+}
 
-  code_08A866:
+code_08A866 {
     COP [wait_facing] ( &code_08A866 )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]

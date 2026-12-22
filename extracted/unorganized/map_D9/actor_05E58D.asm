@@ -21,8 +21,9 @@ actor_05E58D [
 code_05E5AF {
     COP [solid_on]
     COP [set_interact] ( &code_05E5F7 )
+}
 
-  code_05E5B5:
+code_05E5B5 {
     COP [mark_resume]
     COP [combat_result_poll] ( #08 )
     COP [wait_facing] ( &code_05E5B5 )

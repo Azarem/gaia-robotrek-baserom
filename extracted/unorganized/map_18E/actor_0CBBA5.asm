@@ -10,14 +10,17 @@ actor_0CBBA5 [
     COP [branch_if_flag] ( #$815E, &code_0CBBDE )
     COP [solid_on]
     COP [set_interact] ( &code_0CBBF4 )
+} >
+]
 
-  code_0CBBBA:
+code_0CBBBA {
     COP [wait_facing] ( &code_0CBBBA )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     BRA code_0CBBBA
+}
 
-  code_0CBBC5:
+code_0CBBC5 {
     COP [walk_to_y] ( #04, #01, #19 )
     COP [step_begin]
     COP [wait_anim_done]
@@ -28,15 +31,15 @@ actor_0CBBA5 [
     COP [set_flag] ( #$815E )
     COP [delay_frames] ( #$0020 )
     COP [unmask_input] ( #$FF50 )
-} >
-]
+}
 
 code_0CBBDE {
     COP [teleport_xy_facing] ( #2A, #19, #01 )
     COP [solid_on]
     COP [set_interact] ( &code_0CBC12 )
+}
 
-  code_0CBBE9:
+code_0CBBE9 {
     COP [wait_facing] ( &code_0CBBE9 )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]

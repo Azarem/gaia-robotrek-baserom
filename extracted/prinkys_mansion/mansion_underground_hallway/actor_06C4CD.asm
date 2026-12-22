@@ -68,8 +68,9 @@ code_06C57B {
     COP [redraw_tile_rows] ( #00, #03, #17, #31, #1A, #26 )
     STZ $30
     COP [redraw_tile_rows] ( #20, #00, #1C, #30, #1A, #27 )
+}
 
-  code_06C5A9:
+code_06C5A9 {
     COP [solid_off_at] ( #FF, #00 )
     COP [solid_off_at] ( #01, #00 )
     COP [solid_off_at] ( #00, #01 )

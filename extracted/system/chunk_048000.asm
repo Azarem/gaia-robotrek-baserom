@@ -903,8 +903,9 @@ code_048572 {
     STX $40
     STX $0558
     JSR $&code_048D2E
+}
 
-  code_048580:
+code_048580 {
     JSR $&code_048D23
     CMP #$00
     BEQ loc_0485B7
@@ -958,9 +959,8 @@ code_048572 {
     JSR $&code_048D95
     STZ $05A5
     BRA code_048580
-}
 
-code_0485CC {
+  code_0485CC:
     PHP 
     REP #$20
     JSR $&code_048D23
@@ -1104,9 +1104,8 @@ code_0485CC {
     STA $MDMAEN
     PLP 
     RTS 
-}
 
-code_0486F7 {
+  code_0486F7:
     PHP 
     REP #$20
     JSR $&code_048D23
@@ -1127,9 +1126,8 @@ code_0486F7 {
     JSR $&code_048F5A
     PLP 
     RTS 
-}
 
-code_048724 {
+  code_048724:
     PHP 
     REP #$20
     JSR $&code_048D23
@@ -1238,9 +1236,8 @@ code_048724 {
     PLA 
     PLP 
     RTS 
-}
 
-code_04880C {
+  code_04880C:
     STZ $0800
     STZ $0801
     JSR $&code_048D23
@@ -1406,9 +1403,8 @@ code_048940 {
     JSR $&code_048F5A
     SEP #$20
     RTS 
-}
 
-code_04894B {
+  code_04894B:
     LDA $0806
     BPL loc_04895C
     LDX $42
@@ -1441,9 +1437,8 @@ code_04894B {
     LDA #$80
     STA $VMAIN
     RTS 
-}
 
-code_048994 {
+  code_048994:
     LDA $0806
     BMI loc_0489E5
     BRA loc_04899B
@@ -1564,9 +1559,8 @@ code_048A51 {
     LDA #$01
     STA $MDMAEN
     RTS 
-}
 
-code_048A7F {
+  code_048A7F:
     JSR $&code_048D23
     CMP #$00
     BEQ loc_048AA1
@@ -1842,9 +1836,8 @@ code_048C6E {
     STA $02, S
     PLY 
     RTS 
-}
 
-code_048C7C {
+  code_048C7C:
     INY 
     INY 
     INY 
@@ -1904,9 +1897,8 @@ code_048C80 {
     STA $APUIO0
     CLC 
     RTS 
-}
 
-code_048CF0 {
+  code_048CF0:
     JSR $&code_048D23
     INY 
     INY 
@@ -2713,9 +2705,8 @@ code_049111 {
     ADC #$03
     BEQ loc_0491C3
     STA $24
-}
 
-code_0491C9 {
+  code_0491C9:
     DEC $1C
     BEQ loc_0491D0
     JMP $&code_04913F
@@ -2855,8 +2846,9 @@ code_049288 {
     CLC 
     ADC #$1000
     STA $0ECA, X
+}
 
-  code_0492A2:
+code_0492A2 {
     SEP #$20
     LDA $0000, Y
     INY 
@@ -4369,9 +4361,8 @@ code_049B79 {
     STA $01, S
     REP #$20
     JMP $&code_049B8E
-}
 
-code_049C5E {
+  code_049C5E:
     STZ $0EE0
     SEP #$20
     LDA $03, S
@@ -5975,9 +5966,8 @@ code_04B6E7 {
     COP [set_anim] ( #04 )
     COP [wait_anim_done]
     COP [request_map] ( #$0018, #04, #02, #29, #16 )
-}
 
-code_04B742 {
+  code_04B742:
     LDA $05A8
     STA $0608
     LDA $00
@@ -6378,9 +6368,8 @@ code_04BF87 {
 
   loc_04C060:
     BRA code_04C025
-}
 
-code_04C062 {
+  code_04C062:
     LDA $05F8
     BEQ loc_04C073
     DEC $05F8
@@ -6398,9 +6387,8 @@ code_04C062 {
     ADC #$0400
     TAX 
     JMP $&code_04BFED
-}
 
-code_04C082 {
+  code_04C082:
     LDA $05F8
     CMP #$0008
     BCS loc_04C096
@@ -6418,9 +6406,8 @@ code_04C082 {
     SBC #$0400
     TAX 
     JMP $&code_04BFED
-}
 
-code_04C0A2 {
+  code_04C0A2:
     LDA $05F6
     BNE loc_04C0AA
     JMP $&code_04C17B
@@ -6432,9 +6419,8 @@ code_04C0A2 {
     DEX 
     DEX 
     JMP $&code_04BFED
-}
 
-code_04C0B4 {
+  code_04C0B4:
     LDA $05F6
     CMP #$0009
     BCC loc_04C0BF
@@ -6447,9 +6433,8 @@ code_04C0B4 {
     INX 
     INX 
     JMP $&code_04BFED
-}
 
-code_04C0C9 {
+  code_04C0C9:
     CPY $0B7E
     BNE loc_04C0D1
     JMP $&code_04C025
@@ -6460,9 +6445,8 @@ code_04C0C9 {
     STA $0000, Y
     INC $0B7A
     JMP $&code_04BFED
-}
 
-code_04C0DE {
+  code_04C0DE:
     LDA $0B7A
     BNE loc_04C0E6
     JMP $&code_04C025
@@ -6479,9 +6463,8 @@ code_04C0DE {
     PHX 
     PHY 
     JMP $&code_04BFF8
-}
 
-code_04C0FF {
+  code_04C0FF:
     CPY $0B7E
     BNE code_04C112
     SEP #$20
@@ -6542,9 +6525,8 @@ code_04C0FF {
     PLY 
     PLX 
     RTL 
-}
 
-code_04C17B {
+  code_04C17B:
     LDX #$0504
     STZ $05F6
     STZ $05F8
@@ -6606,9 +6588,8 @@ code_04C17B {
 
   loc_04C1E4:
     BRA code_04C1B1
-}
 
-code_04C1E6 {
+  code_04C1E6:
     LDA $05F8
     BEQ loc_04C1F7
     DEC $05F8
@@ -6626,9 +6607,8 @@ code_04C1E6 {
     ADC #$0100
     TAX 
     JMP $&code_04C184
-}
 
-code_04C206 {
+  code_04C206:
     LDA $05F8
     CMP #$0002
     BCS loc_04C21A
@@ -6646,24 +6626,21 @@ code_04C206 {
     SBC #$0100
     TAX 
     JMP $&code_04C184
-}
 
-code_04C226 {
+  code_04C226:
     LDX #$0236
     LDA #$0009
     STA $05F6
     STZ $05F8
     JMP $&code_04BFED
-}
 
-code_04C235 {
+  code_04C235:
     LDX #$0212
     STZ $05F6
     STZ $05F8
     JMP $&code_04BFED
-}
 
-code_04C241 {
+  code_04C241:
     CPY $0B7E
     BNE loc_04C249
     JMP $&code_04C1B1
@@ -6674,9 +6651,8 @@ code_04C241 {
     STA $0000, Y
     INC $0B7A
     JMP $&code_04C184
-}
 
-code_04C256 {
+  code_04C256:
     CPX #$0504
     BNE loc_04C25E
     JMP $&code_04BFB4
@@ -6903,9 +6879,8 @@ code_04C305 {
 
   loc_04C3E1:
     BRA code_04C3A6
-}
 
-code_04C3E3 {
+  code_04C3E3:
     LDA $05F8
     BEQ loc_04C3F4
     DEC $05F8
@@ -6923,9 +6898,8 @@ code_04C3E3 {
     ADC #$0400
     TAX 
     JMP $&code_04C371
-}
 
-code_04C403 {
+  code_04C403:
     LDA $05F8
     CMP #$0008
     BCS loc_04C417
@@ -6943,9 +6917,8 @@ code_04C403 {
     SBC #$0400
     TAX 
     JMP $&code_04C371
-}
 
-code_04C423 {
+  code_04C423:
     LDA $05F6
     BNE loc_04C42B
     JMP $&code_04C4EF
@@ -6957,9 +6930,8 @@ code_04C423 {
     DEX 
     DEX 
     JMP $&code_04C371
-}
 
-code_04C435 {
+  code_04C435:
     LDA $05F6
     CMP #$0009
     BCC loc_04C440
@@ -6972,9 +6944,8 @@ code_04C435 {
     INX 
     INX 
     JMP $&code_04C371
-}
 
-code_04C44A {
+  code_04C44A:
     CPY $0B7E
     BNE loc_04C452
     JMP $&code_04C3A6
@@ -6985,9 +6956,8 @@ code_04C44A {
     STA $0000, Y
     INC $0B7A
     JMP $&code_04C371
-}
 
-code_04C45F {
+  code_04C45F:
     LDA $0B7A
     BNE loc_04C467
     JMP $&code_04C3A6
@@ -7004,9 +6974,8 @@ code_04C45F {
     PHX 
     PHY 
     JMP $&code_04C37C
-}
 
-code_04C480 {
+  code_04C480:
     CPY $0B7E
     BNE code_04C493
     SEP #$20
@@ -7061,9 +7030,8 @@ code_04C480 {
     PLX 
     PLB 
     RTL 
-}
 
-code_04C4EF {
+  code_04C4EF:
     LDX #$0504
     STZ $05F6
     STZ $05F8
@@ -7125,9 +7093,8 @@ code_04C4EF {
 
   loc_04C556:
     BRA code_04C523
-}
 
-code_04C558 {
+  code_04C558:
     LDA $05F8
     BEQ loc_04C569
     DEC $05F8
@@ -7145,9 +7112,8 @@ code_04C558 {
     ADC #$0100
     TAX 
     JMP $&code_04C4F8
-}
 
-code_04C578 {
+  code_04C578:
     LDA $05F8
     CMP #$0002
     BCS loc_04C58C
@@ -7165,24 +7131,21 @@ code_04C578 {
     SBC #$0100
     TAX 
     JMP $&code_04C4F8
-}
 
-code_04C598 {
+  code_04C598:
     LDX #$0236
     LDA #$0009
     STA $05F6
     STZ $05F8
     JMP $&code_04C371
-}
 
-code_04C5A7 {
+  code_04C5A7:
     LDX #$0212
     STZ $05F6
     STZ $05F8
     JMP $&code_04C371
-}
 
-code_04C5B3 {
+  code_04C5B3:
     CPY $0B7E
     BNE loc_04C5BB
     JMP $&code_04C523
@@ -7193,9 +7156,8 @@ code_04C5B3 {
     STA $0000, Y
     INC $0B7A
     JMP $&code_04C4F8
-}
 
-code_04C5C8 {
+  code_04C5C8:
     CPX #$0504
     BNE loc_04C5D0
     JMP $&code_04C335

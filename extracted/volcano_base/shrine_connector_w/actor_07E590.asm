@@ -5,12 +5,13 @@ actor_07E590 [
 
   code_07E595:
     COP [set_interact] ( &code_07E59D )
-
-  code_07E599:
-    COP [yield]
-    BRA code_07E599
 } >
 ]
+
+code_07E599 {
+    COP [yield]
+    BRA code_07E599
+}
 
 code_07E59D {
     COP [switch_counter] ( #01, #02, &code_07E5DA, &code_07E5ED )

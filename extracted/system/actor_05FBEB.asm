@@ -9,13 +9,14 @@ actor_05FBEB [
 
   code_05FBF0:
     COP [set_interact] ( &code_05FC07 )
+} >
+]
 
-  code_05FBF4:
+code_05FBF4 {
     COP [yield]
     COP [branch_if_rel_xy_facing] ( #00, #01, #01, &code_05FBFF )
     BRA code_05FBF4
-} >
-]
+}
 
 code_05FBFF {
     COP [spawn_child] ( #0A, #00 )

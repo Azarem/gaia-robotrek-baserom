@@ -89,9 +89,8 @@ code_0784B5 {
     COP [set_anim_spd_vy] ( #09, #01, #02 )
     COP [wait_anim_frames]
     COP [repeat_yield]
-}
 
-code_0784ED {
+  code_0784ED:
     COP [start_screen_effect] ( #00, #00, #01 )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]

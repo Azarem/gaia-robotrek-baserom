@@ -14,26 +14,29 @@ actor_05F686 [
     COP [teleport_xy_facing] ( #07, #26, #00 )
     COP [solid_on]
     COP [set_interact] ( &code_05F73F )
+} >
+]
 
-  code_05F6A2:
+code_05F6A2 {
     COP [mark_resume]
     COP [wait_facing] ( &code_05F6A2 )
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     BRA code_05F6A2
+}
 
-  code_05F6AF:
+code_05F6AF {
     LDA #$0100
     TSB $08
+}
 
-  code_05F6B4:
+code_05F6B4 {
     COP [mark_resume]
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     COP [branch_if_at_xy_facing] ( #07, #26, #01, &code_05F6C4 )
     BRA code_05F6B4
-} >
-]
+}
 
 code_05F6C4 {
     COP [branch_if_flags] ( #$2001, #$0002, &code_05F6EF )
@@ -78,8 +81,9 @@ code_05F6EF {
 code_05F72C {
     COP [solid_on]
     COP [set_interact] ( &code_05F75C )
+}
 
-  code_05F732:
+code_05F732 {
     COP [mark_resume]
     COP [wait_facing] ( &code_05F732 )
     COP [set_anim] ( #00 )

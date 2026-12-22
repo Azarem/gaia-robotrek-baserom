@@ -11,8 +11,10 @@ actor_0BF86C [
     COP [encounter_gate] ( #$0000, #$0000, $000000, $000000 )
     COP [gosub_far] ( @chunk_038000.code_03FB43 )
     COP [solid_on]
+} >
+]
 
-  code_0BF884:
+code_0BF884 {
     COP [combat_result_poll] ( #08 )
     COP [wander_rect] ( #00, #3E, #00, #3E )
     COP [step_begin]
@@ -39,8 +41,7 @@ actor_0BF86C [
   loc_0BF8C5:
     COP [branch_if_near] ( #7F, #FB, #FE, #00, #02, &code_0BF8D0 )
     BRA code_0BF884
-} >
-]
+}
 
 code_0BF8D0 {
     LDA $09E2

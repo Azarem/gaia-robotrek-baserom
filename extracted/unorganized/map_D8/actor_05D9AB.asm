@@ -19,8 +19,9 @@ actor_05D9AB [
 code_05D9C6 {
     COP [solid_on]
     COP [set_interact] ( &code_05DA6D )
+}
 
-  code_05D9CC:
+code_05D9CC {
     COP [branch_if_at_xy_facing] ( #07, #15, #FF, &code_05D9D3 )
 }
 
@@ -31,8 +32,9 @@ code_05D9D3 {
     COP [wait_anim_frames]
     COP [step_end]
     BRA code_05D9CC
+}
 
-  code_05D9E5:
+code_05D9E5 {
     COP [walk_to_x] ( #06, #02, #07 )
     COP [step_begin]
     COP [wait_anim_done]
@@ -62,8 +64,9 @@ code_05D9D3 {
     COP [unmask_input] ( #$FF50 )
     COP [set_flag] ( #$80C9 )
     BRA code_05D9C6
+}
 
-  code_05DA20:
+code_05DA20 {
     COP [walk_to_x] ( #06, #02, #07 )
     COP [step_begin]
     COP [wait_anim_done]

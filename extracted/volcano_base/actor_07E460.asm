@@ -18,8 +18,9 @@ code_07E481 {
     COP [redraw_tile_rows] ( #40, #02, #20, #30, #03, #05 )
     STZ $30
     COP [redraw_tile_rows] ( #40, #02, #23, #30, #09, #05 )
+}
 
-  code_07E495:
+code_07E495 {
     COP [yield]
     COP [branch_if_rel_xy_facing] ( #00, #00, #FF, &code_07E4A0 )
     BRA code_07E495

@@ -5,15 +5,16 @@ actor_09A3CB [
 
   code_09A3D0:
     COP [set_interact] ( &code_09A415 )
+} >
+]
 
-  code_09A3D4:
+code_09A3D4 {
     COP [yield]
     COP [branch_if_focus_id] ( #4E, &code_09A3EB )
     COP [branch_if_tile_at] ( #FF, #00, #6B, &code_09A403 )
     COP [branch_if_at_xy_facing] ( #04, #0C, #FF, &code_09A40F )
     BRA code_09A3D4
-} >
-]
+}
 
 code_09A3EB {
     COP [branch_if_tile_at] ( #FF, #00, #6B, &code_09A3D4 )

@@ -2886,10 +2886,8 @@ actor_039969 [
     BIT #$0700
     BEQ loc_0399B1
     RTL 
-} >
-]
 
-code_0399A6 {
+  code_0399A6:
     COP [request_map] ( #$01BF, #04, #00, #08, #07 )
     COP [mark_resume]
     RTL 
@@ -2967,9 +2965,8 @@ code_0399A6 {
     STA $05C0
     COP [mark_resume]
     RTL 
-}
 
-code_039A57 {
+  code_039A57:
     LDA #$0004
     STA $05AC
     LDA $05C2
@@ -2990,7 +2987,8 @@ code_039A57 {
     STA $05A6
     COP [mark_resume]
     RTL 
-}
+} >
+]
 
 actor_039A89 [
   actor < #21, #30, #48, #00, #00, {
@@ -3718,8 +3716,10 @@ actor_03A0F0 [
     AND $&chunk_018000.word_01CC89, Y
     BNE code_03A119
     JMP $&code_03A31A
+} >
+]
 
-  code_03A119:
+code_03A119 {
     COP [player_idle_facing]
     COP [wait_anim_done]
     BRA code_03A119
@@ -3729,26 +3729,29 @@ actor_03A0F0 [
     COP [delay_frames] ( #$0004 )
     STZ $0560
     JSL $@code_03C5F0
+}
 
-  code_03A12D:
+code_03A12D {
     STZ $05D6
     COP [spawn_render_child] ( @code_03B3D4 )
     COP [spawn_render_child] ( @code_03B44E )
     COP [install_pad_profile] ( &unk21_0BB58F.unk21_0BB5DD )
+}
 
-  code_03A13E:
+code_03A13E {
     COP [dispatch_pad] ( &code_03A13E )
+}
 
-  code_03A142:
+code_03A142 {
     COP [set_anim_facing] ( #02 )
     COP [wait_anim_done]
     BRA code_03A13E
+}
 
-  code_03A149:
+code_03A149 {
     COP [spawn_render_child] ( @code_03B4B9 )
     BRA code_03A119
-} >
-]
+}
 ---------------------------------------------
 
 code_03A150 {
@@ -3904,9 +3907,8 @@ code_03A212 {
     LDA #$2000
     STA $0564
     JMP $&code_03A212
-}
 
-code_03A27A {
+  code_03A27A:
     COP [queue_sfx_3] ( #09 )
     STZ $0564
     JMP $&code_03A142
@@ -5082,8 +5084,9 @@ unk42_list_03ACA0 [
 
 code_03AD60 {
     COP [return]
+}
 
-  code_03AD62:
+code_03AD62 {
     COP [yield]
     LDA $7F0022, X
     TAY 
@@ -5636,8 +5639,10 @@ actor_03B186 [
     CMP #$000F
     BNE code_03B19F
     JMP $&code_03B22E
+} >
+]
 
-  code_03B19F:
+code_03B19F {
     COP [solid_on]
     LDA #$&code_03B20C
     STA $7F200A, X
@@ -5684,8 +5689,9 @@ actor_03B186 [
     BIT $05B0
     BEQ loc_03B1DF
     RTL 
+}
 
-  code_03B20C:
+code_03B20C {
     LDA #$0020
     TSB $06
     COP [queue_sfx_3] ( #13 )
@@ -5697,10 +5703,8 @@ actor_03B186 [
     COP [adjust_pos_y] ( #$FFF8 )
     COP [set_sprmap_render] ( #03, @spritemap_138000 )
     COP [sprmap_render_wait]
-} >
-]
 
-code_03B22E {
+  code_03B22E:
     COP [destroy_self]
     RTL 
 }
@@ -6733,9 +6737,8 @@ code_03B952 {
     COP [party_step_tick]
     COP [repeat_yield]
     JMP $&code_03B9C9
-}
 
-code_03B971 {
+  code_03B971:
     COP [repeat_begin] ( #$0004 )
     COP [delay_frames] ( #$0020 )
     COP [rng_tick]
@@ -7316,9 +7319,8 @@ code_03BD9A {
     DEC 
     PHA 
     RTL 
-}
 
-code_03BE29 {
+  code_03BE29:
     PHX 
     LDY $04
     LDA $&chunk_018000.word_01CC89, Y
@@ -7602,9 +7604,8 @@ code_03C034 {
     JSR $&code_03C4A9
     COP [destroy_self]
     RTL 
-}
 
-code_03C04C {
+  code_03C04C:
     PHX 
     STZ $05F6
     STZ $05F8
@@ -7680,9 +7681,8 @@ code_03C0BE {
     STA $05D6
     DEC $05F8
     JMP $&code_03C03A
-}
 
-code_03C0EF {
+  code_03C0EF:
     COP [queue_sfx_3] ( #09 )
     JMP $&code_03BE77
 }
@@ -7695,24 +7695,21 @@ code_03C0F5 {
     STZ $05F6
     STZ $0E24
     JMP $&code_03BFE2
-}
 
-code_03C10A {
+  code_03C10A:
     LDA #$0090
     STA $05D6
     JMP $&code_03C03A
-}
 
-code_03C113 {
+  code_03C113:
     LDY $070A
     LDA $0ADA, Y
     BEQ code_03C0EF
     LDA #$0091
     STA $05D6
     JMP $&code_03C03A
-}
 
-code_03C124 {
+  code_03C124:
     LDY $070A
     LDA $0ADA, Y
     CMP #$0004
@@ -7832,9 +7829,8 @@ code_03C1A1 {
     STY $05D6
     PLX 
     JMP $&code_03C03A
-}
 
-code_03C226 {
+  code_03C226:
     PHX 
     STZ $05F6
     STZ $05F8
@@ -8005,9 +8001,8 @@ code_03C35F {
     STZ $05F6
     STZ $0E24
     JMP $&code_03BFE2
-}
 
-code_03C377 {
+  code_03C377:
     STA $05F4
     LDA #$B000
     STA $0EE2
@@ -8590,9 +8585,8 @@ code_03C6C6 {
     JSR $&code_03C8A1
     PLY 
     PLY 
-}
 
-code_03C7B0 {
+  code_03C7B0:
     LDA $0006, X
     BIT #$0200
     BEQ loc_03C7EB
@@ -8639,9 +8633,8 @@ code_03C7B0 {
     STA $0A46, Y
     STA $0AA8, Y
     RTL 
-}
 
-code_03C813 {
+  code_03C813:
     AND #$BFFF
     STA $0A10, Y
     LDA $0A46, Y
@@ -10019,8 +10012,9 @@ actor_03D162 [
 
 code_03D175 {
     COP [branch_no_prev_partner] ( &code_03D181 )
+}
 
-  code_03D179:
+code_03D179 {
     COP [swap_prev_start] ( &code_03D181 )
     COP [swap_prev_exec]
     BRA loc_03D16D
@@ -10040,8 +10034,9 @@ code_03D181 {
 
 code_03D198 {
     COP [branch_no_next_partner] ( &code_03D1A4 )
+}
 
-  code_03D19C:
+code_03D19C {
     COP [swap_next_start] ( &code_03D1A4 )
     COP [swap_next_exec]
     BRA loc_03D16D
@@ -11852,16 +11847,17 @@ actor_03DF51 [
   code_03DF56:
     LDA #$0005
     STA $20
+} >
+]
 
-  code_03DF5B:
+code_03DF5B {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03DF5B
 
   loc_03DF61:
     COP [branch_party_slot] ( &code_03DF69, &code_03DF7E, &code_03DF71 )
-} >
-]
+}
 
 code_03DF69 {
     COP [swap_prev_start] ( &code_03DF79 )
@@ -11944,16 +11940,17 @@ actor_03DFF4 [
 
   code_03DFF9:
     COP [spawn_render_child] ( @code_03E08A )
+} >
+]
 
-  code_03DFFE:
+code_03DFFE {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03DFFE
 
   loc_03E004:
     COP [branch_party_slot] ( &code_03E00C, &code_03E01C, &code_03E014 )
-} >
-]
+}
 
 code_03E00C {
     COP [swap_prev_start] ( &code_03E01C )
@@ -12333,16 +12330,17 @@ actor_03E2ED [
     LDA $0A10, Y
     ORA #$0080
     STA $0A10, Y
+} >
+]
 
-  code_03E2FD:
+code_03E2FD {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03E2FD
 
   loc_03E303:
     COP [branch_party_slot] ( &code_03E30B, &code_03E31B, &code_03E313 )
-} >
-]
+}
 
 code_03E30B {
     COP [swap_prev_start] ( &code_03E31B )
@@ -12478,16 +12476,17 @@ actor_03E40D [
     STA $7F1012, X
     LDA #$0010
     STA $7F1018, X
+} >
+]
 
-  code_03E42B:
+code_03E42B {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03E42B
 
   loc_03E431:
     COP [branch_party_slot] ( &code_03E439, &code_03E449, &code_03E441 )
-} >
-]
+}
 
 code_03E439 {
     COP [swap_prev_start] ( &code_03E449 )
@@ -12555,9 +12554,8 @@ code_03E4BC {
     COP [set_anim_sprmap] ( #00, #05 )
     COP [wait_anim_clear_sprmap]
     JMP $&code_03E42B
-}
 
-code_03E4C5 {
+  code_03E4C5:
     COP [branch_party_near] ( #$0100, &code_03E4D0 )
     COP [set_state_yield] ( #01, &code_03E42B )
 }
@@ -13584,16 +13582,17 @@ actor_03ECC5 [
     LDA $0A10, Y
     ORA #$0080
     STA $0A10, Y
+} >
+]
 
-  code_03ECD5:
+code_03ECD5 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03ECD5
 
   loc_03ECDB:
     COP [branch_party_slot] ( &code_03ECE3, &code_03ED04, &code_03ECF1 )
-} >
-]
+}
 
 code_03ECE3 {
     COP [branch_no_prev_partner] ( &code_03ECE9 )
@@ -13718,16 +13717,17 @@ actor_03EDFD [
     LDA $0A10, Y
     ORA #$0080
     STA $0A10, Y
+} >
+]
 
-  code_03EE0D:
+code_03EE0D {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_03EE0D
 
   loc_03EE13:
     COP [branch_party_slot] ( &code_03EE1B, &code_03EE3C, &code_03EE29 )
-} >
-]
+}
 
 code_03EE1B {
     COP [branch_no_prev_partner] ( &code_03EE21 )
@@ -14810,9 +14810,8 @@ code_03FB43 {
 
   loc_03FBEE:
     PHX 
-}
 
-code_03FBEF {
+  code_03FBEF:
     PLX 
     LDA #$0900
     STA $06

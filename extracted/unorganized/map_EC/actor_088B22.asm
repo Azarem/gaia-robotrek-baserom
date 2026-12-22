@@ -48,8 +48,9 @@ code_088B83 {
     COP [teleport_xy_facing] ( #13, #09, #01 )
     COP [set_interact] ( &code_088BC4 )
     COP [solid_on]
+}
 
-  code_088BAC:
+code_088BAC {
     COP [mark_resume]
     COP [wait_facing] ( &code_088BAC )
     COP [set_anim] ( #05 )

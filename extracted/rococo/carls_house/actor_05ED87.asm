@@ -42,8 +42,10 @@ actor_05ED87 [
     COP [unmask_input] ( #$FF50 )
     COP [set_flag] ( #$8017 )
     COP [set_interact] ( &code_05EECD )
+} >
+]
 
-  code_05EDEC:
+code_05EDEC {
     COP [mark_resume]
     COP [wait_facing] ( &code_05EDEC )
     COP [set_anim] ( #00 )
@@ -51,13 +53,13 @@ actor_05ED87 [
     COP [branch_if_pad_clear] ( #$0B00, &code_05EDEC )
     COP [show_dialog] ( &string_05F16B )
     BRA code_05EDEC
-} >
-]
+}
 
 code_05EE03 {
     COP [set_interact] ( &code_05EEAB )
+}
 
-  code_05EE07:
+code_05EE07 {
     COP [solid_on]
     COP [wait_facing] ( &code_05EE07 )
     COP [set_anim] ( #00 )
@@ -94,8 +96,9 @@ code_05EE25 {
     COP [start_screen_effect] ( #01, #01, #01 )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
+}
 
-  code_05EE53:
+code_05EE53 {
     COP [claim_id] ( #5D, &code_05EE86 )
     COP [show_dialog] ( &string_05F1B7 )
     COP [set_flag] ( #$80DF )
@@ -123,8 +126,9 @@ code_05EE86 {
     COP [solid_on_at] ( #01, #01 )
     COP [solid_on_at] ( #00, #02 )
     COP [unmask_input] ( #$0F40 )
+}
 
-  code_05EE9E:
+code_05EE9E {
     COP [mark_resume]
     COP [wait_facing] ( &code_05EE9E )
     COP [set_anim] ( #00 )

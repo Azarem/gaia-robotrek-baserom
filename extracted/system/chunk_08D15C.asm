@@ -3559,9 +3559,8 @@ code_08F09C {
     PLX 
     CLC 
     RTL 
-}
 
-code_08F135 {
+  code_08F135:
     PLX 
     SEC 
     RTL 

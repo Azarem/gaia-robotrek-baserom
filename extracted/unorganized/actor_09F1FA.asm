@@ -5,20 +5,22 @@ actor_09F1FA [
 
   code_09F1FF:
     COP [gate_flag] ( #$813D )
+} >
+]
 
-  code_09F203:
+code_09F203 {
     COP [yield]
     COP [branch_if_map] ( #$017A, &code_09F233 )
     COP [branch_if_map] ( #$0178, &code_09F233 )
     COP [branch_if_flags] ( #$1108, #$010F, &code_09F227 )
     COP [branch_if_flag] ( #$8123, &code_09F233 )
     BRA code_09F203
+}
 
-  code_09F221:
+code_09F221 {
     COP [solid_off_at] ( #00, #00 )
     BRA code_09F203
-} >
-]
+}
 
 code_09F227 {
     COP [branch_if_companions] ( #$0000, &code_09F221 )

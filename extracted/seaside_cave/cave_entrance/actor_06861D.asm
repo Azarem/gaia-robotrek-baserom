@@ -7,8 +7,10 @@ actor_06861D [
 
   code_068622:
     COP [gate_flag_expr] ( #$1024, #$8026 )
+} >
+]
 
-  code_068628:
+code_068628 {
     COP [branch_if_at_xy_facing] ( #06, #17, #01, &code_068673 )
     COP [solid_off]
     COP [set_anim_spd] ( #01, #1E )
@@ -32,8 +34,7 @@ actor_06861D [
     COP [set_anim] ( #01 )
     COP [wait_anim_done]
     BRA code_068628
-} >
-]
+}
 
 code_068673 {
     COP [branch_if_at_xy_facing] ( #06, #17, #01, &code_06867F )
@@ -49,8 +50,9 @@ code_06867F {
     COP [show_dialog] ( &string_06886A )
     COP [set_flag] ( #$8006 )
     COP [set_interact] ( &code_06879A )
+}
 
-  code_068699:
+code_068699 {
     COP [branch_if_at_xy_facing] ( #06, #18, #01, &code_0686AD )
     COP [wait_facing] ( &code_068699 )
     COP [solid_on]

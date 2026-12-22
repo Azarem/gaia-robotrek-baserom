@@ -12,12 +12,13 @@ actor_06F004 [
     COP [set_interact] ( &code_06F058 )
     COP [set_flag] ( #$8005 )
     STZ $22
-
-  code_06F018:
-    COP [yield]
-    RTL 
 } >
 ]
+
+code_06F018 {
+    COP [yield]
+    RTL 
+}
 
 code_06F01B {
     COP [set_flag] ( #$8003 )

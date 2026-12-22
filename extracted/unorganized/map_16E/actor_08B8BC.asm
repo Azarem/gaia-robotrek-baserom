@@ -20,8 +20,9 @@ code_08B8D8 {
 code_08B8E0 {
     COP [set_interact] ( &code_08B94C )
     COP [solid_on]
+}
 
-  code_08B8E6:
+code_08B8E6 {
     COP [branch_if_flags] ( #$1138, #$014C, &code_08B90A )
     COP [branch_if_flag] ( #$8005, &code_08B8FF )
     COP [wait_facing] ( &code_08B8E6 )

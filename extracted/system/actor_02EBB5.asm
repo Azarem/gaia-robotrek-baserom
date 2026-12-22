@@ -9,8 +9,10 @@ actor_02EBB5 [
     STX $0A0E
     STZ $22
     STZ $20
+} >
+]
 
-  code_02EBC1:
+code_02EBC1 {
     COP [player_idle]
     COP [wait_anim_done]
     BRA code_02EBC1
@@ -60,8 +62,7 @@ actor_02EBB5 [
     STA $7F1000, X
     STA $7F2000, X
     BRA code_02EC38
-} >
-]
+}
 
 code_02EC1D {
     LDA $7F0008, X

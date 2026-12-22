@@ -20,15 +20,17 @@ code_09C623 {
     COP [solid_on]
     COP [set_interact] ( &code_09C6CE )
     COP [companion_sprite_reset]
+}
 
-  code_09C62B:
+code_09C62B {
     COP [mark_resume]
     COP [wait_facing] ( &code_09C62B )
     COP [set_anim] ( #00 )
     COP [wait_anim_done]
     BRA code_09C62B
+}
 
-  code_09C638:
+code_09C638 {
     COP [set_flag] ( #$812D )
     COP [set_flag] ( #$8007 )
     COP [delay_frames] ( #$00F0 )
