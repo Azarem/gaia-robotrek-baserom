@@ -80,7 +80,8 @@ export const jp : DbGameRomModule = {
 };
 
 export async function extract(romPath: string, outPath: string) {
-    if (!romPath) romPath = process.env.ROM_PATH;
+    if (!romPath) romPath = process.env.ROM_PATH ?? '';
+    if (!romPath) throw new Error('No ROM path: pass one or set ROM_PATH in .env.local');
     if(!outPath) outPath = './extracted';
 
     var dbRoot = DbRootUtils.fromGameModule(db);
@@ -89,7 +90,8 @@ export async function extract(romPath: string, outPath: string) {
 }
 
 export async function extractJP(romPath: string, outPath: string) {
-    if (!romPath) romPath = process.env.ROM_PATH_JP;
+    if (!romPath) romPath = process.env.ROM_PATH_JP ?? '';
+    if (!romPath) throw new Error('No ROM path: pass one or set ROM_PATH_JP in .env.local');
     if(!outPath) outPath = './extracted-jp';
 
     var dbRoot = DbRootUtils.fromGameModule(jp);
