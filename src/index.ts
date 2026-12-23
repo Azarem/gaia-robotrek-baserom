@@ -3,7 +3,8 @@ import { existsSync, readdirSync, readFileSync } from 'fs';
 import { createHash } from 'crypto';
 import { dirname, join, resolve } from 'path';
 import { DbBlock, DbFile, DbGroup, DbStringType, DbStruct, CopDef, DbFileType, RomProcessingConstants, crc32_buffer, saveFileAsText } from '@gaialabs/core';
-import { DbRootUtils } from '@gaialabs/core';
+import { DbRootUtils, extractWithSweep, testByteExact } from '@gaialabs/core';
+import type { ByteExactOptions } from '@gaialabs/core';
 import type { DbAddressingMode, DbConfig, DbGameRomModule } from '@gaialabs/core';
 import { snes } from '@gaialabs/core';
 
@@ -24,6 +25,7 @@ import transforms from '../us/transforms.json' with { type: 'json' };
 import fileTypes from '../us/fileTypes.json' with { type: 'json' };
 import types from '../us/types.json' with { type: 'json' };
 import { names } from './names.ts';
+import { oddLocation } from './odd-location.ts';
 
 import configJP from '../jp/config.json' with { type: 'json' };
 import blocksJP from '../jp/blocks.json' with { type: 'json' };
@@ -57,7 +59,8 @@ export const db : DbGameRomModule = {
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
     headers: snes.headers,
     names,
-    types
+    types,
+    oddLocation: oddLocation(13, 24)
 };
 
 export const jp : DbGameRomModule = {
@@ -76,7 +79,8 @@ export const jp : DbGameRomModule = {
     fileTypes: fileTypesJP as unknown as Record<string, Partial<DbFileType>>,
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
     headers: snes.headers,
-    types: typesJP
+    types: typesJP,
+    oddLocation: oddLocation(12, 24)
 };
 
 export async function extract(romPath: string, outPath: string) {
@@ -170,6 +174,27 @@ export async function rebuildJp(inPath: string, outPath: string, baseRomPath: st
     await DbRootUtils.rebuildAllContent(dbRoot, [inPath, baseRomPath, ...(modulePaths || [])], outPath);
 }
 
+/** What the US mapping does not say, for the byte-exact test */
+const BYTE_EXACT_US: ByteExactOptions = {
+    // Header vectors the game leaves at $FFFF, and BRK at $8019, which has no label
+    config: {
+        nativeBrk: 0x8019, nativeAbort: 0xFFFF,
+        emulationCop: 0xFFFF, emulationAbort: 0xFFFF, emulationNmi: 0xFFFF, emulationBrk: 0xFFFF,
+        vectorFFE0: 0xFFFF, vectorFFE2: 0xFFFF, vectorFFEC: 0xFFFF, vectorFFF0: 0xFFFF, vectorFFF2: 0xFFFF, vectorFFF6: 0xFFFF,
+    } as Partial<DbConfig>,
+};
+
+/** Byte-exact test, for automated tests only: rebuilds the extract alone, pinned, with exact asm, and compares it with the original ROM */
+export async function testPinned(region: 'us' | 'jp' = 'us', romPath?: string): Promise<boolean> {
+    const result = region === 'jp'
+        ? await testByteExact(jp, {
+            romPath: romPath ?? process.env.ROM_PATH_JP, romVariable: 'ROM_PATH_JP',
+            outPath: './rebuilt-jp/pinned-test.smc', extractedPath: './extracted-jp', extractCommand: 'npm run extract-jp', mapping: {},
+        })
+        : await testByteExact(db, { romPath: romPath ?? process.env.ROM_PATH, mapping: BYTE_EXACT_US });
+    return result.passed;
+}
+
 // CLI handler - only execute when run directly (not when imported as a module)
 // Check if this module is being run directly
 const isMainModule = resolve(process.argv[1] || '') === fileURLToPath(import.meta.url);
@@ -214,6 +239,14 @@ if (isMainModule) {
                     await extractJP(args[0], args[1]);
                     console.log('ROM extraction completed successfully!');
                     break;
+                case 'test':
+                    console.log('Starting byte-exact test...');
+                    if (!await testPinned('us', args[0])) process.exit(1);
+                    break;
+                case 'test-jp':
+                    console.log('Starting JP byte-exact test...');
+                    if (!await testPinned('jp', args[0])) process.exit(1);
+                    break;
                 case 'rebuild':
                     console.log('Starting ROM rebuild...');
                     await rebuild(args[0], values['out'] ?? args[1], args[2], undefined, flags, {
@@ -229,7 +262,7 @@ if (isMainModule) {
                     break;
                 default:
                     console.error('Unknown command:', command);
-                    console.log('Available commands: extractRom, rebuildRom');
+                    console.log('Available commands: extract, extract-jp, rebuild, rebuild-jp, test, test-jp');
                     process.exit(1);
             }
         } catch (error) {

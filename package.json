@@ -1,6 +1,6 @@
 {
     "name": "@gaialabs/robotrek-baserom",
-    "version": "0.1.14",
+    "version": "0.1.15",
     "type": "module",
     "description": "GaiaLabs Robotrek Base ROM",
     "funding": "https://github.com/sponsors/Azarem",
@@ -24,8 +24,8 @@
         "dev": "tsdown --watch",
         "lint": "eslint src --ext .ts,.tsx",
         "lint:fix": "eslint src --ext .ts,.tsx --fix",
-        "test": "vitest run",
-        "test:watch": "vitest --watch",
+        "test": "node --env-file-if-exists=.env.local src/index.ts test",
+        "test-jp": "node --env-file-if-exists=.env.local src/index.ts test-jp",
         "type-check": "tsc --noEmit",
         "clean": "rm -rf dist",
         "clean-install": "rm -rf node_modules && rm -rf package-lock.json && npm install",
@@ -41,7 +41,7 @@
         "analyze-cop": "node --experimental-strip-types scripts/analyze_cop_system.ts"
     },
     "dependencies": {
-        "@gaialabs/core": "1.0.12"
+        "@gaialabs/core": "1.0.14"
     },
     "devDependencies": {
         "@types/node": "^24.0.0",

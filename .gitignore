@@ -3,6 +3,9 @@ dist
 extracted/**/*.bin
 extracted/**/*.bgm
 extracted/**/*.sfx
+extracted/**/*.fill
+extracted/**/*.packed
 extracted-jp
 rebuilt
+rebuilt-jp
 package-lock.json

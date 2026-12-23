@@ -1,5 +1,22 @@
 {
     "system": {
+        "filler": {
+            "filler_00FEDA": { "start": 65242, "end": 65456, "type": "Filler" },
+            "filler_01FF86": { "start": 130950, "end": 131072, "type": "Filler" },
+            "filler_02FF67": { "start": 196455, "end": 196608, "type": "Filler" },
+            "filler_03400A": { "start": 213002, "end": 229376, "type": "Filler" },
+            "filler_03FCF9": { "start": 261369, "end": 262144, "type": "Filler" },
+            "filler_04FFB4": { "start": 327604, "end": 327680, "type": "Filler" },
+            "filler_05FCD7": { "start": 392407, "end": 393216, "type": "Filler" },
+            "filler_06F7D6": { "start": 456662, "end": 458752, "type": "Filler" },
+            "filler_07F3B5": { "start": 521141, "end": 524288, "type": "Filler" },
+            "filler_08F51F": { "start": 587039, "end": 589824, "type": "Filler" },
+            "filler_09F479": { "start": 652409, "end": 655360, "type": "Filler" },
+            "filler_0AFCB3": { "start": 720051, "end": 720896, "type": "Filler" },
+            "filler_0BFDA5": { "start": 785829, "end": 786432, "type": "Filler" },
+            "filler_0CEEEC": { "start": 847596, "end": 851968, "type": "Filler" },
+            "filler_171F0E": { "start": 1515278, "end": 1540096, "type": "Filler" }
+        },
         "": {
             "tileset_000000": { "start": 0, "end": 1571, "type": "Tileset" },
             "tileset_000C3F": { "start": 3135, "end": 4686, "type": "Tileset" },

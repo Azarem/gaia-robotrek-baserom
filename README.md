@@ -43,7 +43,7 @@ Each region folder is a table of facts used during disassembly and rebuild. USA 
 | `copdef.json` | COP opcode definitions: operand size, part types, halt flags, and conditional layouts used in actor/script code. |
 | `overrides.json` | Per-address extraction hints such as accumulator width (`M`), names, or type overrides. |
 | `rewrites.json` | Address remaps applied during processing. USA has entries; JP is currently empty. |
-| `transforms.json` | Per-block search/replace rules applied to generated assembly. USA has replacements for `chunk_048000`; JP is currently empty. |
+| `transforms.json` | Per-block search/replace rules applied to generated assembly. Empty for both regions: changes to the game are patches in `baserom/`. |
 | `labels.json` | Maps ROM offsets to label suffixes / transform names used while writing assembly. |
 | `mnemonics.json` | SNES hardware register names (`INIDISP`, `VMADDL`, `APUIO0`, …). JP uses the USA file. |
 | `fileTypes.json` | Maps resource kinds to extensions and rebuild behavior (`Bitmap` → `.bin`, `Patch` → `.patch.asm`, `Assembly` → `.asm`, `Palette` → `.pal`, and so on). JP uses the USA file. |
@@ -202,6 +202,7 @@ Exported entry points:
 | `npm run extract` | Extract the USA ROM into `./extracted` |
 | `npm run extract-jp` | Extract the Japanese ROM into `./extracted-jp` |
 | `npm run rebuild` | Rebuild the USA ROM into `./rebuilt/Robotrek-Rebuilt.smc` |
+| `npm test`, `npm run test-jp` | Byte-exact test against the original ROM, from the assets in `extracted/` and exact asm made in memory. The JP one fails until its mapping is complete |
 
 ## License
 

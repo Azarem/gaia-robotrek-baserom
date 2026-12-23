@@ -69,7 +69,7 @@
   "33": { "id": 51, "parts": [ "Word" ] },
   "34": { "id": 52, "parts": [ "Word" ] },
   "35": { "id": 53, "parts": [ "Byte", "&Code" ] },
-  "36": { "id": 54, "parts": [ "&unk21$B" ] },
+  "36": { "id": 54, "parts": [ "&unk21$*B" ] },
   "37": { "id": 55, "parts": [ "&Code" ] },
   "38": { "id": 56, "parts": [ "Word" ] },
   "39": { "id": 57, "parts": [ "Word" ] }, 

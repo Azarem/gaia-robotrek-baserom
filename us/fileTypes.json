@@ -70,5 +70,10 @@
     "Binary": {
         "extension": "raw",
         "type": "Binary"
+    },
+    "Filler": {
+        "extension": "fill",
+        "type": "Unknown",
+        "pinnedOnly": true
     }
 }

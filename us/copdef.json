@@ -72,7 +72,7 @@
   "unmask_input": { "id": 51, "parts": [ "Word" ] },
   "mask_input": { "id": 52, "parts": [ "Word" ] },
   "bind_pad_handler": { "id": 53, "parts": [ "Byte", "&Code" ] },
-  "install_pad_profile": { "id": 54, "parts": [ "&unk21$B" ] },
+  "install_pad_profile": { "id": 54, "parts": [ "&unk21$*B" ] },
   "dispatch_pad": { "id": 55, "parts": [ "&Code" ] },
   "wait_pad": { "id": 56, "parts": [ "Word" ] },
   "wait_pad_ack": { "id": 57, "parts": [ "Word" ] },
