@@ -800,7 +800,7 @@ Pad inhibit masks, handler vector install/dispatch, and wait/branch on live pad 
 |-
 | <code>$35</code> || <code>bind_pad_handler</code> || <code>Byte, &Code</code> || 44 || <code>Byte</code> = slot offset in <code>$0574</code> table; <code>&Code</code> = handler (<code>#$0000</code> to clear)
 |-
-| <code>$36</code> || <code>install_pad_profile</code> || <code>&unk21$B</code> || 108 || 12-entry handler table + trailer; bulk-loads <code>$0574</code>, <code>$056E</code>, <code>$0572</code>
+| <code>$36</code> || <code>install_pad_profile</code> || <code>&unk21$*B</code> || 108 || 12-entry handler table + trailer; bulk-loads <code>$0574</code>, <code>$056E</code>, <code>$0572</code>
 |-
 | <code>$37</code> || <code>dispatch_pad</code> || <code>&Code</code> || 6 || <code>&Code</code> = idle fallback. Polls <code>$0560</code> masked by <code>$056E</code>/<code>$0572</code>; routes to bound handlers via <code>$06</code> bits
 |-
