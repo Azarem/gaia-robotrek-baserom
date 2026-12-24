@@ -86,22 +86,22 @@
     "bitmap": {
         "parent": "meta<>",
         "discriminator": 128,
-        "types": [ "Byte", "Byte", "Byte", "!Binary" ]
+        "types": [ "Byte", "Byte", "Byte", "MapPointer" ]
     },
     "palette": {
         "parent": "meta<>",
         "discriminator": 64,
-        "types": [ "Byte", "Byte", "Byte", "!Binary" ]
+        "types": [ "Byte", "Byte", "Byte", "MapPointer" ]
     },
     "tileset": {
         "parent": "meta<>",
         "discriminator": 32,
-        "types": [ "Byte", "Byte", "Byte", "Byte", "!Binary" ]
+        "types": [ "Byte", "Byte", "Byte", "Byte", "MapPointer" ]
     },
     "tilemap": {
         "parent": "meta<>",
         "discriminator": 16,
-        "types": [ "Byte", "!Binary" ]
+        "types": [ "Byte", "MapPointer" ]
     },
     "jump": {
         "parent": "meta<>",
@@ -140,12 +140,12 @@
     "music": {
         "parent": "meta<>",
         "discriminator": 2,
-        "types": [ "Byte", "Byte", "!Binary" ]
+        "types": [ "Byte", "Byte", "MapPointer" ]
     },
     "strangemap": {
         "parent": "meta<>",
         "discriminator": 1,
-        "types": [ "Byte", "Word", "!Binary" ]
+        "types": [ "Byte", "Word", "MapPointer" ]
     },
     "mapMeta": {
         "delimiter": 8481,

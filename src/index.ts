@@ -25,7 +25,7 @@ import transforms from '../us/transforms.json' with { type: 'json' };
 import fileTypes from '../us/fileTypes.json' with { type: 'json' };
 import types from '../us/types.json' with { type: 'json' };
 import { names } from './names.ts';
-import { oddLocation } from './odd-location.ts';
+import { mapPointer } from './map-pointer.ts';
 
 import configJP from '../jp/config.json' with { type: 'json' };
 import blocksJP from '../jp/blocks.json' with { type: 'json' };
@@ -60,7 +60,7 @@ export const db : DbGameRomModule = {
     headers: snes.headers,
     names,
     types,
-    oddLocation: oddLocation(13, 24)
+    memberTypes: { MapPointer: mapPointer(13, 24) }
 };
 
 export const jp : DbGameRomModule = {
@@ -80,7 +80,7 @@ export const jp : DbGameRomModule = {
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
     headers: snes.headers,
     types: typesJP,
-    oddLocation: oddLocation(12, 24)
+    memberTypes: { MapPointer: mapPointer(12, 24) }
 };
 
 export async function extract(romPath: string, outPath: string) {

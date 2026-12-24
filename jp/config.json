@@ -1,9 +1,6 @@
 {
   "compression": "QuintetLZ",
   "keepPacked": true,
-  "sfxLocation": 524288,
-  "sfxCount": 52,
-  "sfxType": "Striped",
   "memoryMode": "Hi",
   "cpuMode": "Fast",
   "chipset": 2,

@@ -4,6 +4,8 @@ GaiaLabs base ROM package for **Robotrek** (USA) and **Slap Stick** (Japan).
 
 This package supplies the game-specific database that [gaia-core](https://github.com/Azarem/gaia-core) needs to extract and rebuild those ROMs, plus a `baserom/` folder of assembly patches and assets that are applied on every rebuild. The [Robotrek retranslation project](https://github.com/Azarem/RobotrekRetranslated) depends on this package: it extracts the USA ROM, then rebuilds with this package's patches and its own translation modules on top.
 
+Questions, ideas or bug reports? Join the [GaiaLabs Discord](https://discord.com/invite/TbeN7YA2F7).
+
 ## Related projects
 
 - [gaia-core](https://github.com/Azarem/gaia-core) — ROM processing engine (`@gaialabs/core`). This package imports `DbRootUtils` from it to extract and rebuild.
@@ -34,7 +36,7 @@ Each region folder is a table of facts used during disassembly and rebuild. USA 
 
 | File | Role |
 | --- | --- |
-| `config.json` | ROM/header settings: Quintet LZ compression, SFX location/count/type, HiROM / FastROM, chipset, RAM size, country code, game title, interrupt vector labels, and `oddLocationBase` / `oddLocationSpan`. USA also sets `uncompress: true`. |
+| `config.json` | ROM/header settings: Quintet LZ compression, HiROM / FastROM, chipset, RAM size, country code, game title, interrupt vector labels. USA also sets `uncompress: true`. The sound effects are files.json entries `sfx00`-`sfx33` with `chain: "sfx"`; the map-list pointers are the `MapPointer` member type of `src/map-pointer.ts`. |
 | `files.json` | Binary assets in the ROM (tilesets, tilemaps, spritemaps, music, and similar) with start/end offsets and type. Extract writes these out as `.bin`, `.map`, `.set`, `.sprite.asm`, `.bgm`, and related files. |
 | `blocks.json` | Code and data chunks (for example `chunk_008000`) and the parts inside them (`Code`, `String`, `Address`, tables, and so on). Extract writes these as `.asm`. |
 | `groups.json` | Named groups of scenes (`world`, `boot`, `rococo`, `credits`, …) with scene IDs. Extract uses this to place files under `extracted/<group>/<scene>/`. The USA file is populated; the JP file is currently empty. |

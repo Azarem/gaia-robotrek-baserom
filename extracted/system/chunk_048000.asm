@@ -2614,10 +2614,10 @@ code_049111 {
 
   code_04913F:
     REP #$20
-    LDX #$0000
+    LDX #$&sfx00
     STX $52
     SEP #$20
-    LDA #$C9
+    LDA #$^sfx00
     STA $54
     LDY $26
     LDA [$4E], Y
